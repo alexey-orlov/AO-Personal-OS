@@ -74,6 +74,15 @@
         "exec python3 -m http.server 8798 --bind 127.0.0.1 --directory \"$HOME/Documents/GitHub/AO-Personal-OS/automations/personal-trainer/app/.work/harness\""
       ],
       "port": 8798
+    },
+    {
+      "name": "outreach-tracker-harness",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-lc",
+        "exec python3 -m http.server 8799 --bind 127.0.0.1 --directory \"${OUTREACH_HARNESS_DIR:-/private/tmp/claude-502/-Users-olekorlov-Documents-GitHub-AO-Personal-OS/cd9c78bc-f87b-41a5-a0aa-e822ee094a2f/scratchpad/tracker-page}\""
+      ],
+      "port": 8799
     }
   ]
 }
