@@ -62,11 +62,12 @@ _source files: `~/Desktop/GigaCloud/` on Alex's MacBook Air (live plan + results
 - Vasylyna Sukhenko — Product Manager: product issues / insights, presale requests and calculations, lost-deal analysis, prof-services products; leads the biweekly pipeline sync with sales. (chat, 2026-11-25)
 - Illia Saponenko — Country Director; owns the FY2027 bonus system (margin direction 8). [pricing-unit-economics](pricing-unit-economics.md)
 - Zhenya — owns the object model / field-level catalog→Billing mapping; the requirements write-up goes to him. [call](calls/other/2026-07-21_180038_default_202607171304495CACCF1A.md)
-- Yaroslav — a key requirements person; Speaker B flagged his absence from the 2026-07-21 session. [call](calls/other/2026-07-21_180038_default_202607171304495CACCF1A.md)
-- Lyubomir Doroshenko — COO (operations); owns margin directions 3 and 6 and co-owns 2 with Alex. He is designing the per-customer fixed/frozen-price mechanism; the CRM has no mechanism for it yet. [call](calls/other/2026-07-21_180038_default_202607171304495CACCF1A.md) After an Operations kick-off he has 2 weeks to make sure the product's processes are documented and approved (CRM checklist, [publication-process](publication-process.md)).
+- Yaroslav — CRM analyst; a key requirements person, builds the quote improvements and proposes a client-level price register for fixed prices. [call](calls/other/2026-11-30_110953_default_20261118100840Quotes20part1.md)
+- Lyubomir Doroshenko — COO (operations); owns margin directions 3 and 6 and co-owns 2 with Alex. Speaks for sales on the CRM quote complaints and is designing the per-customer fixed-price mechanism with Alex and Yaroslav; the CRM has no mechanism for it yet. [call](calls/other/2026-11-30_110953_default_20261118100840Quotes20part1.md) After an Operations kick-off he has 2 weeks to make sure the product's processes are documented and approved (CRM checklist, [publication-process](publication-process.md)).
 
 ## Decisions
 
+- 2026-11-18 — CRM quotes (tentative): monthly and annual items go in separate quotes and sellers are trained on it; separate markup and client-visible discount fields on Alex's design, the existing discount stays the real one. [call](calls/other/2026-11-30_110953_default_20261118100840Quotes20part1.md)
 - 2026-11-25 — Committee deck v2 (Alex): the strategy slide shows Q2 only, a name and one line on what was done and why per initiative; the Q3 plan lives on the roadmap slides alone. Q2 closed adds Private Cloud on VMware vSAN (cost-effectiveness, its block in the Q2 weekly) and the service contract types (Services). The margin slide opens with row 0, the base margin calculation, done (CPO + Product Lead). (chat)
 - 2026-11-25 — Committee deck goal tree: the seven strategy-2026 goals as in the H1 deck. Q3 KPI 5 (sales-team efficiency) sits under sales enablement, as the H1 brief merged it; KPI 7 is split by purpose (telecom re-pricing → cost-effectiveness & margin, managed licenses → resell, DC component availability and prices → sales enablement); the margin project sits under data-driven decisions. «Closed in Q2» = launched or finished 01.07–30.09. (chat)
 - 2026-11-12 — Results deck: a project slide carries only problem, solution, a plain visual and value, with technical detail in the notes but the proof numbers on the slide (client count, price gap, smallest configuration, the partner's logo); VCFaaS belongs to Resell; government customers are shown as an existing segment that now gets ready prices; the lost-deals slide is out of the talk. [handoff](docs/h1-results-deck/HANDOFF.md)
@@ -88,13 +89,16 @@ _source files: `~/Desktop/GigaCloud/` on Alex's MacBook Air (live plan + results
   - Replace the OpenStack «~15%» estimate when the weekly's price comparison lands.
 - Mine — collect + structure the shared requirements, review fresh, clarify with Speaker B, take to Zhenya (no firm date). [call](calls/other/2026-07-21_180038_default_202607171304495CACCF1A.md)
 - Open — GAF/government products: decide whether Billing gets a parent/child concept or treats GAF as a black box (avoid duplicating ~20 files per GAF product).
-- Open — per-customer fixed/frozen prices: decide whether Billing must know or CRM stays master (mechanism being designed with Lyubomir).
+- Mine — send the invite for CRM quotes part 2 (remaining ~1.5 pages + Alex's items). [call](calls/other/2026-11-30_110953_default_20261118100840Quotes20part1.md)
+- Theirs — Yaroslav's team: write up how each item agreed on 2026-11-18 is built, before part 2; Lyubomir: mark the done items on the list and find out from sales what gets price-fixed (only what was sold, Alex's preference). [call](calls/other/2026-11-30_110953_default_20261118100840Quotes20part1.md)
+- Open — per-customer fixed prices: Alex's "prices fixed" quote flag vs Yaroslav's client price register; zero-quantity components fixed in contract specs; whether Billing must know or CRM stays master. [call](calls/other/2026-11-30_110953_default_20261118100840Quotes20part1.md)
 - Open — confirm whether custom/quote-only prices are sent to Billing at all, and how per-customer prices get tagged (Billing has no customer reference field).
 - Open — finish the remaining mass CRM↔Billing name-sync backlog (~half left) — likely a prerequisite before automation.
 - Open — move from emailed Excel files to a Billing API endpoint ("not a big task", inferred next step).
 
 ## Activity
 
+- 2026-11-18 — [CRM quotes, part 1](calls/other/2026-11-30_110953_default_20261118100840Quotes20part1.md) — sales' quote complaints reviewed with Lyubomir, Yaroslav and Edik: two done, monthly/annual split into separate quotes, markup + client-visible discount design, per-client fixed prices still open.
 - 2026-11-25 — product committee deck v2, slides 5–11 — on Alex's feedback: a Q2-only strategy slide with what-and-why lines (vSAN and the service contracts added), Q3 statuses cut to the step in progress, margin row 0, table text never under 17 pt. (chat)
 - 2026-11-25 — product committee deck v1 — 11 UA slides; the data behind it folded into [pricing-unit-economics](pricing-unit-economics.md) (8 next-step directions, FY planning), [publication-process](publication-process.md) (PLM 2.0 in Q3) and [product-team-structure](product-team-structure.md) (titles, zones, cadence). (chat)
 - 2026-11-22 — [Head of Product test assignment v2](docs/hop-test-assignment/evaluation-key.md) — UA Google Doc (three tasks) plus evaluation key, re-cut after three fresh-context candidate reads; the vacancy is live on PeopleForce. (chat)
@@ -104,4 +108,3 @@ _source files: `~/Desktop/GigaCloud/` on Alex's MacBook Air (live plan + results
 - 2026-10-16 — [product-team restructure deck v1](product-team-structure.md) — 8-slide UA proposal from Alex's Miro board + his next steps; the margin project as a Gantt. (chat)
 - 2026-10-12 — [publication-process deck v4](publication-process.md) — 56 slides on Alex's fourth feedback round (CRM checklist, stage headers, «Перед першим клієнтом», stage 4 and change types); v3 (46 slides) earlier the same day. (chat)
 - 2026-10-11 — [publication-process deck v2](publication-process.md) — reworked on Alex's dictated feedback (42 slides); v1 (37 slides) the same day from his brief + Miro + the CRM checklist export; new subproject page. (chat)
-- 2026-09-26 — [results deck](pricing-unit-economics.md) — 26-slide UA deck of allocation results (steps 1–4, 5 buckets, 5 methods, per-component examples) from Alex's brief + Юніт.xlsx; handoff rewritten for both decks. (chat)
