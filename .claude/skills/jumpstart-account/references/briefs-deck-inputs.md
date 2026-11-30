@@ -1,8 +1,8 @@
-# Agent brief: deck inputs (the company agent at stage 2; stage 10 for an older row)
+# Agent brief: deck inputs (stage 2's company agent; stage 10 for older rows)
 
-Prefix with `briefs-common.md`. The tailored customer deck (kit `TAILORING.md`) reads this file instead of researching again.
+Prefix with `briefs-common.md`. The tailored deck reads this file instead of researching again.
 
-> Once the units are in, write `<scratch>/<slug>/deck-inputs.md` in Markdown.
+> Once the units are in, write `<scratch>/<slug>/deck-inputs.md`.
 >
 > - `## 0. Scope`:
 >   - the brand or unit the deck addresses;
@@ -25,7 +25,7 @@ Prefix with `briefs-common.md`. The tailored customer deck (kit `TAILORING.md`) 
 >   Each gets:
 >   - in-house, partner, none or unknown, with evidence;
 >   - their own name for it;
->   - what it builds, in their nouns;
+>   - what it builds;
 >   - a grade: K0, only that it exists; K1, dated public signals;
 >   - one to three dated items with links.
 > - `## 3. Their nouns`: the device, its users, apps, control units, test rigs, field returns.

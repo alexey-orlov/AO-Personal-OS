@@ -239,6 +239,9 @@ def check_note(t):
         say("FAIL", w, "lang must be EN or UA")
     if t.get("author") not in (None, "agent", "alex"):
         say("FAIL", w, "author must be 'agent' or 'alex'")
+    if t.get("kind") not in (None, "first-contact", "forward"):
+        say("FAIL", w, "kind must be 'first-contact' or 'forward' (card 08)")
+    forward = t.get("kind") == "forward"  # run B: a note to whoever brought the account, carrying the customer message
     msgs = t.get("msgs") or []
     if len(msgs) != 3:
         say("FAIL", w, f"{len(msgs)} messages; the page has three slots (Hi, Pitch, 2-pager)")
@@ -250,8 +253,10 @@ def check_note(t):
     if len(msgs) == 3:
         if "?" not in msgs[1]:
             say("WARN", f"{w}.msgs[1]", "no question: ask for their view and offer a chat")
-        if t.get("lang") == "EN" and "brief research" not in msgs[2]:
+        if t.get("lang") == "EN" and not forward and "brief research" not in msgs[2]:
             say("WARN", f"{w}.msgs[2]", "the two-pager caption should mark the research as brief")
+        if forward and not t.get("note"):
+            say("WARN", f"{w}.note", "a forward note says who sends which message to whom")
 
 
 def check_two_pager(tp, doc):

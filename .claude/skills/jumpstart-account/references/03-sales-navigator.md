@@ -1,7 +1,7 @@
 # 3 · Sales Navigator: team count and names
 
 **How to run it**
-- Yourself, in Claude in Chrome, one search at a time.
+- Yourself, in Claude in Chrome.
 - Read-only: cards only.
 
 **Search**

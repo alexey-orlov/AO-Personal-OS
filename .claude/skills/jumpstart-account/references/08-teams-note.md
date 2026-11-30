@@ -2,7 +2,6 @@
 
 **How to write it**
 - Invoke `message-writing` and follow its playbook "Chat first contact": three bubbles, the hook rule, the combined question, and Alex's English and Ukrainian forms.
-- This card adds only what is specific to the tracker.
 
 **Fields** (`teams_note`)
 - `to`, `lang` ("EN" or "UA"), `attach` ("<Account> two-pager"), an optional `note`.
