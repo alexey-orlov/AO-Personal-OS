@@ -315,6 +315,11 @@ deck or one-pager work.
     - Slides a person presents carry no per-item contact cards (names, photos, addresses); the presenter is the contact, and contacts
       stay on the leave-behinds (one-pagers, decks sent to sellers, the site). Where a dropped block leaves a band, extend the
       neighbouring block to the shared edge rather than leaving a gap.
+    - Slides moved from one of our decks into a colleague's take the host's title case, title position and content edge, the host's
+      name wherever both parts name one idea ("Approach" beside its case slides), and never a term the host uses for something else
+      (the Jumpstart's "labs" two slides before the host's "Robotics labs" became hands-on sessions). Reword only what the move breaks:
+      an antecedent left behind, a term never introduced, a claim the buyer would catch contradicting a neighbour; the source deck's
+      settled calls stay (2026-11-30, ALSO's 12-07 deck; built with the hardware kit's `rehost_slides.py`).
 33. **A named customer on a proof or reference panel carries its real logo, never its name typed in its place** (2026-10-22, Alex on the
     SBG and NHS panels: "must use real logos from internet, not just put their names").
     - Take the mark from Alex's own decks first, then from the customer's site or Wikimedia (SVG with a PNG fallback); a typed name
