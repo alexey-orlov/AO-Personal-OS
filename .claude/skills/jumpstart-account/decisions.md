@@ -49,3 +49,12 @@ Rationale lives here; the runtime cards hold only the rules. Never load this fil
 ## Choices
 - **Page 1 is one of two Jumpstarts only.** Alex, Nov 18: "we consider only between 2 kinds of jumpstarts".
 - **The checker's FAILs are hard rules; its WARNs are judgment calls,** each needing a line in the report.
+
+## The run map and the deck hand-over (2026-11-30)
+- **Why:** Alex brought two drone accounts from a call with Denay Wilking (Matternet, "Terra Firma") and asked for "everything" except the two-pager, plus tailored decks, and for the skill to know what "everything" means next time without instructions. The skill ended at the Teams note; the deck skill started from a finished row; nothing chained them, and nothing covered an account the account team brings.
+- **Card 00 (runs):** A from the list, B from the account team, C re-check. Run B skips the two-pager (Alex: "we just don't need the salesperson outreach one pager"; it briefs a seller who hasn't heard the pitch, and the AE already has) and writes a forward note: the message the AE sends the customer. Denay asked for exactly that for Horizon: "just help me write a message, what it is we're seeing at other customers... and same goes for these other customers" (call, 2026-11-30).
+- **Identity from the contact's card:** the call note said the company of Denay's "middle" profile (Jordi Solanas) was unknown; one Sales Navigator search showed Brain Corp's VP Platform Engineering, a row since Nov 12. "Terra Firma" matched two different companies (a Santa Barbara drone startup and an Austin construction-robotics firm), hence the `flag` plus one question to the account team.
+- **Deck inputs in stage 2:** the four Nov 26 decks each needed a second research brief per account (the kit's drafts folder) for the team map by workflow, their nouns and product photos. The company agent now writes `deck-inputs.md` in the same pass.
+- **Small companies:** Matternet has 64 people on LinkedIn, so every card was read; sampling two pages would have missed the newest hires, which were the signal.
+- **Kit housekeeping:** the reviewer briefs, the persona-card template and the logo helpers moved from `drafts/2026-11-26 customer reads/` into the kit (`reviews/`, `scripts/`), copied rather than moved so a running session's paths keep working.
+- **Checker:** `teams_note.kind` ("first-contact" or "forward"), an explicit field per CLAUDE.md's one-source-per-state rule; a forward note skips the two-pager caption check and must say who sends what in `note`.
