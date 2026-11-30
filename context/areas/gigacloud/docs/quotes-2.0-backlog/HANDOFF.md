@@ -4,7 +4,7 @@ The Google Sheet **«Квоти 2.0 — беклог доопрацювань CR
 
 ## Tabs
 
-- **Беклог** — the executive view: one row per task (title + one-line task, why, status, which call discussed it, owner, open questions, source), grouped as epics · point fixes · to discuss · closed.
+- **Беклог** — the executive view: one row per task (title + one-line task, why, status, which call discussed it, owner, questions and dependencies, source), grouped as epics · point fixes · to discuss · closed; a three-line legend (sources, statuses, people and terms) under the title, each section's definition in its band.
 - **Реалізація** — Alex's four implementation columns from his «Quotes 2.0» tab (catalogue changes · how the price is created · how it gets into the quote · sales-margin question) for every E and T row, plus any D row with data.
 - **Джерела** — the calls, the doc and Alex's tab, with links; every doc requirement and every case of Alex's tab mapped to its rows.
 
@@ -22,10 +22,10 @@ GSHEETS_TOKEN=$HOME/Documents/GitHub/AO-Personal-OS/automations/gsheets/.work/to
 
 ## Rules the table follows (Alex, 2026-11-30)
 
-- **E — епік:** a new price type, a whole new workflow, or a big new object model. **T — точкова доробка:** no new price types and no new calculation methods. **D — до обговорення:** no agreed solution yet (a problem without a solution, a solution without a stated problem, or options not chosen); never invent the missing half. **Z — закрито:** already works, rejected, or replaced by other rows.
-- **Executive view:** the main tab is readable cold — plain words, a short title, one line of task and one of why, at most three short open points; Creatio object and field names go to «Реалізація». Detail beyond that lives in the wiki and the transcripts.
+- **IDs are stable:** Q-01, Q-02, … never renumbered when a row changes section; a new row takes the next free number. The section is the `sec` field: **E — епік** (a new price type, a whole new workflow, or a big new object model) · **T — точкове доопрацювання** (no new price types or calculation methods) · **D — до обговорення** (no solution proposed, or options not chosen; never invent the missing half) · **Z — закрито** (already works, rejected, or replaced by other rows).
+- **Executive view:** the main tab is readable cold — plain words, a title that says what changes, one line of task and one of why (a user or business problem, not the task restated), at most three short points; acronyms explained where they appear; Creatio object and field names go to «Реалізація»; one name per thing (базовий продукт, підсумок, CRM-аналітик). Checked by a fresh-context reviewer holding only the sheet text (2026-11-30). Detail beyond that lives in the wiki and the transcripts.
 - A discussed item states the verbal solution as the to-do; «Навіщо» is the user or business problem it solves.
-- «Обговорено» says which call discussed it (18.11, 30.11) or «ні». «Статус» is one enumerated value (the dropdown) and alone drives the colour: Погоджено · Рішення озвучено (voiced on a call, no objection) · Пропозиція (voiced or written by Alex, not agreed yet) · Підтримано, оцінити (doc supports it, calls did not discuss it) · Не вирішено (D rows) · Вже працює · Відхилено · Замінено.
+- «Обговорено» says which call discussed it (18.11, 30.11) or «ні». «Статус» is one enumerated value (the dropdown) and alone drives the colour: Погоджено (in the doc or on a call) · Рішення озвучено (voiced on a call, no objection) · Пропозиція (a single solution proposed, not agreed yet) · Підтримано, оцінити (doc supports it, needs an estimate) · Не вирішено (D rows) · Вже працює · Відхилено · Замінено. In «Хто» the first name leads; «—» = nobody named by the sources.
 - **Реалізація** copies Alex's tab: his «Х» becomes «Без змін», «Х (Окремої ціни нема)» «Окремої ціни немає»; a column with no source stays empty. Implementation detail from the calls is allowed, dated (18.11 / 30.11).
 - Language: Ukrainian, like the requirements doc.
 
