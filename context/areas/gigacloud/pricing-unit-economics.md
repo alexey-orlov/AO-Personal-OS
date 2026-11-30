@@ -1,7 +1,7 @@
 # Pricing & unit economics — component cost allocation
 
 _status: the first part is done — allocation framework implemented in Юніт.xlsx, steps 1–5 computed for all five buckets, results deck v23 (43 slides, 10-09: OpenStack and Licenses cost more than their current average check, +32 % and +15 %, professional services 111× the check); next steps run in 8 directions by owner (Юніт (5) «Next steps»): 1, 2, 4, 5 in progress, 3 yearly from 01.04.2027, 6–8 not started (2026-11-25)_
-_updated: 2026-11-25_
+_updated: 2026-11-30_
 
 ## Snapshot
 
@@ -24,7 +24,7 @@ _updated: 2026-11-25_
   1. Calculation fixes — Product Lead (Eduard): exact salaries instead of department averages, Direct COGS of licenses (done) and of Our services, leasing in Direct COGS, rebates in license revenue, expert estimates, a data legend; due 15.11 / 31.12. In progress (weekly 25.11 also: sales pay split into base and bonus, R&D demo-stand payback; GM in CRM next). The team's Q3 task «Проєкт маржинальності (продовження)» is at 40 %.
   2. Allocation model for FY2027 — CPO + COO (Lyubomir Doroshenko): the target method (budget or actuals 2026) and the tracking it needs in the departments (Delivery and Support tickets tied to products, Presales and Sales in the CRM, Marketing campaigns tied to product groups). In progress.
   3. Yearly profitability recalculation inside FY planning — COO + department heads: inputs (customers, sales plan, CLT, churn) and allocation data; next iteration on actuals, 01.04.2027.
-  4. Renewal and historical prices — CPO: a renewal price = costs fixed at the first purchase (CAC; Direct COGS of private hardware) + variable ones; a one-off decision for private clouds sold before margins were calculated; automation. In progress.
+  4. Renewal and historical prices — CPO: a renewal price = costs fixed at the first purchase (CAC; Direct COGS of private hardware) + variable ones; a one-off decision for private clouds sold before margins were calculated; automation. In progress. The CRM quotes need it too: renewing a client without a price freeze can't re-price hardware bought earlier at today's catalogue price, and no renewal price exists in the CRM yet ([crm-quotes](crm-quotes.md), 2026-11-30).
   5. Target profitability — CFO: per bucket (licenses may sit lower because of rebates), shareholders' expectations (due 15.11), what a product must cover. In progress.
   6. Business efficiency from unit economics — COO: payroll, allocation, automation and purchasing with each department; CAC and Indirect COGS of Public Cloud (low) and Licenses; Our services as a separate business unit. Not started.
   7. FY2027 pricing — Product Lead: margin data in the CRM, product repricing, a possible Public Cloud (low) price rise with its new version. Not started.
