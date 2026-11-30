@@ -9,6 +9,15 @@
 - `msgs`: three messages.
 - An optional `alt`: {`label`, `msgs`}, for a co-owner's follow-up.
 
+**Run B: the forward note** (card 00)
+- It goes to whoever brought the account; `kind: "forward"`, `attach`: "<Account> deck".
+- `msgs[0]`: one line to them.
+- `msgs[1]`: the message they send the customer contact in their own name, written with message-writing:
+  - what we see across similar customers;
+  - the stated reason, answered;
+  - a 30–45 minute educational session as the ask.
+- `msgs[2]`: the line that goes with the deck. `note`: who sends what to whom.
+
 **Language**
 - The message-writing skill's language rule decides: colleagues who write in Ukrainian get Ukrainian.
 
