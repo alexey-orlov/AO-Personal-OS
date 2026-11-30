@@ -5,8 +5,8 @@ Usage:
   GSHEETS_TOKEN=~/Documents/GitHub/AO-Personal-OS/automations/gsheets/.work/token.json \
     python3 build_backlog.py [--dry-run]
 
-Idempotent: both tabs («Беклог», «Джерела») are cleared and rewritten from the data
-file, so edit backlog_data.py and re-run; never hand-edit the sheet's structure.
+Idempotent: all three tabs («Беклог», «Реалізація», «Джерела») are cleared and rewritten
+from the data file, so edit backlog_data.py and re-run; never hand-edit the sheet's structure.
 Status and «Обговорено» colours come from conditional formatting on those two
 columns, so a status changed in the sheet recolours itself.
 """
@@ -24,7 +24,7 @@ _spec = importlib.util.spec_from_file_location("backlog_data", HERE / "backlog_d
 D = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(D)
 
-BACKLOG, SOURCES = "Беклог", "Джерела"
+BACKLOG, IMPL, SOURCES = "Беклог", "Реалізація", "Джерела"
 FONT = "Arial"
 INK, MUTED, RULE, LINK = "#1F2328", "#6B7280", "#D9DDE3", "#1A56B8"
 HEADER_BG = "#24324A"
@@ -39,8 +39,10 @@ STATUS_STYLE = {  # value -> (background, text)
     "Відхилено": ("#ECECEC", "#555555"),
     "Замінено": ("#ECECEC", "#555555"),
 }
-BACKLOG_WIDTHS = [48, 112, 360, 280, 142, 100, 118, 300, 150]
-SOURCES_WIDTHS = [92, 380, 250, 250, 90, 100]
+BACKLOG_WIDTHS = [46, 110, 340, 260, 132, 96, 116, 290, 130]
+IMPL_WIDTHS = [46, 230, 132, 250, 280, 330, 210]
+IMPL_HEADER_BG = "#2F5F5A"
+SOURCES_WIDTHS = [92, 420, 250, 250, 90, 100]
 
 
 def rgb(h):
@@ -166,6 +168,58 @@ def backlog_requests(sheet):
     return req
 
 
+def impl_requests(sheet):
+    """«Реалізація»: Alex's four implementation columns per backlog row; blank = no data."""
+    sid = sheet["properties"]["sheetId"]
+    heads = ["№", "Задача", "Статус"] + D.IMPL_HEADERS
+    n = len(heads)
+    rows, merged, fixed, item_rows = [], [], {}, []
+    merged.append(0); fixed[0] = 36
+    rows.append([cell("Квоти 2.0 — реалізація", bold=True, size=15, valign="MIDDLE")] + [cell() for _ in range(n - 1)])
+    merged.append(1); fixed[1] = 40
+    rows.append([cell("Колонки — як у вкладці «Quotes 2.0» Олексія. «Без змін» — там стоїть «Х»; порожньо — даних ще немає. "
+                      "Решта рядків беклогу (D без даних, Z) тут не показані.", size=9, color=MUTED)] + [cell() for _ in range(n - 1)])
+    rows.append([cell(h, bold=True, color="#FFFFFF", bg=(HEADER_BG if i < 3 else IMPL_HEADER_BG), valign="MIDDLE")
+                 for i, h in enumerate(heads)])
+    fixed[2] = 28
+    for key, title in D.SECTIONS:
+        items = [r for r in D.ROWS if r["id"].startswith(key)
+                 and (key in ("E", "T") or any(r["impl"][k] for k in D.IMPL_KEYS))]
+        if not items:
+            continue
+        merged.append(len(rows)); fixed[len(rows)] = 28
+        rows.append(band(n, title, SECTION_BG[key]))
+        for r in items:
+            item_rows.append(len(rows))
+            rows.append([cell(r["id"], bold=True), cell(r["name"], bold=True), cell(r["status"])]
+                        + [cell(r["impl"][k]) for k in D.IMPL_KEYS])
+    nrows = len(rows)
+    req = size_and_widths(sid, nrows + 10, IMPL_WIDTHS, frozen=3)
+    req.append({"updateCells": {"start": {"sheetId": sid, "rowIndex": 0, "columnIndex": 0},
+                                "rows": [{"values": r} for r in rows],
+                                "fields": "userEnteredValue,userEnteredFormat,textFormatRuns"}})
+    req += [{"mergeCells": {"range": grid(sid, r, r + 1, 0, n), "mergeType": "MERGE_ALL"}} for r in merged]
+    body = grid(sid, 3, nrows + 10, 2, 3)
+    for i, (value, (bg, fg)) in enumerate(STATUS_STYLE.items()):
+        req.append({"addConditionalFormatRule": {"index": i, "rule": {"ranges": [body], "booleanRule": {
+            "condition": {"type": "TEXT_EQ", "values": [{"userEnteredValue": value}]},
+            "format": {"backgroundColorStyle": {"rgbColor": rgb(bg)},
+                       "textFormat": {"bold": True, "foregroundColorStyle": {"rgbColor": rgb(fg)}}}}}}})
+    req.append({"addConditionalFormatRule": {"index": len(STATUS_STYLE), "rule": {
+        "ranges": [grid(sid, 3, nrows + 10, 3, n)], "booleanRule": {
+            "condition": {"type": "TEXT_STARTS_WITH", "values": [{"userEnteredValue": "Без змін"}]},
+            "format": {"textFormat": {"italic": True, "foregroundColorStyle": {"rgbColor": rgb(MUTED)}}}}}}})
+    req.append({"addConditionalFormatRule": {"index": len(STATUS_STYLE) + 1, "rule": {
+        "ranges": [grid(sid, 3, nrows + 10, 3, n)], "booleanRule": {
+            "condition": {"type": "TEXT_STARTS_WITH", "values": [{"userEnteredValue": "Окремої ціни"}]},
+            "format": {"textFormat": {"italic": True, "foregroundColorStyle": {"rgbColor": rgb(MUTED)}}}}}}})
+    line = {"style": "SOLID", "width": 1, "colorStyle": {"rgbColor": rgb(RULE)}}
+    req.append({"updateBorders": {"range": grid(sid, 2, nrows, 0, n), "top": line, "bottom": line, "innerHorizontal": line}})
+    req.append({"autoResizeDimensions": {"dimensions": {"sheetId": sid, "dimension": "ROWS", "startIndex": 3, "endIndex": nrows}}})
+    req += [row_height(sid, r, px) for r, px in fixed.items()]
+    return req
+
+
 def sources_requests(sheet):
     sid = sheet["properties"]["sheetId"]
     n = len(SOURCES_WIDTHS)
@@ -185,6 +239,16 @@ def sources_requests(sheet):
     rows.append([cell(h, bold=True, color="#FFFFFF", bg=HEADER_BG, valign="MIDDLE") for h in D.MAP_HEADERS] + [cell(), cell()])
     for doc_id, req_name, st, ids in D.DOC_MAP:
         rows.append([cell(doc_id, bold=True), cell(req_name), cell(st), cell(ids), cell(), cell()])
+    map_end = len(rows)
+    rows.append([cell() for _ in range(n)])
+    merged.append(len(rows)); fixed[len(rows)] = 30
+    rows.append([cell("Вкладка «Quotes 2.0» Олексія → рядки беклогу", bold=True, size=12, valign="MIDDLE")]
+                + [cell() for _ in range(n - 1)])
+    tab_start = len(rows)
+    rows.append([cell(h, bold=True, color="#FFFFFF", bg=HEADER_BG, valign="MIDDLE") for h in D.TAB_MAP_HEADERS]
+                + [cell() for _ in range(n - 2)])
+    for case, ids in D.TAB_MAP:
+        rows.append([cell(case), cell(ids)] + [cell() for _ in range(n - 2)])
     nrows = len(rows)
     req = size_and_widths(sid, nrows + 5, SOURCES_WIDTHS, frozen=0)
     req.append({"updateCells": {"start": {"sheetId": sid, "rowIndex": 0, "columnIndex": 0},
@@ -193,7 +257,8 @@ def sources_requests(sheet):
     req += [{"mergeCells": {"range": grid(sid, r, r + 1, 0, n), "mergeType": "MERGE_ALL"}} for r in merged]
     line = {"style": "SOLID", "width": 1, "colorStyle": {"rgbColor": rgb(RULE)}}
     req.append({"updateBorders": {"range": grid(sid, 1, calls_end, 0, n), "top": line, "bottom": line, "innerHorizontal": line}})
-    req.append({"updateBorders": {"range": grid(sid, map_start, nrows, 0, 4), "top": line, "bottom": line, "innerHorizontal": line}})
+    req.append({"updateBorders": {"range": grid(sid, map_start, map_end, 0, 4), "top": line, "bottom": line, "innerHorizontal": line}})
+    req.append({"updateBorders": {"range": grid(sid, tab_start, nrows, 0, 2), "top": line, "bottom": line, "innerHorizontal": line}})
     req.append({"autoResizeDimensions": {"dimensions": {"sheetId": sid, "dimension": "ROWS", "startIndex": 1, "endIndex": nrows}}})
     req += [row_height(sid, r, px) for r, px in fixed.items()]
     return req
@@ -209,16 +274,19 @@ def main():
     if BACKLOG not in titles:
         setup.append({"updateSheetProperties": {"properties": {"sheetId": meta["sheets"][0]["properties"]["sheetId"], "title": BACKLOG},
                                                 "fields": "title"}})
+    if IMPL not in titles:
+        setup.append({"addSheet": {"properties": {"title": IMPL, "index": 1}}})
     if SOURCES not in titles:
-        setup.append({"addSheet": {"properties": {"title": SOURCES, "index": 1}}})
+        setup.append({"addSheet": {"properties": {"title": SOURCES}}})
     if setup and not dry:
         svc.batchUpdate(spreadsheetId=D.SHEET_ID, body={"requests": setup}).execute()
         meta = svc.get(spreadsheetId=D.SHEET_ID, fields=fields).execute()
     by_title = {s["properties"]["title"]: s for s in meta["sheets"]}
-    if dry and (BACKLOG not in by_title or SOURCES not in by_title):
+    if dry and any(t not in by_title for t in (BACKLOG, IMPL, SOURCES)):
         print(json.dumps({"dry_run": True, "setup": setup}, ensure_ascii=False))
         return
-    for title, build, ncols in ((BACKLOG, backlog_requests, len(D.HEADERS)), (SOURCES, sources_requests, len(SOURCES_WIDTHS))):
+    for title, build, ncols in ((BACKLOG, backlog_requests, len(D.HEADERS)), (IMPL, impl_requests, len(IMPL_WIDTHS)),
+                               (SOURCES, sources_requests, len(SOURCES_WIDTHS))):
         sheet = by_title[title]
         reqs = reset(sheet, ncols) + build(sheet)
         if dry:
