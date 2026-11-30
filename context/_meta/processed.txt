@@ -60,6 +60,7 @@ context/areas/gigacloud/docs/h1-results-deck/HANDOFF.md
 context/areas/gigacloud/docs/hop-test-assignment/evaluation-key.md
 context/areas/gigacloud/docs/margin-deck/HANDOFF.md
 context/areas/gigacloud/docs/publication-process-deck/HANDOFF.md
+context/areas/gigacloud/docs/quotes-2.0-backlog/HANDOFF.md
 context/areas/job-search/calls/vacancy-interviews/_unknown/2026-05-21_1806_interview.md
 context/areas/job-search/calls/vacancy-interviews/_unknown/2026-07-30_164042_interview_20260730160351A5D10919.md
 context/areas/job-search/calls/vacancy-interviews/archive-resale/2026-05-22_122349_interview_202604271827556FAF460B.md

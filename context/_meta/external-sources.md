@@ -35,6 +35,7 @@ Cloud `Location` examples for when they arrive — gdrive: `https://drive.google
 | [civitta](../areas/civitta/README.md) (+ the Laba/PrivatBank course decks) | gdrive | Teaching-materials folder `1N6zCtx5VWja5vtT89seShWrOcsi1azK-`; GBSW 2026 folder `18Hx32ZlQpab6UGwpbr1WjBStkKbNclMa` | - (Google Drive MCP) | 2026-09-07 |
 | [softserve](../areas/softserve/README.md) → [oracle-packs](../areas/softserve/oracle-packs.md) (the mini-site) | git | `~/Documents/GitHub/Oracle-Solutions-Site` · private GitHub `alexey-orlov/Oracle-Solutions-Site` | checkout on this Mac (`KN7X2Y65NX`); GitHub from any machine with Alex's credentials | 2026-09-23 |
 | [gigacloud](../areas/gigacloud/README.md) | local | `~/Desktop/GigaCloud/` (MacBook Air, current) · `~/Downloads` (KN7X2Y65NX, older set) | Alex's MacBook Air + `KN7X2Y65NX` | 2026-09-26 |
+| [gigacloud](../areas/gigacloud/README.md) → [crm-quotes](../areas/gigacloud/crm-quotes.md) | gdrive | Folder `_GigaCloud/Calls` `1xUlReQi7Gwqp-vZpWzHxOhyuHnL5osra` (inside `_GigaCloud` `1n_3dQl6Buba3ho3v0Zb7XqRlB3EUTeQE`) | - (Google Drive MCP) | 2026-11-30 |
 | [relocation](../areas/relocation/README.md) | gdrive | Google Sheet "Relocation planning" `1PH4mTSafR9xAh68KjNQogvMtVsCH_WXsMdfq04Swwvs` | - (Google Drive MCP; link-shared) | 2026-11-07 |
 
 ## Entries
@@ -82,6 +83,13 @@ Cloud `Location` examples for when they arrive — gdrive: `https://drive.google
 - **Backed up:** ⚠ no cloud sync. Plan-deck snapshot, `Margin.xlsx`, the template and the name-free parts of both toolchains are committed to [`context/areas/gigacloud/docs/margin-deck/`](../areas/gigacloud/docs/margin-deck/HANDOFF.md). **Never commit** `Юніт.xlsx`, the results deck or its generator — they carry payroll by name and mobilisation status.
 - **Contents:** the margin working set → [pricing-unit-economics](../areas/gigacloud/pricing-unit-economics.md); the publication-process working set → [publication-process](../areas/gigacloud/publication-process.md) (handoff: [`docs/publication-process-deck/`](../areas/gigacloud/docs/publication-process-deck/HANDOFF.md)).
 - **Added:** 2026-09-26 (publication-process set added 2026-10-11).
+
+### gigacloud — Google Drive `_GigaCloud/Calls` (gdrive)
+- **Type:** `gdrive` — Alex's own Google Drive.
+- **Location:** https://drive.google.com/drive/folders/1xUlReQi7Gwqp-vZpWzHxOhyuHnL5osra — inside `_GigaCloud` (`1n_3dQl6Buba3ho3v0Zb7XqRlB3EUTeQE`, which also holds `Margin.xlsx`, the 2026-08-27 catalog exports, `Decks/` and `Product Catalogue - context/`).
+- **Backed up:** Google Drive.
+- **Contents:** the Teams recordings of the Квоти 2.0 walkthroughs (2026-11-18, 2026-11-30; ~500 MB each, download through the browser, too big for the Drive MCP), their AssemblyAI transcripts as Google Docs with speaker names, the requirements doc «Доопрацювання функціоналу квот і продуктового каталогу» v1.0 (.docx) and the backlog sheet «Квоти 2.0 — беклог доопрацювань CRM» → [crm-quotes](../areas/gigacloud/crm-quotes.md) (kit: [docs/quotes-2.0-backlog](../areas/gigacloud/docs/quotes-2.0-backlog/HANDOFF.md)).
+- **Added:** 2026-11-30.
 
 ### relocation: the "Relocation planning" Google Sheet (gdrive)
 - **Type:** `gdrive`, one Google Sheets workbook owned by Alex. Through the Google Drive MCP, `download_file_content` with `exportMimeType` set to the xlsx type returns every tab; `read_file_content` returns only two sample rows per tab, and a `text/csv` export only the first tab. The sheet is link-shared, so one tab also reads as CSV from `…/gviz/tq?tqx=out:csv&gid=<gid>`.
