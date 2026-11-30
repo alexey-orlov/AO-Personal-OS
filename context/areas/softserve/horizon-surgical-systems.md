@@ -16,11 +16,11 @@ _tracker: [California Jumpstart Outreach](https://claude.ai/artifact/5spjsfxGjGh
 - **The first session with Wiz** ([call](calls/jumpstart-pm/2026-11-30_093929_default_2026113009020461AC161B.md)): 30–45 minutes, educational and discovery, not a pitch: which typical pains apply, why chat-only AI is not enough, their firmware and hardware process mapped to workflows, then the program and what it leaves behind. Alex's short message for Denay's note to Wiz is drafted in two versions, with and without an FDA line; its first sentence ("over the last few months, AI agents have started to work for firmware and device teams too") carries the walk-back. Next: Alex sends it to Denay, who requests the meeting. (chat, 2026-11-30; draft in `drafts/2026-11-30 horizon/owner-notes.md`)
 - **The tailored deck** (chat, 2026-11-30): the customer version of the hardware Jumpstart deck, built from the OneDrive kit (`customers/horizon.json`; 30 slides; `Customer decks/AI Jumpstart for Hardware & Embedded R&D - Horizon`). Three potential focus areas, in order: manual tests slow releases (V&V and app engineers, the strongest evidence and inside Wiz's own org), code few understand (a live map of the robot software), and apps break on real robots (the surgeon's app tested with the robot). A new slide, "Inside your design controls", sits right after "Why AI chat isn't enough": the kit's new optional `regulated` slide type, which any buyer under design controls can switch on. Horizon's logo and product images come from its own site, with Alex's OK. Two fresh-context reviews (a designer and a skeptical VP of Software) read the rendered deck. It needs Denay's OK before it goes out.
 - **Context from the former team:** Olena checks the tech stack with former team members, and whether Alex can talk to the former developers; she warned not to expect mature answers ([call](calls/jumpstart-pm/2026-11-30_093929_default_2026113009020461AC161B.md)).
-- **Denay's other hardware accounts:** Matternet (drone delivery, lost; testing took too long and offshore work was hard; contact Alex Norman), Terra Firma (drones, stalled for reasons outside this offer), an existing customer with software projects (contact Jordi Solanas, company unknown) and Brain Robotics (likely Brain Corp, inferred), whose client partner Denay will introduce ([call](calls/jumpstart-pm/2026-11-30_093929_default_2026113009020461AC161B.md)).
+- **Denay's other hardware accounts:** Matternet (drone delivery, lost; testing took too long and offshore work was hard; contact Alex Norman), Terra Firma (drones, stalled for reasons outside this offer), and Brain Corp, the existing customer with software projects (contact Jordi Solanas, its VP Platform Engineering), whose client partner Denay will introduce; the drone accounts were researched on 11-30 → [jumpstart-science](jumpstart-science.md#active-threads) (tracker, 2026-11-30) ([call](calls/jumpstart-pm/2026-11-30_093929_default_2026113009020461AC161B.md)).
 
 ## People
 
-- Denay Wilking — SoftServe AE for Horizon, Matternet, Terra Firma and an existing hardware customer; said yes on 2026-11-22.
+- Denay Wilking — SoftServe AE for Horizon, Matternet and Terra Firma, and formerly Brain Corp; said yes on 2026-11-22.
 - Olena Silina — delivery director, led the former Horizon team; Natalia Bondarenko — delivery (on the 11-30 invite, silent); Stepan Vasylchenko — CSM.
 - At Horizon: Wiz Hyoenmu Yoo (VP Software Engineering), Jacob Rosen (co-founder and CTO), Hai Bui (VP Hardware Engineering), Hafeez Dhalla (VP Imaging), Pooria Kashani (Chief Product Officer).
 
@@ -35,7 +35,7 @@ _tracker: [California Jumpstart Outreach](https://claude.ai/artifact/5spjsfxGjGh
 Mine:
 - Send Denay the message for Wiz (drafted 2026-11-30) and the deck for her OK on the focus areas.
 - Turn the FDA research into talking points for the session with Wiz.
-- Research Denay's other hardware accounts and take the Brain Corp intro.
+- Take the Brain Corp intro through Denay (Matternet and Terra Firma: → jumpstart-science).
 
 Theirs:
 - Denay — the meeting request to Wiz; her OK on the deck before it goes out.
