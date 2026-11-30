@@ -122,7 +122,7 @@ def backlog_requests(sheet):
     rows.append([cell(D.TITLE, bold=True, size=15, valign="MIDDLE")] + [cell() for _ in range(n - 1)])
     merged.append(0); fixed[0] = 36
     rows.append([cell(D.SUBTITLE, size=9, color=MUTED)] + [cell() for _ in range(n - 1)])
-    merged.append(1); fixed[1] = 66
+    merged.append(1); fixed[1] = 88
     rows.append([cell(h, bold=True, color="#FFFFFF", bg=HEADER_BG, valign="MIDDLE") for h in D.HEADERS])
     fixed[2] = 28
     item_rows = []
