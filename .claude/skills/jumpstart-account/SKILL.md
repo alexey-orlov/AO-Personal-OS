@@ -1,16 +1,17 @@
 ---
 name: jumpstart-account
-description: Add an account to the AI Jumpstart outreach tracker (the "California Jumpstart Outreach" artifact) and build its two-pager. Researches it the way the reviewed rows were researched: what the company and its R&D build, buying signals graded S/M/W and checked at their sources, Oracle and Edge AI Kit fit with an independent second pass, team size by three methods, named people from Sales Navigator. Then it writes the full tracker row, drafts the Teams note to the account's owner, and builds, checks and files the two-pager from the OneDrive kit. Also re-checks an existing row against the same gate. Use on /jumpstart-account <company>, "add <company> to the outreach table", "research <company> for the Jumpstart", "same for <company>", "make a two-pager for <company>", "re-check the new rows", "do the same checks for <company>".
+description: The entry point for a new AI Jumpstart outreach account, end to end. Adds it to the outreach tracker (the "California Jumpstart Outreach" artifact), researched the way the reviewed rows were: what the company and its R&D build, buying signals graded S/M/W and checked at their sources, Oracle and Edge AI Kit fit with an independent second pass, team size by three methods, named people from Sales Navigator, and the deck inputs (team map by workflow, their nouns, product pages). Then it writes the full tracker row, drafts the Teams note to the account's owner (or, for an account the account team brought, the message they forward to the customer), builds the seller two-pager when the run needs one, and hands over to jumpstart-customer-deck for the tailored customer deck. Also re-checks an existing row against the same gate. Use on /jumpstart-account <company>, "add <company> to the outreach table", "research <company> for the Jumpstart", "same for <company>", "do the full pipeline for <company>", "new accounts from <AE>", "research the accounts <AE> shared", "make a two-pager for <company>", "re-check the new rows", "do the same checks for <company>".
 disable-model-invocation: false
 user-invocable: true
 ---
 
-# Jumpstart account: research, tracker row, two-pager, Teams note
+# Jumpstart account: research, tracker row, note, two-pager, deck
 
-One account in, three things out:
-- a complete row in the outreach tracker;
-- a two-pager in OneDrive;
-- a Teams note to the account's owner.
+One account in. What comes out depends on the run (`references/00-runs.md`, read it first):
+- always a complete row in the outreach tracker;
+- a Teams note: a first contact to the account's owner, or the message the account team forwards to the customer;
+- a seller two-pager in OneDrive, for accounts from the outreach list;
+- a tailored customer deck, through `jumpstart-customer-deck` (stage 10).
 
 The row passes the same gate the reviewed rows passed before it is marked `done`. Rationale and incidents are in `decisions.md`; don't load it at runtime.
 
@@ -25,7 +26,8 @@ The row passes the same gate the reviewed rows passed before it is marked `done`
 | Teams note: structure, hook rule, Alex's EN and UA forms | the `message-writing` skill, playbook "Chat first contact" |
 | Two-pager build kit, its rules and sources | OneDrive `Projects/Jumpstart for scientists/Current offerings/one-pager-build/` (`README.md`, `PROVENANCE.md`) |
 | Finished two-pagers | OneDrive `Current offerings/AI Jumpstart for <offer>/Account two-pagers/` |
-| Research worth reusing | `one-pager-build/research/<slug>/`, since the scratchpad is temporary |
+| Research worth reusing, `deck-inputs.md` included | `one-pager-build/research/<slug>/`, since the scratchpad is temporary |
+| Tailored customer deck: procedure, builder, reviewer briefs | OneDrive `Current offerings/deck-build/customer-decks/` (`TAILORING.md`), run by the `jumpstart-customer-deck` skill |
 
 Client deal values, revenue and CRM notes stay out of this repo, except as wiki history under the tracker contract.
 
@@ -33,8 +35,9 @@ Client deal values, revenue and CRM notes stay out of this repo, except as wiki 
 
 Load only the card for the stage you are on:
 
+0. Runs, the plan for this request: `references/00-runs.md`
 1. Intake: `references/01-intake.md`
-2. Research fan-out: `references/02-research.md`, with `briefs-common.md` and `briefs-research.md`
+2. Research fan-out: `references/02-research.md`, with `briefs-common.md`, `briefs-research.md` and `briefs-deck-inputs.md`
 3. Sales Navigator, team count and names: `references/03-sales-navigator.md`
 4. Verify, the gate: `references/04-verify.md`, with `briefs-common.md` and `briefs-verify.md`
 5. Write the tracker row: `references/05-tracker.md`, filling `templates/account-doc.json` and `templates/tracking-doc.json`
@@ -42,15 +45,13 @@ Load only the card for the stage you are on:
 7. Two-pager build and filing: `references/07-two-pager-build.md`
 8. Teams note: `references/08-teams-note.md`
 9. Check and report: `scripts/check_account.py`, then `references/09-report.md`
+10. Tailored customer deck: `references/10-deck-handover.md`, then the `jumpstart-customer-deck` skill
 
-**Re-check mode** ("re-check the new rows", "same checks for <account>"):
-1. Read the live row and the current account file.
-2. Run stage 4.
-3. Run stages 5 to 9 only for what changed.
+**Re-check mode** ("re-check the new rows", "same checks for <account>"): run C in `00-runs.md`.
 
 **Agents**
-- One account: one agent per research dimension.
-- Several accounts: one agent per account at each stage.
+- One account: one agent per research dimension; a small company, two (card 00).
+- Several accounts: one agent per account at each stage, all launched in one message.
 - At most about eight web agents at once.
 
 ## Always
