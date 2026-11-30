@@ -6,7 +6,7 @@ The AI Jumpstart outreach accounts live in two places that must not drift apart.
 
 | Field | Home | Written by |
 |---|---|---|
-| Status: not-started · reached-out · talking · yes · no · parked | tracker `tracking/<slug>.status` | Alex in the page; an agent when an artifact moves it |
+| Status, in the stages of the team's presales status page, in order: `not-started` · `reached-out` (the note went out, no conversation yet) · `talking` (the fit is discussed with the account team) · `board` (the account team agreed to take the offer to the client, or asked for client materials) · `client` (a client meeting with our offer on the agenda is booked, or the client has seen the offer) · `next` (the client asked for a workshop, onsite, estimate or pilot) · `won` (contract signed) · `parked` (stopped or no fit, the reason in the next step). The status page counts `reached-out` and `talking` as one stage; keys stored before 2026-11-30 read as their successors (`yes` = `board`, `no` = `parked`) | tracker `tracking/<slug>.status` | Alex in the page; an agent when an artifact moves it |
 | Next step, with AM feedback (the page's "Status · next step" field) | `tracking/<slug>.notes` | same |
 | Next customer milestone: the next dated meeting where our offer goes in front of the customer (a pitch, or an alignment or steerco with it on the agenda); never an internal call or a customer meeting without our offer, so empty on most rows | `tracking/<slug>.milestone_date` (YYYY-MM-DD) and `.milestone_note` (who meets whom, what they see, how firm the date is) | same |
 | Contacts, main contact (★) first, up to four | `tracking/<slug>.contacts` | same |
