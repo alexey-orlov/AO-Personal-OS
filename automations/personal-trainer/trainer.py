@@ -194,9 +194,13 @@ class Catalog:
         return [e for e in self.strength.values()
                 if (day in e["day"] or "any" in e["day"]) and e.get("status") != "alt"]
 
+    gym_names = {}   # catalog id -> the maker's name for that machine in the current gym (gym.json `names`), set by State
+
     @staticmethod
     def name(e):
-        return e.get("en_short") or re.split(r"\s*[(,]", e.get("en", ""))[0].strip()
+        """The US name: the maker's name printed on this gym's machine when a label photo or Alex confirmed it,
+        else the catalog's generic name (never a brand nobody has seen in this gym)."""
+        return Catalog.gym_names.get(e.get("id")) or e.get("en_short") or re.split(r"\s*[(,]", e.get("en", ""))[0].strip()
 
 
 class Units:
@@ -400,6 +404,7 @@ class State:
         gyms = load_json(GYM_F)
         self.gym_key = gym_key or gyms["current"]
         self.gym = gyms["gyms"][self.gym_key]
+        Catalog.gym_names = dict(self.gym.get("names") or {})   # the maker's names for this gym's machines
         self.units = Units(self.gym)
         self.gym_since = parse_date(self.gym.get("since")) if self.gym.get("since") else None
         self.machines = dict(self.gym.get("machines") or {})
@@ -1570,8 +1575,15 @@ def cmd_gym(a):
         if v not in ("have", "missing", "seen", "likely", "unknown"):
             die(f"--equip needs key=have|missing|seen|likely|unknown, got {e!r}")
         eq[k] = v
+    names = cfg.setdefault("names", {})
+    for n in a.name or []:   # the maker's name as printed on the machine (a label photo or Alex's words), e.g. "Matrix Aura Chest Press"
+        i, _, label = n.partition("=")
+        if i not in cat.strength or not label.strip():
+            die(f"--name needs id=Maker name with a catalog id, got {n!r}")
+        names[i] = label.strip()
+        m[i] = "have"
     save_json(GYM_F, g)
-    out({"gym": cfg["name"], "machines": m, "substitutions": subs, "equipment": eq})
+    out({"gym": cfg["name"], "machines": m, "substitutions": subs, "equipment": eq, "names": names})
 
 
 # ---------------------------------------------------------------- history I/O
@@ -1744,6 +1756,7 @@ def main():
     gy.add_argument("--missing", nargs="*")
     gy.add_argument("--use", nargs="*")
     gy.add_argument("--equip", nargs="*")
+    gy.add_argument("--name", nargs="*", help='id="Maker name as printed on the machine"')
     lb = sub.add_parser("lb")
     lb.add_argument("kg")
     lb.add_argument("--load", default="stack")

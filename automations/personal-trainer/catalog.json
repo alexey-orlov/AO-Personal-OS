@@ -40,9 +40,7 @@
    ],
    "ru": "Жим Смитт 45°",
    "en": "Smith Machine Incline Press (45°)",
-   "alt_us": [
-    "Hammer Strength Iso-Lateral Incline Press"
-   ],
+   "alt_us": [],
    "day": [
     "push"
    ],
@@ -85,10 +83,7 @@
    ],
    "ru": "Жим лёжа в тренажёре",
    "en": "Lying Chest Press Machine (machine bench press)",
-   "alt_us": [
-    "Hammer Strength Iso-Lateral Bench Press",
-    "Smith Machine Flat Bench Press"
-   ],
+   "alt_us": [],
    "day": [
     "push"
    ],
@@ -130,9 +125,7 @@
    ],
    "ru": "Жим сидя на грудь",
    "en": "Seated Chest Press (machine)",
-   "alt_us": [
-    "Hammer Strength Iso-Lateral Chest Press"
-   ],
+   "alt_us": [],
    "day": [
     "push"
    ],
@@ -172,9 +165,7 @@
    ],
    "ru": "Жим ∠45° (рычажный)",
    "en": "Incline Chest Press (plate-loaded machine)",
-   "alt_us": [
-    "Hammer Strength Iso-Lateral Incline Press"
-   ],
+   "alt_us": [],
    "day": [
     "push"
    ],
@@ -210,7 +201,7 @@
     "Жим в Hammer под углом 60°"
    ],
    "ru": "Жим Hammer 60° (Front military press)",
-   "en": "Hammer Strength Shoulder Press (plate-loaded)",
+   "en": "Plate-loaded Shoulder Press (60°)",
    "alt_us": [
     "Seated Shoulder Press machine"
    ],
@@ -240,7 +231,7 @@
    "back_cue_ru": "спина прижата, без прогиба",
    "status": "active",
    "us_transfer": "plates",
-   "en_short": "Hammer Shoulder Press"
+   "en_short": "Plate-loaded Shoulder Press"
   },
   {
    "id": "seated_dip_machine",
@@ -403,9 +394,7 @@
    ],
    "ru": "Верт. тяга",
    "en": "Lat Pulldown",
-   "alt_us": [
-    "Hammer Strength Iso-Lateral Pulldown"
-   ],
+   "alt_us": [],
    "day": [
     "pull"
    ],
@@ -488,9 +477,7 @@
    ],
    "ru": "Т-тяга (в упоре)",
    "en": "Chest-Supported T-Bar Row",
-   "alt_us": [
-    "Chest-Supported Row machine (Hammer Strength Iso-Lateral Row)"
-   ],
+   "alt_us": [],
    "day": [
     "pull"
    ],
