@@ -37,4 +37,5 @@ In the tracker's priority order. "Folded" is the `tracking` version the wiki ref
 
 Wiki changes made by a run that could not write the tracker. The next run with `ArtifactData` pushes them and clears the line.
 
--
+- horizon-surgical-systems (2026-11-30 call, headless fold) — `notes`: next step is Alex's short message on what SoftServe sees across customers (owed 11-30) for Denay to request a 30–45 min educational/discovery session with Wiz (VP of Software, likely champion, required first contact); prepare an FDA / Class 3 compliance answer first and walk back R&D's earlier "no agentic AI in hardware" line; Olena checks the tech stack and access to former developers. `account_summary`: former customer, no SoftServe team since early July 2026 (financial cuts, relationship good); SoftServe worked mainly on the desktop application. `contacts`: add Olena (SoftServe, former delivery). `updated_at`: 2026-11-30.
+- brain-corp (2026-11-30 Horizon call, inferred match for "Brain Robotics") — `notes`: Denay Wilking, no longer its AE, will introduce Alex to the current client partner.
