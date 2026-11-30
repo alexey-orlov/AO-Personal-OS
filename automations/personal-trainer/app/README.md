@@ -200,6 +200,17 @@ Rules the app keeps, so the engine can trust the data:
    "next_time": <the engine's next_time>}}` (pinned with `if_version`); the
    app's session summary shows each exercise's next weights from it. Commit `data/history.json`,
    `outputs/personal-trainer/plans/` and the outbox card.
+1b. **Machine names from label photos.** `ArtifactData list media`; for
+   each item with `added_by: me` and no `label_read_at`, download the photo
+   (`Artifact read` with `path` = its `asset_id`) and look at it. Where it
+   shows the maker's label (logo, placard, model plate), take the maker,
+   line and product name exactly as printed («MATRIX AURA // CHEST PRESS» →
+   `Matrix Aura Chest Press`) and record it with
+   `python3 automations/personal-trainer/trainer.py gym --name <media doc id>="<name>"`
+   (the doc id is the exercise id). Then update `media/<id>`, pinned:
+   that item gets `label_read_at` and `label` (the name, or `null` when no
+   label is readable). Never record a name the photo doesn't print. Step 2
+   carries the names to the app, where they replace the generic US names.
 2. **Push fresh data.** `app_sync.py export <dir> [--today D]` writes
    `config/*` (records included) and `briefs/*` bodies (it runs `trainer.py
    brief` for the three days at normal and low readiness; on the session's
@@ -230,25 +241,29 @@ Rules the app keeps, so the engine can trust the data:
 
 ### The nightly run (scheduled task)
 
-Steps 1–3 also run on their own: the scheduled task "Trainer Notebook →
-sheet sync" (`trig_01XnowrFjfm8LNznfA7ecU7P`, created 2026-11-25 on Alex's
-request) starts a fresh cloud session every night at 21:41 Pacific
-(`CRON_TZ=America/Los_Angeles 41 21 * * *`) in the Default environment,
-which carries `GSHEETS_TOKEN_JSON`. Its prompt points here and adds only
-the guard rails: first a `git push --dry-run` preflight, and without push
-access it writes nothing anywhere and sends Alex a phone notification;
-nothing waiting means no change and no commit; no `dev/sandbox.sh`; a
-session counts as synced only once its sheet row is confirmed; any failure
-sends one phone notification plus a Telegram card in the trainings topic.
-It stores no claude.ai connectors (it needs none: the sheet goes through
-`gym_sheet.py`, the app through the built-in ArtifactData tool). The app
-also keeps the id in `config/automation`. Change the schedule or prompt
-with `update_trigger`, never by deleting and recreating it.
-Push access: a task created from a chat session starts without repository
-sources, so its runs can clone the repo but the git proxy refuses the push
-(2026-11-25 test run: "not in this session's authorized repository set").
-The repository has to be added to the routine, with push access, in
-claude.ai; until then every run stops at the preflight and notifies.
+Steps 1–3 also run on their own, every night at 21:41 Pacific
+(`CRON_TZ=America/Los_Angeles 41 21 * * *`): the scheduled task "Trainer
+Notebook → sheet sync" (`trig_01DWG6qEbhhL6FUdaYujxc8N`) wakes the cloud
+session "Trainer Notebook nightly sync" (`session_015aHrM8Z2cnF128XmWeyL6N`,
+Default environment, which carries `GSHEETS_TOKEN_JSON`). That session was
+started with this repository attached and pushes to `main-trainer-sync`,
+which the auto-merge workflow lands on main. Its prompt points here and adds
+only the guard rails: start from the latest `origin/main`; a `git push
+--dry-run` preflight, and without push access it writes nothing anywhere and
+sends Alex a phone notification; nothing waiting means no change and no
+commit; no `dev/sandbox.sh`; a session counts as synced only once its sheet
+row is confirmed; any failure sends one phone notification plus a Telegram
+card in the trainings topic. Change the schedule or prompt with
+`update_trigger`.
+
+Why a woken session (Alex asked to fix the sync, 2026-11-30): a task that
+starts a fresh session each night starts it with no repository, so from
+25.11 every run stopped at the preflight ("not in this session's authorized
+repository set"), and the old task `trig_01XnowrFjfm8LNznfA7ecU7P` is kept
+disabled for its history. Test it by a one-off scheduled wake into the
+session, never with "Run now": a manual run starts a separate session
+without the repository, which fails and sends Alex a false failure alert
+(2026-11-30).
 
 ## What the app does with stale data
 
