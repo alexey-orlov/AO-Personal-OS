@@ -83,3 +83,11 @@ for a substitute he names); kit for crossfit: `--equip rope=have|missing`.
 Busy is not missing: busy is the `--missing` brief flag for today only.
 Feedback marks every machine he trained on as `have` by itself. Ids are in
 `automations/personal-trainer/catalog.json`. Confirm in one line.
+
+Machine names, in plans and in every message (Alex, 2026-11-30): the name
+the maker prints on the machine in his gym («Matrix Aura Chest Press»,
+«Hoist Outer Thigh»), from a label photo or his words, recorded with
+`python3 $T gym --name <id>="<Maker Line Name>"`; the engine and the app
+then show it. Until a label confirms it, the catalog's generic name (`gym`
+output `names` lists the confirmed ones), and no brand that hasn't been
+seen in that gym.

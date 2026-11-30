@@ -139,6 +139,13 @@ Alex trains there from late November 2026 (Alex, 2026-11-23). Researched
   plate-loaded 45° incline lever (`incline_press_machine`) is not confirmed:
   on 27.11 Alex swapped to it, used the Matrix chest press, and the lever's
   plate numbers (50/70/70 lb) were far too low for that stack.
+- Names (Alex, 30.11): plans and the app call a machine by the name its
+  maker prints on it in this gym, once a label photo or Alex confirms it
+  (`gym.json` `names`: Matrix Aura Chest Press, Hoist Outer Thigh); every
+  other machine keeps the catalog's generic name until its label is read.
+  The catalog's Hammer Strength alternatives were removed: nobody has seen
+  that brand here, and "Iso-Lateral" sent Alex looking for a machine the gym
+  may not have.
 - Weights do not carry 1:1 between gyms: cables and Smith are close (0.9),
   plate-loaded levers carry the same plates on another sled (0.85),
   selectorized cams differ most (0.75), and single-arm or kickback machines

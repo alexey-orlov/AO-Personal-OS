@@ -367,7 +367,8 @@ const exC = id => idx()?.c[id];
 function gymCfg() { const g = S.cfg.gym; return g?.gyms?.[g.current] || { units: "lb", steps_lb: {} }; }
 const isLb = () => gymCfg().units === "lb";
 function stepLb(ex) { return gymCfg().steps_lb?.[ex?.step_class || "stack"] || 10; }
-function enName(id) { const e = exS(id) || exW(id) || exC(id); return e ? (e.en_short || e.en) : id; }
+/** The US name: the maker's name printed on this gym's machine once a label photo or Alex confirmed it (gym.json `names`), else the catalog's generic one. */
+function enName(id) { const g = gymCfg().names?.[id]; if (g) return g; const e = exS(id) || exW(id) || exC(id); return e ? (e.en_short || e.en) : id; }
 function ruName(id) { const e = exS(id) || exW(id) || exC(id); return e ? e.ru : ""; }
 
 /* ================================================================ data loading */
@@ -914,7 +915,7 @@ function checkPlan(plan, ctx) {
 /* ================================================================ Claude builder */
 function claudePrompt(ctx, draft, errors) {
   const day = ctx.day; const c = cat();
-  const strength = (c.strength || []).filter(e => (e.day.includes(day) || e.day.includes("any")) && e.status !== "retired").map(e => ({ id: e.id, en: e.en_short, role: e.role, joints: e.joints, back: e.back, superset: e.superset, status: e.status }));
+  const strength = (c.strength || []).filter(e => (e.day.includes(day) || e.day.includes("any")) && e.status !== "retired").map(e => ({ id: e.id, en: enName(e.id), role: e.role, joints: e.joints, back: e.back, superset: e.superset, status: e.status }));
   const brief = clone(ctx.brief); for (const it of brief.strength?.items || []) delete it.history; for (const p of brief.strength?.pool || []) if (p.suggest) delete p.suggest.history;
   const skill = S.cfg.skill || {};
   return [
@@ -1500,7 +1501,7 @@ function exerciseCard(w, it, isCur) {
   const L = w.log.strength[it.id]; const active = w.status === "active";
   const alt = (ex.alt_us || [])[0]; const seg = segOf(w, it); const slot = w.plan.strength.indexOf(it);
   const head = el("div", { class: "ex-head" },
-    el("div", { class: "name" }, el("div", { class: "ex-title" }, el("b", { text: ex.en_short || ex.en || it.id }), timerNode(w, seg)), el("div", { class: "ru", text: ex.ru || "" }),
+    el("div", { class: "name" }, el("div", { class: "ex-title" }, el("b", { text: enName(it.id) }), timerNode(w, seg)), el("div", { class: "ru", text: ex.ru || "" }),
       el("div", { class: "ex-meta" }, `${it.sets} × ${it.reps}${ex.per_side ? (ex.day?.includes("legs") ? " per leg" : " per arm") : ""}`, it.lb?.length ? ` · ${[...new Set(it.lb)].join("–")} lb` : it.hint_lb ? ` · find the weight (usually ${it.hint_lb} lb)` : " · pick a weight", alt ? el("span", { class: "alt", text: ` · or ${alt}` }) : null),
       recNode(it.id)),
     howBtn(it.id),
@@ -1577,7 +1578,7 @@ function crossfitCard(w) {
       const dose = cf.format === "ladder" ? (cf.scheme || "21-15-9") : `${it.reps}${it.unit === "cal" ? " cal" : ""}`;
       return el("div", { class: "cf-item" },
         el("div", { class: "dose" }, dose, it.lb ? el("small", { text: `${it.lb} lb · ${it.kg} kg` }) : null),
-        el("div", { style: "min-width:0" }, el("b", { text: c.en_short || c.en || it.id }), el("div", { class: "ru", text: c.ru || "" }), c.back === "caution" && c.back_cue_ru ? el("div", { class: "small faint", text: c.back_cue_ru }) : null,
+        el("div", { style: "min-width:0" }, el("b", { text: enName(it.id) }), el("div", { class: "ru", text: c.ru || "" }), c.back === "caution" && c.back_cue_ru ? el("div", { class: "small faint", text: c.back_cue_ru }) : null,
           kitLine(w, it, cf)),
         howBtn(it.id, true));
     })),
@@ -2176,7 +2177,7 @@ function figBlock(F, name) {
    photos if he added any (tap to enlarge), the trainer's notes, saved videos, then ways to find more. The skill's older
    drawings and photos are not shown: every exercise has a figure in one style now. Nothing here is lost on a data refresh. */
 function mediaSheet(s) {
-  const id = s.id; const e = exS(id) || exW(id) || exC(id) || {}; const name = e.en_short || e.en || id;
+  const id = s.id; const e = exS(id) || exW(id) || exC(id) || {}; const name = enName(id);
   const shown = mediaFor(id).filter(m => m.asset_id || safeUrl(m.url));
   const mine = shown.filter(m => isPic(m) && m.added_by === "me"); const vids = shown.filter(m => !isPic(m));
   const nodes = [sheetHead(name, e.ru)];
@@ -2193,12 +2194,15 @@ function mediaSheet(s) {
   })));
   if (!F && !mine.length && !vids.length) nodes.push(el("p", { class: "muted small", text: "No picture or video for this one yet." }));
   const tip = S.tips?.[id]; if (tip) nodes.push(el("div", { class: "tipbox", id: "tipBox", "aria-live": "polite", text: tip.text || "Thinking…" }));
-  const brand = exS(id) ? brandFor(e) : null; const plain = (e.en || id).replace(/\s*\(.*?\)\s*/g, " ").trim();
+  const named = exS(id) ? gymCfg().names?.[id] : null; const brand = exS(id) && !named ? brandFor(e) : null; const plain = (e.en || id).replace(/\s*\(.*?\)\s*/g, " ").trim();
   const req = S.requests[id]; const acts = [];
   acts.push(el("a", { href: `https://www.youtube.com/results?search_query=${encodeURIComponent(plain + " proper form")}`, target: "_blank", rel: "noopener" }, icon("search"),
     el("span", null, el("b", { text: "Search YouTube" }), el("div", { class: "faint small", text: `“${plain} proper form”` }))));
-  if (brand) acts.push(el("a", { href: `https://www.google.com/search?tbm=isch&q=${encodeURIComponent(`${brand} ${plain} machine`)}`, target: "_blank", rel: "noopener" }, icon("image"),
-    el("span", null, el("b", { text: `See the ${brand} machine` }), el("div", { class: "faint small", text: `The brand this gym has: its photos and instructions plate, in Google Images` }))));
+  // the machine's name as its maker prints it in this gym (a label photo or Alex's words); otherwise only a guess from the brands seen here, said as one
+  if (named) acts.push(el("a", { href: `https://www.google.com/search?tbm=isch&q=${encodeURIComponent(named)}`, target: "_blank", rel: "noopener" }, icon("image"),
+    el("span", null, el("b", { text: `See the ${named}` }), el("div", { class: "faint small", text: "This gym's machine, by its label: photos and instructions plate, in Google Images" }))));
+  else if (brand) acts.push(el("a", { href: `https://www.google.com/search?tbm=isch&q=${encodeURIComponent(`${brand} ${plain} machine`)}`, target: "_blank", rel: "noopener" }, icon("image"),
+    el("span", null, el("b", { text: `See ${brand} machines like it` }), el("div", { class: "faint small", text: `Likely the brand here, label not checked yet: add a photo of the label below and the name gets fixed` }))));
   if (S.sample) acts.push(el("button", { type: "button", disabled: tip?.state === "loading", on: { click: () => askTips(id) } }, icon("spark"),
     el("span", null, el("b", { text: tip ? "Technique tips again" : "Technique tips from Claude" }), el("div", { class: "faint small", text: "Setup, the movement, keeping your lower back safe" }))));
   if (!vids.length || (req && !req.done)) acts.push(el("button", { type: "button", disabled: !!req && !req.done, on: { click: () => requestDemo(id) } }, icon("flag"),
