@@ -1,7 +1,7 @@
 ---
 note: Mon 12th
 area: other
-snapshot: 2026-11-27 22:00
+snapshot: 2026-11-29 19:49
 chars: 409
 scope: full note (no relevance marker)
 ---
