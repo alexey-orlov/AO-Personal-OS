@@ -122,14 +122,18 @@ def backlog_requests(sheet):
     rows.append([cell(D.TITLE, bold=True, size=15, valign="MIDDLE")] + [cell() for _ in range(n - 1)])
     merged.append(0); fixed[0] = 36
     rows.append([cell(D.SUBTITLE, size=9, color=MUTED)] + [cell() for _ in range(n - 1)])
-    merged.append(1); fixed[1] = 52
+    merged.append(1); fixed[1] = 66
     rows.append([cell(h, bold=True, color="#FFFFFF", bg=HEADER_BG, valign="MIDDLE") for h in D.HEADERS])
     fixed[2] = 28
     item_rows = []
-    for key, title in D.SECTIONS:
-        items = [r for r in D.ROWS if r["id"].startswith(key)]
+    for key, title, definition in D.SECTIONS:
+        items = [r for r in D.ROWS if r["sec"] == key]
         merged.append(len(rows)); fixed[len(rows)] = 28
-        rows.append(band(n, f"{title} — {len(items)}", SECTION_BG[key]))
+        label = f"{title} — {len(items)}"
+        band_row = band(n, f"{label}   ·   {definition}", SECTION_BG[key])
+        band_row[0]["textFormatRuns"] = [{"startIndex": 0, "format": {"bold": True}},
+                                         {"startIndex": len(label), "format": {"bold": False, "italic": True}}]
+        rows.append(band_row)
         for r in items:
             item_rows.append(len(rows))
             what = r["name"] + "\n" + r["todo"]
@@ -178,12 +182,12 @@ def impl_requests(sheet):
     rows.append([cell("Квоти 2.0 — реалізація", bold=True, size=15, valign="MIDDLE")] + [cell() for _ in range(n - 1)])
     merged.append(1); fixed[1] = 40
     rows.append([cell("Колонки — як у вкладці «Quotes 2.0» Олексія. «Без змін» — там стоїть «Х»; порожньо — даних ще немає. "
-                      "Решта рядків беклогу (D без даних, Z) тут не показані.", size=9, color=MUTED)] + [cell() for _ in range(n - 1)])
+                      "Рядки «До обговорення» без даних і закриті тут не показані.", size=9, color=MUTED)] + [cell() for _ in range(n - 1)])
     rows.append([cell(h, bold=True, color="#FFFFFF", bg=(HEADER_BG if i < 3 else IMPL_HEADER_BG), valign="MIDDLE")
                  for i, h in enumerate(heads)])
     fixed[2] = 28
-    for key, title in D.SECTIONS:
-        items = [r for r in D.ROWS if r["id"].startswith(key)
+    for key, title, _definition in D.SECTIONS:
+        items = [r for r in D.ROWS if r["sec"] == key
                  and (key in ("E", "T") or any(r["impl"][k] for k in D.IMPL_KEYS))]
         if not items:
             continue
@@ -294,7 +298,7 @@ def main():
             continue
         svc.batchUpdate(spreadsheetId=D.SHEET_ID, body={"requests": reqs}).execute()
         print(f"{title}: {len(reqs)} requests applied")
-    counts = {k: sum(1 for r in D.ROWS if r["id"].startswith(k)) for k, _ in D.SECTIONS}
+    counts = {k: sum(1 for r in D.ROWS if r["sec"] == k) for k, _t, _d in D.SECTIONS}
     print(json.dumps({"rows": counts, "url": f"https://docs.google.com/spreadsheets/d/{D.SHEET_ID}/edit"}, ensure_ascii=False))
 
 
