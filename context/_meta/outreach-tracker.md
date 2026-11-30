@@ -17,7 +17,7 @@ In the tracker's priority order. "Folded" is the `tracking` version the wiki ref
 | blackberry | BlackBerry (QNX) | [blackberry](../areas/softserve/blackberry.md) | 11 | 2026-11-27 |
 | nextera-energy | NextEra Energy | [jumpstart-science](../areas/softserve/jumpstart-science.md#active-threads) | 7 | 2026-11-23 |
 | loreal-north-america | L'Oréal North America | [jumpstart-science](../areas/softserve/jumpstart-science.md#active-threads) | 5 | 2026-11-27 |
-| also | ALSO (listed as Ride Also) | [also](../areas/softserve/also.md) | 14 | 2026-11-30 |
+| also | ALSO (listed as Ride Also) | [also](../areas/softserve/also.md) | 15 | 2026-11-30 |
 | maximo-robotics | Maximo Robotics | [jumpstart-science](../areas/softserve/jumpstart-science.md#active-threads) | 14 | 2026-11-30 |
 | aes | AES (Maximo's parent) | [jumpstart-science](../areas/softserve/jumpstart-science.md#active-threads) | 2 | 2026-11-23 |
 | lumentum | Lumentum | [jumpstart-science](../areas/softserve/jumpstart-science.md#active-threads) | 10 | 2026-11-30 |
