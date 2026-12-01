@@ -44,6 +44,7 @@ Theirs:
 
 ## Activity
 
+- 2026-12-01 — Deck: compliance block reworked (chat, 2026-12-01) — moved after the three starting points; "AI agents under FDA rules" with bold verdicts, grouped rows and the answers on light blue; Horizon's own "Quality & Regulatory" name; overstated verdicts and a class-implying citation (814.39) fixed after a designer and a skeptical-buyer review; also "Fewer tests run by hand" on the manual-tests slide and its read-slide team tag matched to the pilot.
 - 2026-12-01 — Message for Wiz (chat, 2026-12-01) — final text on Denay's template and Alex's own draft: Payworks' result, then the three challenges the deck leads with for Horizon, then an easy ask; Haemonetics beside Payworks with its reported −90% on fixing device errors.
 - 2026-12-01 — Olena's email (chat, 2026-12-01) — the former team's stack (Ubuntu, ROS 2 Humble, C++, Python, Bash; Docker test environments in CI) and AI history: Cursor on SoftServe licenses without a formal process, Horizon still building its AI governance and set to use Anthropic; corrects the call's "AI tools were not used".
 - 2026-11-30 — Compliance block and talking points (chat, 2026-11-30) — the deck's FDA answer became a two-slide, medical-first compliance block (seven angles, then the design-control steps), cold-read and fixed; a talking-points brief for the Wiz session written as a Claude Doc.
