@@ -11,9 +11,9 @@ In the tracker's priority order. "Folded" is the `tracking` version the wiki ref
 
 | Slug | Account | Wiki home | Folded | On |
 |---|---|---|---|---|
-| semtech | Semtech | [jumpstart-science](../areas/softserve/jumpstart-science.md#active-threads) | 9 | 2026-11-26 |
+| semtech | Semtech | [jumpstart-science](../areas/softserve/jumpstart-science.md#active-threads) | 10 | 2026-11-30 |
 | horizon-surgical-systems | Horizon Surgical Systems | [horizon-surgical-systems](../areas/softserve/horizon-surgical-systems.md) | 12 | 2026-11-30 |
-| generac | Generac (with ecobee) | [generac](../areas/softserve/generac.md) | 13 | 2026-11-30 |
+| generac | Generac (with ecobee) | [generac](../areas/softserve/generac.md) | 14 | 2026-11-30 |
 | blackberry | BlackBerry (QNX) | [blackberry](../areas/softserve/blackberry.md) | 12 | 2026-11-30 |
 | nextera-energy | NextEra Energy | [jumpstart-science](../areas/softserve/jumpstart-science.md#active-threads) | 7 | 2026-11-23 |
 | loreal-north-america | L'Oréal North America | [jumpstart-science](../areas/softserve/jumpstart-science.md#active-threads) | 5 | 2026-11-27 |

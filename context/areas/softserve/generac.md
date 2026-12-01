@@ -49,6 +49,7 @@ Gaps:
 - Whether SoftServe's embedded developers on smart security sit in the firmware org (a ready pilot team, inferred), and what stalled the earlier discussion.
 ## Activity
 
+- 2026-11-30 — Account team on board (chat, 2026-11-30) — Alex moved Generac / ecobee from talking to account team on board in the tracker: Oksana Sharonina is taking the tailored ecobee offer forward (her review 12-02).
 - 2026-11-30 — Yaroslav agrees to a call (Teams, 2026-11-30) — Alex invited Yaroslav Pidstryhach to a call on 12-01 to tailor the ecobee offer; he will share what he knows, though much on the account is still unclear to him.
 - 2026-11-28 — Muaz hands over to Yaroslav (Teams, 2026-11-28) — Muaz Malas passed the ecobee project to his colleague Yaroslav Pidstryhach and pointed Alex to him for ecobee and Generac questions; the 11-30 call with Muaz is likely off (inferred).
 - 2026-11-27 — Muaz Malas invited, Oksana review booked (chat, 2026-11-27) — Alex introduced himself to Muaz on Teams on Oksana's pointer and booked a call for Mon 11-30 to learn ecobee's product, teams and challenges, then 30 minutes with Oksana on Wed 12-02 for the ecobee and QNX offers.
