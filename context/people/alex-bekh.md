@@ -1,7 +1,7 @@
 # Alex Bekh
 
 _SoftServe account owner for Generac and BlackBerry_
-_updated: 2026-11-22_
+_updated: 2026-11-30_
 
 Owns two of the accounts in Alex's physical-AI outreach for the hardware Jumpstart → [jumpstart-science](../areas/softserve/jumpstart-science.md#active-threads).
 
@@ -12,4 +12,4 @@ Owns two of the accounts in Alex's physical-AI outreach for the hardware Jumpsta
 
 ## Open / unverified
 
-- Whether he wrote the paste's line about the re:Invent meeting with QNX's VP of IT ([blackberry](../areas/softserve/blackberry.md#active-threads)).
+-
