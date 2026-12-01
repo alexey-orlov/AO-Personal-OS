@@ -43,6 +43,7 @@ Design rules, each of which is load-bearing:
 """
 import argparse
 import datetime
+import io
 import json
 import re
 import sys
@@ -301,7 +302,13 @@ def main():
             f'{"…" if len(stray) > 5 else ""}. Wrong timesheet for this month -- '
             f'check the source file.')
 
-    wb = openpyxl.load_workbook(a.template)
+    # The template is often the target itself (a month's file, rebuilt in place), and
+    # wb.save(a.out) then overwrites it before reinject() reads its customXml back, so
+    # every in-place rebuild silently dropped the SharePoint parts (Nov'26). Keep the
+    # template's bytes in memory and reinject from those.
+    with open(a.template, 'rb') as fh:
+        template_bytes = io.BytesIO(fh.read())
+    wb = openpyxl.load_workbook(template_bytes)
     if 'Details' not in wb.sheetnames:
         die(f'template has no "Details" tab (tabs: {wb.sheetnames})')
     ws, summary = wb['Details'], wb[wb.sheetnames[0]]
@@ -453,7 +460,7 @@ def main():
                     bt_cleared += 1
 
     wb.save(a.out)
-    reinject(a.template, a.out)
+    reinject(template_bytes, a.out)
 
     print(json.dumps({
         'out': a.out, 'month': a.month, 'rate': a.rate,
