@@ -73,11 +73,11 @@ rename a client-facing Project Name to make a prefix match: Sep'26 did, and Alex
 - The `R&D Team: Local AI Presence` and `Presales EU-5 - Oracle DACH` rows carry over from the
   previous month's workbook, codes included ("you have them from the last report"). Numerix
   bills to `Presales - NA-SH-3: GI Partners` (PR-56138).
-- What counts as Oracle work: Nov'26 put the GTC posters, the Oracle Marketplace sync and the
-  Oracle hour of a mixed entry on the Oracle budget (inferred from the 12-01 rule). Oct'26 kept
-  internal work about Oracle (the intel-platform research presentation, the minisite) and partner
-  go-to-market calls on R&D, and put Oracle opportunities, industry teams and events on presale.
-  When a month's Oracle work falls between the two, route your best reading and ask.
+- Oracle work goes to the Oracle budget, `Presales EU-5 - Oracle DACH` (PR-56219): in Nov'26 the
+  GTC posters, the Oracle Marketplace sync and the Oracle hour of a mixed entry (Alex confirmed,
+  2026-12-01). Oct'26, under the earlier rule, kept internal work about Oracle (the
+  intel-platform research presentation, the minisite) and partner go-to-market calls on R&D; when
+  a month has work like that, route it to the Oracle budget and name it in the report.
 
 ## Hours per presale for Workday
 
