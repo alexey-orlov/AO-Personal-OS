@@ -1,7 +1,7 @@
 # Product team structure — CPO part-time transition
 
-_status: proposal deck v1 (10 slides, UA; 2026-10-16, fork and hiring slides added 2026-10-20) from Alex's Miro board; next step — Alex's own part-time terms and Edik's offer. The Head of Product vacancy is live; its test assignment v2 was drafted 2026-11-22 and awaits Alex's decisions. The team's titles, zones and cadence went on the product-committee deck 2026-11-25_
-_updated: 2026-11-25_
+_status: proposal deck v1 (10 slides, UA; 2026-10-16, fork and hiring slides added 2026-10-20) from Alex's Miro board; next step — Alex's own part-time terms and Edik's offer. The Head of Product vacancy is live and interviewing (2026-12-01) → [head-of-product-hiring](head-of-product-hiring.md). The team's titles, zones and cadence went on the product-committee deck 2026-11-25_
+_updated: 2026-12-01_
 
 ## Snapshot
 
@@ -37,7 +37,7 @@ _updated: 2026-11-25_
 ## Active threads
 
 - **Next steps (Alex's list, 2026-10-16, in his order):** 1 Alex's part-time hours / availability / financial terms · 2 an offer for Edik · 3 talk to Edik · 4 talk to the product team and the leadership team · 5 agree who owns the «Прибутковість / маржинальність / ефективність» direction · 6 decide the updated org structure · 7 open the vacancies (Head of Product already open). Owner: Mine. (chat, 2026-10-16)
-- **Head of Product hiring — test assignment.** v3 (current, 547 words, rewritten on the PM test's wording with headings, bullets and paragraph spacing after Alex found v2 "too wordy + AI-sounding") is a UA Google Doc next to the PM test, view-by-link like it since 2026-11-22 ([Тестове завдання - Head of Product, GigaCloud](https://docs.google.com/document/d/1MwSpxP4Bdso6gFrzcugSGdetOhzdbEExxNUpLZg7m4Q/edit)). Its three tasks: GTM for a managed cloud-native service (the PM test's scenario), the process for reselling partners' cybersecurity trainings, and a standing purchase process with a spreadsheet-style model for GPU / high-end storage. Limits: 6-8 h, 3 pages per task, 7 days. Three fresh-context candidate reads put the real effort at 12-15 h on v1 and 7-8 h on v2. The evaluation key, how many of Alex's unstated expectations each read found (partner price validity: none) and the interview questions are in the [evaluation key](docs/hop-test-assignment/evaluation-key.md). Next: Alex's decisions (open loops), then the recruiter sends it. Owner: Mine. (chat, 2026-11-22)
+- **Head of Product hiring** → its own page, [head-of-product-hiring](head-of-product-hiring.md): test assignment v3 ready (2026-11-22), first recorded candidate interview 2026-12-01.
 
 ## People
 
@@ -56,11 +56,7 @@ _updated: 2026-11-25_
 ## Open loops
 
 - Mine — the seven next steps above.
-- Mine — decisions on the Head of Product test assignment. [evaluation key](docs/hop-test-assignment/evaluation-key.md) (chat, 2026-11-22)
-  - The 7-day deadline (kept as the default unless Alex changes it).
-  - Giving the test only at the final stage.
-- Open — the JD gives the Head of Product product operations (pricing rules, catalog, CRM publication), while the TO BE split moves Product Operations to the COO: which holds? (inferred tension between the JD and deck v1)
-- Open — possible subproject: Head of Product hiring? Promote on the next artifact (submissions, interviews).
+- Head of Product hiring loops (test decisions, the JD vs TO BE product-operations tension) → [head-of-product-hiring](head-of-product-hiring.md#open-loops).
 - Theirs (Alex) — owner, scope and CPO / team role for «Синергія з Київстар» (TBD on the projects slide). (chat, 2026-10-20)
 - Mine — questions on the deck v1 for Alex: the two near-identical «Координація команди» stickies (merged), «Product Lead + перегляд» read as a review of terms, the duplicated description of the two long-term COO projects, the Gantt's November start and April 2027 annual refresh (not on the board), what the 65 / 20 / 15 % measure, Country Director named on the projects slide but owning nothing on the Gantt. (chat, 2026-10-16)
 
