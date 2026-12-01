@@ -38,6 +38,26 @@ window.__f3 = (() => {
     return 'period: ' + txt(dd) + ' | rows: ' + JSON.stringify(list());
   }
 
+  // /reporting/doc → «Створити» → form list → creation dialog. Creates nothing: the dialog's own
+  // «Створити» button (pressed by the agent, once) is what makes the draft.
+  async function createDialog(form = 'F0103309') {
+    const btn = [...document.querySelectorAll('button')].find((b) => txt(b) === 'Створити');
+    if (!btn) return 'toolbar Створити not found';
+    btn.click();
+    await sleep(2500);
+    const row = [...document.querySelectorAll('tr')].find((r) => txt(r).includes(form));
+    if (!row) return 'form not in list: ' + JSON.stringify(list());
+    const formRow = txt(row); // period, code, name, «Граничний термін»
+    const cell = [...row.querySelectorAll('td')].find((td) => txt(td) === form) || row;
+    cell.click();
+    await sleep(2500);
+    const boxes = [...document.querySelectorAll('.p-checkbox, input[type=checkbox]')]
+      .map((b) => { const c = b.closest('div, td, label'); return (b.checked || b.classList.contains('p-checkbox-checked') || !!b.querySelector('.p-highlight, [data-p-highlight=true]') ? '[x] ' : '[ ] ') + txt(c).slice(0, 60); });
+    const fields = [...document.querySelectorAll('.p-dropdown, .p-select, input:not([type=checkbox])')]
+      .map((e) => txt(e) || e.value).filter(Boolean);
+    return { path: location.pathname, formRow, fields, boxes };
+  }
+
   // ---- editor: /reporting/doc/<year>/<id> ----
   const inputs = () => [...document.querySelectorAll('input.de2-field-input')];
   const cells = (tr) => (tr ? [...tr.children].map((c) => c.innerText.trim()) : []);
@@ -86,7 +106,7 @@ window.__f3 = (() => {
   }
 
   return {
-    loggedIn, go, list, period, read, marks,
+    loggedIn, go, list, period, createDialog, read, marks,
     focus: (code) => focusEl(inp(code)),
     focusText: (label) => focusEl(after(label)),
   };
