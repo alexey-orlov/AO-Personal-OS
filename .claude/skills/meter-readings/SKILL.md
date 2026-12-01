@@ -61,6 +61,8 @@ history and statements are a separate skill: `facilities-bills`.
      reading sent last time must still be listed «Від клієнта». If ОСР's figure replaced it, tell Alex.
    - Київгаз: open `https://cabinet.kyivgaz.ua/indicator` and check the account in the top-left
      corner. Read the history: the newest value and the last one whose origin is not «Розрахунок».
+     Paste `scripts/kg_state.js` and run `__kg.check(value)`: a value it says the page would refuse
+     goes to Alex first, with the reason (`references/kyivgaz.md`, «The form's checks»).
 4. **Validate and show the table.** Show Alex one row per meter: previous, new and consumption.
    - A new value below the previous one stops that meter: ask Alex. Show where the gap came from
      (the last real reading and the provider's estimates since) and offer a zero-difference reading,

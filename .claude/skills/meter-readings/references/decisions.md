@@ -88,8 +88,9 @@ Rationale only; the runtime steps are in `SKILL.md`. Rewrite an entry when it ch
 ### Lessons
 9. A cabinet's "previous reading" can be the provider's own estimate. Show Alex both the newest
    value and the last real reading before deciding.
-10. Київгаз refuses a reading when none came in for more than a month. Readings sent every month
-    avoid that; after a gap the route is a meter photo through «Звернення».
+10. Київгаз refuses a reading at or below its own pending estimate, with a message about a month
+    without readings (lesson 19). Readings sent every month keep estimates from being booked; after
+    a gap the route is a meter photo through «Звернення».
 
 ## 2026-11-23: Смоленская from photos
 
@@ -156,3 +157,23 @@ Rationale only; the runtime steps are in `SKILL.md`. Rewrite an entry when it ch
     1st, and the reading then disappears from the history. The next run checks «Усі показання».
 18. Київгаз answers appeals in the notification bell, and the answer can hold tasks for Alex
     (documents for the contract, meter verification). Relay them.
+
+## 2026-12-01: the Київгаз block, read from the page's code
+
+### What happened
+- The scheduled retry found 7150.00 booked for November (23.11.2026, «Абонент») from appeal
+  №218832 and sent nothing.
+- Alex asked whether the blocked readings could go in now. The form held lastvalue 7150.00,
+  lastvalue_fakt 6682.00, value_limit 800 and no pending estimate, so a December reading goes in
+  directly. February–October stay estimates in the history: the cabinet takes only the current
+  reading, and the appeal's 7150.00 replaced the 7316.00 estimate as the base.
+
+### Lessons
+19. The «не передавали більше одного місяця» refusal is a check in the page, not a count of months:
+    it fires when the form holds an estimate (`predictvalue`) and the value is at or below it. Two
+    more checks: |new − previous| above `value_limit`, and new below `lastvalue_fakt`. A refusal
+    message can name a different cause than the check that fired, so read the page's own code
+    before writing the cause down. `scripts/kg_state.js` reads the fields and predicts the outcome
+    before anything is typed.
+20. The extension blocks `javascript_tool` results that look like query strings or carry token-like
+    fields («Cookie/query string data»). Return only named fields.

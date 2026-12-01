@@ -74,7 +74,7 @@
         "account_number": "5920300061",
         "submit": true,
         "meters": [
-          { "serial": "00205019", "type": "ГАЛЛУС-2000 G6-4.0(x)", "kind": "gas", "room": "единственный", "how_known": "one gas meter on the account", "history_note": "Only Київгаз estimates («Розрахунок») since the last real reading, 6854.00 on 25.01.2026: 7316.00 on 31.10.2026 while the meter read 7150 on 2026-11-24. Direct submissions were refused on 20.11 and 24.11 (no reading for over a month). Alex's appeal №218832 (23.11.2026, photo, 07150.946) was answered on 24.11: «Виконано… прийнято в обробку». A one-off scheduled task (kyivgaz-pobedy-retry-2026-12-01) checks the history and retries 07150.00 on 2026-12-01." }
+          { "serial": "00205019", "type": "ГАЛЛУС-2000 G6-4.0(x)", "kind": "gas", "room": "единственный", "how_known": "one gas meter on the account", "history_note": "After 6854.00 (25.01.2026) Київгаз booked estimates («Розрахунок») from February to October, up to 7316.00 on 31.10.2026, while the meter read 7150 on 2026-11-24. Direct submissions of 7075 (20.11) and 7150 (24.11) were refused because they were at or below that estimate. Alex's appeal №218832 (photo) put 7150.00 in for November (23.11.2026, «Абонент»). On 2026-12-01 the form held lastvalue 7150.00, no pending estimate, lastvalue_fakt 6682.00 and value_limit 800, so direct readings go through again. Send one every month on the 1st–3rd, so that no estimate is booked." }
         ]
       },
       {
