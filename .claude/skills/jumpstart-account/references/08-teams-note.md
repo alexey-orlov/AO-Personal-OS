@@ -11,18 +11,19 @@
 **Run B: the forward note** (card 00)
 - It goes to whoever brought the account; `kind: "forward"`, `attach`: "<Account> deck".
 - `msgs[0]`: one line to them.
-- `msgs[1]`: the message they send the customer contact in their own name, written with message-writing:
-  - what we see across similar customers;
+- `msgs[1]`: the message they send the customer contact in their own name (message-writing):
+  - what we've done and its public result;
+  - the deck's starting points, in the customer's words;
   - the stated reason, answered;
-  - a 30–45 minute educational session as the ask.
+  - an easy ask: a 30–45 minute educational session.
 - `msgs[2]`: the line that goes with the deck. `note`: who sends what to whom.
 
 **Language**
-- The message-writing skill's language rule decides: colleagues who write in Ukrainian get Ukrainian.
+- message-writing's language rule decides: colleagues who write in Ukrainian get Ukrainian.
 
 **The hook**
 - Take it from stage 4's best hook.
-- When no current sign of AI on the team's radar exists, the research line stays out (the playbook's rule).
+- With no current sign of AI on the team's radar, the research line stays out (the playbook's rule).
 - When the fit is weak, the note says so.
 
 **Alex's own draft**

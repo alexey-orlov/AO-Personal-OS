@@ -58,3 +58,7 @@ Rationale lives here; the runtime cards hold only the rules. Never load this fil
 - **Small companies:** Matternet has 64 people on LinkedIn, so every card was read; sampling two pages would have missed the newest hires, which were the signal.
 - **Kit housekeeping:** the reviewer briefs, the persona-card template and the logo helpers moved from `drafts/2026-11-26 customer reads/` into the kit (`reviews/`, `scripts/`), copied rather than moved so a running session's paths keep working.
 - **Checker:** `teams_note.kind` ("first-contact" or "forward"), an explicit field per CLAUDE.md's one-source-per-state rule; a forward note skips the two-pager caption check and must say who sends what in `note`.
+
+## The forward note's arc (2026-12-01)
+- **Why:** the message Denay Wilking sends Wiz Yoo at Horizon took five rounds. Named AI projects in place of the Jumpstart's challenges were "very general"; an opener on the market's pains read as cold outreach. Alex then wrote his own: our tech customers' result first (Payworks), then device makers and the three challenges the Horizon deck leads with, then ideas for Horizon, his view and a 45-minute ask. My drafts had also swapped one of the deck's challenges for a generic one (escalations).
+- **Card 08:** Run B's `msgs[1]` lists that arc in place of "what we see across similar customers", the line that produced the cold opener.
