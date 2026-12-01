@@ -90,7 +90,7 @@
     "rope": "missing",
     "rower": "unknown",
     "air_bike": "missing",
-    "battle_rope": "unknown",
+    "battle_rope": "missing",
     "band": "missing"
    },
    "sheet_rows": {
@@ -99,7 +99,10 @@
    },
    "names": {
     "seated_chest_press": "Matrix Aura Chest Press",
-    "hip_abduction": "Hoist Outer Thigh"
+    "hip_abduction": "Hoist Outer Thigh",
+    "lat_pulldown": "Matrix Aura Lat Pulldown",
+    "reverse_pec_deck": "Matrix Aura Rear Delt / Pec Fly",
+    "seated_cable_row": "Hoist Low Row"
    }
   }
  }

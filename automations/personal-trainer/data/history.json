@@ -3082,8 +3082,107 @@
     "finish": "2:30"
    },
    "warmup_summary": "Plank shoulders touch 2x20 → Бок. планка с поворотом 2x15 → Dog birds 2x15"
+  },
+  {
+   "date": "2026-11-30",
+   "body_weight": null,
+   "strength": [
+    {
+     "name": "Верт. тяга",
+     "sets": 3,
+     "reps": "10",
+     "w_start": 61.2,
+     "w_end": 61.2,
+     "category": "Back"
+    },
+    {
+     "name": "Горизонт. тяга",
+     "sets": 3,
+     "reps": "10",
+     "w_start": 59,
+     "w_end": 59,
+     "category": "Back"
+    },
+    {
+     "name": "Тяга в упоре",
+     "sets": 3,
+     "reps": "10-10-8",
+     "w_start": 24.9,
+     "w_end": 24.9,
+     "category": "Back"
+    },
+    {
+     "name": "Сгиб. на бицепс",
+     "sets": 3,
+     "reps": "10-10-8",
+     "w_start": 38.6,
+     "w_end": 38.6,
+     "category": "Back"
+    },
+    {
+     "name": "Реверс",
+     "sets": 3,
+     "reps": "10-10-8",
+     "w_start": 68,
+     "w_end": 70.3,
+     "category": "Shoulders"
+    }
+   ],
+   "warmup": [
+    {
+     "name": "Бок. планка с поворотом",
+     "sets": 2,
+     "reps": "15",
+     "w_start": null,
+     "w_end": null
+    },
+    {
+     "name": "Dog birds",
+     "sets": 2,
+     "reps": "15",
+     "w_start": null,
+     "w_end": null
+    }
+   ],
+   "crossfit": {
+    "items": [
+     {
+      "name": "JJ",
+      "sets": 3,
+      "reps": "30",
+      "w_start": null,
+      "w_end": null
+     },
+     {
+      "name": "Pull-ups",
+      "sets": 3,
+      "reps": "12",
+      "w_start": null,
+      "w_end": null
+     },
+     {
+      "name": "Walking lunges",
+      "sets": 3,
+      "reps": "25",
+      "w_start": 10,
+      "w_end": 10
+     },
+     {
+      "name": "Зашагивание на тумбу",
+      "sets": 3,
+      "reps": "25",
+      "w_start": 10,
+      "w_end": 10
+     }
+    ],
+    "summary": "JJ 30 → Pull-ups 12 → Walking lunges 25 (10 кг) → Зашагивание на тумбу 25 (10 кг)",
+    "rounds": "3",
+    "cap": "12'",
+    "finish": "11:52"
+   },
+   "warmup_summary": "Бок. планка с поворотом 2x15 → Dog birds 2x15"
   }
  ],
  "source": "My training sheet (connector grid)",
- "synced_at": "2026-11-27T22:51:35"
+ "synced_at": "2026-12-01T05:42:54"
 }

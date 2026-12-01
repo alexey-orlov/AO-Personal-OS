@@ -1,0 +1,290 @@
+{
+ "crossfit": {
+  "cap_min": 12,
+  "format": "rounds",
+  "items": [
+   {
+    "id": "jumping_jacks",
+    "reps": 30,
+    "swapped_from": {
+     "fallback": "jumping_jacks",
+     "id": "battle_ropes",
+     "secs": 45
+    }
+   },
+   {
+    "id": "pull_ups",
+    "reps": 12
+   },
+   {
+    "id": "walking_lunges",
+    "kg": 10,
+    "lb": 20,
+    "reps": 25
+   },
+   {
+    "id": "step_ups",
+    "kg": 10,
+    "lb": 20,
+    "reps": 25
+   }
+  ],
+  "rounds": 3
+ },
+ "date": "2026-11-30",
+ "day": "pull",
+ "gym": "us",
+ "note": "Back and wrist are sore today, so warm-up and crossfit avoid both.",
+ "overrides": {
+  "crossfit": "Excluded movements that load the lower back or wrist (burpees, push-ups, planks, squats). Kept 4 movements.",
+  "dips": "Replaced: its push-up fallback loads the wrist, which hurts today.",
+  "step_ups": "Few safe options with back and wrist pain, so variety was dropped. It also ran in the last two combos.",
+  "warmup": "Back pain: only stabilizers (A/B), so no weighted back extension."
+ },
+ "pre": {
+  "cleared": [],
+  "pain": [
+   "lower_back",
+   "wrist"
+  ],
+  "readiness": "normal",
+  "time_min": null
+ },
+ "strength": [
+  {
+   "action": "re_entry_up",
+   "id": "lat_pulldown",
+   "kg": [
+    59,
+    61.2,
+    61.2
+   ],
+   "lb": [
+    130,
+    135,
+    135
+   ],
+   "reps": "8-10",
+   "sets": 3,
+   "step_lb": 5,
+   "why": "возврат к весу до перерыва (68 кг в Киеве): +1 шаг"
+  },
+  {
+   "action": "re_entry_up",
+   "id": "seated_cable_row",
+   "kg": [
+    59,
+    61.2,
+    61.2
+   ],
+   "lb": [
+    130,
+    135,
+    135
+   ],
+   "reps": "8-10",
+   "sets": 3,
+   "step_lb": 5,
+   "why": "возврат к весу до перерыва (63 кг в Киеве): +1 шаг"
+  },
+  {
+   "action": "hold",
+   "id": "chest_supported_tbar",
+   "kg": [
+    24.9,
+    31.8,
+    31.8
+   ],
+   "lb": [
+    55,
+    70,
+    70
+   ],
+   "reps": "10",
+   "sets": 3,
+   "step_lb": 5,
+   "why": "в прошлый раз было тяжело — держим вес"
+  },
+  {
+   "action": "re_entry_up",
+   "id": "biceps_curl_machine",
+   "kg": [
+    38.6,
+    40.8,
+    40.8
+   ],
+   "lb": [
+    85,
+    90,
+    90
+   ],
+   "reps": "8-10",
+   "sets": 3,
+   "step_lb": 5,
+   "why": "возврат к весу до перерыва (54 кг в Киеве): +1 шаг"
+  },
+  {
+   "action": "re_entry_up",
+   "id": "reverse_pec_deck",
+   "kg": [
+    68,
+    70.3,
+    70.3
+   ],
+   "lb": [
+    150,
+    155,
+    155
+   ],
+   "reps": "8-10",
+   "sets": 3,
+   "step_lb": 5,
+   "why": "возврат к весу до перерыва (70 кг в Киеве): +1 шаг"
+  }
+ ],
+ "warmup": [
+  {
+   "id": "side_plank_rotation",
+   "reps": 15,
+   "sets": 2
+  },
+  {
+   "id": "bird_dog",
+   "reps": 15,
+   "sets": 2
+  }
+ ],
+ "why": [
+  "Back and wrist pain: strength stays on machines, warm-up on stabilizers only.",
+  "Crossfit swaps dips for step-ups to spare the wrist and keeps the rep dose from the brief."
+ ],
+ "source": "app",
+ "built_by": "claude",
+ "feedback": {
+  "crossfit_rating": "ok",
+  "crossfit_time": "11:52",
+  "done": true,
+  "overall": "25 reps in cross fit was too much, i did only 10 step ups instead pf 25, but all was with 27.5lbs instead of 20",
+  "source": "app",
+  "items": {
+   "biceps_curl_machine": {
+    "note": "",
+    "rating": "ok"
+   },
+   "chest_supported_tbar": {
+    "note": "",
+    "rating": "ok"
+   },
+   "lat_pulldown": {
+    "note": "",
+    "rating": "ok"
+   },
+   "reverse_pec_deck": {
+    "note": "",
+    "rating": "ok"
+   },
+   "seated_cable_row": {
+    "note": "",
+    "rating": "ok"
+   }
+  },
+  "actual": {
+   "biceps_curl_machine": {
+    "kg": [
+     38.6,
+     38.6,
+     38.6
+    ],
+    "lb": [
+     85,
+     85,
+     85
+    ],
+    "reps": "10-10-8",
+    "reps_per_set": [
+     10,
+     10,
+     8
+    ],
+    "sets": 3
+   },
+   "chest_supported_tbar": {
+    "kg": [
+     24.9,
+     24.9,
+     24.9
+    ],
+    "lb": [
+     55,
+     55,
+     55
+    ],
+    "reps": "10-10-8",
+    "reps_per_set": [
+     10,
+     10,
+     8
+    ],
+    "sets": 3
+   },
+   "lat_pulldown": {
+    "kg": [
+     61.2,
+     61.2,
+     61.2
+    ],
+    "lb": [
+     135,
+     135,
+     135
+    ],
+    "reps": "10",
+    "reps_per_set": [
+     10,
+     10,
+     10
+    ],
+    "sets": 3
+   },
+   "reverse_pec_deck": {
+    "kg": [
+     68,
+     70.3,
+     70.3
+    ],
+    "lb": [
+     150,
+     155,
+     155
+    ],
+    "reps": "10-10-8",
+    "reps_per_set": [
+     10,
+     10,
+     8
+    ],
+    "sets": 3
+   },
+   "seated_cable_row": {
+    "kg": [
+     59,
+     59,
+     59
+    ],
+    "lb": [
+     130,
+     130,
+     130
+    ],
+    "reps": "10",
+    "reps_per_set": [
+     10,
+     10,
+     10
+    ],
+    "sets": 3
+   }
+  },
+  "recorded_at": "2026-12-01T05:42:25"
+ }
+}
