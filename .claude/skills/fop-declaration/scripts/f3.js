@@ -12,6 +12,16 @@ window.__f3 = (() => {
   const loggedIn = () => !/\bВхід\b/.test(txt(document.querySelector('header') || document.body).slice(0, 600))
     && /\d{10}/.test(txt(document.body).slice(0, 400));
 
+  // In-app navigation keeps __f3 alive (a full page load drops it): 'Перегляд звітності' (filed),
+  // 'Введення звітності' (drafts, create), 'Стан розрахунків з бюджетом' (balances).
+  async function go(label) {
+    const a = [...document.querySelectorAll('a')].find((x) => x.textContent.trim() === label);
+    if (!a) return 'link not found: ' + label;
+    a.click();
+    await sleep(2500);
+    return location.pathname;
+  }
+
   // ---- lists: /vreporting (filed) and /reporting/doc (drafts of the selected period) ----
   const list = () => [...document.querySelectorAll('tr')].map(txt).filter((t) => /F0\d{6}/.test(t));
 
@@ -76,7 +86,7 @@ window.__f3 = (() => {
   }
 
   return {
-    loggedIn, list, period, read, marks,
+    loggedIn, go, list, period, read, marks,
     focus: (code) => focusEl(inp(code)),
     focusText: (label) => focusEl(after(label)),
   };
