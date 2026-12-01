@@ -67,6 +67,15 @@
       "port": 8796
     },
     {
+      "name": "outreach-tracker-harness",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-lc",
+        "exec python3 -m http.server 8799 --bind 127.0.0.1 --directory /private/tmp/claude-502/-Users-olekorlov-Documents-GitHub-AO-Personal-OS/cd9c78bc-f87b-41a5-a0aa-e822ee094a2f/scratchpad/harness2"
+      ],
+      "port": 8799
+    },
+    {
       "name": "trainer-app-harness",
       "runtimeExecutable": "bash",
       "runtimeArgs": [
