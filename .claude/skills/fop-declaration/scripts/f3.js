@@ -59,6 +59,39 @@ window.__f3 = (() => {
     return { path: location.pathname, formRow, fields, boxes };
   }
 
+  // /tax-account («Стан розрахунків з бюджетом»): payment details of every row, read from the
+  // row's card button («Реквізити»). Pass an earlier year to compare accounts (they do change).
+  async function requisites(year) {
+    if (year) {
+      const sel = document.querySelector('p-select, .p-dropdown');
+      (sel.querySelector('.p-select-dropdown, .p-dropdown-trigger, [aria-haspopup]') || sel).click();
+      await sleep(700);
+      const o = [...document.querySelectorAll('[role=option]')].find((x) => x.textContent.trim() === String(year));
+      if (!o) return 'year not offered: ' + year;
+      o.click();
+      await sleep(3500);
+    }
+    const out = {};
+    const rows = [...document.querySelectorAll('tr')].filter((r) => /\b\d{8}\b/.test(r.innerText) && r.querySelector('button'));
+    for (const r of rows) {
+      const code = (r.innerText.match(/\b\d{8}\b/) || [])[0];
+      r.querySelector('button').click();
+      await sleep(1800);
+      const d = [...document.querySelectorAll('[role=dialog], .p-dialog')].filter((x) => x.getClientRects().length).pop();
+      const t = txt(d);
+      out[code] = {
+        recipient: (t.match(/Назва отримувача (.*?) Код отримувача/) || [])[1],
+        edrpou: (t.match(/Код отримувача (\d+)/) || [])[1],
+        iban: (t.match(/Рахунок отримувача (UA\d{27})/) || [])[1],
+        balance: txt(r).replace(/^.*?(\d[\d ]*,\d\d \d[\d ]*,\d\d \d[\d ]*,\d\d).*$/, '$1'), // «+», «−», пеня
+      };
+      const c = d && d.querySelector('.p-dialog-header-close, .p-dialog-close-button, button[aria-label=Close]');
+      if (c) c.click(); else document.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape' }));
+      await sleep(800);
+    }
+    return out;
+  }
+
   // ---- editor: /reporting/doc/<year>/<id> ----
   const inputs = () => [...document.querySelectorAll('input.de2-field-input')];
   const cells = (tr) => (tr ? [...tr.children].map((c) => c.innerText.trim()) : []);
@@ -107,7 +140,7 @@ window.__f3 = (() => {
   }
 
   return {
-    loggedIn, go, list, period, createDialog, read, marks,
+    loggedIn, go, list, period, createDialog, requisites, read, marks,
     focus: (code) => focusEl(inp(code)),
     focusText: (label) => focusEl(after(label)),
   };

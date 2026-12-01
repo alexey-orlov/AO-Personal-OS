@@ -55,6 +55,8 @@ consequences, with sources, in `references/rules.md`; the reasons behind the rul
 9. **Report** in chat: rows 06, 08, 11–14, 23–25; due for the quarter = row 14 (єдиний податок,
    code 18050400) + row 25 (військовий збір, 11011700); Alex's estimate against it and the 6% base
    his figure implies; the filing deadline («Граничний термін») and payment deadline (+10 days)
-   and, if today is past them, the consequences from `rules.md`; what is already prepaid
-   (`__f3.go('Стан розрахунків з бюджетом')`, columns «+» / «−»); "draft saved, not signed or
-   sent". Close the tab.
+   and, if today is past them, the consequences from `rules.md`; on
+   `__f3.go('Стан розрахунків з бюджетом')`, `await __f3.requisites()` gives what is prepaid and
+   the payment details (compare the IBANs with `rules.md` § Payment details and flag any change);
+   "draft saved, not signed or sent". Leave the draft open in the editor if Alex wants to review
+   and send it; otherwise close the tab.

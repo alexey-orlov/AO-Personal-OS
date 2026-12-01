@@ -43,5 +43,21 @@ number. tax.gov.ua and the Tax Code (ПКУ) text on zakon.rada.gov.ua refused a
   it (пп. 69.1), and self-corrections under ст. 50 (пп. 69.38); none for an ordinary late filer
   (dtkt 114701, 110699).
 
-## Payment codes (Стан розрахунків, Київ)
-18050400 єдиний податок · 11011700 військовий збір · 71040000 ЄСВ. The IBAN is in «Реквізити».
+## Payment details (from the cabinet's «Реквізити», checked 2026-12-01)
+Take them from the cabinet at report time (`__f3.requisites()`); a difference from this list is a
+change to report. Purpose of payment: `*;101;<РНОКПП>;<текст>;;;` (101 = сплата податків).
+
+| Code | What | Recipient, ЄДРПОУ | IBAN |
+|---|---|---|---|
+| 18050400 | єдиний податок, Голосіївський р-н (UA80000000000126643) | ГУК (Головне УДКСУ) у м. Києві, 37993783 | UA058999980314080699000026002 |
+| 11011700 | військовий збір, м. Київ (UA80000000000093317) | ГУК (Головне УДКСУ) у м. Києві, 37993783 | UA868999980313131029000026001 |
+| 71040000 | ЄСВ | ГУ ДПС у м. Києві, 44116011 | UA708999980000355679204022615 |
+
+- 2026 changes: the military-levy accounts (codes 11011000, 11011001, 11011600, 11011700,
+  11011800) changed on 01.07.2026 under Law № 4908-IX, and since then they are paid only to the new
+  ones; Kyiv's 2025 account was UA328999980313020198000026001 (Держказначейство via dtkt 112418).
+  Single tax and ЄСВ kept their 2025 accounts.
+- ДПС Київ publishes the full lists as XLSX at kyiv.tax.gov.ua/rahunki-dlya-splati-platejiv
+  (a download: ask Alex first). Treasury accounts may change on 1 January: re-check each year.
+- During the year, own ЄСВ payments show as «+» (advance) on the 2026 card; the liability is
+  posted only by the annual declaration.
