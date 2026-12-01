@@ -37,19 +37,19 @@ usual way: [`automations/chrome-mcp/preflight.md`](../../../../automations/chrom
    automation README's "the Print PDF button opens an OS print dialog" note is about `Print`; it
    does not rule out `Export`.)
 
-5. **Poll for the file until it exists.** Clockify names it
-   `Clockify_Time_Report_Detailed_01_<MM>_<YYYY>-<DD>_<MM>_<YYYY>.pdf`. Chrome saves it to its
-   **last-used folder**, not necessarily `~/Downloads` (2026-10-01: it landed in
-   `~/Desktop/Monthly reports/`), so poll both, and if neither has it, read `target_path` from
-   the downloads table below before calling it a failure.
+5. **Find the file through Chrome's downloads record, not by searching folders.** Clockify names
+   it `Clockify_Time_Report_Detailed_01_<MM>_<YYYY>-<DD>_<MM>_<YYYY>.pdf`, and Chrome saves it to
+   its **last-used folder** (2026-10-01 `~/Desktop/Monthly reports/`, 2026-12-01
+   `~/Documents/Budget/`). An earlier export of the same month, such as the mid-month one for the
+   Workday hours split, can already sit in `~/Downloads` under the same name, so a search by name
+   reports that stale file as landed. A few seconds after the click, read the newest downloads:
    ```bash
-   for i in $(seq 1 40); do
-     F=$(find ~/Downloads ~/Desktop/"Monthly reports" -maxdepth 1 -name "Clockify_Time_Report_Detailed_01_08_2026-*.pdf" | head -1)
-     [ -n "$F" ] && { echo "LANDED: $F"; break; }
-     sleep 1
-   done
+   cp "$HOME/Library/Application Support/Google/Chrome/Default/History" "$TMPDIR/h.db"   # locked while Chrome runs
+   sqlite3 "$TMPDIR/h.db" "SELECT target_path, state, interrupt_reason, total_bytes FROM downloads ORDER BY id DESC LIMIT 3;"
    ```
-   **A click is not a download.** See the failure mode below before concluding anything.
+   `state=1` on this month's file name is the new export; `state=2` is the silent failure below.
+   Move it to `~/Downloads`, renaming any older export of the month first (`… (partial, exported
+   <date>).pdf`): `run.sh` and route (b) take the newest match there. **A click is not a download.**
 
 6. **Hand off to `pdf_parse.py`** exactly as route (b) does, then continue with step 3 of the
    skill. State both totals in your report — the on-screen `Total:` and the parser's — and confirm
@@ -62,22 +62,13 @@ had been generated (93,130 bytes) but was sitting in a Chrome temp file
 (`~/Downloads/.com.google.Chrome.XXXXXX`) that never got renamed.
 
 Cause: the save-file picker is a **native OS window the extension cannot see or touch**. When it is
-dismissed, the download is cancelled and the page gives no sign of it. Chrome's own record tells
-the truth:
+dismissed, the download is cancelled and the page gives no sign of it. Chrome's own record, the
+step-5 query, tells the truth: a cancelled export reads `target_path=''`, `state=2` (cancelled),
+`interrupt_reason=40` (user-canceled). Simply clicking `EXPORT → Save as PDF` again succeeded,
+landing the file in ~1s.
 
-```bash
-cp "$HOME/Library/Application Support/Google/Chrome/Default/History" /tmp/h.db   # locked while Chrome runs
-python3 -c "
-import sqlite3
-for r in sqlite3.connect('/tmp/h.db').execute(
-    'SELECT id,target_path,state,interrupt_reason,total_bytes FROM downloads ORDER BY id DESC LIMIT 3'): print(r)"
-```
-
-A cancelled export reads `target_path=''`, `state=2` (cancelled), `interrupt_reason=40`
-(user-canceled). Simply clicking `EXPORT → Save as PDF` again succeeded, landing the file in ~1s.
-
-So: **never report success off the click** — poll for the file, and if it does not appear, check the
-downloads table and retry once before asking Alex to accept the save dialog.
+So: **never report success off the click** — read the downloads record, and on `state=2` retry
+once before asking Alex to accept the save dialog.
 
 ## What the export reflects
 
