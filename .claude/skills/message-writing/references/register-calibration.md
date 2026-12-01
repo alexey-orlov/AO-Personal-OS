@@ -17,6 +17,8 @@ How to set warmth and formality from the actual relationship, instead of default
 
 The message inherits tone from the *combination*. Cold + senior is the most careful (specific, brief, low-friction ask, no familiarity). Close + peer is the loosest (skip the greeting, get to the point, contractions, dry humor OK).
 
+**Drafting for another sender** (an account executive's note to her customer, a colleague's forward): read both axes off that sender's relationship with the recipient, not Alex's. Alex may never have met the recipient when the sender has known them for years. A note between people who know each other says in the first person what we've been working on, invites the recipient's view, and makes an easy ask. It doesn't follow the cold-outreach arc: an insight opener ("Across the companies we work with…"), the pain, a case-study line, "share our point of view" (Alex, 2026-12-01, on an AE's note to a customer VP she knows).
+
 ## Tone dials by cell
 
 Grounded in the user's actual sent mail. His real greeting is "Hi [First]," in English and "[Name], привет!" / "[Name], привіт!" in Russian/Ukrainian (first name, comma, often an exclamation in RU/UA). He reserves "Dear ..." for official/institutional correspondence only.

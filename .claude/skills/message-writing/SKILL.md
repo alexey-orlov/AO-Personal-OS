@@ -113,7 +113,7 @@ Run this pass on your own draft. It catches the errors that lose trust:
 - Did every term, abbreviation and product name come from Alex's own words? Anything picked up from research or a transcript gets plain words.
 - Would a busy senior person read this in 15 seconds and know what to do?
 - On a revision: are the points of the last version Alex accepted still the message's points, in the same form and length? Is each new name or figure tied to one of them?
-- Does the register match the relationship, or did it default to generic-professional?
+- Does the register match the relationship between the actual sender and the recipient (when Alex drafts for an AE or a colleague, theirs, not his), or did it default to generic-professional or to cold outreach?
 - Does any phrase presuppose context the recipient doesn't have? On **cold inbound** (the recipient is reaching out for the first time), they know nothing about Alex — "still", "as I mentioned", "continuing our chat", "circling back", "as discussed" all silently assume shared history that doesn't exist. Drop the temporal marker, or drop the status preamble entirely (often answering their question — "yes, happy to chat" — is enough; the status is implicit).
 - If this is a follow-up after a pause or in a new channel (not a live exchange), does the opener re-establish the context directly, or does it lean on prior context as if mid-conversation ("thanks for the whole process", "following up on that")? Re-anchor it explicitly.
 - Did I state an optional social next step (coffee, catch-up, visit) as a done deal the recipient must accommodate ("I'll give you a shout") instead of my own conditional openness ("if I'm in town, a coffee would be great")?
