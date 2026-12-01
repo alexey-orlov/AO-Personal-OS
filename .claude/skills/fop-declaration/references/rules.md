@@ -25,7 +25,8 @@ number. tax.gov.ua and the Tax Code (ПКУ) text on zakon.rada.gov.ua refused a
 - Filing: 40 days after the quarter («Граничний термін» in the form list); a weekend moves it to
   the next working day (п. 49.20).
 - Payment: 10 days after the statutory 40th day, not after a shifted one (п. 295.3, 57.1). 2026:
-  Q1 11.05 / 20.05, H1 10.08 / 19.08, 9 months 09.11 / 19.11; the year: 09.02.2027 (computed).
+  Q1 11.05 / 20.05, H1 10.08 / 19.08, 9 months 09.11 / 19.11; the year 09.02 / 19.02.2027
+  (computed).
 - Own ЄСВ: 1 902.34 UAH a month (22% × 8 647); ДПС reads the quarterly deadline as the 19th of the
   following month (dtkt 106387).
 
