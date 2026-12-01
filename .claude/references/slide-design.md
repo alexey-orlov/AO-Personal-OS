@@ -455,6 +455,11 @@ deck or one-pager work.
       peer it details ("PROGRAM FOCUS", "MANUAL TESTS SLOW RELEASES", "FIRMWARE"). The build checks one line and the word count.
       A slide about the customer is named from their side ("What it may mean for ALSO?"), not by our activity ("Our read of
       ALSO"; Alex, 2026-11-26).
+    - The name is the slide's topic, so a reader who opens the deck at that slide knows from the title alone what it is about;
+      a title that names who asks or what happens there needs the slides before it ("AI agents under FDA rules", not "What your
+      quality team will ask"; Alex, 2026-12-01: "state the topic clearly with no prior context required"). A slide of questions
+      and answers gives the bottom line in the line under the title and opens each answer with a bold short verdict over one line
+      of why.
     - What the slide says goes in one sentence-case line under the title, after the strip that shows where the slide sits. On a
       detail slide that line says what the slide means for this reader, never a definition the reader already knows: on a
       workflow slide, what agents do best there (bold), then where we'd start for this customer and why, in short sentences
@@ -580,7 +585,9 @@ deck or one-pager work.
     - The measure a problem slide names is the first metric of that problem's outcome later in the deck ("Time to a safe release"
       on both), and a contrast never says "only" where the other side does it too (host tests run in CI for firmware as well: "a
       change counts once it runs on a board", not "proven only on a real board"; review, 2026-11-26).
-    - Domain words are the customer's own (their buses, rigs and boards; no hobby-board photos); a barrier never carries the name of
+    - Domain words are the customer's own (their buses, rigs and boards; no hobby-board photos), and so are team names: the name the
+      customer's own site gives the function that owns the questions, never a narrower one ("Quality & Regulatory" at a medtech
+      maker, not "quality team", since proof to the FDA is Regulatory's; Alex, 2026-12-01); a barrier never carries the name of
       the thing that removes it; nothing implies agents act unsupervised on hardware that can be damaged.
     - The problem section promises nothing: a column next to the problems names what needs improving, as the measure ("Lead time
       per change"), never the result ("Shorter lead time"); results come after the solution (2026-11-25, Alex: "what improves ->

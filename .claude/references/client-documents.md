@@ -184,7 +184,9 @@ counts and the scaffolding, not the essence" and used internal vocabulary
 - **A pitch answers the obvious objection before it offers anything** (2026-11-25, Alex on the ALSO deck: after "what the
   business wants" and "what makes it hard", a slide on why the tool everyone already has, here a chat with AI, does not solve it
   yet). Give the real reasons a thoughtful buyer would raise, in their words, each answered by a part of the offer named exactly
-  as the program slides name it; no strawmen.
+  as the program slides name it; no strawmen. An objection to what we propose for this customer, such as whether their regulator
+  allows it, comes right after that proposal (their starting points) and before the program: earlier, the reader does not yet know
+  what is being asked about (Alex, 2026-12-01, moving Horizon's compliance block after "What it may mean for Horizon").
 - **Label content by what it is, never by whose job we guess it is** (2026-11-25, Alex: "don't put titles like 'The Head of
   Firmware's challenge', it's just their company/team challenge"). A customer-facing panel is "Challenge", "Solution",
   "Outcome"; a guessed owner or buyer reads as us sizing up their org chart.
