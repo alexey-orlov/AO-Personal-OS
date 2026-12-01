@@ -6,7 +6,7 @@ The AI Jumpstart outreach accounts live in two places that must not drift apart.
 
 | Field | Home | Written by |
 |---|---|---|
-| Status, in the stages of the team's presales status page, in order: `not-started` · `reached-out` (the note went out, no conversation yet) · `talking` (the fit is discussed with the account team) · `board` (the account team agreed to take the offer to the client, or asked for client materials) · `client` (a client meeting with our offer on the agenda is booked, or the client has seen the offer) · `next` (the client asked for a workshop, onsite, estimate or pilot) · `won` (contract signed) · `parked` (stopped or no fit, the reason in the next step). The status page counts `reached-out` and `talking` as one stage; keys stored before 2026-11-30 read as their successors (`yes` = `board`, `no` = `parked`) | tracker `tracking/<slug>.status` | Alex in the page; an agent when an artifact moves it |
+| Status, in the stages of the team's presales status page, in order: `not-started` · `reached-out` (the note went out, no conversation yet) · `talking` (the fit is discussed with the account team) · `board` (the account team agreed to take the offer to the client, or asked for client materials) · `client` (the account team has agreed a client meeting with our offer on the agenda, even while its date is approximate, or the client has seen the offer) · `next` (the client asked for a workshop, onsite, estimate or pilot) · `won` (contract signed) · `parked` (stopped or no fit, the reason in the next step). The status page counts `reached-out` and `talking` as one stage; keys stored before 2026-11-30 read as their successors (`yes` = `board`, `no` = `parked`) | tracker `tracking/<slug>.status` | Alex in the page; an agent when an artifact moves it |
 | Next step, with AM feedback (the page's "Status · next step" field) | `tracking/<slug>.notes` | same |
 | Next customer milestone: the next dated meeting where our offer goes in front of the customer (a pitch, or an alignment or steerco with it on the agenda); never an internal call or a customer meeting without our offer, so empty on most rows | `tracking/<slug>.milestone_date` (YYYY-MM-DD) and `.milestone_note` (who meets whom, what they see, how firm the date is) | same |
 | Contacts, main contact (★) first, up to four | `tracking/<slug>.contacts` | same |
@@ -27,7 +27,7 @@ One slug per account. It is the doc id in both tracker collections, the account 
 ## Repo → tracker: every fold that changes an outreach account
 
 1. `ArtifactData get` the account's `tracking` doc and note its `version`.
-2. `update` it, never `set`, pinned with `if_version`. Set the status when the artifact moved it. Rewrite `notes` to the current next step, keeping every point Alex wrote that still holds. Set `account_summary` when SoftServe's context changed. Set `milestone_date` and `milestone_note` when an artifact sets or moves the next customer milestone, and clear both once it has happened and no next one is set. Touch `contacts` only to add a SoftServe person. Set `updated_at` only when the status or the next step changed.
+2. `update` it, never `set`, pinned with `if_version`. Re-judge the status on every update, whether or not the artifact names a stage: test the facts against each later stage above and set the furthest one they meet. A stage is met by the commitment (the account team agreed the meeting), not by its calendar form (an invite sent, an exact date) (Alex, 2026-12-01: Maximo stayed `board` after Roksolana agreed a client meeting for "next week, approx." because it wasn't booked). Rewrite `notes` to the current next step, keeping every point Alex wrote that still holds. Set `account_summary` when SoftServe's context changed. Set `milestone_date` and `milestone_note` when an artifact sets or moves the next customer milestone, and clear both once it has happened and no next one is set. Touch `contacts` only to add a SoftServe person. Set `updated_at` only when the status or the next step changed.
 3. New people or research go to `accounts/<slug>`. An array is replaced whole, so build it with jq from the current doc.
 4. Write the resulting `tracking` version into the ledger.
 
@@ -42,6 +42,7 @@ A run without `ArtifactData` (the headless pipeline, a cloud routine) adds the s
 
 ## Checks before finishing
 
+- The reply names each touched account's stage on its own line: `old → new`, or `stays <stage>` with the next stage's test it misses.
 - Every registry slug has an `accounts` doc with `wiki_path` and a `tracking` doc; every account page has its `_tracker:` line.
 - Every ledger version equals the live `tracking` version.
 - No status or next step on a wiki page contradicts the tracker.
