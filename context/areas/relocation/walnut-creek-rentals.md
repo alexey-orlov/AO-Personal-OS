@@ -1,7 +1,7 @@
 # Walnut Creek rental search
 
-_status: likely done (inferred) — on a 2026-11-25 SoftServe call Alex said the household is a few days into permanent housing in Walnut Creek ([call](../softserve/calls/2026-11-25_091841_default_20261125063320BAC4658D.md)); which listing isn't recorded. The sheet as last read (2026-11-09): 44 listings in the "WC appartment" tab, staged in its Stage column: 4 To schedule, 3 Planned, 5 Visited, 32 not yet; the rental map colours them pink · blue · yellow (grey = Dismissed)_
-_updated: 2026-11-25_
+_status: closed — the family rented **2720 Oak Rd Apt 133** (visited and starred by 2026-11-08), $3,050 a month; the first month's rent and the $3,065 security deposit were paid on 2026-11-16 and the family lives there since about 11-16/17 (chat, 2026-11-30)_
+_updated: 2026-11-30_
 _source files: Google Sheet "Relocation planning", tab "WC appartment" (the shortlist) — registry entry in [external-sources](../../_meta/external-sources.md)_
 
 Part of [relocation](README.md): finding the household's first US rental in Walnut Creek (ZIPs 94595–94598).
@@ -16,6 +16,7 @@ Part of [relocation](README.md): finding the household's first US rental in Waln
 
 ## Active threads
 
+- **Outcome.** 2720 Oak Rd Apt 133 is the home: Zelle $1,000 on 2026-11-16 for the "security deposit, 2720 Oak Rd Walnut Creek", then $5,115 in cash the same day, which Alex split as the monthly rent of $3,050 plus the rest of the deposit, $2,065 (chat, 2026-11-30). The search is over; the history below stays as the record.
 - **Tours and visits.** On 2026-11-06 Bridge at Walnut Creek (1435 Creekside Dr, $2,768) and Brio (161 N Civic Dr, $3,099) were toured and Oak & Iron (114 Sharene Ln, $2,665) requested (chat, 2026-11-07). By 11-08 six rows are yellow (visited): those three plus 1860 Almond Ave (on hold), 2720 Oak Rd Apt 133 and Villas at San Miguel. Starred: 2720 Oak Rd Apt 133, Villas at San Miguel, 1365 Mount Pisgah Rd, 1192 Walker Ave (sheet, 2026-11-08). Stage on 2026-11-09: Planned — 2696 Jones Rd Apt 3 (visit Mon 9 Nov 16:00), 2534 Jones Rd Unit 6, 1001 Harvey Dr; To schedule — Villas at San Miguel and 1365 Mount Pisgah Rd (Anya to call), castlewood apartments (call back), 538 Churchill Downs Ct (fill in the form with the green card); Visited — Bridge at WC, Brio, 1860 Almond Ave, Oak & Iron, 2720 Oak Rd Apt 133 (sheet, 2026-11-09). Owner: Mine.
 - **Rental map.** Built 2026-11-07. On 2026-11-08 it gained the beds filter and planned-visit ticks, and now shows every row: rows without an address, the full price text ("Upon request", "2800-3167"), and a shared copy of the rows for views where the live Google Drive refresh can't run ([README](docs/walnut-creek-map/README.md)). The 5 addresses added since 11-07 are pinned along their block from Census address ranges, not yet checked against building outlines. Owner: Mine.
 
@@ -25,19 +26,15 @@ Part of [relocation](README.md): finding the household's first US rental in Waln
 
 ## Decisions
 
--
+- 2026-11-16 — 2720 Oak Rd Apt 133 rented, $3,050 a month; deposit $3,065 (chat, 2026-11-30).
 
 ## Open loops
 
-- **Gap** — which listing the family moved into (Alex, 2026-11-25 call: a few days into permanent housing in Walnut Creek); the loops below may be moot.
-- **Anya** — call Villas at San Miguel (price on request) and 1365 Mount Pisgah Rd (Next step "Ане позвонить", chat 2026-11-08).
-- **Mine** — fill in the form with the green card for 538 Churchill Downs Ct; call back castlewood apartments (Next step in the sheet, chat 2026-11-09).
-- **Mine** — on the first open of the [rental map](docs/walnut-creek-map/README.md), choose Continue on the Google Drive prompt so it reads the sheet live; the map's shared copy of the rows (what a phone without the connector shows) updates only from those live loads (chat, 2026-11-07; 2026-11-08).
-- **Mine** — drop 2425 Golden Rain Rd (Rossmoor, no residents under 18) (chat, 2026-11-07).
-- **Mine** — tidy the sheet: the 2720 Oak Rd Apt 133 row links to 2696 Jones Rd's Zillow page; 103 Sierra Dr (rows 14 and 30), 1192 Walker Ave (rows 16 and 40) and 1459 Creekside Dr (rows 10 and 11) appear twice; 20 rows have no beds, so the beds filter hides them ([map findings](docs/walnut-creek-map/README.md#findings-worth-knowing-2026-11-08-snapshot-44-rows)).
+-
 
 ## Activity
 
+- 2026-11-30 — November spending reconciliation (chat, 2026-11-30) — the chosen listing is 2720 Oak Rd Apt 133: deposit and first month paid 2026-11-16; search closed, its open loops pruned.
 - 2026-11-25 — [SoftServe call, small talk](../softserve/calls/2026-11-25_091841_default_20261125063320BAC4658D.md) — Alex: a few days into permanent housing in Walnut Creek; which listing isn't recorded.
 - 2026-11-09 — [Visit column + card editor](docs/walnut-creek-map/README.md) — viewing date/time per listing (filled from the tour times and notes); the card edits Stage, Star, Visit, Next step and notes (chat, 2026-11-09).
 - 2026-11-09 — [Stage and Next step columns](docs/walnut-creek-map/README.md) — the sheet now holds each listing's stage in one dropdown (rows colour themselves); the map reads it, the call notes and the green-card form moved into Next step, and the map's Planned ticks were folded in (chat, 2026-11-09).
