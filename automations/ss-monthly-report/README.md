@@ -34,6 +34,7 @@ trip (Alex, 2026-11-10).
 |---|---|
 | `clockify_fetch.py` | Clockify REST → entries JSON. Stdlib only. Converts UTC to the profile timezone so evening entries don't slide a day. |
 | `pdf_parse.py` | Exported "Detailed report" PDF → the same JSON. Fallback when there's no API key. |
+| `split_entries.py` | entries + an allocation file → entries cut into per-project slices, when Alex gives hours per account (Workday PID) rather than per entry. Aborts unless every entry, every account and the month total add up. |
 | `report_build.py` | entries + template workbook → this month's workbook. Owns grouping, styles, and the OOXML salvage. |
 | `report_verify.py` | Recalculates via LibreOffice and re-checks the arithmetic end to end. Non-zero exit = do not send. |
 | `run.sh` | launchd entry point: pick month, get entries, run the skill, alert on Telegram. |

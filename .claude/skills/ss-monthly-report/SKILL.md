@@ -60,16 +60,24 @@ prefix. When applying his rule takes judgment (which entries count as "Oracle pr
 your best reading and list every routed entry with its dollar value for him to confirm. Never
 rename a client-facing Project Name to make a prefix match: Sep'26 did, and Alex reverted it.
 
-**Alex's standing rules** (his brief of 2026-11-02, and the Oct'26 split he confirmed as built):
+**Alex's standing rules** (his briefs of 2026-11-02 and 2026-12-01):
+- Presale accounts with a Workday PID bill to that PID, with the hours Alex reported to Workday
+  for the month. He gives them as a table (account, hours, PID, reporting budget); the reporting
+  budget is the row's Project Name. The rest goes to the Oracle budget for Oracle work and to
+  general R&D for everything else. Account hours are not per entry, so `split_entries.py` cuts
+  mixed entries into consecutive slices of their own time window from an allocation file,
+  `.work/allocation-<YYYY-MM>.json` (Nov'26 is the worked example): an entry naming one account
+  goes to it whole, mixed ones follow the month's presale split, and generic outreach fills each
+  account on days it was in play. It aborts unless every entry, every account's hours and the
+  month total add up exactly. Tell Alex the method in a line; the file holds the detail.
 - The `R&D Team: Local AI Presence` and `Presales EU-5 - Oracle DACH` rows carry over from the
   previous month's workbook, codes included ("you have them from the last report"). Numerix
   bills to `Presales - NA-SH-3: GI Partners` (PR-56138).
-- Oracle entries split the way the previous month's `Details` tab split them. Oct'26 put the
-  Oracle FSI team meeting, its prep and the sync about it, the Dubai Oracle event prep, the AIDP
-  meeting and Oracle Aviation projects on presale, and kept the Oracle intel-platform research
-  presentation and the Oracle minisite work on R&D, as Sep'26 kept the OCI GTM and Arrow
-  partner calls. The line it draws (inferred): an Oracle opportunity, industry team or event is
-  presale; internal work about Oracle and partner go-to-market calls are R&D.
+- What counts as Oracle work: Nov'26 put the GTC posters, the Oracle Marketplace sync and the
+  Oracle hour of a mixed entry on the Oracle budget (inferred from the 12-01 rule). Oct'26 kept
+  internal work about Oracle (the intel-platform research presentation, the minisite) and partner
+  go-to-market calls on R&D, and put Oracle opportunities, industry teams and events on presale.
+  When a month's Oracle work falls between the two, route your best reading and ask.
 
 ## Hours per presale for Workday
 
@@ -121,7 +129,9 @@ Run from the repo root. Scripts live in `automations/ss-monthly-report/`; use it
    Alex to close it without saving** before or right after you write, or his stale window will
    clobber the result on save.
 
-4. **Build.**
+4. **Build.** When the month has per-account hours (standing rules above), slice first:
+   `… /split_entries.py --entries <raw> --alloc .work/allocation-<YYYY-MM>.json -o .work/entries-<YYYY-MM>.json`,
+   then build and verify from its output.
    ```bash
    … /report_build.py --entries /tmp/e.json --template "<template>" --out "<target>" \
         --month 2026-07 --rate 120 --bt keep --bt-group ''
