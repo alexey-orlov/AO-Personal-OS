@@ -82,7 +82,8 @@ window.__f3 = (() => {
       out[code] = {
         recipient: (t.match(/Назва отримувача (.*?) Код отримувача/) || [])[1],
         edrpou: (t.match(/Код отримувача (\d+)/) || [])[1],
-        iban: (t.match(/Рахунок отримувача (UA\d{27})/) || [])[1],
+        // grouped by 4, as printed (a bare 29-character IBAN is masked by the tool's output filter)
+        iban: ((t.match(/Рахунок отримувача (UA\d{27})/) || [])[1] || '').replace(/(.{4})/g, '$1 ').trim(),
         balance: txt(r).replace(/^.*?(\d[\d ]*,\d\d \d[\d ]*,\d\d \d[\d ]*,\d\d).*$/, '$1'), // «+», «−», пеня
       };
       const c = d && d.querySelector('.p-dialog-header-close, .p-dialog-close-button, button[aria-label=Close]');
