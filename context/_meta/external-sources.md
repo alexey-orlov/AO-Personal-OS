@@ -37,6 +37,7 @@ Cloud `Location` examples for when they arrive — gdrive: `https://drive.google
 | [gigacloud](../areas/gigacloud/README.md) | local | `~/Desktop/GigaCloud/` (MacBook Air, current) · `~/Downloads` (KN7X2Y65NX, older set) | Alex's MacBook Air + `KN7X2Y65NX` | 2026-09-26 |
 | [gigacloud](../areas/gigacloud/README.md) → [crm-quotes](../areas/gigacloud/crm-quotes.md) | gdrive | Folder `_GigaCloud/Calls` `1xUlReQi7Gwqp-vZpWzHxOhyuHnL5osra` (inside `_GigaCloud` `1n_3dQl6Buba3ho3v0Zb7XqRlB3EUTeQE`) | - (Google Drive MCP) | 2026-11-30 |
 | [relocation](../areas/relocation/README.md) | gdrive | Google Sheet "Relocation planning" `1PH4mTSafR9xAh68KjNQogvMtVsCH_WXsMdfq04Swwvs` | - (Google Drive MCP; link-shared) | 2026-11-07 |
+| [relocation](../areas/relocation/README.md) (monthly spending sources) | local | `~/Documents/Budget` | this Mac (`KN7X2Y65NX`) | 2026-11-30 |
 
 ## Entries
 
@@ -96,8 +97,16 @@ Cloud `Location` examples for when they arrive — gdrive: `https://drive.google
 - **Location:** `https://docs.google.com/spreadsheets/d/1PH4mTSafR9xAh68KjNQogvMtVsCH_WXsMdfq04Swwvs/edit`.
 - **Machine scope:** - (cloud).
 - **Backed up:** Google Drive.
-- **Contents:** tab "WC appartment" (gid `2137535785`) → the Walnut Creek rental shortlist that the [rental map](../areas/relocation/docs/walnut-creek-map/README.md) reads live; Alex highlights visited rows yellow and planned visits blue, and ticks a "Starred" checkbox column (column C) · "Cost of living", "Budget scenarios", "Finance calculator", "Travel expenses calculator" → the move budget · "Timeline", "General timeline" → move timing. ⛔ The same workbook holds the visa/NVC checklist, immunization and medication lists, employment history and family-support tabs: personal records. Read only what a task needs, and never copy their contents into the repo.
+- **Contents:** tab "WC appartment" (gid `2137535785`) → the Walnut Creek rental shortlist that the [rental map](../areas/relocation/docs/walnut-creek-map/README.md) reads live; Alex highlights visited rows yellow and planned visits blue, and ticks a "Starred" checkbox column (column C) · "Cost of living", "Budget scenarios", "Finance calculator", "Travel expenses calculator" → the move budget · "Факт ноябрь 2026" + "Факт ноябрь 2026 (операции)" → November 2026 actuals by Cost of living row, before / after 16.11, summed by formula from the line tab (2026-11-30) · "Timeline", "General timeline" → move timing. ⛔ The same workbook holds the visa/NVC checklist, immunization and medication lists, employment history and family-support tabs: personal records. Read only what a task needs, and never copy their contents into the repo.
 - **Added:** 2026-11-07.
+
+### relocation: `~/Documents/Budget` (monthly spending sources, local)
+- **Type:** `local`, a plain folder Alex fills for each month's spending reconciliation.
+- **Location:** `~/Documents/Budget`.
+- **Machine scope:** this Mac (`KN7X2Y65NX`).
+- **Backed up:** not known; treat it as this Mac only.
+- **Contents:** monobank statement PDFs (Alex's UAH and USD cards, Anna's USD card), Bank of America app screenshots, Target and Costco receipts · `_reconcile-2026-11/` → the kit that built the November actuals tabs in "Relocation planning" (statement parser with a balance-chain check, the categorised line list, the build and sheet-writing scripts). ⛔ The statements carry tax IDs, passport data and addresses: read only what a task needs, and never copy them or their line items into the repo.
+- **Added:** 2026-11-30.
 
 ### softserve / oracle-packs: `~/Documents/GitHub/Oracle-Solutions-Site` (the mini-site's own repository)
 - **Type:** `git`, a private GitHub repository with a local checkout. It holds the Oracle AI & Data Solutions mini-site since 2026-09-23, when the site moved out of this repo; `outputs/oracle-solutions-site/` here now holds only a `MOVED.md`.
