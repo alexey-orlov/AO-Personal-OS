@@ -79,7 +79,10 @@ address; the footer shows the page URL and page n/N.
 ## Run
 
 **1. Preflight.** Load the Chrome tools with one ToolSearch call: the core set, `javascript_tool`,
-`find` and `browser_batch`. Before any capture, open a **new tab** on the start page of every
+`find`, `browser_batch` and `list_connected_browsers`. First check the machine: the browser in use
+must be `onThisComputer`, and `node` and `pdfinfo` must be on PATH (render.py needs both). If not,
+the bundle downloads on the other Mac and nothing here can print it: stop before any capture and
+ask Alex to run the skill on KN7X2Y65NX (lesson 32). Before any capture, open a **new tab** on the start page of every
 provider the run covers. If any of them shows a login page, ask Alex once to log in to all of
 those, so the rest of the run needs nothing from him. The accounts on each page must match the
 accounts JSON. If one is

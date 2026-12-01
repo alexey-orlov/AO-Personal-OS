@@ -181,3 +181,10 @@ script. When a lesson is revised, rewrite its entry to the current truth.
 31. **Fixed-size charts.** Highcharts 4.1.9 draws an SVG at the screen's pixel width with no viewBox,
     so the print cut the monthly chart off. A viewBox added before the snapshot, plus CSS to shrink it,
     fits the chart to the printed column.
+
+### Machines (2026-12-01)
+32. **Browser and renderer on one Mac.** A session on the MacBook Air drove the MacBook Pro's Chrome
+    (two browsers were connected; the Pro's was in use, and only it had the cabinet logins). The
+    Yasno bundle downloaded into the Pro's `~/Downloads`, out of reach, and the Air has no `node` or
+    `pdfinfo` for the renderer anyway. The preflight now checks both before any capture; the skill
+    runs on KN7X2Y65NX.
