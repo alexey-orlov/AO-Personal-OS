@@ -46,7 +46,7 @@ consequences, with sources, in `references/rules.md`; the reasons behind the rul
    основі даних ДПС», no annex ticked (Q4: cabinet.md). Note the «Граничний термін». Click the
    dialog's «Створити» once (find → ref).
 6. **Fill.** One browser_batch: `__f3.focus('06')` → type the year-to-date income with a dot
-   (`2056902.97`) → Tab; `__f3.focus('9')` → `0` → Tab; then every header value that
+   (`1234567.89`) → Tab; `__f3.focus('9')` → `0` → Tab; then every header value that
    `cabinet.md` § DPS prefill lists as wrong: `__f3.focusText('<label>')` → type → Tab.
 7. **Check.** `__f3.read()`: every row equals `calc.py`; rows 13/24 equal the previous rows 12/23;
    `marks` = «Звітна» + the period box; KVEDs and header as in `cabinet.md`. Otherwise stop.
