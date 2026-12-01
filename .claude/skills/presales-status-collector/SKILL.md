@@ -31,7 +31,7 @@ The skill itself never edits the tracker, never writes to the outreach artifact 
 - Keep the rows whose **Owner** contains `Orlov`. Match loosely: cells carry leading spaces, typos and notes.
 - Also keep **BlackBerry (QNX)**: Alex works it without an owner on the sheet and lists it under his name (Alex, 2026-11-22). Copy its cells verbatim, with his name in Owner.
 - **Last status column** = the right-most `Status DD.MM` header. **Evidence window** starts on that date.
-- **New status column** = last status date + 7 days; if that date has passed, the next Monday from today. Name it `Status DD.MM`.
+- **New status column** = last status date + 7 days; if that week has closed, the Monday of the week open today. A week keeps its Monday name and closes at the end of the Tuesday after it, the day the status is reported, so a run on Tuesday still fills that Monday's column (`.claude/references/jumpstart-outreach-tracker.md`). Name it `Status DD.MM`.
 - Show Alex the accounts found in one line and carry on; stop only when no row matched.
 - Any other account Alex works that the sheet does not give him stays out of the file; ask once (step 3) whether to add it.
 
