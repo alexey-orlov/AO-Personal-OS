@@ -15,6 +15,7 @@
 >
 > **Tools**
 > - Read and Grep for files, WebSearch and WebFetch for the web.
+> - At most about 20 web searches, independent ones in the same turn: all agents in a turn share one limit of 200, and the gate needs some left.
 > - No Bash: a permission prompt would hang you.
 > - No LinkedIn, no logins, no forms.
 > - Write nothing except your output file.

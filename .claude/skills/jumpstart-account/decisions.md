@@ -59,6 +59,10 @@ Rationale lives here; the runtime cards hold only the rules. Never load this fil
 - **Kit housekeeping:** the reviewer briefs, the persona-card template and the logo helpers moved from `drafts/2026-11-26 customer reads/` into the kit (`reviews/`, `scripts/`), copied rather than moved so a running session's paths keep working.
 - **Checker:** `teams_note.kind` ("first-contact" or "forward"), an explicit field per CLAUDE.md's one-source-per-state rule; a forward note skips the two-pager caption check and must say who sends what in `note`.
 
+## A search cap per agent (2026-12-01)
+- **Why:** on Koh Young America, five research agents spent the turn's shared limit of 200 web searches, so the signals agent stopped short and the four verify agents could only open known pages; the gaps (firmware ads, the X-ray system's FDA status, the San Diego lab's head) waited for Alex's next message ("if you didn't finish researching something, finish it"). The second pass capped each agent at about 25 searches and finished all four topics plus their check within one turn.
+- **briefs-common.md:** every brief now caps an agent at about 20 searches.
+
 ## The forward note's arc (2026-12-01)
 - **Why:** the message Denay Wilking sends Wiz Yoo at Horizon took five rounds. Named AI projects in place of the Jumpstart's challenges were "very general"; an opener on the market's pains read as cold outreach. Alex then wrote his own: our tech customers' result first (Payworks), then device makers and the three challenges the Horizon deck leads with, then ideas for Horizon, his view and a 45-minute ask. My drafts had also swapped one of the deck's challenges for a generic one (escalations).
 - **Card 08:** Run B's `msgs[1]` lists that arc in place of "what we see across similar customers", the line that produced the cold opener.
