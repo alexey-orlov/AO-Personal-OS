@@ -43,6 +43,8 @@ Collect these before drafting. Pull what you can from the conversation, attached
    - **Established peer relationship, both slow:** different context. Here it's fine to match the frame ("no worries on the delay, and apologies for my own slow reply") because the relationship is mutual and acknowledging both delays reads as candid, not condescending.
    - Compute the gap from the message timestamp using the current date in the conversation context. Don't guess.
 
+**A dictated brief is resolved, not relayed.** When Alex dictates what a message should say, each open question or "think about X" in it ("not sure about the hardware engineers", "what does it mean for us that they make chips") is a task for me: reason it out from what the wiki, tracker and research hold, and the message carries the conclusion and what it changes, never the question passed on to the recipient. Ask Alex only when the answer is his decision (Alex, 2026-12-01, on the Semtech note to Olha: "I mentioned that as an open question to you, you figure out and act accordingly in the message").
+
 **Ask only when a wrong guess forces a rebuild.** Scope/audience/purpose ambiguity (e.g. "is this to the CEO or the recruiter?") warrants one tight question. Small ambiguities: state the assumption inline and proceed. Never ask more than 2 questions.
 
 ## Step 2 — Calibrate register
@@ -107,6 +109,7 @@ The user's draft is the source of truth, not your sense of a better email.
 
 Run this pass on your own draft. It catches the errors that lose trust:
 - Right name, right company, right title, right language? (Most common AI error.)
+- Did any open question or "think about X" from Alex's dictation reach the recipient as a question or a to-do, instead of as the answer I worked out?
 - Does it actually answer what the recipient asked / address their last open question?
 - Exactly one ask, and is the next step unambiguous?
 - On a chat channel (Slack, Teams, WhatsApp), does it read like an email: paragraphs, an explainer, proof points, prices? Split it into short bubbles (hi, who I am and why you · what we do, the offer in a line and the ask · the attachment with a one-line caption) and move the detail into the attachment.
