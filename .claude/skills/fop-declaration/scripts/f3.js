@@ -51,8 +51,9 @@ window.__f3 = (() => {
     const cell = [...row.querySelectorAll('td')].find((td) => txt(td) === form) || row;
     cell.click();
     await sleep(2500);
-    const boxes = [...document.querySelectorAll('.p-checkbox, input[type=checkbox]')]
-      .map((b) => { const c = b.closest('div, td, label'); return (b.checked || b.classList.contains('p-checkbox-checked') || !!b.querySelector('.p-highlight, [data-p-highlight=true]') ? '[x] ' : '[ ] ') + txt(c).slice(0, 60); });
+    const boxes = [...document.querySelectorAll('p-checkbox')] // fill options, then one per annex row
+      .map((b) => (b.querySelector('.p-checkbox-checked') ? '[x] ' : '[ ] ')
+        + (txt(b.parentElement) || txt(b.closest('tr'))).slice(0, 60));
     const fields = [...document.querySelectorAll('.p-dropdown, .p-select, input:not([type=checkbox])')]
       .map((e) => txt(e) || e.value).filter(Boolean);
     return { path: location.pathname, formRow, fields, boxes };
