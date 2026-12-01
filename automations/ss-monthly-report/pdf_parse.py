@@ -16,7 +16,11 @@ dropped or corrupted rows during the 2026-08-02 build; do not "simplify" them:
     so `\\s{2,}` column-splitting fails. Anchor on the trailing user token instead.
   * The start-end range shares its line with the project code ("SS   13:09 - 20:20"),
     so the range must be matched with .search(), never .match().
-  * Descriptions wrap onto following lines, sometimes after the range line.
+  * Descriptions wrap onto following lines, sometimes after the range line, and
+    the last wrapped line can share the range line ("Also   6:30 - 15:10",
+    Nov'26), so text before a range is description, unless it is the project code.
+    Only the project code "SS" is stripped from a wrapped line: a generic
+    capitals rule would also eat a leading "AI", "GTC" or "PM".
   * Since the Oct'26 export the range prints to the MINUTE, with no leading zero
     on the hour ("23:00 - 0:01"); earlier exports printed "13:09:05 - 20:20:41".
     Both forms are accepted. Durations still carry seconds and stay the billed
@@ -84,10 +88,10 @@ def parse(text):
             if cur['start'] is None:
                 cur['start'], cur['end'] = clock(r.group(1)), clock(r.group(2))
                 cur['to_minute'] = r.group(1).count(':') == 1
-            continue
+            line = line[:r.start()]               # ...or with a description's last wrapped line
         rest = line.strip()
         if rest and rest not in ('SS', '+1'):     # wrapped description tail
-            rest = re.sub(r'^[A-Z]{2,4}\b\s*', '', rest).strip()
+            rest = re.sub(r'^SS\b\s*', '', rest).strip()
             if rest:
                 cur['desc'] = f"{cur['desc']} {rest}".strip()
 
