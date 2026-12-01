@@ -44,8 +44,8 @@ number. tax.gov.ua and the Tax Code (ПКУ) text on zakon.rada.gov.ua refused a
   (dtkt 114701, 110699).
 
 ## Payment details (from the cabinet's «Реквізити», checked 2026-12-01)
-Take them from the cabinet at report time (`__f3.requisites()`); a difference from this list is a
-change to report. Purpose of payment: `*;101;<РНОКПП>;<текст>;;;` (101 = сплата податків).
+Take them from the cabinet at report time (`__f3.requisites()`, IBANs grouped by 4); a difference
+from this list, compared without spaces, is a change to report. Purpose of payment: `*;101;<РНОКПП>;<текст>;;;` (101 = сплата податків).
 
 | Code | What | Recipient, ЄДРПОУ | IBAN |
 |---|---|---|---|
