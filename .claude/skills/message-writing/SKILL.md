@@ -110,6 +110,7 @@ The user's draft is the source of truth, not your sense of a better email.
 Run this pass on your own draft. It catches the errors that lose trust:
 - Right name, right company, right title, right language? (Most common AI error.)
 - Did any open question or "think about X" from Alex's dictation reach the recipient as a question, a to-do or my reasoning, instead of as the bare answer?
+- Did I fill a slot of the structure (a pain, an insight, an owner line per item) with something manufactured, or write it as a form with labels like "Pain:"? An ordinary point gets one plain line, in the words a colleague would type (Alex, 2026-12-01, on the Semtech note: "не нужно искать инсайт там, где его нет").
 - Does it actually answer what the recipient asked / address their last open question?
 - Exactly one ask, and is the next step unambiguous?
 - On a chat channel (Slack, Teams, WhatsApp), does it read like an email: paragraphs, an explainer, proof points, prices? Split it into short bubbles (hi, who I am and why you · what we do, the offer in a line and the ask · the attachment with a one-line caption) and move the detail into the attachment.
