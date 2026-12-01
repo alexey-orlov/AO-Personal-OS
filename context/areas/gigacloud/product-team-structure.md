@@ -62,6 +62,7 @@ _updated: 2026-12-01_
 
 ## Activity
 
+- 2026-12-01 — Head of Product hiring split into [its own page](head-of-product-hiring.md) after the [first recorded interview](calls/other/2026-12-01_111039_interview_202612010715210BDFC824.md).
 - 2026-11-25 — the team's titles, zones and cadence on the product-committee deck ([README](README.md#active-threads)). (chat)
 - 2026-11-22 — [Head of Product test assignment v3](docs/hop-test-assignment/evaluation-key.md) — text cut back to the PM test's wording (939 → 547 words), structured, same link. (chat)
 - 2026-11-22 — [Head of Product test assignment v2](docs/hop-test-assignment/evaluation-key.md) — UA Google Doc plus evaluation key; v1 re-cut after three fresh-context candidate reads (12-15 h → 7-8 h). (chat)
