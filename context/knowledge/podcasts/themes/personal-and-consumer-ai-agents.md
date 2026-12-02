@@ -2,7 +2,7 @@
 
 _status: live theme — personal agents, consumer agent products (Muse, Dots, Grok Bot), and the memory, permission and voice patterns that make them trusted_
 _slug: personal-and-consumer-ai-agents_
-_updated: 2026-12-02 · 50 insights from 26 episodes · split 2026-10-11 from AI agents & applications_
+_updated: 2026-12-02 · 52 insights from 27 episodes_
 
 ## The throughline
 _Synthesis, not evidence._ A personal agent is a different product from an enterprise agent: it earns trust through user-editable identity and memory, a visible activity feed, goals as a first-class primitive and progressive permission prompts; it wins on distribution and interaction surface (voice, chat) rather than raw capability; and it runs on the user's own data and accounts, which raises the question of whether personal AGI must be owned infrastructure rather than a rented product.
@@ -226,6 +226,14 @@ Muse can log into services like Instagram and Pinterest, ingest saved visual con
 For hobbies like golf and chess, Muse ingests activity logs and device metrics (shot-by-shot golf data, chess.com games) to produce weekly recaps, practice breakdowns, and trend visualizations that reveal what to improve. Instead of just showing a score, Muse turns monolithic numbers into narratives and actionable suggestions (e.g., where a round lost strokes) so users can iterate on long-term goals like lowering a handicap. These surfaces act like an automated coach that both motivates and diagnoses performance.
 — How I AI · 2026-12-02 · guest: Alex (Muse) · [▶ 24:29](https://www.youtube.com/watch?v=4TOLm1g-gCE&t=1469) · `pi-4TOLm1g-gCE-05`
 
+### Persistent proactive agents will become the default AI interface
+The host reports that dots already replaced his main ChatGPT interaction and predicts broad adoption: "in a year, this is the default way that you're interacting with all your AIs." He lists concrete, everyday uses—scanning school emails, catching Slack access requests, handling video-edit notes by voice—which show dots acting proactively across devices. The combination of persistence, proactivity, and integration into existing ecosystems (Slack, email, phone) is why they reduce friction and feel like the natural next interface for AI.
+— Every · 2026-12-02 · guest: Willie Williams (Every) · [▶ 3:22](https://www.youtube.com/watch?v=_pcy1_jU27k&t=202) · `pi-_pcy1_jU27k-01`
+
+### Proactive agents let you ignore noise and only surface what matters
+Dots and company agents act as filters: the host used his dot to post model-test results to Slack and only get pinged about responses, which kept him from being sucked into distraction. Willie explains Every Agent's feed/alert model (e.g., frontier alerts) and how newer APIs make intelligent, timely routing possible. That proactivity converts streams (Slack, X, email) into concise, actionable notifications — reducing cognitive load and improving decision timing.
+— Every · 2026-12-02 · guest: Willie Williams (Every) · [▶ 1:55](https://www.youtube.com/watch?v=_pcy1_jU27k&t=115) · `pi-_pcy1_jU27k-03`
+
 ## Related themes
 - [AI agents & applications](ai-agents-and-applications.md) — parent theme: enterprise and workflow agents; this cluster was split out of it
 - [Agent engineering & production infra](agent-engineering-patterns.md) — the plumbing behind these products
@@ -258,3 +266,4 @@ For hobbies like golf and chess, Muse ingests activity logs and device metrics (
 - [How I AI — I tested Claude Duet. Is it worth switching from Grok Bot? (2026-10-31)](../episodes/2026/2026-10-31--howiai--i-tested-claude-duet-is-it-worth-switching-from-gr.md)
 - [Peter H. Diamandis — OpenAI Bulk-Solves 722 Math Problems, Anthropic’s Cruelty Policy, & Elon’s Quadrillion-Dollar SpaceX (2026-10-16)](../episodes/2026/2026-10-16--diamandis--openai-bulk-solves-722-math-problems-anthropic-s-c.md)
 - [How I AI — Meta Muse: the AI agent people actually love (2026-12-02)](../episodes/2026/2026-12-02--howiai--meta-muse-the-ai-agent-people-actually-love.md)
+- [Every — OpenAI Dots Took Over Our Company (2026-12-02)](../episodes/2026/2026-12-02--every--openai-dots-took-over-our-company.md)

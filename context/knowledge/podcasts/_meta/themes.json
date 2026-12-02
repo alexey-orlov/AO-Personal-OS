@@ -378,6 +378,20 @@
       "created": "2026-12-02",
       "aliases": [],
       "hint": "practitioner reviews from Google Gemini 4 Argon's launch week — best-in-class long-form writing and structuring, denser prose, idea-dense design/3D output, weak end-to-end coding and self-verification, the clumsy Anti-Gravity harness"
+    },
+    "ai-compute-supply-chain": {
+      "title": "AI compute supply chain: chips, memory, networking & capacity",
+      "status": "active",
+      "created": "2026-12-02",
+      "aliases": [],
+      "hint": "AI hardware industry economics and supply — chip-design tooling, fab/memory/packaging/power bottlenecks, AI-chip startup consolidation, HBM scarcity, optical IO and AI networking, hyperscaler custom silicon (Graviton, Trainium), GPU capacity allocation; distinct from the kernel/decoding engineering in ml-systems-and-inference-engineering"
+    },
+    "ai-cybersecurity-and-autonomous-defense": {
+      "title": "AI-era cybersecurity & autonomous defense",
+      "status": "active",
+      "created": "2026-12-02",
+      "aliases": [],
+      "hint": "cyber offense/defense in the agentic era — AI agent attack patterns (swarm-like lateral movement), defenders running offensive AI and continuous automated red teaming (hyperattacks), attacker-view metadata twins, autonomous blue-team response, AI red teaming replacing pentests; distinct from securing one's own agents (agent-engineering-patterns)"
     }
   }
 }

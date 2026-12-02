@@ -2,7 +2,7 @@
 
 _status: live theme — discovery, prioritization, roadmap, positioning, product strategy_
 _slug: product-discovery-and-strategy_
-_updated: 2026-12-02 · 71 insights from 42 episodes_
+_updated: 2026-12-02 · 74 insights from 43 episodes_
 
 ## The throughline
 The strategy conversation organizes around three beats. (1) Discovery discipline: the fastest signal is money — demand WTP before building, because most "ChatGPT ideas" are fake problems; category-creating 1.0s need a 'benevolent dictatorship of taste' instead (Fadell/Jobs). Consumer discovery runs on a complementary protocol: copy proven UX patterns first before adding novelty (Pincus's Proven/Better/New — fake onboarding killed Sid Meier's Facebook Civ), 'kill hope before hope kills you' by building intentionally cheap/wrong prototypes for fast signal, and track day-365 retention + social loops as the north star rather than short viral spikes (Zynga's ASN metric: 0→1 gives ~80% return next month; ASN 4 → active 22/30 days). (2) Shape the whole system, not just the feature: products are ecosystems (installation, distribution, marketing language — Fadell's iPod/Nest cases), and AI-first builders should *refound* boundaries rather than tack models onto legacy flows — minimize customer-facing surface area, concentrate one core interaction (Brex/Pedro, Stripe/Airbnb analogies). A Groww-pattern complements beat (1): full product transparency (every option, frictionless choice) tripled expected signups on launch day and triggered organic PMF; a deliberate four-year 'zero revenue' phase deepened customer love until monetization was the natural next step — the counter-case to charge-early when consumer trust is the scarce resource. Ambrosino (OpenAI Codex) adds a third beat: model capability timing can flip PMF — the same product shape that failed in November 2025 succeeded in February 2026 after months of model progress; teams should preserve ambitious artifacts rather than discarding them as failures, keep long-range plans fuzzy enough to capitalize on future capability leaps, and choose artifact type by the question being resolved (documents for fuzzy strategy, prototypes for interaction assumptions — abundant prototypes can falsely signal readiness if they haven't derisked the core assumptions). Durable-moat and defensibility questions — feature-differentiation decay, proprietary data/workflows, vendor-neutral platforms vs. embedded verticalization — now live in [Moats & defensibility in the AI era](moats-and-defensibility.md).
@@ -337,6 +337,18 @@ Rather than waiting for inspiration, Labs maintains a running list of capabiliti
 In the zero-to-one stage, Josh treats quantitative metrics as secondary and looks for visceral reactions when showing prototypes — "eyes lighting up" or people leaning in — as the truest early sign of product-market fit. He contrasts that with later-stage metrics (DAU, retention) and stresses prototypes as the fastest way to reveal whether a user problem is being solved. This means labs should prioritize rapid, tangible demos over polished analytics initially.
 — Lenny's Podcast · 2026-12-02 · guest: Josh Woodward (VP Google Labs) · [▶ 15:47](https://www.youtube.com/watch?v=3I6QYkccd3o&t=947) · `pi-3I6QYkccd3o-03`
 
+### X runs a high‑volume funnel where ~2% of coded projects graduate
+X gives most early bets code names and tracks throughput: about 100–200 ideas a year get a code name, and roughly 5–6 of those graduate to become long‑running 'moonshots' — roughly a 2% hit rate. That discipline creates many fast failures while producing the occasional outsized success (e.g., Waymo, Google Brain) and justifies continuing the program because the expected value of rare big wins outweighs many small, guaranteed returns.
+— Peter H. Diamandis · 2026-12-02 · guest: Astro Teller (X / Alphabet) · [▶ 5:39](https://www.youtube.com/watch?v=FO8VXvS8aw4&t=339) · `pi-FO8VXvS8aw4-01`
+
+### Kill ideas early by applying hard techno‑economic first principles
+Teller insists many seemingly promising projects fail on techno‑economics once you model best‑case material costs, weight, and realistic price customers will pay; those should be stopped quickly. He gives clean water as an example: to truly change the world desalination or atmospheric capture must hit ≈$0.01 per liter all‑in — anything like $0.10/liter won’t scale into a global solution, so X repeatedly tests and kills the approaches that can’t plausibly reach those numbers.
+— Peter H. Diamandis · 2026-12-02 · guest: Astro Teller (X / Alphabet) · [▶ 9:38](https://www.youtube.com/watch?v=FO8VXvS8aw4&t=578) · `pi-FO8VXvS8aw4-02`
+
+### Cost to de‑risk moonshots has fallen ≈3x in 16 years, aided by AI and small teams
+Teller reports X’s cost to reach graduating projects has dropped by roughly a factor of three over 16 years, driven by learning how to run the process efficiently, earlier graduation, and AI tools that speed prototyping and analysis. He pairs that with a practice of keeping teams tiny (Google Brain graduated with ~18 people) — arguing the combo lowers the price of trying audacious things and enables higher audacity per dollar.
+— Peter H. Diamandis · 2026-12-02 · guest: Astro Teller (X / Alphabet) · [▶ 20:35](https://www.youtube.com/watch?v=FO8VXvS8aw4&t=1235) · `pi-FO8VXvS8aw4-05`
+
 ## Related themes
 - [User-level analytics & dot plots](user-level-analytics-and-dot-plots.md) — the granular measurement method split out 2026-07-11
 - [Moats & defensibility in the AI era](moats-and-defensibility.md) — durable-moat/defensibility cluster split out 2026-08-25
@@ -387,3 +399,4 @@ In the zero-to-one stage, Josh treats quantitative metrics as secondary and look
 - [Lenny's Podcast — An 86-minute guide to finding PMF | Rob Snyder (Author, The Power of Pull) (2026-10-31)](../episodes/2026/2026-10-31--lenny--an-86-minute-guide-to-finding-pmf-rob-snyder-autho.md)
 - [Aakash Gupta — How You Need to Think About Product Strategy in the Age of AI (2026-10-16)](../episodes/2026/2026-10-16--aakash--how-you-need-to-think-about-product-strategy-in-th.md)
 - [Lenny's Podcast — Why every company now needs to think and operate like a lab team | Josh Woodward (VP Google Labs) (2026-12-02)](../episodes/2026/2026-12-02--lenny--why-every-company-now-needs-to-think-and-operate-l.md)
+- [Peter H. Diamandis — Astro Teller: Inside Google X's 2,000-Idea Moonshot Factory & How Google Brain Made the T in ChatGPT (2026-12-02)](../episodes/2026/2026-12-02--diamandis--astro-teller-inside-google-x-s-2-000-idea-moonshot.md)
