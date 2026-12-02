@@ -367,6 +367,39 @@ const exC = id => idx()?.c[id];
 function gymCfg() { const g = S.cfg.gym; return g?.gyms?.[g.current] || { units: "lb", steps_lb: {} }; }
 const isLb = () => gymCfg().units === "lb";
 function stepLb(ex) { return gymCfg().steps_lb?.[ex?.step_class || "stack"] || 10; }
+/* Weights this gym really has, read off Alex's photos at the sync (trainer.py gym --weights): a machine's stack
+   (gym.json stacks_lb, add-ons included) and the dumbbell rack (db_lb). A partial photo counts only within its range. */
+function covers(vals, complete, lb) { return vals.length && (complete || (lb >= vals[0] - 1e-9 && lb <= vals[vals.length - 1] + 1e-9)); }
+function stackLb(ex) {
+  const g = gymCfg();
+  const s = g.stacks_lb?.[ex?.id] || (ex?.step_class === "db_each" && g.db_lb?.length ? { lb: g.db_lb, complete: !!g.weights_src?.db?.complete } : null);   // dumbbell exercises: the rack
+  if (!s?.lb?.length) return null;
+  const set = new Set(); for (const b of s.lb) { set.add(+b); for (const a of (s.addons || [])) set.add(Math.round((+b + +a) * 100) / 100); }
+  return { vals: [...set].sort((a, b) => a - b), complete: !!s.complete };
+}
+/** One press of − or + on a weight: the machine's next real weight where its stack photo covers it, else one step. */
+function nextLb(ex, lb, dir, step) {
+  const st = stackLb(ex);
+  if (st && covers(st.vals, st.complete, lb)) {
+    const v = dir > 0 ? st.vals.find(x => x > lb + 1e-9) : st.vals.slice().reverse().find(x => x < lb - 1e-9);
+    if (v != null) return v;
+    if (st.complete) return dir > 0 ? st.vals[st.vals.length - 1] : st.vals[0];
+  }
+  return dir > 0 ? lb + step : Math.max(0, lb - step);
+}
+/** The nearest dumbbell on this gym's rack (a tie goes to the heavier one, as the engine does); null = no rack read for this weight. */
+function rackLb(lb) {
+  const g = gymCfg(); const vals = (g.db_lb || []).map(Number).filter(x => x > 0).sort((a, b) => a - b);
+  if (!covers(vals, !!g.weights_src?.db?.complete, lb)) return null;
+  return vals.reduce((a, b) => { const da = Math.abs(a - lb), dbb = Math.abs(b - lb); return dbb < da || (dbb === da && b > a) ? b : a; });
+}
+/** What to pick up, in lb: dumbbells from the rack once it was read (a pair's total stays a total), else the 5-lb grid. */
+function implLb(load, kg) {
+  const lb = kg * KG_LB;
+  if (/^db_/.test(load || "")) { const pair = load === "db_pair_total"; const r = rackLb(pair ? lb / 2 : lb); if (r != null) return pair ? 2 * r : r; }
+  return 5 * Math.round(lb / 5);
+}
+const wuLb = it => { const w = exW(it.id); return implLb(w?.loaded_level && it.kg ? w.loaded_level.load : w?.load, it.kg); };
 /** The US name: the maker's name printed on this gym's machine once a label photo or Alex confirmed it (gym.json `names`), else the catalog's generic one. */
 function enName(id) { const g = gymCfg().names?.[id]; if (g) return g; const e = exS(id) || exW(id) || exC(id); return e ? (e.en_short || e.en) : id; }
 function ruName(id) { const e = exS(id) || exW(id) || exC(id); return e ? e.ru : ""; }
@@ -495,7 +528,7 @@ function contextFor(day, ck) {
     if (L.r === "pain") { it.action = "swap"; it.why = `pain on ${fmtDate(L.date)} (not synced yet)`; return; }
     const sets = it.sets || it.lb.length;
     let lb = Array.from({ length: sets }, (_, i) => L.a.lb[Math.min(i, L.a.lb.length - 1)]);
-    if (L.r === "fail") lb = lb.map(v => Math.max(0, v - st));
+    if (L.r === "fail") lb = lb.map(v => nextLb(ex, v, -1, st));
     lb = lb.map((v, i) => Math.min(v, Math.max(...it.lb)));
     it.lb = lb; it.kg = lb.map(lbToKg); it.action = "from_app";
     it.why = `from what you lifted ${fmtDate(L.date)}${L.r === "fail" ? ", one step back after missed reps" : ""} (not synced yet)`;
@@ -691,7 +724,7 @@ function crossLoad(c, kg) {
   if (c.equipment === "med_ball") return near(g.ball_lb);
   if (c.equipment === "kb") return near(g.kb_lb);
   if (c.equipment === "plate") return near(g.plate_lb);
-  return 5 * Math.round(lb / 5);
+  return implLb(c.load, kg);
 }
 function buildCrossfit(ctx, plan) {
   const cf = ctx.brief.crossfit || {};
@@ -1438,7 +1471,7 @@ function workoutView(w) {
     const dose = it.secs ? `${n} × ${it.secs}″` : `${n} × ${it.reps}`;
     return el("div", { class: "wu" },
       el("div", { style: "min-width:0" }, el("b", { text: enName(it.id) }), el("div", { class: "ru", text: ruName(it.id) }),
-        el("div", { class: "small muted wu-dose" }, el("span", { text: dose + (it.kg ? ` · ${isLb() ? kgToLb5(it.kg) + " lb" : it.kg + " kg"} (${isLb() ? it.kg + " kg" : kgToLb5(it.kg) + " lb"})` : "") }), howBtn(it.id, true))),
+        el("div", { class: "small muted wu-dose" }, el("span", { text: dose + (it.kg ? ` · ${isLb() ? wuLb(it) + " lb" : it.kg + " kg"} (${isLb() ? it.kg + " kg" : kgToLb5(it.kg) + " lb"})` : "") }), howBtn(it.id, true))),
       el("div", { class: "dots" }, it.secs && done < n && w.status !== "done" ? holdBtn(w, it) : null, ...Array.from({ length: n }, (_, i) => el("button", { class: "tick", type: "button", "aria-pressed": String(done > i), "aria-label": `Set ${i + 1} done`,
         on: { click: () => { if (w.status === "planned") startSession(w); w.log.warmup[it.id] = { sets_done: done > i ? i : i + 1 }; warmupTick(w); saveWorkout(w); render(); } } }, done > i ? "✓" : String(i + 1)))));
   })));
@@ -1532,9 +1565,9 @@ function exerciseCard(w, it, isCur) {
     nodes.push(el("div", { class: "sets" }, ...Ls.sets.map((s, i) => el("div", { class: "set" + (s.done ? " done" : "") },
       el("span", { class: "n", text: i + 1 }),
       el("div", { class: "stepper" },
-        el("button", { type: "button", "aria-label": "Less weight", on: { click: () => { s.lb = Math.max(0, (s.lb ?? (it.lb?.[0] || step)) - step); s.kg = lbToKg(s.lb); saveWorkout(w); render(); } } }, "−"),
+        el("button", { type: "button", "aria-label": "Less weight", on: { click: () => { s.lb = nextLb(ex, s.lb ?? (it.lb?.[0] || step), -1, step); s.kg = lbToKg(s.lb); saveWorkout(w); render(); } } }, "−"),
         el("div", { class: "v" }, s.lb != null ? String(s.lb) : "—", el("small", { text: s.lb != null ? `${lbToKg(s.lb)} kg` : "lb" })),
-        el("button", { type: "button", "aria-label": "More weight", on: { click: () => { s.lb = (s.lb ?? 0) + step; s.kg = lbToKg(s.lb); saveWorkout(w); render(); } } }, "+")),
+        el("button", { type: "button", "aria-label": "More weight", on: { click: () => { s.lb = nextLb(ex, s.lb ?? 0, 1, step); s.kg = lbToKg(s.lb); saveWorkout(w); render(); } } }, "+")),
       el("div", { class: "stepper" },
         el("button", { type: "button", "aria-label": "Fewer reps", on: { click: () => { s.reps = Math.max(0, s.reps - 1); saveWorkout(w); render(); } } }, "−"),
         el("div", { class: "v" }, String(s.reps), el("small", { text: "reps" })),
@@ -2211,7 +2244,7 @@ function mediaSheet(s) {
     const up = S.uploading?.[id + ":any"];
     const inp = el("input", { type: "file", id: "upl", accept: "image/*,video/*", hidden: true, on: { change: ev => { uploadMedia(id, ev.target.files[0]); ev.target.value = ""; } } });
     acts.push(inp, el("button", { type: "button", disabled: !!up, on: { click: () => inp.click() } }, up ? el("span", { class: "spin" }) : icon("camera"),
-      el("span", null, el("b", { text: up ? "Saving…" : "Add a photo or video" }), el("div", { class: "faint small", text: "e.g. this gym's machine, its instructions plate, or the trainer showing you" }))));
+      el("span", null, el("b", { text: up ? "Saving…" : "Add a photo or video" }), el("div", { class: "faint small", text: "e.g. the machine, its label, its weight stack or the dumbbell rack: at the next sync the trainer reads the name and the weights and plans with them" }))));
   }
   nodes.push(el("div", { class: "eyebrow", text: "Find more" }), el("div", { class: "acts" }, ...acts));
   return nodes;
