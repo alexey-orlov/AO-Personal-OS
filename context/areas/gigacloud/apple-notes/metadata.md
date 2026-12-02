@@ -1,7 +1,7 @@
 ---
 note: Metadata
 area: gigacloud
-snapshot: 2026-11-30 22:00
+snapshot: 2026-12-01 22:01
 chars: 463175
 scope: full note (no relevance marker)
 ---
