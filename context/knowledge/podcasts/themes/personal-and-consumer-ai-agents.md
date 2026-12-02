@@ -2,7 +2,7 @@
 
 _status: live theme — personal agents, consumer agent products (Muse, Dots, Grok Bot), and the memory, permission and voice patterns that make them trusted_
 _slug: personal-and-consumer-ai-agents_
-_updated: 2026-12-02 · 39 insights from 23 episodes · split 2026-10-11 from AI agents & applications_
+_updated: 2026-12-02 · 44 insights from 24 episodes · split 2026-10-11 from AI agents & applications_
 
 ## The throughline
 _Synthesis, not evidence._ A personal agent is a different product from an enterprise agent: it earns trust through user-editable identity and memory, a visible activity feed, goals as a first-class primitive and progressive permission prompts; it wins on distribution and interaction surface (voice, chat) rather than raw capability; and it runs on the user's own data and accounts, which raises the question of whether personal AGI must be owned infrastructure rather than a rented product.
@@ -182,6 +182,26 @@ related: [A consumer-facing benchmark reveals practical agent gaps](#a-consumer-
 Paul predicts a future where individuals—powered by AI agents—store health, finance, files and other personal data in their own databases so agents can act on rich, personal context. He cites examples like a taxi driver who built a local Uber-like app from his phone and his own Gbrain personal CRM that aggregates email, files, calendar and health data; Supabase is already launching ~1 million databases per week and models projects where billions could be created monthly. This matters because it reframes databases from centralized corporate infrastructure into durable personal infrastructure that agents will use as their primary store of truth.
 — Y Combinator · 2026-11-01 · guest: Paul (Supabase) · [▶ 14:16](https://www.youtube.com/watch?v=vl7HiMdGfjo&t=856) · `pi-vl7HiMdGfjo-01`
 
+### Exceptionally polished agent design outclasses early competitors
+Duet's onboarding, UI, and UX feel deliberate and finished: the app walks you through permissions, inherits plugins, surfaces past artifacts, and offers a tidy icon and channel structure. The reviewer compares its polish favorably to early releases of Dots and to Muse, saying Duet is hundreds of times more refined at launch, which lowers friction for new users and conveys trustworthiness.
+— How I AI · 2026-10-31 · guest: — · [▶ 1:57](https://www.youtube.com/watch?v=HYb5w4PfPZM&t=117) · `pi-HYb5w4PfPZM-01`
+
+### Not proactive enough to re-engage busy users
+Despite being positioned as a proactive personal agent, Duet rarely pushed notifications or pulled the reviewer back into the app after initial use; morning briefings and standard nudges didn’t create habitual engagement. The reviewer argues that for an agent to earn attention it must be more 'annoying' or noisy—subtle, elegant design alone won’t win recurring use in a crowded agent ecosystem.
+— How I AI · 2026-10-31 · guest: — · [▶ 5:31](https://www.youtube.com/watch?v=HYb5w4PfPZM&t=331) · `pi-HYb5w4PfPZM-02`
+
+### Model latency makes Duet feel unusable for quick tasks
+Opus 5.5 produces good output but is slow in practice, with threads and tasks sometimes taking many minutes to complete—especially compared with Muse and Codex's fast models. The reviewer gives the concrete example of shopping for Warriors tickets: the agent took so long to finish tasks that progress stalled and the user forgot the pending work, which undermines the 'always-on coworker' promise of agents.
+— How I AI · 2026-10-31 · guest: — · [▶ 8:22](https://www.youtube.com/watch?v=HYb5w4PfPZM&t=502) · `pi-HYb5w4PfPZM-03`
+
+### It lacks a desktop presence and team-sharing features
+Duet is currently a phone-first experience and "doesn't show up in the desktop app," which disconnects it from the reviewer’s daytime workflow and prevents it from being a persistent desktop companion like Rockbot or Muse. Additionally, Duet is effectively single-player today and lacks smooth sharing or multiplayer agent workflows, limiting adoption for the reviewer's small-team SMB use case where agent handoffs and shared context matter.
+— How I AI · 2026-10-31 · guest: — · [▶ 5:49](https://www.youtube.com/watch?v=HYb5w4PfPZM&t=349) · `pi-HYb5w4PfPZM-04`
+
+### Artifacts, channels, and task lists are strong workflow primitives
+Anthropic makes artifacts first-class (Duet can read and show previously generated files), supports task lists to track goals, and offers channels (similar to Slack) to organize sub-projects—e.g., a sales channel for pipeline work. Those primitives matter because they let Duet fit real SMB tasks like creating decks, checking CRM data, and organizing tickets, even if execution quality and speed still need improvement.
+— How I AI · 2026-10-31 · guest: — · [▶ 3:36](https://www.youtube.com/watch?v=HYb5w4PfPZM&t=216) · `pi-HYb5w4PfPZM-05`
+
 ## Related themes
 - [AI agents & applications](ai-agents-and-applications.md) — parent theme: enterprise and workflow agents; this cluster was split out of it
 - [Agent engineering & production infra](agent-engineering-patterns.md) — the plumbing behind these products
@@ -211,3 +231,4 @@ Paul predicts a future where individuals—powered by AI agents—store health, 
 - [How I AI — How the OpenAI team uses ChatGPT Sites daily (2026-10-05)](../episodes/2026/2026-10-05--howiai--how-the-openai-team-uses-chatgpt-sites-daily.md)
 - [How I AI — I tested 4 AI agents on 9 real tasks. Here’s who won. (2026-11-01)](../episodes/2026/2026-11-01--howiai--i-tested-4-ai-agents-on-9-real-tasks-here-s-who-wo.md)
 - [Y Combinator — Why Everyone Is About To Have Their Own Database (2026-11-01)](../episodes/2026/2026-11-01--yc--why-everyone-is-about-to-have-their-own-database.md)
+- [How I AI — I tested Claude Duet. Is it worth switching from Grok Bot? (2026-10-31)](../episodes/2026/2026-10-31--howiai--i-tested-claude-duet-is-it-worth-switching-from-gr.md)
