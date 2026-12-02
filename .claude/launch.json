@@ -67,6 +67,15 @@
       "port": 8796
     },
     {
+      "name": "scratchpad-preview",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-lc",
+        "exec python3 -m http.server 8797 --bind 127.0.0.1 --directory /private/tmp/claude-502"
+      ],
+      "port": 8797
+    },
+    {
       "name": "trainer-app-harness",
       "runtimeExecutable": "bash",
       "runtimeArgs": [
