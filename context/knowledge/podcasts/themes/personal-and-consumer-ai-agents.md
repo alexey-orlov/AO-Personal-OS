@@ -2,7 +2,7 @@
 
 _status: live theme — personal agents, consumer agent products (Muse, Dots, Grok Bot), and the memory, permission and voice patterns that make them trusted_
 _slug: personal-and-consumer-ai-agents_
-_updated: 2026-10-11 · 34 insights from 21 episodes · split 2026-10-11 from AI agents & applications_
+_updated: 2026-12-02 · 38 insights from 22 episodes · split 2026-10-11 from AI agents & applications_
 
 ## The throughline
 _Synthesis, not evidence._ A personal agent is a different product from an enterprise agent: it earns trust through user-editable identity and memory, a visible activity feed, goals as a first-class primitive and progressive permission prompts; it wins on distribution and interaction surface (voice, chat) rather than raw capability; and it runs on the user's own data and accounts, which raises the question of whether personal AGI must be owned infrastructure rather than a rented product.
@@ -160,6 +160,24 @@ OpenAI unveiled DOTS—always‑on agents tied to 4,000+ apps—and cheaper dist
 OpenAI is rolling out persistent, personalized agents (called Dots/Points) that learn a user's goals and preferences, live across devices, and can be invoked from any client or screen; the guest says this will remove the friction of choosing between Codex, ChatGPT, or other tools. He describes a staged rollout — a single base point, then multiple points per user, examples like a Twitter-focused point, and plans to merge Docs features into ChatGPT for broad availability to ~1.2 billion users, making the agent the primary way people interact with AI.
 — Lenny's Podcast · 2026-10-04 · guest: — · [▶ video](https://www.youtube.com/watch?v=MM-C3JqCXBk) · `pi-MM-C3JqCXBk-02`
 
+### Grok Bot is the best overall agent across varied tasks
+Grok Bot scored highest in the benchmark (reported 93%) and won multiple diverse tasks — thumbnails, inbox to-dos, and shopping — demonstrating both breadth and quality. The host also highlights Grok's Figma and document features (Grok documents as task lists) as reasons it presented work in the most useful, actionable format. That combination of feature integration and output quality is why Grok led the ranking.
+— How I AI · 2026-11-01 · guest: — · [▶ 30:25](https://www.youtube.com/watch?v=hnCoQ5wB-GU&t=1825) · `pi-hnCoQ5wB-GU-01`
+related: [A consumer-facing benchmark reveals practical agent gaps](#a-consumer-facing-benchmark-reveals-practical-agent-gaps) (a second head-to-head consumer-agent benchmark)
+
+### Muse is fastest and strongest for personal, creative workflows
+Muse was the fastest agent (fastest on four of nine tasks) and produced the best short-form social edits and the cutest family newspaper, plus it answered a kids' physics question the quickest and most cleanly. The host repeatedly notes Muse's speed and creative output (social posts, family artifacts) and describes it as his go-to personal agent for informal Q&A and creative tasks. When tool access matched the use case, Muse often outperformed agents aimed at work tasks.
+— How I AI · 2026-11-01 · guest: — · [▶ 8:11](https://www.youtube.com/watch?v=hnCoQ5wB-GU&t=491) · `pi-hnCoQ5wB-GU-02`
+
+### Claude Duet is conservative and slow but strong at video and deep bug-finding
+Claude Duet ran slower than the others and asked for permissions more often, reflecting a conservative/safety-first behavior, but it found an extra bug other agents missed and produced the best polished launch/product video using branding and a voiceover. The host says Claude 'did fix the bug the most completely, and it did my launch video the best,' making it valuable for high-quality product artifacts and detailed code review despite being time-consuming. That trade-off matters when you choose an agent for precision over speed.
+— How I AI · 2026-11-01 · guest: — · [▶ 8:25](https://www.youtube.com/watch?v=hnCoQ5wB-GU&t=505) · `pi-hnCoQ5wB-GU-03`
+
+### Tool access and interface design materially change agent performance
+The benchmark repeatedly failed or downgraded agents when connectors or permissions were missing — e.g., Muse couldn't do Slack or GitHub tasks because it wasn't hooked up — and different agents presented to-dos in very different, more or less usable formats. The host used Codex to baseline connector access and emphasizes that consistent tool access is a prerequisite for fair comparison; he also praises Grok's document-style to-dos and Figma integrations as concrete examples of interface choices improving usefulness. In short, integration and UX often matter more than raw model ability.
+— How I AI · 2026-11-01 · guest: — · [▶ 32:51](https://www.youtube.com/watch?v=hnCoQ5wB-GU&t=1971) · `pi-hnCoQ5wB-GU-04`
+related: [A consumer-facing benchmark reveals practical agent gaps](#a-consumer-facing-benchmark-reveals-practical-agent-gaps) (connector/permission gaps as the recurring benchmark failure)
+
 ## Related themes
 - [AI agents & applications](ai-agents-and-applications.md) — parent theme: enterprise and workflow agents; this cluster was split out of it
 - [Agent engineering & production infra](agent-engineering-patterns.md) — the plumbing behind these products
@@ -187,3 +205,4 @@ OpenAI is rolling out persistent, personalized agents (called Dots/Points) that 
 - [Lenny's Podcast — OpenAI’s Head of ChatGPT: We’re entering a new era of AI (again) | Tibo Sottiaux (2026-10-04)](../episodes/2026/2026-10-04--lenny--openai-s-head-of-chatgpt-we-re-entering-a-new-era.md)
 - [a16z — The Current State of Consumer AI (2026-10-05)](../episodes/2026/2026-10-05--a16z--the-current-state-of-consumer-ai.md)
 - [How I AI — How the OpenAI team uses ChatGPT Sites daily (2026-10-05)](../episodes/2026/2026-10-05--howiai--how-the-openai-team-uses-chatgpt-sites-daily.md)
+- [How I AI — I tested 4 AI agents on 9 real tasks. Here’s who won. (2026-11-01)](../episodes/2026/2026-11-01--howiai--i-tested-4-ai-agents-on-9-real-tasks-here-s-who-wo.md)
