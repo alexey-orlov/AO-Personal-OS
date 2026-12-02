@@ -35,7 +35,7 @@ Headless (cloud routine / `run.sh`): **no Bash** — never attempt git; update t
 **0. Orient.** Read `_meta/themes.json` (active themes + their `hint`/title = clustering anchors; the channel map), `index.md`, and `_meta/processed.txt`. Do **not** read theme pages yet — only the ones you'll touch (step 5).
 
 **1. Acquire + normalize input.**
-- *Path A (JSON):* each `_inbox/*.json` is `{schema, runStamp, episodes:[{videoId,videoTitle,videoUrl,channelName,publishedAt?,guests[],summary,insights:[{headline,detail,anchorQuote,tSeconds,link}]}]}`.
+- *Path A (JSON):* each `_inbox/*.json` is `{schema, runStamp, episodes:[{videoId,videoTitle,videoUrl,channelName,publishedDate,guests[],summary,insights:[{headline,detail,anchorQuote,tSeconds,link}]}]}`. **An episode's date is its `publishedDate` (YYYY-MM-DD)**, for the card filename, the card's `published:` line and every attribution line; the fold date is never an episode date. Files named `<stamp>-catchup.json` / `<stamp>-silent.json` are re-runs of older episodes after an outage (`automations/podcast-streaming/README.md` § Ops) and carry their real publish dates.
 - *Path B (Gmail):* parse the digest HTML — each `<h3>` is `channel · title` with the video link; the italic line is `with <guests>`; the `<p>` is the summary; each `<li>` is `headline` (the `<a>` text, linked to `…&t=NNN`) ` — ` `detail`. Recover `videoId` from the link's `watch?v=` (or `youtu.be/`), `tSeconds` from `&t=`. `anchorQuote` is absent on this path → record `-`. Skip the header/footer/heartbeat lines.
 - Normalize every card to the canonical record; compute each insight's ID (`pi-<videoId>-<NN>`, NN = its position in that episode's list).
 - **Idempotency cut (before any write):** drop every insight whose ID is already in the ledger. If a whole batch is already ledgered → no-op, emit the summary, stop.
@@ -64,7 +64,7 @@ Headless (cloud routine / `run.sh`): **no Bash** — never attempt git; update t
 - **Page budget ≤ ~30 insights.** If exceeded, see Structure lifecycle — flag a split; do not auto-butcher.
 - Untouched theme pages are not opened or rewritten.
 
-**6. Refresh the index map.** Rewrite only: affected theme rows (count + last-added + one-liner), the "Recent (last 7 days)" block (add this batch, prune > 7 d), any new cross-theme links, new theme rows, and the header `_updated:` + totals (count insights/themes/episodes). Index is small and fully rewritten each run.
+**6. Refresh the index map.** Rewrite only: affected theme rows (count + last-added + one-liner), the "Recent (last 7 days)" block (by publish date: list this batch's episodes published in the last 7 days, prune lines older than 7 days; episodes published earlier, as in a catch-up or backfill, get one line per batch, `- <today> · backfill — <N> episodes from <first>..<last> folded`, never one line each), any new cross-theme links, new theme rows, and the header `_updated:` + totals (count insights/themes/episodes). Index is small and fully rewritten each run.
 
 **7. Ledger + registry + inbox.** Append every handled insight ID — folded, merged, AND dropped — to `_meta/processed.txt`. Interactive: `sort -o … …` after. Headless: Read, add lines, Write back (keep sorted-unique). Persist `_meta/themes.json` if themes were created/merged/renamed. Move consumed `_inbox/*.json` → `_inbox/processed/` (pasted mode: ledger only, no move).
 
