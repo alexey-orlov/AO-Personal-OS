@@ -2,7 +2,7 @@
 
 _status: live theme — AI agents doing go-to-market work: lead qualification, inbound chat, outbound, renewals, marketing ops, and headless CRM_
 _slug: agents-in-gtm-and-revenue-ops_
-_updated: 2026-12-02 · 34 insights from 18 episodes_
+_updated: 2026-12-02 · 38 insights from 20 episodes_
 
 ## The throughline
 _Synthesis, not evidence._ Across these cases (chiefly SaaStr's own agent stack), agents win on narrow, recurring GTM tasks — inbound qualification, outbound follow-up, renewals, newsletters, ad ops — at a fraction of human cost, and they work best when the CRM is exposed headlessly so one central agent can orchestrate; the limiting factor is the sales organisation's process quality, not demand.
@@ -146,22 +146,42 @@ To keep personalized outreach effective, the product integrates multiple vendors
 ### Centralize GTM through a single agent queue to close more leads
 SaaStr built a Prospector surface that aggregates inbound, outbound, renewals and support into one queue for their 10K agent so humans and agents act from the same view. Hooking even a few systems (CRM, marketing inbox, calendar) lets the agent research accounts, generate personalized prospectuses and send hyper‑personalized emails; they cite a demo lead (Base 44) that booked a meeting within 10 minutes after going through this flow. Centralization reduces things falling through the cracks across many outbound tools and enables consistent, measurable follow‑up.
 — SaaStr AI · 2026-10-31 · guest: — · [▶ 4:50](https://www.youtube.com/watch?v=n08SkoyEZ8k&t=290) · `pi-n08SkoyEZ8k-01`
+— also: SaaStr AI · 2026-10-23 · guest: — · [▶ 5:55](https://www.youtube.com/watch?v=Al76TQXJY_U&t=355) · `pi-Al76TQXJY_U-01` (same SaaStr Agents session captured under a second videoId — corroborating attribution, same claim)
 
 ### Agents relentlessly pursue explicit goals and improve with use
 Give an agent a specific endpoint (book a meeting, route to human, close case) and it will keep following up until that outcome is reached, running timers and reminders across threads automatically. SaaStr describes how outbound replies are pulled into Prospector, timers start, follow‑ups are suggested and the agent tracks when to nudge again — behavior humans forget. Over time the agent learns touchpoint cadence and patterns, increasing efficiency and reducing dropped leads.
 — SaaStr AI · 2026-10-31 · guest: — · [▶ 8:00](https://www.youtube.com/watch?v=n08SkoyEZ8k&t=480) · `pi-n08SkoyEZ8k-02`
+— also: SaaStr AI · 2026-10-23 · guest: — · [▶ 9:47](https://www.youtube.com/watch?v=Al76TQXJY_U&t=587) · `pi-Al76TQXJY_U-04` (same SaaStr Agents session captured under a second videoId — corroborating attribution, same claim)
 
 ### First-party data makes agents dramatically better than third‑party signals
 Many agents initially rely on third‑party scrapes; SaaStr found combining deep first‑party context (historical customer relationships, renewal metrics, internal records) makes agent outreach far more relevant. They contrast off‑the‑shelf outbound emails (mediocre but better than humans) with emails built from internal telemetry that cite ROI, past sponsor performance and renewal stats — those agent drafts convert better. The practical takeaway: pipe your CRM, billing and event data into agents to shift outreach from generic to account‑specific.
 — SaaStr AI · 2026-10-31 · guest: — · [▶ 10:01](https://www.youtube.com/watch?v=n08SkoyEZ8k&t=601) · `pi-n08SkoyEZ8k-03`
+— also: SaaStr AI · 2026-10-23 · guest: — · [▶ 12:00](https://www.youtube.com/watch?v=Al76TQXJY_U&t=720) · `pi-Al76TQXJY_U-03` (same SaaStr Agents session captured under a second videoId — corroborating attribution, same claim)
 
 ### Use Muse‑style agents for persistent scraping, cron jobs and automation
 Tools like Muse (their example) combine an embedded browser, scheduled tasks (cron) and a VM to run continuous data collection or competitor tracking overnight without engineering effort. SaaStr fed Muse all customers and asked it to find competitors and recurring patterns; Muse returned daily updates and automated actions (clip extraction, AB tests) — tasks that are awkward to orchestrate with Claude/ChatGPT alone. For repetitive web reading, competitor monitoring and autonomous marketing tasks, these persistent agents are highly practical.
 — SaaStr AI · 2026-10-31 · guest: — · [▶ 35:44](https://www.youtube.com/watch?v=n08SkoyEZ8k&t=2144) · `pi-n08SkoyEZ8k-04`
+— also: SaaStr AI · 2026-10-23 · guest: — · [▶ 43:34](https://www.youtube.com/watch?v=Al76TQXJY_U&t=2614) · `pi-Al76TQXJY_U-05` (same SaaStr Agents session captured under a second videoId — corroborating attribution, same claim)
 
 ### Agents surface facts — publish factual, agent‑readable signals for AEO
 Agents prioritize verifiable facts (pricing pages, logo lists, renewal ratios, domain data) over marketing copy; SaaStr’s Muse audit recommended creating crawler‑accessible docs (robots.txt, LLMs.txt) and standardizing public facts so agents can verify and recommend you. Examples: public pricing or repeat‑logo counts become machine‑verifiable evidence, whereas testimonials or design flourishes do not. If you want agents to choose your product, convert subjective marketing into machine‑readable facts and continuously test agent responses across multiple LMs.
 — SaaStr AI · 2026-10-31 · guest: — · [▶ 45:11](https://www.youtube.com/watch?v=n08SkoyEZ8k&t=2711) · `pi-n08SkoyEZ8k-05`
+
+### You can run a growth operating system inside Claude Code
+The speaker packaged his workflow as a GitHub repo called Growth Agents that contains reusable skills (daily standup, weekly retro, PRD, SEO audit), recommended tools, and cron-like routines. The repo interviews you about goals, reads your project folder, and customizes a set of scheduled checks and experiment folders so agents always act against a stated mission. That matters because it converts ad-hoc agent use into a reliable, repeatable OS that prevents distraction and documents learning.
+— Aakash Gupta · 2026-10-23 · guest: — · [▶ 5:25](https://www.youtube.com/watch?v=FTbkpiKWLKw&t=325) · `pi-FTbkpiKWLKw-01`
+
+### Use AI to enforce experiment rigor and close learning loops
+The system includes templates and rules for experiments—hypothesis, baseline metrics, confounders, stop criteria—and weekly/monthly retros that pull concrete data from Stripe, PostHog, Attio, etc. Agents remind you when experiments are stale, force documentation of outcomes, and prevent the common startup mistake of leaving experiments open and undocumented. That discipline converts ephemeral tests into an institutional learning backlog that actually improves future experiments.
+— Aakash Gupta · 2026-10-23 · guest: — · [▶ 17:35](https://www.youtube.com/watch?v=FTbkpiKWLKw&t=1055) · `pi-FTbkpiKWLKw-04`
+
+### Give agents API/CLI access to your stack — that's the multiplier
+He deliberately only uses tools with solid APIs/CLIs so agents can read/write context across systems (PostHog, Stripe, Attio, Apollo, Kit, DataForSEO, Firecrawl). With those connections agents can run scheduled audits, enrich leads, create Slack alerts, and auto-generate telemetry audits without an engineer; e.g., a prompt produced a daily Slack feed of non-buying, enriched leads by combining Kit, Apollo and Attio. The practical takeaway: connecting your tools is the high-leverage, non-glamorous step that makes agentic workflows useful.
+— Aakash Gupta · 2026-10-23 · guest: — · [▶ 5:46](https://www.youtube.com/watch?v=FTbkpiKWLKw&t=346) · `pi-FTbkpiKWLKw-05`
+
+### Start agents small and stair-step integrations over time
+10K did not begin connected to 30+ tools; the team started with a handful of integrations and gradually added connectors as the agent proved valuable and learned workflows. The presenters recommend picking one agent/tool, wiring only a subset of surfaces (e.g., inbound first), and expanding—this reduces integration risk and lets the agent improve incrementally. The practical implication is to avoid buying every new product at once and instead add tools to close specific gaps identified during trials.
+— SaaStr AI · 2026-10-23 · guest: — · [▶ 5:25](https://www.youtube.com/watch?v=Al76TQXJY_U&t=325) · `pi-Al76TQXJY_U-02`
 
 ## Related themes
 - [Growth, GTM & pricing](growth-gtm-and-pricing.md) — parent; split off 2026-10-25. Distribution, pricing, early-customer acquisition, open-weights economics
@@ -187,3 +207,5 @@ Agents prioritize verifiable facts (pricing pages, logo lists, renewal ratios, d
 - [SaaStr AI — Reps Work Around Bad Data. Agents Can't. How We Used Data Science (2026-10-31)](../episodes/2026/2026-10-31--saastr--reps-work-around-bad-data-agents-can-t-how-we-used.md)
 - [SaaStr AI — Half Your CRM Is Wrong: AI Prospecting in a World of 49% Exec Turnover (2026-10-31)](../episodes/2026/2026-10-31--saastr--half-your-crm-is-wrong-ai-prospecting-in-a-world-o.md)
 - [SaaStr AI — The AEO Playbook: How to Get Picked by Agents | The Agents #17 (2026-10-31)](../episodes/2026/2026-10-31--saastr--the-aeo-playbook-how-to-get-picked-by-agents-the-a.md)
+- [Aakash Gupta — Build a Growth Operating System in Claude Code, Step by Step (2026-10-23)](../episodes/2026/2026-10-23--aakash--build-a-growth-operating-system-in-claude-code-ste.md)
+- [SaaStr AI — The Agents Live: The Agent-Led Growth Playbook (2026-10-23)](../episodes/2026/2026-10-23--saastr--the-agents-live-the-agent-led-growth-playbook.md)

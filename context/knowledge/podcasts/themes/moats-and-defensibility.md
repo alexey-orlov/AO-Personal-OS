@@ -2,7 +2,7 @@
 
 _status: live theme — what stays defensible once AI makes feature-building and model access cheap_
 _slug: moats-and-defensibility_
-_updated: 2026-12-02 · 32 insights from 23 episodes_
+_updated: 2026-12-02 · 33 insights from 24 episodes_
 
 ## The throughline
 Once AI makes feature-building and raw implementation cheap (Verna: AI now writes ~80%+ of code in AI-native orgs; the YC "two levers" framing), the moat has to sit in something a model can't trivially copy — proprietary data and workflow history built up over time (Legora's matter context and firm templates), embedded compliance and money-flow (a16z's enterprise-stickiness thesis, echoed in Supabase's bet on the harder "operate layer"), or network effects and incumbent-held memory (Dust and OpenCode's model-agnostic marketplace framing; Sarah's point that stored memory and personal data lock users to incumbents). A second, sharper thread is about where verticalization beats horizontal abstraction: Evans's "chatbot isn't a product" claim, Every's build-vs-buy argument for a vendor's compiled rule-density, and a16z's warning that middleware layers rarely displace incumbents directly all push toward attacking a vertical or a functional handoff rather than the horizontal layer — while Dust and OpenCode make the countervailing bet that staying model-agnostic and horizontal is itself the moat once models converge and commoditize. Dean's "founders should target domains where general models succeed 0–1%" heuristic supplies the operational test for telling the two situations apart: try the general model first, and build the narrow, opinionated, data-backed product only where it actually fails.
@@ -154,6 +154,10 @@ Collecting user data can improve models or ad targeting (Meta being the archetyp
 When a market is exploding (foundation models, new infra stacks), growth and first-mover capital/talent aggregation can create huge value before traditional moats crystallize, so judging startups solely on early defensibility can lead to missed opportunities. Examples discussed include OpenAI, Anthropic, 11 Labs and CoreWeave: founders attracted capital and users quickly, creating a capital–talent–usage flywheel even though long-term moats remain uncertain. The practical takeaway is to defer some defensibility judgments in rapidly evolving GP technologies and focus on measurable signals (users, talent, ability to monetize) instead.
 — a16z · 2026-12-01 · guest: — · [▶ 40:53](https://www.youtube.com/watch?v=F-mPAkW9QoE&t=2453) · `pi-F-mPAkW9QoE-04`
 
+### Neutral AI platform plus customer-owned context prevents vendor lock-in
+Town bets on being neutral about underlying model suppliers and on customers truly owning their data and memories so businesses aren't beholden to one lab or pricing changes. The argument: most companies can't predict which model will be best in 3–5 years, so allowing the app to pick the best model and keeping the business's contextual asset portable derisks adoption and switching, even if it lowers the vendor's retention friction.
+— a16z · 2026-10-20 · guest: — · [▶ 36:41](https://www.youtube.com/watch?v=o_5f4N6Nq80&t=2201) · `pi-o_5f4N6Nq80-03`
+
 ## Related themes
 - [Product discovery & strategy](product-discovery-and-strategy.md) — parent theme; split off 2026-08-25. Discovery discipline, system-design, and market-timing threads stay there.
 
@@ -181,3 +185,4 @@ When a market is exploding (foundation models, new infra stacks), growth and fir
 - [a16z — The Current State of Consumer AI (2026-10-05)](../episodes/2026/2026-10-05--a16z--the-current-state-of-consumer-ai.md)
 - [Every — The Case for a $1B One-person Company (2026-12-01)](../episodes/2026/2026-12-01--every--the-case-for-a-1b-one-person-company.md)
 - [a16z — OpenAI, Anthropic, and the Race to Build a Lasting Advantage (2026-12-01)](../episodes/2026/2026-12-01--a16z--openai-anthropic-and-the-race-to-build-a-lasting-a.md)
+- [a16z — Why a $1M Startup Wasn’t Worth Building in the Age of AI (2026-10-20)](../episodes/2026/2026-10-20--a16z--why-a-1m-startup-wasn-t-worth-building-in-the-age.md)

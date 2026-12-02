@@ -2,7 +2,7 @@
 
 _status: live theme — the concrete craft of building, scoring, and maintaining eval suites for agentic AI: dataset/prompt-set design, automated scoring, benchmark gaming, judge-rubric calibration, "evals as the new PRD"_
 _slug: eval-design-and-practice_
-_updated: 2026-12-02 · 26 insights (27 attributions — two insights double-cited) from 19 episodes_
+_updated: 2026-12-02 · 27 insights (27 attributions — two insights double-cited) from 20 episodes_
 
 ## The throughline
 
@@ -136,6 +136,10 @@ Kaur emphasizes that building safe, useful AI products requires live eval loops:
 The recommended optimizer→evaluator pattern: label a small dataset, use DSPy to train an LLM judge (the proxy metric), and then use that judge to guide automated optimization of the original task. In the demo the judge improved from ~80% to 100% after optimization, and the humanizer task (which initially only fooled the judge 10% of the time) rose to ~70% after optimizer passes; the process took about 15 minutes and roughly $1 in OpenAI credits. This converts subjective evaluation into an objective, automatable loop so you can iterate affordably and measure ROI.
 — Every · 2026-11-01 · guest: Isaac (Compound), Drew (Compound) · [▶ 34:01](https://www.youtube.com/watch?v=k1mmJaqQky0&t=2041) · `pi-k1mmJaqQky0-03`
 
+### Validation needs many methods; there is no single silver-bullet
+Mykel Kochenderfer stresses aircraft-grade safety targets—≈10^-9 catastrophic failures per flight hour—require a mix of falsification, statistical estimation, verification, and targeted sampling to find and quantify rare failures. Direct simulation to observe such low-probability events is infeasible (would need ~10^9 simulated hours), so the lab uses adaptive stress testing, importance sampling, normalizing flows and diffusion-based failure sampling to find likely failure modes and estimate probabilities. The implication: trustworthy deployment requires hybrid tooling that focuses simulation and measurement where it matters, not one technique alone.
+— Y Combinator · 2026-10-18 · guest: Clark Barrett (Stanford University), Mykel Kochenderfer (Stanford University) · [▶ 28:26](https://www.youtube.com/watch?v=X7oI4Umt3DU&t=1706) · `pi-X7oI4Umt3DU-03` (inferred fit)
+
 ## Related themes
 - [Agent engineering & production infra](agent-engineering-patterns.md) — parent theme; split off 2026-08-25. Production infra, guardrail/governance patterns, and the still-unresolved headless/infra/stair-step, multimodel-orchestration, and agentic-web-protocols clusters stay there.
 
@@ -159,3 +163,4 @@ The recommended optimizer→evaluator pattern: label a small dataset, use DSPy t
 - [Lenny's Podcast — Where AI products go next: voice, agents, and self-driving software | Tara Sesha and Nan Yu (OpenAI) (2026-09-29)](../episodes/2026/2026-09-29--lenny--where-ai-products-go-next-voice-agents-and-self-dr.md)
 - [Aakash Gupta — I Met Hims and Hers CPO to Master AI PM | Dheerja Kaur (Hims & Hers CPO) (2026-12-01)](../episodes/2026/2026-12-01--aakash--i-met-hims-and-hers-cpo-to-master-ai-pm-dheerja-ka.md)
 - [Every — Context Engineering With DSPy (2026-11-01)](../episodes/2026/2026-11-01--every--context-engineering-with-dspy.md)
+- [Y Combinator — AI Safety Fact vs. Fiction | YC Paper Club (2026-10-18)](../episodes/2026/2026-10-18--yc--ai-safety-fact-vs-fiction-yc-paper-club.md)

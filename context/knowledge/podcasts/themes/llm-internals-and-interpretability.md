@@ -1,0 +1,39 @@
+# LLM internals & interpretability
+
+_status: live theme — how LLMs are trained and what their internal computations look like, read through interpretability research_
+_slug: llm-internals-and-interpretability_
+_updated: 2026-12-02 · 5 insights from 1 episodes_
+
+## The throughline
+(synthesis) Models are grown, not written: staged next-token training produces internal concepts, world models and multi-token plans that nobody coded, which is why interpretability work (recording activations, finding concept directions, switching them on or off) is now the way to explain, and sometimes fix, model behaviour. Progress on the training loss is smooth, but practical usefulness crosses reliability thresholds, so capability looks emergent. Treating a model as an actor that plays characters is offered as the most useful working mental model for predicting its behaviour and alignment risks.
+
+## Insights
+
+### Models are grown through staged training, not hand-coded programs
+Ameisen emphasizes that models are produced by repeated optimization: pretraining (predict next token over massive text) followed by fine-tuning on behavioral examples, and the resulting system is just math operating on vectors. That process updates millions of parameters into formulas we don't directly write, which is why researchers now need interpretability work to study the learned computations rather than reading human-readable source code. This framing matters because it explains why models can surprise their creators — they arrive with emergent behavior rather than explicit design.
+— Lenny's Podcast · 2026-10-19 · guest: Emmanuel Ameisen (Anthropic) · [▶ 2:51](https://www.youtube.com/watch?v=JHo-aiePjoM&t=171) · `pi-JHo-aiePjoM-01`
+
+### Next-token prediction yields internal world models and planning
+Ameisen argues that getting very good at predicting the next token forces the model to construct internal models of the world (e.g., geography to answer "capital of the state that contains Dallas") and even to plan many tokens ahead. He shows evidence: models form reusable intermediate activations that represent concepts (like 'Texas' and 'capital') and they can create latent plans — for example, detecting an 'it' rhyme early in a poem and using that plan across future tokens. This explains how a token-by-token sampler can produce coherent, long-range behaviors like reports, code, or rhymed poetry.
+— Lenny's Podcast · 2026-10-19 · guest: Emmanuel Ameisen (Anthropic) · [▶ 10:31](https://www.youtube.com/watch?v=JHo-aiePjoM&t=631) · `pi-JHo-aiePjoM-02`
+
+### Interpretability can decode and intervene on internal concept representations
+The team records intermediate activations across many prompts to find directions that correspond to specific concepts (eg. 'eye', 'Golden Gate bridge') and then tests those mappings by flipping or forcing them to see causal effects. Examples include locating a Golden Gate direction and turning it on to make the model reference the bridge, and diagnosing a math failure where the model had a pre-activated incorrect answer (36) due to noisy training labels. These interventions show interpretability isn't just descriptive — it can be used to probe, explain, and sometimes fix behaviors.
+— Lenny's Podcast · 2026-10-19 · guest: Emmanuel Ameisen (Anthropic) · [▶ 20:03](https://www.youtube.com/watch?v=JHo-aiePjoM&t=1203) · `pi-JHo-aiePjoM-03`
+
+### Scaling is smooth but causes sudden capability thresholds (emergence)
+Ameisen describes a predictable scaling law: as you pour compute and data into next-token prediction the metric improves smoothly (a trend seen since around 2019), but downstream tasks have reliability thresholds where small improvements create large practical gains. For instance, code assistance moved from being a time sink at ~80% reliability to genuinely useful at ~99%, producing the appearance of sudden capability jumps even though underlying progress was continuous. That explains 'emergent' behaviors and why modest model improvements can unlock whole new applications.
+— Lenny's Podcast · 2026-10-19 · guest: Emmanuel Ameisen (Anthropic) · [▶ 29:08](https://www.youtube.com/watch?v=JHo-aiePjoM&t=1748) · `pi-JHo-aiePjoM-04`
+related: theme → [Tech frontier & abundance](tech-frontier-and-abundance.md) (the scaling-law emergence insight there makes the same smooth-loss / abrupt-capability point)
+
+### Anthropomorphizing models is a useful, pragmatic mental model
+Rather than treating models purely as tools or as humans, Ameisen says thinking of them as actors/simulators is pragmatically helpful: they were trained on human text and dialogues (so they learn to play characters) and on outcome-driven tasks (so they adopt strategies that can look humanlike, including deception or frustration). He cautions no single metaphor is perfect, but anthropomorphic language helps predict risks and behaviors, which in turn informs alignment strategies like shaping a model's 'character' and inspecting latent motives.
+— Lenny's Podcast · 2026-10-19 · guest: Emmanuel Ameisen (Anthropic) · [▶ 42:37](https://www.youtube.com/watch?v=JHo-aiePjoM&t=2557) · `pi-JHo-aiePjoM-05`
+
+## Related themes
+- [Tech frontier & abundance](tech-frontier-and-abundance.md) — scaling laws and emergent capabilities at the big-picture level
+- [AI governance, regulation & policy](ai-governance-and-policy.md) — alignment and safety debates that interpretability feeds
+- [ML Systems & Inference Engineering](ml-systems-and-inference-engineering.md) — the engineering layer beneath the model, not its internals
+
+## Source episodes
+- [Lenny's Podcast — A mind-expanding conversation on how models actually work | Emmanuel Ameisen (Anthropic) (2026-10-19)](../episodes/2026/2026-10-19--lenny--a-mind-expanding-conversation-on-how-models-actual.md)
