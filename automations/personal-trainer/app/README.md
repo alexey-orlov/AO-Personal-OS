@@ -221,6 +221,11 @@ Rules the app keeps, so the engine can trust the data:
    `config` and `briefs` first.
    On a first push the documents don't exist yet: send the batch without
    `if_version`.
+   **The nightly run does step 2 every night**, also when steps 1 and 3 find
+   nothing: a brief's "last session N days ago", pause and rotation are
+   computed for its date, so they freeze at the last push otherwise. It
+   plans for the next morning, whatever the container's clock:
+   `--today "$(TZ=America/Los_Angeles date -d tomorrow +%F)"`.
 3. **Demos.** `ArtifactData list media_requests`; for each with `done: false`,
    find one good form video (WebSearch; a YouTube watch URL from a coaching
    channel, matched to the machine type in catalog `en` / `alt_us`), append it
