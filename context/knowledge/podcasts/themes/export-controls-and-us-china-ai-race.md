@@ -2,7 +2,7 @@
 
 _status: live theme — export-control enforcement mechanics (model suspensions, customer-by-customer gating, China-pegged release caps) colliding with open-weight catch-up, distillation, and runtime-harness countercurrents, framed through the US–China AI race_
 _slug: export-controls-and-us-china-ai-race_
-_updated: 2026-08-27 · 17 insights from 10 episodes · (split from ai-governance-and-policy, 2026-08-25)_
+_updated: 2026-12-02 · 18 insights from 11 episodes · (split from ai-governance-and-policy, 2026-08-25)_
 
 ## The throughline
 Export controls turned from policy debate into operating mechanism in three linked moves: the US suspended Fable 5/Mythos 5 access for non-US persons (June), then gated commercial previews customer-by-customer (Mythos to 100 firms, GPT-5.6 to ~20), then let the voluntary review framework quietly exempt open-weight models altogether — each step tightening control over who gets frontier access while narrowing what the controls actually reach. That narrowing matters because every enforcement lever meets a live countercurrent: GLM 5.2 and Qwen close the open-weight gap, Alibaba's alleged 28.8M-interaction distillation campaign extracts capability wholesale, and harnesses (Fugu, Blitzy) let older models match frontier previews without touching the regulated weights at all — while Moonshot's Kimi K3 shows a chip-embargoed team engineering around scarcity to hit the cost-performance frontier anyway, prompting White House proposals to cap US open releases at whatever China has already published. Graylin's stag-hunt reframing (2026-08-18) supplies the interpretive payoff: denial and embargoes measurably accelerated China's own open-model ecosystem and chip self-sufficiency — evidence that the zero-sum "win AGI first" framing may be actively undercutting the enforcement goals it's meant to serve.
@@ -92,6 +92,10 @@ related: [Chinese open‑weight models are forcing a global cost‑performance r
 Graylin concedes export controls on chips constrained Chinese access to leading GPUs and slowed local training, but that pressure catalyzed domestic GPU producers and infrastructure (and forced training to occur in international data centers before import). The unintended consequence: China's semiconductor ecosystem received an accelerated stimulus, increasing long‑term competition risk as locally produced chips and optimized models mature.
 — Peter H. Diamandis · 2026-08-18 · guest: Alvin Graylin (Stanford HAI) · [▶ 57:09](https://www.youtube.com/watch?v=Slle5_AxBzs&t=3429) · `pi-Slle5_AxBzs-04`
 
+### Open-source Chinese models have closed the frontier gap to weeks
+Moonshot AI’s Kimmy K3.1 Pro (2.8T parameters, 104B active, 1M-token context) benchmarks very near the leading US models while offering much lower inference cost; analysts estimate weights put Kimmy about five weeks behind the US frontier. Because the team plans to release weights publicly, the open/closed gap is shrinking faster than ever—this accelerates global competition, makes sovereign AI feasible for more countries and firms, and reduces the West’s ability to keep frontier models closed.
+— Peter H. Diamandis · 2026-11-01 · guest: Alex Wheezner Gross, Dave Blondon, Sel Ismael, Immad Mustach (Stability AI) · [▶ 56:09](https://www.youtube.com/watch?v=WXELsIk4o0g&t=3369) · `pi-WXELsIk4o0g-04`
+
 ## Related themes
 - [AI governance, regulation & policy](ai-governance-and-policy.md) — parent theme; split off 2026-08-25. Voluntary-review architecture, golden-share proposals, RSI-driven pause requests, biosafety and cybersecurity incident response, and general regulatory philosophy stay there.
 - [Model reviews & benchmarks](model-reviews-and-benchmarks.md) — enterprise trust implications of model export controls
@@ -108,3 +112,4 @@ Graylin concedes export controls on chips constrained Chinese access to leading 
 - [Peter H. Diamandis — US Government Blocks GPT-5.6, Alibaba's AI Theft, and Why OpenAI Is Stalling Their IPO | #267 (2026-06-29)](../episodes/2026/2026-06-29--diamandis--us-govt-blocks-gpt-56-alibaba-ai-theft-ipo.md)
 - [Peter H. Diamandis — The $10B Satellite Empire Putting AI in Orbit, Why Chips Beat Rockets & China's #1 Open Model | #266 (2026-06-26)](../episodes/2026/2026-06-26--diamandis--10b-satellite-empire-ai-in-orbit-ep-266.md)
 - [Peter H. Diamandis — SpaceX IPOs at $2.89T, US Govt Suspends Fable & Mythos 5 (2026-06-18)](../episodes/2026/2026-06-18--diamandis--spacex-ipo-289t-us-govt-suspends-fable-mythos.md)
+- [Peter H. Diamandis — Anthropic’s $2T IPO, Elon Predicts Neocloud Death, and China’s Kimi Catches Up | #306 (2026-11-01)](../episodes/2026/2026-11-01--diamandis--anthropic-s-2t-ipo-elon-predicts-neocloud-death-an.md)

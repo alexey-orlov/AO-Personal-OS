@@ -2,7 +2,7 @@
 
 _status: live theme — AI agents doing go-to-market work: lead qualification, inbound chat, outbound, renewals, marketing ops, and headless CRM_
 _slug: agents-in-gtm-and-revenue-ops_
-_updated: 2026-12-02 · 20 insights from 15 episodes · split 2026-10-25 from Growth, GTM & pricing_
+_updated: 2026-12-02 · 29 insights from 17 episodes · split 2026-10-25 from Growth, GTM & pricing_
 
 ## The throughline
 _Synthesis, not evidence._ Across these cases (chiefly SaaStr's own agent stack), agents win on narrow, recurring GTM tasks — inbound qualification, outbound follow-up, renewals, newsletters, ad ops — at a fraction of human cost, and they work best when the CRM is exposed headlessly so one central agent can orchestrate; the limiting factor is the sales organisation's process quality, not demand.
@@ -107,6 +107,42 @@ related: [Headless integrations let people use CRM data without logging into Sal
 Databricks reports SDR headcount has remained flat while per-rep productivity has soared because AI agents automate account research, personalized outreach, and campaign orchestration. That yields much higher response rates (customized outreach producing 6–10% vs. legacy 1–2%), and another guest cited one SDR generating roughly 400 outbound opportunities per month as an existence proof of how automation scales pipeline.
 — SaaStr AI · 2026-11-01 · guest: Ron Gabrisko (Databricks) · [▶ 12:55](https://www.youtube.com/watch?v=Pb9JiWvxikg&t=775) · `pi-Pb9JiWvxikg-02`
 
+### Precision in GTM targeting requires both granularity and accuracy
+Precision isn't just about more fields — it has two components: granularity (deep, per-team and per-project signals) and accuracy/freshness (low error rates so downstream agents don't amplify mistakes). The speakers demonstrate that a single job posting can reveal team names, migration projects, specific tech (Cosmo DB, Cassandra, Docker, Kubernetes) and likely project leads, and that aggregating every public signal produces a rich account map. This matters because agents acting on noisy data will execute at scale on bad signals, whereas high-precision data gives reliable entry points for reps and automated flows.
+— SaaStr AI · 2026-10-31 · guest: Anthony (Sambal), Amelia · [▶ 4:24](https://www.youtube.com/watch?v=iSZ_uTpziEw&t=264) · `pi-iSZ_uTpziEw-01`
+
+### Public signals (job posts, filings, blogs) let you infer actionable account detail
+Collecting and linking job posts, earnings transcripts, blog posts and podcasts lets you infer what teams do, current projects, tech stack, and likely decision-makers — from one Walmart job post the team inferred a catalog engineering team, a platform migration, NoSQL components, and containerization. That kind of inference gives reps concrete entry points and context for outreach (who to contact, what problem to reference) rather than blind technographic tags. It converts scattered public data into specific, timely reasons to engage an account.
+— SaaStr AI · 2026-10-31 · guest: Anthony (Sambal), Amelia · [▶ 4:43](https://www.youtube.com/watch?v=iSZ_uTpziEw&t=283) · `pi-iSZ_uTpziEw-02`
+
+### Compound errors can collapse usable accuracy to a third or worse
+If company-to-people linking, job-function classification, freshness and level detection each have ~80% accuracy, their errors multiply and can leave you with about 33% effective accuracy across the chain. The presenters aim for far higher per-dimension accuracy (toward 95% end-to-end) because small errors compound, and agents operating on that data will blindly act on incorrect contacts. They illustrate the risk with a real example: enrichment vendors returning the wrong email for a new 'Sam' at Anthropic — a human would reject the implausible result, but an agent would send to it.
+— SaaStr AI · 2026-10-31 · guest: Anthony (Sambal), Amelia · [▶ 8:38](https://www.youtube.com/watch?v=iSZ_uTpziEw&t=518) · `pi-iSZ_uTpziEw-03`
+
+### Daily-refreshing account scores plus contact scores are high-leverage primitives
+Rather than static seasonal scores, the team recommends granular, daily-updated account scoring (size, growth, concentration) and a parallel contact-scoring layer that ranks people by relevance. In their product demo OpenAI is scored across size (team fingerprints), growth (sales headcount +395%, marketing +269%) and concentration (only 5.4% sales headcount), and contact scoring surfaces the top people for reps and marketers. These primitives drive practical outcomes — inbound triage, targeted event invites or ads, territory planning (Knox found 700 previously-missed accounts and doubled its enterprise AE team), and clearer rep entry paths.
+— SaaStr AI · 2026-10-31 · guest: Anthony (Sambal), Amelia · [▶ 9:42](https://www.youtube.com/watch?v=iSZ_uTpziEw&t=582) · `pi-iSZ_uTpziEw-04`
+
+### First‑party CRM data can create far more relevant hooks than third‑party signals
+The team showed a concrete example where their agent pulled a detail — a prospect's home fish tank — from a year‑old meeting transcript stored in the CRM and used it as the subject line to book a meeting. That proves the agent isn't just scraping public profiles; it searches internal meeting notes, Slack and past conversations to surface memorable, trust-building hooks. The implication is that companies often have buried conversational signals in their own CRM that can dramatically improve reply rates if surfaced correctly.
+— SaaStr AI · 2026-10-31 · guest: Richa (Orisell), Steve · [▶ 3:48](https://www.youtube.com/watch?v=wWBzIWyciXE&t=228) · `pi-wWBzIWyciXE-01`
+
+### Sequences are generated and tailored live per contact, not one-size-fits-all
+Instead of creating static cadences, the product 'changes it live for each contact' — choosing different steps and lengths based on the contact's prior activity and available signals. The agent queries a large contact index (they mentioned an 850 million contacts database), prioritizes steps (email, LinkedIn, call) and customizes the plan before sending. That lets teams scale personalization: every prospect sees a tailored path rather than the same templated sequence.
+— SaaStr AI · 2026-10-31 · guest: Richa (Orisell), Steve · [▶ 5:46](https://www.youtube.com/watch?v=wWBzIWyciXE&t=346) · `pi-wWBzIWyciXE-02`
+
+### The agent continuously replans based on real‑time signals and role changes
+The agent watches opens, clicks, LinkedIn interactions and account events and will 'replan the next steps based on what Marcus did' (e.g., accelerate follow-ups if an email is opened quickly). It also tracks live profiles and handles turnover—if a contact moves companies the system will try to find the new address and re-target them at their new employer. That matters because outreach effectiveness depends on recency and relevance; using live signals avoids wasting touches on stale or irrelevant contacts.
+— SaaStr AI · 2026-10-31 · guest: Richa (Orisell), Steve · [▶ 7:27](https://www.youtube.com/watch?v=wWBzIWyciXE&t=447) · `pi-wWBzIWyciXE-03`
+
+### Humans must supervise agents and retain skills agents can't replicate
+They stress that 'Humans have full control over this agent'—users can review, coach and alter plans before or during execution—because agents don't replace higher‑order selling skills. The speakers note SDRs still do the cold calling (their team books 14–16 meetings/week, with roughly a 60/40 voice/LinkedIn split) and hiring now filters for human traits agents can't perform, like live pitch control and dialing for meetings. In short, agents automate research and follow-up but sellers still close and handle phone work.
+— SaaStr AI · 2026-10-31 · guest: Richa (Orisell), Steve · [▶ 5:50](https://www.youtube.com/watch?v=wWBzIWyciXE&t=350) · `pi-wWBzIWyciXE-04`
+
+### Deliverability and mailbox warming are built into the agent stack
+To keep personalized outreach effective, the product integrates multiple vendors to verify emails and 'we have a full SendGrid integrated infrastructure' to warm new mailboxes and distribute send load across primary and secondary accounts. That infrastructure is important because even highly personalized messages fail if they don't land in an inbox or trigger deliverability flags. The team also applies time‑zone awareness to avoid off‑hour sends that hurt response rates.
+— SaaStr AI · 2026-10-31 · guest: Richa (Orisell), Steve · [▶ 9:38](https://www.youtube.com/watch?v=wWBzIWyciXE&t=578) · `pi-wWBzIWyciXE-05`
+
 ## Related themes
 - [Growth, GTM & pricing](growth-gtm-and-pricing.md) — parent; split off 2026-10-25. Distribution, pricing, early-customer acquisition, open-weights economics
 - [Enterprise Sales Strategy & Playbook](enterprise-sales-playbook.md) — human-led enterprise sales execution
@@ -128,3 +164,5 @@ Databricks reports SDR headcount has remained flat while per-rep productivity ha
 - [SaaStr AI — Vercel Took a 10-Person SDR Team Down to 1. The Whole Thing Costs $5,000 a Year. (2026-06-26)](../episodes/2026/2026-06-26--saastr--vercel-10-person-sdr-team-down-to-1.md)
 - [SaaStr AI — The Agents #008: Agents Are Merging, Not Multiplying. Plus, Sam Blond on Why Outbound Isn't Dead. (2026-07-01)](../episodes/2026/2026-07-01--saastr--agents-merging-not-multiplying-sam-blond-outbound.md)
 - [SaaStr AI — The AI-First Seller: How Databricks Rebuilt Its Sales DNA at $190B with CRO Ron Gabrisko (2026-11-01)](../episodes/2026/2026-11-01--saastr--the-ai-first-seller-how-databricks-rebuilt-its-sal.md)
+- [SaaStr AI — Reps Work Around Bad Data. Agents Can't. How We Used Data Science (2026-10-31)](../episodes/2026/2026-10-31--saastr--reps-work-around-bad-data-agents-can-t-how-we-used.md)
+- [SaaStr AI — Half Your CRM Is Wrong: AI Prospecting in a World of 49% Exec Turnover (2026-10-31)](../episodes/2026/2026-10-31--saastr--half-your-crm-is-wrong-ai-prospecting-in-a-world-o.md)
