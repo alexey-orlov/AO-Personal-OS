@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "generatedAt": "2026-12-02T06:51:46.222Z",
+  "runStamp": "20261202T0651-silent",
+  "episodes": [
+    {
+      "videoId": "jDHjR1ScChY",
+      "videoTitle": "Introducing the Every Agent",
+      "videoUrl": "https://www.youtube.com/watch?v=jDHjR1ScChY",
+      "channelName": "Every",
+      "publishedDate": "2026-10-07",
+      "guests": [],
+      "summary": "This short promo introduces Every's 'Every Agent', a Slack-integrated system that lets individuals share their personal AI automations publicly so coworkers can reuse them. The central argument: making prompts and agent workflows visible inside a team lowers adoption friction, standardizes decisions, and converts isolated AI power-users into organization-wide capability.",
+      "insights": [
+        {
+          "headline": "Prompting in public makes AI adoption contagious at work",
+          "detail": "Every Agent is designed so people can 'prompt in public' inside Slack, meaning colleagues watch live use of an individual's AI setup and then copy or adopt it. The transcript argues this visibility is the key barrier to broader adoption — people who see a marketer or CEO use an agent can reproduce that behavior instead of being baffled by a private setup. Making usage observable turns a lone power-user into an on-the-job teacher and accelerates org-wide uptake.",
+          "anchorQuote": "It lets you prompt in public. Your co-workers can see you use",
+          "tSeconds": 64,
+          "link": "https://www.youtube.com/watch?v=jDHjR1ScChY&t=64"
+        },
+        {
+          "headline": "Personal AI setups become sharable, repeatable company systems",
+          "detail": "The speaker gives concrete roles — marketers, CEOs, HR, data scientists — that can package their custom workflows (style-guarded content pipelines, decision-alignment checks, onboarding flows, daily metric summaries) and share them across the company. That means a single expert's Codex or Claude pipeline becomes a company-wide tool, preserving their guardrails and saving others the time of rebuilding the same automation. The non-obvious payoff is not just speed but standardization of quality and decisions.",
+          "anchorQuote": "So, if you're an AI pilled marketer or content manager",
+          "tSeconds": 80,
+          "link": "https://www.youtube.com/watch?v=jDHjR1ScChY&t=80"
+        },
+        {
+          "headline": "Agent features actively keep workflows current and actionable",
+          "detail": "Every Agent includes 'Frontier Alerts' that surface new published articles relevant to workflows and also detects 'open loops' — Slack items you haven't replied to — and nudges you. Those capabilities reduce cognitive load and information drift by pushing timely, actionable signals into the same place you work, so teams stay at the 'edge of AI' without manual monitoring. The combination of proactive alerts and open-loop detection is positioned as a practical productivity multiplier.",
+          "anchorQuote": "The Every Agent also comes with Frontier Alerts.",
+          "tSeconds": 117,
+          "link": "https://www.youtube.com/watch?v=jDHjR1ScChY&t=117"
+        },
+        {
+          "headline": "Agents can orchestrate real-world automation, not just chat replies",
+          "detail": "The speaker recounts installing an iPhone in a fridge to automatically order Diet Dr Pepper via Codex, then wiring that automation into Every Agent so anyone could order from Slack — turning a quirky personal hack into a team-accessible tool. This demonstrates the product isn't limited to text workflows: it can integrate external devices and services to automate supply, onboarding, or other operational tasks. The example shows how sharing such automations moves benefits from one person to the whole office.",
+          "anchorQuote": "I installed my iPhone in the fridge and used",
+          "tSeconds": 27,
+          "link": "https://www.youtube.com/watch?v=jDHjR1ScChY&t=27"
+        }
+      ]
+    }
+  ]
+}
