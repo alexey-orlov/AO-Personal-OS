@@ -4,7 +4,7 @@ Turns the daily `podcast-streaming` digest into a navigable, clustered insight b
 
 ```
 n8n  (05:00 Pacific, cloud) ──PUT JSON──▶  context/knowledge/podcasts/_inbox/<stamp>.json   (Path A capture)
-claude.ai routine (~08:03 Kyiv = 22:03 Pacific, cloud) ─▶  /podcast-insights sweep  → folds into themes/, refreshes index.md, commits
+claude.ai routine (05:03 UTC = 21:03 Pacific in winter, cloud) ─▶  /podcast-insights sweep  → folds into themes/, refreshes index.md, commits
 ```
 
 - **Engine** = the `podcast-insights` skill (`.claude/skills/podcast-insights/SKILL.md`). It routes each insight to a theme (or creates one), dedups/merges across episodes, rewrites only touched theme pages + the index, and updates the ledger. Idempotent; zero-episode days are a no-op.
@@ -35,7 +35,7 @@ Added to **Podcast streaming v3** after `Build Digest` (see `automations/podcast
 Runs the fold in the cloud, laptop-independent. Enable it once (it needs your claude.ai account, so it can't be created from a local CLI session):
 
 1. **Connect the repo:** claude.ai → Settings → Connectors/Integrations → **GitHub** → grant access to `alexey-orlov/AO-Personal-OS`. (This is the gate — the routine can't read/push the repo without it.)
-2. **Create the routine:** claude.ai → **Code → Routines** (scheduled agents) → New → pick the `AO-Personal-OS` repo + `main` branch → **schedule daily 08:03, timezone Europe/Kyiv** (≈1 h after the 07:00 digest) → paste the prompt below.
+2. **Create the routine:** claude.ai → **Code → Routines** (scheduled agents) → New → pick the `AO-Personal-OS` repo + `main` branch → **schedule daily; it runs at 05:03 UTC (cron `3 5 * * *`), set when the digest ran at 07:00 Kyiv.** Since 2026-12-02 the digest runs at 05:00 Pacific (13:00 UTC), so the fold picks each digest up about 16 h later → paste the prompt below.
 3. **Dry-run it once** off-schedule to confirm it reads `_inbox/`, folds, and pushes a `feat(podcasts):` commit; then let the schedule run unattended.
 
 > **Model.** Both cloud routines (daily fold + bi-weekly recluster) share one claude.ai Code **environment** (`env_01BNzuaijoXLrxA9Gfw8k6Wt`), and the model is set on that environment — **not** settable per-routine via the triggers API (a per-trigger `model` is ignored/rejected). Set it once in the claude.ai Code environment settings. **Recommended: Fable 5 (`claude-fable-5`)** — the work is semantic clustering / dedup / anti-generalization judgment (daily) and consequential split/merge restructuring (bi-weekly), both of which want the flagship; daily token volume is small enough (~5–15k in/run) that cost is negligible, so the optimum is the strongest model, not a cheaper one. The two routines can only differ in model if placed in separate environments — not worth it for the pennies involved. The local fallback `run.sh` pins the same model via `PODCAST_MODEL` (default `claude-fable-5`).
