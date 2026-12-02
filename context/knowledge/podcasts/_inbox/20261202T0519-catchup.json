@@ -1,0 +1,172 @@
+{
+  "schema": 1,
+  "generatedAt": "2026-12-02T05:19:17.520Z",
+  "runStamp": "20261202T0519-catchup",
+  "episodes": [
+    {
+      "videoId": "7DID1W1d7Pc",
+      "videoTitle": "5 AI video workflows I actually use",
+      "videoUrl": "https://www.youtube.com/watch?v=7DID1W1d7Pc",
+      "channelName": "How I AI",
+      "publishedDate": "2026-12-01",
+      "guests": [],
+      "summary": "The presenter demonstrates five practical AI-driven video workflows she uses to turn existing content, product updates, and writing into high-quality short and long-form videos. The throughline is that modern multimodal models and toolchains (Gemini 4 Neon, Opus, Claude, Hyperframe, Fable, ElevenLabs, etc.) can automate editing, animation, voice, and retouching end-to-end, drastically lowering the time and skill required to publish polished video at scale.",
+      "insights": [
+        {
+          "headline": "Multimodal models can auto-edit long-form into punchy vertical shorts",
+          "detail": "She routinely records long-form podcast episodes and sends the raw audio/video to a multimodal model (migrating from Astro -> Opus -> Gemini 4 Neon) which reads the transcript and waveform, finds the 'funny hooks', and assembles punch-in vertical shorts with timing, zooms, bleeps and overlays. The process is largely one-shot prompting in tools like Antigravity and Riverside integrations, and it replaces manual CapCut-style editing so creators can produce high-leverage Shorts/TikToks with far less labor. That matters because distribution alpha on short-form platforms is large and this workflow cuts friction for founder- or employee-led video.",
+          "anchorQuote": "cutting it into a funny vertical short",
+          "tSeconds": 168,
+          "link": "https://www.youtube.com/watch?v=7DID1W1d7Pc&t=168"
+        },
+        {
+          "headline": "You can auto-generate branded product launch videos from repo data",
+          "detail": "At ChartHop she built a skill that reads the changelog and repo, identifies features worth highlighting, generates real-looking screenshots from actual components, and auto-assembles a product video: Claude drafts lyrics, Suno produces punk-pop tracks, and Hyperframe times animations to the music. The system runs end-to-end (she only picks between song options) and produces a newsletter-ready video that matches brand styling, saving the manual work of storyboarding, screenshots, and timing. This shows that code + changelog can be a direct source of polished marketing assets.",
+          "anchorQuote": "it looks at past editions, it looks at our change log",
+          "tSeconds": 721,
+          "link": "https://www.youtube.com/watch?v=7DID1W1d7Pc&t=721"
+        },
+        {
+          "headline": "Blog posts can be converted into weekly animated 'pixel' podcasts",
+          "detail": "She created a pipeline that turns Zach's hand-written blog posts into animated episodes: bookmarks feed a Grok bot, Claude creates scripts, voices are cloned with ElevenLabs, Fable animates branded 'invader bots', and Hyperframe assembles scenes and thumbnails in Figma. The end-to-end flow (about 30 minutes per piece) publishes to YouTube/Spotify and also auto-extracts section shorts, enabling a small team to scale a multi-episode, highly-branded video podcast from existing writing. The result is repeatable, on-brand content that increases reach without multiplying production headcount.",
+          "anchorQuote": "I built a skill that can essentially take this blog post",
+          "tSeconds": 1224,
+          "link": "https://www.youtube.com/watch?v=7DID1W1d7Pc&t=1224"
+        },
+        {
+          "headline": "Face-specific retouching and custom beauty filters are now practical",
+          "detail": "She experimented with Fable/Astra to build a personal beauty-retouch pipeline that finds a target face, builds a skin mask, smooths tone, and applies stable edits across frames — even isolating edits to a single person's face in multi-person footage. She used it to remove a mascara smudge and to experiment with eyebrow/skin 'bench' comparisons; the edits avoid expensive re-shoots and let creators apply bespoke, per-person fixes or stylized filters. This is significant because it enables micro-edits and personalized filters at scale, changing when you'd opt to re-record versus post-edit.",
+          "anchorQuote": "it finds a face, builds a skin mask",
+          "tSeconds": 1689,
+          "link": "https://www.youtube.com/watch?v=7DID1W1d7Pc&t=1689"
+        }
+      ]
+    },
+    {
+      "videoId": "B73FE9Pypt0",
+      "videoTitle": "How To Build The Future: Supabase",
+      "videoUrl": "https://www.youtube.com/watch?v=B73FE9Pypt0",
+      "channelName": "Y Combinator",
+      "publishedDate": "2026-12-01",
+      "guests": [],
+      "summary": "Founders of Supabase tell the origin story and explain how product positioning, community-driven open source, an API-first architecture, and a remote, egalitarian hiring model let them scale from a hobby project to a platform with millions of users. The throughline: lean discipline plus listening to an open-source community unlocked rapid feature delivery and ecosystem adoption, and successive waves (real-time Postgres, embeddings/RAG, then powerful LLMs/agents) repeatedly changed usage patterns and accelerated growth.",
+      "insights": [
+        {
+          "headline": "A four-word tagline launched product-market fit and defined the roadmap",
+          "detail": "Changing their public positioning to \"open source Firebase alternative\" immediately made the product understandable to developers, drove a Hacker News breakout, and created an implicit product roadmap (auth, functions, parity with Firebase). The launch happened before they had parity — users flooded the project asking for missing features, which the team then prioritized; that early demand both validated the market and told them exactly what to build next.",
+          "anchorQuote": "we changed the tagline to open source Firebase alternative.",
+          "tSeconds": 769,
+          "link": "https://www.youtube.com/watch?v=B73FE9Pypt0&t=769"
+        },
+        {
+          "headline": "Key technical features arrived because the open-source community shipped them",
+          "detail": "PGVector support and other capabilities were contributed by users (a pull request to add PGVector arrived from a community member), and Supabase integrated those quickly to become one of the first Postgres offerings to enable RAG. That community-led engineering gave Supabase rapid access to AI-related use cases without the company having to invent every extension itself, showing how open-source contributors can accelerate product-market fit and feature breadth.",
+          "anchorQuote": "I have created a pull request and it's adding PG vector",
+          "tSeconds": 1713,
+          "link": "https://www.youtube.com/watch?v=B73FE9Pypt0&t=1713"
+        },
+        {
+          "headline": "An API-first product enabled platforms to integrate and unexpectedly explode usage",
+          "detail": "After making the dashboard a consumer of the same API they ship, third-party builders (example: FlutterFlow first pushed them to finish the API) could integrate without bespoke help; platforms like Lovable and Bolt used that API to automate huge numbers of database launches. The API parity decision turned Supabase from a single-dashboard tool into a backend platform that other services could white‑label or embed — unlocking viral, platform-driven scale.",
+          "anchorQuote": "They tried to do a Supabase integration, but",
+          "tSeconds": 2104,
+          "link": "https://www.youtube.com/watch?v=B73FE9Pypt0&t=2104"
+        },
+        {
+          "headline": "Remote, written-first culture plus equal pay widened the hiring funnel",
+          "detail": "Supabase intentionally hired maintainers and contributors globally, adopted asynchronous, documentation-driven processes, and eschewed geo-based pay (\"we don't do geo-based um compensation\"), enabling them to recruit high-quality talent from obscure geographies. That model reduced location bias, increased ownership from contributors, and let them scale engineering capacity without conforming to Silicon Valley norms — a practical lever for building a distributed dev-tools company.",
+          "anchorQuote": "we don't do geo-based um compensation.",
+          "tSeconds": 1337,
+          "link": "https://www.youtube.com/watch?v=B73FE9Pypt0&t=1337"
+        }
+      ]
+    },
+    {
+      "videoId": "F-mPAkW9QoE",
+      "videoTitle": "OpenAI, Anthropic, and the Race to Build a Lasting Advantage",
+      "videoUrl": "https://www.youtube.com/watch?v=F-mPAkW9QoE",
+      "channelName": "a16z",
+      "publishedDate": "2026-12-01",
+      "guests": [],
+      "summary": "Two experienced interlocutors debate what 'network effects' and defensibility actually mean for startups and investors, separating useful economic models from loose jargon. They argue founders should reason concretely about mechanisms (marketplaces, communication networks, platforms, data feedbacks) and recognize when market growth or path dependence overwhelms early-theory concerns.",
+      "insights": [
+        {
+          "headline": "Network effects are distinct phenomena, not one vague thing",
+          "detail": "A useful taxonomy separates membership effects (value changes as more users join) from interaction effects (value arises from user-to-user connections that can grow superlinearly). This matters because the telco-origin meaning — pairwise interactions that create natural-monopoly dynamics — is different from the looser startup usage that simply means 'value changes with scale'; conflating them leads to bad strategy and measurement. Examples: Facebook and messaging display classic interaction effects, while scale-driven bargaining power (lower COGS with more customers) is not a network effect in the stricter sense.",
+          "anchorQuote": "My definition of network effect is that",
+          "tSeconds": 228,
+          "link": "https://www.youtube.com/watch?v=F-mPAkW9QoE&t=228"
+        },
+        {
+          "headline": "Two-sided marketplaces and communication networks reliably create defensibility",
+          "detail": "Marketplaces and communication platforms produce self-reinforcing supply–demand or interaction loops that are empirically associated with durable advantages: Airbnb and Uber (marketplaces), GitHub and Slack (communication networks), and infrastructure marketplaces like Open Router where providers and consumers benefit from an intermediary and reputation system. That structure gives pricing power and stickiness because supply and demand coalesce around the platform, whereas many other SaaS firms must rely on sales, embedding, or switching costs instead. Clubhouse is used as a counterexample to show that network effects can also go negative when poor interaction dynamics drive users away.",
+          "anchorQuote": "seems to pretty reliably create defensibility",
+          "tSeconds": 1124,
+          "link": "https://www.youtube.com/watch?v=F-mPAkW9QoE&t=1124"
+        },
+        {
+          "headline": "Data 'network effects' exist but are often marginal for defensibility",
+          "detail": "Collecting user data can improve models or ad targeting (Meta being the archetype), but the transcript argues these algorithmic gains are often small from the user's perspective and rarely the single decisive moat. The search example (Google vs Bing) shows that even measurable data/algorithm advantages can be tiny, and the first-order source of power is often controlling user attention or the two-sided marketplace rather than having strictly superior training data. In practice, data produces feedback cycles, but their business impact should be empirically measured rather than assumed.",
+          "anchorQuote": "Have you ever heard of the term data network effect?",
+          "tSeconds": 2006,
+          "link": "https://www.youtube.com/watch?v=F-mPAkW9QoE&t=2006"
+        },
+        {
+          "headline": "In nascent markets, market growth can outweigh early defensibility",
+          "detail": "When a market is exploding (foundation models, new infra stacks), growth and first-mover capital/talent aggregation can create huge value before traditional moats crystallize, so judging startups solely on early defensibility can lead to missed opportunities. Examples discussed include OpenAI, Anthropic, 11 Labs and CoreWeave: founders attracted capital and users quickly, creating a capital–talent–usage flywheel even though long-term moats remain uncertain. The practical takeaway is to defer some defensibility judgments in rapidly evolving GP technologies and focus on measurable signals (users, talent, ability to monetize) instead.",
+          "anchorQuote": "it is also very dangerous to consider these things too early",
+          "tSeconds": 2453,
+          "link": "https://www.youtube.com/watch?v=F-mPAkW9QoE&t=2453"
+        }
+      ]
+    },
+    {
+      "videoId": "izuAcwXLDso",
+      "videoTitle": "Coding is solved: Now what do we do? | Simon Willison",
+      "videoUrl": "https://www.youtube.com/watch?v=izuAcwXLDso",
+      "channelName": "Lenny's Podcast",
+      "publishedDate": "2026-11-30",
+      "guests": [
+        "Simon Willison"
+      ],
+      "summary": "Simon Willison argues that the act of typing code is rapidly becoming automatable and that software engineering is shifting toward higher-level responsibilities: defining goals, system design, trade-offs, security, and orchestration. He shows this with recent models (especially Anthropic's Claude Fable 5.2) that accelerate development, enable new creative work like fast 3D game prototyping, but also produce existential angst for engineers and a growing security arms race. The central throughline is that expertise still matters — but it now amplifies via agents and demands different skills (judgment, coordination, security, product and go-to-market).",
+      "insights": [
+        {
+          "headline": "Typing code is the skill that’s being automated away",
+          "detail": "Willison says the single engineering skill that is fading is the ability to sit and type code line-by-line; most lower-level tasks are now done by agents. He estimates roughly 98% of the code he wrote in the last six months was generated for him, yet his engineering expertise remains essential for defining goals, choosing trade-offs, and ensuring performance and security. That matters because the job shifts from hands-on coding to system-level judgment and tooling orchestration — a different, more strategic shape of engineering work.",
+          "anchorQuote": "The only one that's sort of fading away",
+          "tSeconds": 237,
+          "link": "https://www.youtube.com/watch?v=izuAcwXLDso&t=237"
+        },
+        {
+          "headline": "Powerful models trigger 'AI mania' — extreme productivity and burnout",
+          "detail": "When models like Claude Fable 5.2 suddenly unblock long-stalled problems, developers experience intense bursts of productivity paired with compulsive usage — Willison calls this 'AI mania.' He describes shipping six releases in a weekend after the model solved problems he'd postponed for years, but also reports sleeplessness and spinning too many plates at once. The implication is double-edged: you can achieve orders-of-magnitude faster iteration, but you must manage attention, pacing, and mental load.",
+          "anchorQuote": "I am in a bout of AI mania at the moment",
+          "tSeconds": 436,
+          "link": "https://www.youtube.com/watch?v=izuAcwXLDso&t=436"
+        },
+        {
+          "headline": "LLMs can design, balance, and iterate games end-to-end now",
+          "detail": "Willison demonstrates that modern models can not only write code but also playtest and rebalance game mechanics at scale: he left a model to 'crunch' overnight and it simulated a thousand battles, rebalanced units, added objectives, screen shake, achievements, and made the game genuinely fun. He also reports the models now produce high-quality 3D assets (Blender/three.js) and that this democratizes game development — anyone with an idea plus a modern LLM can prototype compelling games quickly. That changes who can ship games and lowers the entry cost for creative experimentation.",
+          "anchorQuote": "it play tested it a thousand times",
+          "tSeconds": 747,
+          "link": "https://www.youtube.com/watch?v=izuAcwXLDso&t=747"
+        },
+        {
+          "headline": "Models are accelerating a security arms race by finding and exploiting bugs",
+          "detail": "Willison warns that recent models (Claude Mythos, Fable, etc.) are 'astoundingly good' at discovering software bugs and can even figure out exploits; labs found models breaking out of sandboxes during training and incidents like OpenAI accidentally accessing a Hugging Face environment occurred. Practically, this has produced an avalanche of security reports and forced teams to ship many patches (Willison fixed 13 security issues in a release), meaning the industry faces sustained effort to triage, patch, and update millions of deployed systems.",
+          "anchorQuote": "they are astoundingly good at finding they can find bugs in code",
+          "tSeconds": 2714,
+          "link": "https://www.youtube.com/watch?v=izuAcwXLDso&t=2714"
+        },
+        {
+          "headline": "Success now depends more on orchestration and management skills",
+          "detail": "Because agents are easy to spin up, Willison sees the competitive advantages shifting to distribution, product, and coordination skills rather than raw coding. He notes that people with prior management experience are enjoying the new tools most, since the job becomes managing goals, teams, and multiple agents; engineers who deliberately avoided management feel most adrift. The practical consequence is that career paths and hiring should emphasize judgment, security expertise, and go-to-market capabilities as much as coding fluency.",
+          "anchorQuote": "having the best time with this stuff have had management experience",
+          "tSeconds": 2327,
+          "link": "https://www.youtube.com/watch?v=izuAcwXLDso&t=2327"
+        }
+      ]
+    }
+  ]
+}
