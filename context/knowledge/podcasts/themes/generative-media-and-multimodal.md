@@ -151,6 +151,22 @@ She created a pipeline that turns Zach's hand-written blog posts into animated e
 She experimented with Fable/Astra to build a personal beauty-retouch pipeline that finds a target face, builds a skin mask, smooths tone, and applies stable edits across frames — even isolating edits to a single person's face in multi-person footage. She used it to remove a mascara smudge and to experiment with eyebrow/skin 'bench' comparisons; the edits avoid expensive re-shoots and let creators apply bespoke, per-person fixes or stylized filters. This is significant because it enables micro-edits and personalized filters at scale, changing when you'd opt to re-record versus post-edit.
 — How I AI · 2026-12-01 · guest: — · [▶ 28:09](https://www.youtube.com/watch?v=7DID1W1d7Pc&t=1689) · `pi-7DID1W1d7Pc-04`
 
+### Treat AI as a collaborative virtual writer room, not a replacement
+Graver recommends building a ‘who I am as a writer’ document and then treating models like Claude or ChatGPT as conversation partners that you iterate with, not autopilots that finish your work. He gives concrete workflow examples: asking Claude whether an idea fits your voice, having it produce pitch-level diagnostics, and using it to simulate focus groups or suggest platforms where an audience exists. This matters because AI surfaces options and speeds revision, but it rarely supplies the personal quirks (the Homer Simpson improvisation example) that make art memorable.
+— Every · 2026-11-01 · guest: Fred Graver · [▶ 13:30](https://www.youtube.com/watch?v=lE-a6pNmTso&t=810) · `pi-lE-a6pNmTso-01`
+
+### Use expert-built plugins to codify best practices and avoid AI slop
+Plugins like Compound Writing (Katie Parrot) and engineering tools by Kieran Classen package domain expertise into repeatable steps so non‑experts can follow best practices safely. Graver argues these rails prevent ‘AI slop’—glossy but shallow output—by enforcing checklists, plans, and review loops (plan → build → review) used by professionals. The implication is that the highest leverage use of AI is often encoding professional workflows, not replacing judgment: you defer low‑level steps to vetted experts and keep strategic control.
+— Every · 2026-11-01 · guest: Fred Graver · [▶ 15:34](https://www.youtube.com/watch?v=lE-a6pNmTso&t=934) · `pi-lE-a6pNmTso-02`
+
+### AI should power a circular loop: ideation, production, and marketing
+He breaks creative work into three interconnected stages—ideation/architecture, production (pre‑prod, animation, editing), and audience reach/marketing—and recommends using AI at every node while keeping the process circular so insights flow back into iteration. Examples include using AI to storyboard or animate parts of a show, AB‑testing and rewriting trailers hour‑by‑hour to predict ticket intent, and pre‑selling concepts via proxy trailers. The non‑obvious claim is that AI’s value multiplies when teams close the loop (marketing informs writing early, production feeds design) rather than treating outreach as an afterthought.
+— Every · 2026-11-01 · guest: Fred Graver · [▶ 20:41](https://www.youtube.com/watch?v=lE-a6pNmTso&t=1241) · `pi-lE-a6pNmTso-03`
+
+### You must 'empty out' your voice before feeding AI
+Before you hand anything to models, Graver urges creators to deeply externalize their knowledge—dump ideas, influences, constraints, and priorities into documents—because AI tends toward the mean and will not invent your unique obsessions. He advises spending days writing by hand or voice to capture the idiosyncratic details that distinguish your work, then use AI to expand, test, and mediate production tradeoffs. Without that inward work you risk following AI’s default recommendations instead of using it to amplify a distinct point of view.
+— Every · 2026-11-01 · guest: Fred Graver · [▶ 27:20](https://www.youtube.com/watch?v=lE-a6pNmTso&t=1640) · `pi-lE-a6pNmTso-04`
+
 ## Related themes
 - [AI agents & applications](ai-agents-and-applications.md) — parent theme; agent deployment and integration use cases
 - [Model reviews & benchmarks](model-reviews-and-benchmarks.md) — the "last 10%" reliability wall recurs across code and video generation
@@ -174,3 +190,4 @@ She experimented with Fable/Astra to build a personal beauty-retouch pipeline th
 - [Every — LIVE: OpenAI DevDay 2026 (2026-10-01)](../episodes/2026/2026-10-01--every--live-openai-devday-2026.md)
 - [Every — LIVE: DevDay 2026 (2026-10-01)](../episodes/2026/2026-10-01--every--live-devday-2026.md)
 - [How I AI — 5 AI video workflows I actually use (2026-12-01)](../episodes/2026/2026-12-01--howiai--5-ai-video-workflows-i-actually-use.md)
+- [Every — Can You Use AI To Make Good Art? — With Fred Graver (2026-11-01)](../episodes/2026/2026-11-01--every--can-you-use-ai-to-make-good-art-with-fred-graver.md)
