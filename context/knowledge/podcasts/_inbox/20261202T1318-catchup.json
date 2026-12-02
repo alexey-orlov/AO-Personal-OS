@@ -1,0 +1,174 @@
+{
+  "schema": 1,
+  "generatedAt": "2026-12-02T13:18:06.940Z",
+  "runStamp": "20261202T1318-catchup",
+  "episodes": [
+    {
+      "videoId": "2e0fJekCBxk",
+      "videoTitle": "We Built An AI Coworker At YC That You Can Use For Free",
+      "videoUrl": "https://www.youtube.com/watch?v=2e0fJekCBxk",
+      "channelName": "Y Combinator",
+      "publishedDate": "2026-11-29",
+      "guests": [],
+      "summary": "The video demos QM, an open-source AI 'coworker' built at YC that integrates into Slack and internal systems, lets teams pick which model to run, and gives agents explicit goals and compute budgets. The throughline is that model-agnostic agents plus per-user scopes and enforced work budgets unlock real productivity for technical and non-technical staff, but they still need high-level human guidance to avoid short-term, brittle fixes.",
+      "insights": [
+        {
+          "headline": "An AI coworker can act inside Slack and your production systems",
+          "detail": "QM can be invoked like a teammate inside Slack—users tag it, assign it to a job, and it works within per-employee 'scopes' and shared projects so collaborators see each other's work. Because QM can connect to systems like Gmail and an internal database and expose small apps, non-engineers were able to run the hackathon application workflow without a developer writing glue code. That makes the agent behave like an actionable, trusted assistant rather than a read-only tool.",
+          "anchorQuote": "QM, can you take a look for us?",
+          "tSeconds": 225,
+          "link": "https://www.youtube.com/watch?v=2e0fJekCBxk&t=225"
+        },
+        {
+          "headline": "Model-agnostic agents let teams switch providers to bypass limits",
+          "detail": "QM is not tied to a single provider: teams can run Astro, Anthropic, Gemini, or open-source models and switch between them as needed. The hosts give the example that Anthropic refused a malicious request (creating a virus), and being able to pivot to another model or provider is useful for legitimate frontier research or cybersecurity tasks that some providers block. This flexibility matters because it reduces dependency-on-policy decisions at a single vendor and enables use cases otherwise prevented by one provider's filters.",
+          "anchorQuote": "it's not tied to any of the any of the big labs",
+          "tSeconds": 275,
+          "link": "https://www.youtube.com/watch?v=2e0fJekCBxk&t=275"
+        },
+        {
+          "headline": "Enforcing a time/compute budget produces much deeper agent work",
+          "detail": "QM supports explicit 'goals' and a grind/budget setting that forces an agent to spend a minimum amount of thinking/compute on a task; the team showed that asking an agent to spend at least 30 minutes produced a 700-line diff versus a 180-line diff without the budget. The larger output isn’t automatically correct—human review is still required—but the budgeted run explored many more avenues and demonstrates a practical way to 'token‑max' for higher-value outputs. For organizations, that means paying more for compute can yield disproportionate leverage if you then optimize for cheaper runtimes later.",
+          "anchorQuote": "you should just spend like at least 30 minutes thinking about it",
+          "tSeconds": 346,
+          "link": "https://www.youtube.com/watch?v=2e0fJekCBxk&t=346"
+        },
+        {
+          "headline": "Agents create short-term band-aid fixes without long-term context",
+          "detail": "Because agents are typically trained to solve discrete evals, they tend to optimize immediate fixes and ignore long-lived architecture consequences, producing code that can break months later. The team combats this with a 'master spec'—a high-level vision and system context that orients agents to the product's longer-term goals—and by keeping humans in the loop as managers who set priorities and review system-level decisions. This highlights that agent orchestration changes engineering work: more systems-level guidance and oversight, less pure low-level coding.",
+          "anchorQuote": "agents will go and try to do like the exact thing",
+          "tSeconds": 599,
+          "link": "https://www.youtube.com/watch?v=2e0fJekCBxk&t=599"
+        }
+      ]
+    },
+    {
+      "videoId": "svdww-tW3Ys",
+      "videoTitle": "Longevity Update: Age Reversal Timelines, GLP-1s vs. AI, and the First Human Trials | David Sinclair",
+      "videoUrl": "https://www.youtube.com/watch?v=svdww-tW3Ys",
+      "channelName": "Peter H. Diamandis",
+      "publishedDate": "2026-11-29",
+      "guests": [
+        "David Sinclair (Harvard Medical School)"
+      ],
+      "summary": "David Sinclair explains his information-theory view of aging and updates on interventions aimed at slowing, stopping, and reversing age-related decline. He covers ER100, a gene-therapy trial that delivered OSK reprogramming genes to retinal cells with encouraging early safety/efficacy signals, and SL100, a small-molecule cocktail that produced substantial rejuvenation in mice and could become an inexpensive pill for humans. He also discusses how AI is accelerating drug discovery, the economic upside of longevity, and broader ethical/societal implications.",
+      "insights": [
+        {
+          "headline": "First-in-human epigenetic reprogramming (ER100) shows encouraging safety and signals",
+          "detail": "ER100 is an AAV gene therapy delivering three Yamanaka-derived factors (OSK) to retinal ganglion cells; it was developed from the same construct that reversed blindness in mice and primates. The Phase 1 safety trial used very low doses and, although designed only to test safety, produced visual improvements in at least two of the first three treated patients—an outcome Sinclair calls “encouraging.” This demonstrates a path from cell experiments to mice to monkeys to humans and validates the idea that partial epigenetic reprogramming can be applied safely in people.",
+          "anchorQuote": "So ER 100 stands for epigenetic restoration 100.",
+          "tSeconds": 937,
+          "link": "https://www.youtube.com/watch?v=svdww-tW3Ys&t=937"
+        },
+        {
+          "headline": "A cheap pill (SL100) could democratize age reversal if mouse results translate",
+          "detail": "Sinclair's lab discovered a three-molecule cocktail (SL100) that mimics safe aspects of Yamanaka reprogramming and, when given to accelerated-aging mice three days a week for a month, restored vigor and produced roughly a 35% lifespan extension in their experiments. The goal is to replace the cocktail with a single optimized small molecule via AI-driven screening so the therapy can be manufactured and distributed at scale (Sinclair estimates a future cost on the order of hundreds of dollars per month rather than six-figure gene-therapy prices). If SL100-like molecules work in humans, they would drastically lower the cost and widen access to rejuvenation therapies.",
+          "anchorQuote": "we see them live 35% longer",
+          "tSeconds": 2050,
+          "link": "https://www.youtube.com/watch?v=svdww-tW3Ys&t=2050"
+        },
+        {
+          "headline": "Aging is epigenetic information loss, not immutable DNA damage",
+          "detail": "Sinclair's 'information theory of aging' frames aging as progressive loss of the epigenetic instructions that tell genes when to be on or off, while the underlying DNA sequence remains intact. He and colleagues induced 'epigenetic noise' in mice and reproduced aging phenotypes, then used reprogramming to reset cells toward youthful patterns; experiments have reversed blindness, improved tissues in Alzheimer's and ALS models, and—most recently—produced promising primate and preliminary human data. The theory matters because it implies that rejuvenation is a recoverable software-like reset rather than an intractable hardware failure.",
+          "anchorQuote": "His central thesis is called the information theory of aging,",
+          "tSeconds": 252,
+          "link": "https://www.youtube.com/watch?v=svdww-tW3Ys&t=252"
+        },
+        {
+          "headline": "Partial reprogramming can normalize cancer cells and restore lost memories",
+          "detail": "Applying reprogramming signals can push cancer cell lines back toward a normal identity so they stop proliferating or self-destruct; Sinclair reports over half of tested cancer cell lines were slowed or killed in experiments and single-cell RNA-seq showed cells moving to a more normal transcriptional state. Likewise, targeted reprogramming in the hippocampus has restored memory in mouse Alzheimer models (replicated by other groups), indicating the same intervention class could treat both cancer and neurodegeneration by restoring proper cellular identity and function.",
+          "anchorQuote": "the information theory predicts that cancer cells will regain their identity,",
+          "tSeconds": 3171,
+          "link": "https://www.youtube.com/watch?v=svdww-tW3Ys&t=3171"
+        }
+      ]
+    },
+    {
+      "videoId": "xdcC1VjJ4jU",
+      "videoTitle": "The 7% Alive for the Singularity, Curing All Disease & Bringing Back the Dead | Thanksgiving EP #316",
+      "videoUrl": "https://www.youtube.com/watch?v=xdcC1VjJ4jU",
+      "channelName": "Peter H. Diamandis",
+      "publishedDate": "2026-11-27",
+      "guests": [
+        "Dr. Dawn Muse-Adams (Fountain Life)"
+      ],
+      "summary": "A Thanksgiving-themed episode where four hosts share formative failures, people they wish they'd thanked, and what they’re grateful for while arguing that we’re on the cusp of transformative technological milestones. The conversation centers on optimism about near-term biotech and longevity breakthroughs (including in-silico cures), speculative ideas about resurrecting past life via future tech, and practical notes on how adversity shaped each host’s career.",
+      "insights": [
+        {
+          "headline": "Bulk in-silico cures for most diseases are imminent",
+          "detail": "Alex claims that within a short horizon—potentially a year or two—we'll see bulk, in-silico generated cures for a large fraction of diseases (he mentions the top 5,000). He argues the computational and biological toolchains have matured to the point that discovery can scale digitally, which would dramatically reduce the ~150,000 deaths that occur globally every day and shift medicine from late detection to rapid, designed cures.",
+          "anchorQuote": "we're going to see bulk in silico cures for substantially every disease",
+          "tSeconds": 560,
+          "link": "https://www.youtube.com/watch?v=xdcC1VjJ4jU&t=560"
+        },
+        {
+          "headline": "The singularity’s killer app could be resurrecting past life",
+          "detail": "Alex invokes Russian cosmists (Tsiolkovsky, Fyodorov) to suggest a bold long-term goal for advanced computation and physics: resurrecting every person and non-human organism in our past light cone via computational archaeology and future physical methods. He frames this as a plausible cultural driver for extreme-scale projects (e.g., Dyson swarms) and argues it’s a non-obvious, high-ambition use-case for future exponential tech beyond entertainment and commerce.",
+          "anchorQuote": "go back and not just thank every person",
+          "tSeconds": 1243,
+          "link": "https://www.youtube.com/watch?v=xdcC1VjJ4jU&t=1243"
+        },
+        {
+          "headline": "Only ~7% of all humans who ever lived are alive today — a unique historical vantage",
+          "detail": "The hosts note an estimate that roughly 7% of all people who have ever lived are alive now, and use that fact to underline how rare and consequential our moment is for steering technological change. The argument is that this small overlap of humanity with accelerating tech gives current actors disproportionate responsibility to choose optimistic, constructive narratives instead of dystopian ones.",
+          "anchorQuote": "approximately 7% of all humans who've ever lived are alive right now",
+          "tSeconds": 2922,
+          "link": "https://www.youtube.com/watch?v=xdcC1VjJ4jU&t=2922"
+        },
+        {
+          "headline": "Comprehensive screening finds hidden cancers in a nontrivial share of healthy-seeming people",
+          "detail": "Fountain Life’s Chief Medical Officer reports that their screening program using full-body MRI and early-detection tools finds occult cancers in about 3.3% of members who believed they were healthy. The point: earlier, proactive screening meaningfully increases curability, but mainstream insurance and care pathways lag behind these preventive technologies—so private programs are currently identifying treatable disease earlier than conventional care.",
+          "anchorQuote": "have a cancer in their body they don't know",
+          "tSeconds": 2115,
+          "link": "https://www.youtube.com/watch?v=xdcC1VjJ4jU&t=2115"
+        }
+      ]
+    },
+    {
+      "videoId": "HnUtw3IWT3k",
+      "videoTitle": "Gemini 4 Neon beat GPT-6.2 and Claude in my 25-task AI benchmark",
+      "videoUrl": "https://www.youtube.com/watch?v=HnUtw3IWT3k",
+      "channelName": "How I AI",
+      "publishedDate": "2026-11-26",
+      "guests": [],
+      "summary": "The host ran an expanded 25-task How I AI benchmark across writing, coding, creative, video, assistant and prototyping tasks and found Google’s Gemini 4 Neon surprisingly outperformed GPT-6.2 and Anthropic’s models. The episode explains how the benchmark evolved (coding no longer differentiates models), why creative/video/prototyping tasks reveal real differences, and why usability/cost matters as much as raw capability.",
+      "insights": [
+        {
+          "headline": "Gemini 4 Neon outscored GPT‑6.2 and Claude across the full benchmark",
+          "detail": "In the 25-task How I AI benchmark Neon ranked highest overall — not just narrowly but across creative, video, and prototyping categories. The host says Neon was the top performer in blind tastings and LLM-as-judge evaluations, and it was also among the least expensive options, giving it a strong performance-to-cost advantage.",
+          "anchorQuote": "but I was shocked to see Gemini 4 neon",
+          "tSeconds": 199,
+          "link": "https://www.youtube.com/watch?v=HnUtw3IWT3k&t=199"
+        },
+        {
+          "headline": "Coding no longer separates models — creative/video tasks do",
+          "detail": "The host found that for everyday software engineering tasks nearly every model performs well, so coding ceased to be a reliable differentiator; Astra edged others slightly on coding but the gap was tiny. To surface differences she expanded the benchmark into creative and video tasks (SVGs, thumbnails, animation), where models like Fable and Neon showed clear qualitative advantages.",
+          "anchorQuote": "Every model is good. They're all intelligent. They can all code.",
+          "tSeconds": 607,
+          "link": "https://www.youtube.com/watch?v=HnUtw3IWT3k&t=607"
+        },
+        {
+          "headline": "Usability (annoyance) changes practical model choice as much as accuracy",
+          "detail": "She built an 'Annoyance Bench' that analyzes turn-by-turn sessions to measure how often she felt frustrated or had to hand work back to the agent; GPT‑6.2 Soul scored highest on annoyance (12.8/100 messages), while Opus 5.5 was surprisingly pleasant to use. This shows that two models with comparable outputs can be chosen or rejected based on day-to-day interaction quality, not only benchmark scores.",
+          "anchorQuote": "I added the Claire Annoyance Bench",
+          "tSeconds": 444,
+          "link": "https://www.youtube.com/watch?v=HnUtw3IWT3k&t=444"
+        },
+        {
+          "headline": "Performance, cost, and latency create real tradeoffs when choosing models",
+          "detail": "Fable 5 II delivered standout video capabilities but is over twice as expensive as most other models, making it a niche choice for heavy video use. Neon delivered best-in-class outputs at low cost but has slow synchronous behavior (the host calls its background 'anti-gravity' slow), while Opus 5.5 is fast and pleasant to use despite not always winning blind quality ratings.",
+          "anchorQuote": "over twice as expensive as most of the other models.",
+          "tSeconds": 504,
+          "link": "https://www.youtube.com/watch?v=HnUtw3IWT3k&t=504"
+        },
+        {
+          "headline": "Neon pulled ahead most clearly on prototypes and dense UI layouts",
+          "detail": "Across five prototyping tasks (homepage redesign, course portal, family home screen, benchmark runner, podcast production app) Neon and Opus 5.5 consistently produced the best prototypes, with Neon showing strong sense of dense UI and layout 'bones'. The host suggests this may reflect Google’s training/data bias toward building many dense UIs, which makes Neon especially good for product and prototyping work.",
+          "anchorQuote": "prototypes are really where Neon pulled ahead of the pack",
+          "tSeconds": 1421,
+          "link": "https://www.youtube.com/watch?v=HnUtw3IWT3k&t=1421"
+        }
+      ]
+    }
+  ]
+}
