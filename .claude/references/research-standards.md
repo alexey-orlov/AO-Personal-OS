@@ -154,6 +154,11 @@ notes, Telegram research summaries. Distilled from his Claude-Chat instructions
 
 - Proceed by default; state assumptions inline for small ambiguities. Ask at most ONE
   tight question, and only where a wrong guess forces a rebuild.
+- **Show a usable result as soon as the first research wave lands, and size the checks to the stakes**
+  (Alex, 2026-12-02, on the English-coach search: about 70 minutes of status lines and no table, then "Пора
+  заканчивать… можно ускориться"). A personal choice (a tutor, a tool, a service) needs one research wave and a
+  quick check of the top few; the full gate (an independent scorer per group, a second pass on every row) is for
+  work others act on. Put a first-cut table in chat within about 20 minutes, marked unverified, and refine it after.
 - Re-read existing artefacts before editing — don't act on memory.
 - Flag, don't silently fix: name typos, contradictions, or wrong references in the request
   before proceeding.
