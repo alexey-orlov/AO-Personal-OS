@@ -20,6 +20,8 @@ The kit holds the procedure, the rules and the builder, one home each. Read them
 - Output: the offering's `Use-case videos/` folder (MP4 + SRT); work files and QA stills in `~/.local/share/usecase-video/work/<slug>/`.
 
 Hard limits, whatever the use case:
+- Build the scenario on the use case's own references: the companies' stories, product pages, articles and demo videos linked from its source row. Mirror what triggers the work, the data sources and formats, the questions engineers ask, and the output (TAILORING step 1).
+- Realism is part of the value: every data source, the request, the hypotheses and the output look like the real thing, and a viewer who knows nothing about the domain can follow it (TAILORING, "Realism is part of the value").
 - Synthetic demo data only, made consistent as a set. No customer mark on screen. The demo keeps its "Simulated session · synthetic data" tag, and the closing footnote says the voice is AI-generated (OpenAI's terms).
 - Ask Alex before any download (each file's name, source page and size). Stock comes from Pexels or Pixabay only. Keep trimmed copies in the kit's `media/`.
 - The voice reads the OpenAI key from Keychain (`OPENAI_API_KEY`); never ask for the key in chat. To store it, give him the `read -rs` line from the kit README.
