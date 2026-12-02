@@ -95,7 +95,10 @@ notes, Telegram research summaries. Distilled from his Claude-Chat instructions
   Before delivering, merge rows that are the same scene in another industry (queues at an airport, a
   till and a warehouse are one row) and name the industries in their own column. Each problem is a
   concrete everyday scene (who, what goes wrong, what it costs); each solution says what the person
-  can now do and what changes. Translate or drop trade terms (PLC, takt, OEE, BIM, recall). The
+  can now do and what changes. Translate or drop trade terms (PLC, takt, OEE, BIM, recall). A catalog of
+  cases or agents keeps one vivid one-line **idea** column (the essence a busy reader can repeat) beside its
+  structured fields, so a strict frame of task, context and flow doesn't wash the point out (Alex, 2026-12-01, on
+  the agents-in-practice table). The
   tangibility rule in `client-documents.md` holds for internal tables too. Any fit or rating column
   is a closed vocabulary (named components in a fixed order, or ✗), never a free-form comment, and a
   weak, hosting-only or far-fetched fit is ✗, not a hedged "Low" (Alex, same day, on the Oracle-fit
