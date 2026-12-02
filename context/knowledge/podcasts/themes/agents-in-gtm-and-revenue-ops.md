@@ -2,7 +2,7 @@
 
 _status: live theme — AI agents doing go-to-market work: lead qualification, inbound chat, outbound, renewals, marketing ops, and headless CRM_
 _slug: agents-in-gtm-and-revenue-ops_
-_updated: 2026-12-02 · 29 insights from 17 episodes · split 2026-10-25 from Growth, GTM & pricing_
+_updated: 2026-12-02 · 34 insights from 18 episodes_
 
 ## The throughline
 _Synthesis, not evidence._ Across these cases (chiefly SaaStr's own agent stack), agents win on narrow, recurring GTM tasks — inbound qualification, outbound follow-up, renewals, newsletters, ad ops — at a fraction of human cost, and they work best when the CRM is exposed headlessly so one central agent can orchestrate; the limiting factor is the sales organisation's process quality, not demand.
@@ -143,6 +143,26 @@ They stress that 'Humans have full control over this agent'—users can review, 
 To keep personalized outreach effective, the product integrates multiple vendors to verify emails and 'we have a full SendGrid integrated infrastructure' to warm new mailboxes and distribute send load across primary and secondary accounts. That infrastructure is important because even highly personalized messages fail if they don't land in an inbox or trigger deliverability flags. The team also applies time‑zone awareness to avoid off‑hour sends that hurt response rates.
 — SaaStr AI · 2026-10-31 · guest: Richa (Orisell), Steve · [▶ 9:38](https://www.youtube.com/watch?v=wWBzIWyciXE&t=578) · `pi-wWBzIWyciXE-05`
 
+### Centralize GTM through a single agent queue to close more leads
+SaaStr built a Prospector surface that aggregates inbound, outbound, renewals and support into one queue for their 10K agent so humans and agents act from the same view. Hooking even a few systems (CRM, marketing inbox, calendar) lets the agent research accounts, generate personalized prospectuses and send hyper‑personalized emails; they cite a demo lead (Base 44) that booked a meeting within 10 minutes after going through this flow. Centralization reduces things falling through the cracks across many outbound tools and enables consistent, measurable follow‑up.
+— SaaStr AI · 2026-10-31 · guest: — · [▶ 4:50](https://www.youtube.com/watch?v=n08SkoyEZ8k&t=290) · `pi-n08SkoyEZ8k-01`
+
+### Agents relentlessly pursue explicit goals and improve with use
+Give an agent a specific endpoint (book a meeting, route to human, close case) and it will keep following up until that outcome is reached, running timers and reminders across threads automatically. SaaStr describes how outbound replies are pulled into Prospector, timers start, follow‑ups are suggested and the agent tracks when to nudge again — behavior humans forget. Over time the agent learns touchpoint cadence and patterns, increasing efficiency and reducing dropped leads.
+— SaaStr AI · 2026-10-31 · guest: — · [▶ 8:00](https://www.youtube.com/watch?v=n08SkoyEZ8k&t=480) · `pi-n08SkoyEZ8k-02`
+
+### First-party data makes agents dramatically better than third‑party signals
+Many agents initially rely on third‑party scrapes; SaaStr found combining deep first‑party context (historical customer relationships, renewal metrics, internal records) makes agent outreach far more relevant. They contrast off‑the‑shelf outbound emails (mediocre but better than humans) with emails built from internal telemetry that cite ROI, past sponsor performance and renewal stats — those agent drafts convert better. The practical takeaway: pipe your CRM, billing and event data into agents to shift outreach from generic to account‑specific.
+— SaaStr AI · 2026-10-31 · guest: — · [▶ 10:01](https://www.youtube.com/watch?v=n08SkoyEZ8k&t=601) · `pi-n08SkoyEZ8k-03`
+
+### Use Muse‑style agents for persistent scraping, cron jobs and automation
+Tools like Muse (their example) combine an embedded browser, scheduled tasks (cron) and a VM to run continuous data collection or competitor tracking overnight without engineering effort. SaaStr fed Muse all customers and asked it to find competitors and recurring patterns; Muse returned daily updates and automated actions (clip extraction, AB tests) — tasks that are awkward to orchestrate with Claude/ChatGPT alone. For repetitive web reading, competitor monitoring and autonomous marketing tasks, these persistent agents are highly practical.
+— SaaStr AI · 2026-10-31 · guest: — · [▶ 35:44](https://www.youtube.com/watch?v=n08SkoyEZ8k&t=2144) · `pi-n08SkoyEZ8k-04`
+
+### Agents surface facts — publish factual, agent‑readable signals for AEO
+Agents prioritize verifiable facts (pricing pages, logo lists, renewal ratios, domain data) over marketing copy; SaaStr’s Muse audit recommended creating crawler‑accessible docs (robots.txt, LLMs.txt) and standardizing public facts so agents can verify and recommend you. Examples: public pricing or repeat‑logo counts become machine‑verifiable evidence, whereas testimonials or design flourishes do not. If you want agents to choose your product, convert subjective marketing into machine‑readable facts and continuously test agent responses across multiple LMs.
+— SaaStr AI · 2026-10-31 · guest: — · [▶ 45:11](https://www.youtube.com/watch?v=n08SkoyEZ8k&t=2711) · `pi-n08SkoyEZ8k-05`
+
 ## Related themes
 - [Growth, GTM & pricing](growth-gtm-and-pricing.md) — parent; split off 2026-10-25. Distribution, pricing, early-customer acquisition, open-weights economics
 - [Enterprise Sales Strategy & Playbook](enterprise-sales-playbook.md) — human-led enterprise sales execution
@@ -166,3 +186,4 @@ To keep personalized outreach effective, the product integrates multiple vendors
 - [SaaStr AI — The AI-First Seller: How Databricks Rebuilt Its Sales DNA at $190B with CRO Ron Gabrisko (2026-11-01)](../episodes/2026/2026-11-01--saastr--the-ai-first-seller-how-databricks-rebuilt-its-sal.md)
 - [SaaStr AI — Reps Work Around Bad Data. Agents Can't. How We Used Data Science (2026-10-31)](../episodes/2026/2026-10-31--saastr--reps-work-around-bad-data-agents-can-t-how-we-used.md)
 - [SaaStr AI — Half Your CRM Is Wrong: AI Prospecting in a World of 49% Exec Turnover (2026-10-31)](../episodes/2026/2026-10-31--saastr--half-your-crm-is-wrong-ai-prospecting-in-a-world-o.md)
+- [SaaStr AI — The AEO Playbook: How to Get Picked by Agents | The Agents #17 (2026-10-31)](../episodes/2026/2026-10-31--saastr--the-aeo-playbook-how-to-get-picked-by-agents-the-a.md)
