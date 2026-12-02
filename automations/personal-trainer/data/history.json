@@ -3164,18 +3164,18 @@
       "name": "Walking lunges",
       "sets": 3,
       "reps": "25",
-      "w_start": 10,
-      "w_end": 10
+      "w_start": 12.5,
+      "w_end": 12.5
      },
      {
       "name": "Зашагивание на тумбу",
       "sets": 3,
-      "reps": "25",
-      "w_start": 10,
-      "w_end": 10
+      "reps": "10",
+      "w_start": 12.5,
+      "w_end": 12.5
      }
     ],
-    "summary": "JJ 30 → Pull-ups 12 → Walking lunges 25 (10 кг) → Зашагивание на тумбу 25 (10 кг)",
+    "summary": "JJ 30 → Pull-ups 12 → Walking lunges 25 (12.5 кг) → Зашагивание на тумбу 10 (12.5 кг)",
     "rounds": "3",
     "cap": "12'",
     "finish": "11:52"
@@ -3184,5 +3184,5 @@
   }
  ],
  "source": "My training sheet (connector grid)",
- "synced_at": "2026-12-01T05:42:54"
+ "synced_at": "2026-12-02T23:20:47"
 }

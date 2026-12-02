@@ -104,10 +104,13 @@ def cmd_export(a):
     out = os.path.abspath(a.dir)
     hist = load(os.path.join(ENGINE_D, "data", "history.json"))
     sessions = hist.get("sessions", [])
-    # a brief for day D leaves out sessions dated D: a sync on the session's own day plans for the day after it
-    if not a.today and sessions:
+    # a brief for day D leaves out sessions dated D: a sync on the session's own day plans for the day after it.
+    # This holds for an explicit --today too (2026-11-30: the nightly sync passed the session's own date, and the
+    # app showed Friday as the last session and suggested the back day again the day after the back day).
+    if sessions:
         last = max(datetime.strptime(s["date"], "%Y-%m-%d").date() for s in sessions)
-        if last >= datetime.now().date():
+        asked = datetime.strptime(a.today, "%Y-%m-%d").date() if a.today else datetime.now().date()
+        if last >= asked:
             a.today = (last + timedelta(days=1)).isoformat()
     gym_cfg = open(os.path.join(REPO, "automations", "gym-log", "config.sh"), encoding="utf-8").read()
     sheet_id = re.search(r'GYM_SHEET_ID="([^"]+)"', gym_cfg)
