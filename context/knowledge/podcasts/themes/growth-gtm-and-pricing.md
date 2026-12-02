@@ -429,6 +429,10 @@ The recommended path is to expose AI functionality without upfront charges (or v
 Chris frames the internet's old 'covenant'—sites trade content for distribution from search and social—as fraying because AI and agents return answers (or act) instead of sending clicks to origin sites. He cites early impacts like traffic drops to Stack Overflow when AI answers replace link referrals, and says this will force a decade-long reconfiguration of how attention, commerce, and knowledge are monetized. The short-term effect will be painful for incumbent attention businesses, but it's an opportunity for entrepreneurs to redesign internet economics from first principles.
 — a16z · 2026-10-31 · guest: Marc Andreessen (a16z), Ben Horowitz (a16z), Chris Dixon (a16z) · [▶ 46:49](https://www.youtube.com/watch?v=-9XQMHhpypc&t=2809) · `pi--9XQMHhpypc-05`
 
+### Agents will decide which vendors teams use — you must win agent recommendations
+Agents already make concrete, opinionated vendor picks: in one example the agent recommended Render as the hosting platform for a long-running jobs architecture, and other agents shortlisted HubSpot or Adio for CRM depending on starting conditions. The hosts warn this is not theoretical—agent recommendations will drive developer and buyer choices, so vendors need to optimize for agent-first discovery and rankings (agent-led growth) or risk losing market share even if they have strong human-facing brands.
+— SaaStr AI · 2026-10-17 · guest: — · [▶ 40:04](https://www.youtube.com/watch?v=CDyiW-N0LOk&t=2404) · `pi-CDyiW-N0LOk-05`
+
 ## Related themes
 - [Enterprise Sales Strategy & Playbook](enterprise-sales-playbook.md) — child theme; split off 2026-08-25. Lighthouse-vs-land-grab GTM strategy and Jen Abel's $100K+ enterprise-sales execution playbook (exec/N−1 targeting, intro calls, co-designed demos, pilots, procurement, win-rate) moved there.
 - [Tech frontier & abundance](tech-frontier-and-abundance.md) — token-economics story behind the GTM constraint
@@ -499,3 +503,4 @@ Chris frames the internet's old 'covenant'—sites trade content for distributio
 - [Y Combinator — Why Everyone Is About To Have Their Own Database (2026-11-01)](../episodes/2026/2026-11-01--yc--why-everyone-is-about-to-have-their-own-database.md)
 - [SaaStr AI — How Clay, Figma, and Higgsfield Price AI, and How to (Finally) Get Your Pricing Right (2026-10-31)](../episodes/2026/2026-10-31--saastr--how-clay-figma-and-higgsfield-price-ai-and-how-to.md)
 - [a16z — The Frontier Ideas a16z Wants to Fund Now | Marc Andreessen, Ben Horowitz & Chris Dixon (2026-10-31)](../episodes/2026/2026-10-31--a16z--the-frontier-ideas-a16z-wants-to-fund-now-marc-and.md)
+- [SaaStr AI — Claudeforce vs. Replit vs. Lovable. Who wins? (2026-10-17)](../episodes/2026/2026-10-17--saastr--claudeforce-vs-replit-vs-lovable-who-wins.md)

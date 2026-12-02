@@ -371,6 +371,13 @@
       "created": "2026-12-02",
       "aliases": [],
       "hint": "how LLMs are trained and what happens inside them — staged training, next-token prediction building world models and plans, interpretability that decodes and steers concepts, smooth scaling vs. emergent thresholds, models as actors/simulators"
+    },
+    "gemini-4-argon-launch-reviews": {
+      "title": "Gemini 4 Argon — launch-week hands-on reviews",
+      "status": "active",
+      "created": "2026-12-02",
+      "aliases": [],
+      "hint": "practitioner reviews from Google Gemini 4 Argon's launch week — best-in-class long-form writing and structuring, denser prose, idea-dense design/3D output, weak end-to-end coding and self-verification, the clumsy Anti-Gravity harness"
     }
   }
 }

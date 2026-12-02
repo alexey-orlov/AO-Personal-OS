@@ -2,7 +2,7 @@
 
 _status: live theme — personal agents, consumer agent products (Muse, Dots, Grok Bot), and the memory, permission and voice patterns that make them trusted_
 _slug: personal-and-consumer-ai-agents_
-_updated: 2026-12-02 · 44 insights from 24 episodes · split 2026-10-11 from AI agents & applications_
+_updated: 2026-12-02 · 45 insights from 25 episodes · split 2026-10-11 from AI agents & applications_
 
 ## The throughline
 _Synthesis, not evidence._ A personal agent is a different product from an enterprise agent: it earns trust through user-editable identity and memory, a visible activity feed, goals as a first-class primitive and progressive permission prompts; it wins on distribution and interaction surface (voice, chat) rather than raw capability; and it runs on the user's own data and accounts, which raises the question of whether personal AGI must be owned infrastructure rather than a rented product.
@@ -202,6 +202,10 @@ Duet is currently a phone-first experience and "doesn't show up in the desktop a
 Anthropic makes artifacts first-class (Duet can read and show previously generated files), supports task lists to track goals, and offers channels (similar to Slack) to organize sub-projects—e.g., a sales channel for pipeline work. Those primitives matter because they let Duet fit real SMB tasks like creating decks, checking CRM data, and organizing tickets, even if execution quality and speed still need improvement.
 — How I AI · 2026-10-31 · guest: — · [▶ 3:36](https://www.youtube.com/watch?v=HYb5w4PfPZM&t=216) · `pi-HYb5w4PfPZM-05`
 
+### Active memory + Meta’s distribution could lock users into Muse quickly
+Meta’s Muse Wonder emphasizes 'active memory' that remembers user preferences and ongoing tasks; combined with Meta’s scale (3.6 billion daily users and a cited $250B revenue run‑rate in the discussion), that creates very high switching costs as a personal AI accumulates long‑lived data about you. The panel highlights two tensions: distribution/personalization can win consumer adoption even if Muse’s cost‑per‑capability lags frontier models, and that lock‑in raises privacy, portability and business‑model battles (the next trillion‑dollar fight is over who knows you best).
+— Peter H. Diamandis · 2026-10-16 · guest: Alex, Dave, Salem · [▶ 25:59](https://www.youtube.com/watch?v=A5YVqEpbgaU&t=1559) · `pi-A5YVqEpbgaU-03`
+
 ## Related themes
 - [AI agents & applications](ai-agents-and-applications.md) — parent theme: enterprise and workflow agents; this cluster was split out of it
 - [Agent engineering & production infra](agent-engineering-patterns.md) — the plumbing behind these products
@@ -232,3 +236,4 @@ Anthropic makes artifacts first-class (Duet can read and show previously generat
 - [How I AI — I tested 4 AI agents on 9 real tasks. Here’s who won. (2026-11-01)](../episodes/2026/2026-11-01--howiai--i-tested-4-ai-agents-on-9-real-tasks-here-s-who-wo.md)
 - [Y Combinator — Why Everyone Is About To Have Their Own Database (2026-11-01)](../episodes/2026/2026-11-01--yc--why-everyone-is-about-to-have-their-own-database.md)
 - [How I AI — I tested Claude Duet. Is it worth switching from Grok Bot? (2026-10-31)](../episodes/2026/2026-10-31--howiai--i-tested-claude-duet-is-it-worth-switching-from-gr.md)
+- [Peter H. Diamandis — OpenAI Bulk-Solves 722 Math Problems, Anthropic’s Cruelty Policy, & Elon’s Quadrillion-Dollar SpaceX (2026-10-16)](../episodes/2026/2026-10-16--diamandis--openai-bulk-solves-722-math-problems-anthropic-s-c.md)

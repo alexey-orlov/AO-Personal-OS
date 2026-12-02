@@ -2,7 +2,7 @@
 
 _status: live theme — agent deployment in real products, integration patterns, where value lands_
 _slug: ai-agents-and-applications_
-_updated: 2026-12-02 · 129 insights from 78 episodes_
+_updated: 2026-12-02 · 138 insights from 80 episodes_
 
 ## The throughline
 Two patterns dominate across the cluster. (1) Integration into existing workflows — not standalone tools — is where agent value lands: Anthropic threaded Claude across six sales systems (Clay/LeanData/Salesforce/Gong/Ironclad/Slack) creating a single-source morning brief, Legora moved from task assistance to proactive M&A diligence agents, Customer.io's Chiefy audits artifacts against canonical company docs, and Amazon's Alexa converts at 3.5× keyword search by becoming an embedded commerce platform. Codex/Co-work now reaches into WhatsApp and Google Calendar via computer-use connectors, turning a coding agent into an OS-level surface. (2) "Context is the moat" repeats at every scale: enterprises differentiate via proprietary connectors and historical data, developers gain leverage by treating prompts — not code — as the primary long-lived artifact, and consumer agents (Nicole's vetted-vendors Claude project) follow the same rule. Two structural facts bracket it: coding is LLMs' first clear product-market fit (Evans — explains why adoption is racing in software first), and some agents already perform employee-level work (Replit's 10K agent, SaaStr ops headcount from ~20 to ~2), crossing the threshold from experiment to production labor substitute. More recently, the pattern extends to org-boundary crossing: a context-rich agent absorbs both marketing and finance work simultaneously (better projections than siloed alternatives, by virtue of shared sales and event context), and proactively surfaces operational fixes humans overlook — recommending a Bill.com auto-reminder toggle the team had left unconfigured for years. The starkest structural shift: agents are becoming the primary counterparty in vendor renewals, evaluating software, setting API-first contract requirements, and negotiating pricing rather than executing a human's decision. AI-first site generators extend the substitution pattern into frontend creative production: Ploy's deterministic 'slurper' converts any legacy URL (including Wayback Machine snapshots) into a production-ready responsive site in ~75 seconds — work previously requiring a 3–5 person front-end team for a week or more — and doubles as an always-on GTM system via ~50 tool integrations (nightly SEO audits, lead surfacing, outreach drafts).
@@ -601,6 +601,42 @@ Many high-value automations are obvious but require a tinkerer to integrate syst
 Tasks that were too costly for humans—writing meeting prep notes or monthly analysis of a restaurant's wholesaler price lists—become practical when an LLM can run them for pennies. The restaurant example: a $1 monthly automated check can detect price increases that save hundreds or thousands of dollars in a single hit, turning sporadic, manual reviews into routine, high-ROI automations.
 — a16z · 2026-10-20 · guest: — · [▶ 24:05](https://www.youtube.com/watch?v=o_5f4N6Nq80&t=1445) · `pi-o_5f4N6Nq80-05`
 
+### Card networks moved from storing PANs to domain-bound tokens
+Card networks now issue domain-bound tokens instead of merchants storing raw 16-digit PANs; VGS vaults credentials and obtains the network tokens that are actually used by processors. That reduces merchant exposure because a token only works for a specific merchant domain, easing PCI burden and limiting damage if a vault is compromised. This tokenization is a foundational change that makes third-party vaults like VGS far more valuable in modern payments.
+— a16z · 2026-10-16 · guest: Terry (VGS) · [▶ 4:37](https://www.youtube.com/watch?v=q8cb1XL9sXA&t=277) · `pi-q8cb1XL9sXA-01`
+
+### Agentic tokens let AI agents spend cards while preserving chargeback rules
+New "agentic tokens" are a payments-network standard that allows wallets (Stripe Link, Shop Pay, PayPal) to hand a safe, limited token to an AI agent, which then gives it to a merchant so the merchant sees the real consumer card and existing chargeback/adjudication flows remain intact. VGS reports provisioning millions of these agentic tokens per week and positions itself as a major provider, meaning the ecosystem is already scaling beyond prototypes. This preserves merchant-consumer relationship signals (upsells, loyalty) that earlier one-off workarounds broke.
+— a16z · 2026-10-16 · guest: Terry (VGS) · [▶ 24:09](https://www.youtube.com/watch?v=q8cb1XL9sXA&t=1449) · `pi-q8cb1XL9sXA-02`
+
+### Large merchants need neutral vaults because cards churn and processors multiply
+Merchants with large GMV typically use multiple payment processors (the guest cites ~3–5 for a $1B merchant), and cards change frequently—"about a third of all cards get turned over every single year." A neutral vault like VGS centralizes credentials, manages network tokens, and propagates updates to many processors so merchants avoid being locked into one processor and don't suffer declines when card numbers change. That brokerage role becomes more valuable as the number of processors and required token exchanges increases.
+— a16z · 2026-10-16 · guest: Terry (VGS) · [▶ 7:47](https://www.youtube.com/watch?v=q8cb1XL9sXA&t=467) · `pi-q8cb1XL9sXA-03`
+
+### Wallets sometimes workaround missing integrations by issuing one‑time cards
+When a wallet lacks a direct integration to a merchant (example: Stripe Link not connected to Walmart), wallets have bought items on consumers' behalf using one-time virtual cards and then charged the consumer afterward. The guest recounts Stripe purchasing chandeliers on his behalf and the downstream issue: banks and consumers see the payment as "Stripe," complicating disputes and chargebacks because the merchant shown on card statements isn't the store. That demonstrates how early agent commerce used pragmatic hacks that break trust and dispute flows.
+— a16z · 2026-10-16 · guest: Terry (VGS) · [▶ 21:18](https://www.youtube.com/watch?v=q8cb1XL9sXA&t=1278) · `pi-q8cb1XL9sXA-04`
+
+### Delegated authority raises unresolved liability and verification questions
+When an agent spends for you, networks must answer three checks: Is the card valid? Is the actor authorized (is the agent registered)? And did the agent act within the intended context/scope (e.g., price and dates)? The guest explains that agents must be registered with networks—"agent actually has to be registered with Visa or Mastercard or AMX"—but edge cases (hallucinated bookings, wrong dates, or disputed intent) create ambiguous liability and dispute scenarios the industry still needs to standardize.
+— a16z · 2026-10-16 · guest: Terry (VGS) · [▶ 33:14](https://www.youtube.com/watch?v=q8cb1XL9sXA&t=1994) · `pi-q8cb1XL9sXA-05`
+
+### Prompting in public makes AI adoption contagious at work
+Every Agent is designed so people can 'prompt in public' inside Slack, meaning colleagues watch live use of an individual's AI setup and then copy or adopt it. The transcript argues this visibility is the key barrier to broader adoption — people who see a marketer or CEO use an agent can reproduce that behavior instead of being baffled by a private setup. Making usage observable turns a lone power-user into an on-the-job teacher and accelerates org-wide uptake.
+— Every · 2026-10-07 · guest: — · [▶ 1:04](https://www.youtube.com/watch?v=jDHjR1ScChY&t=64) · `pi-jDHjR1ScChY-01`
+
+### Personal AI setups become sharable, repeatable company systems
+The speaker gives concrete roles — marketers, CEOs, HR, data scientists — that can package their custom workflows (style-guarded content pipelines, decision-alignment checks, onboarding flows, daily metric summaries) and share them across the company. That means a single expert's Codex or Claude pipeline becomes a company-wide tool, preserving their guardrails and saving others the time of rebuilding the same automation. The non-obvious payoff is not just speed but standardization of quality and decisions.
+— Every · 2026-10-07 · guest: — · [▶ 1:20](https://www.youtube.com/watch?v=jDHjR1ScChY&t=80) · `pi-jDHjR1ScChY-02`
+
+### Agent features actively keep workflows current and actionable
+Every Agent includes 'Frontier Alerts' that surface new published articles relevant to workflows and also detects 'open loops' — Slack items you haven't replied to — and nudges you. Those capabilities reduce cognitive load and information drift by pushing timely, actionable signals into the same place you work, so teams stay at the 'edge of AI' without manual monitoring. The combination of proactive alerts and open-loop detection is positioned as a practical productivity multiplier.
+— Every · 2026-10-07 · guest: — · [▶ 1:57](https://www.youtube.com/watch?v=jDHjR1ScChY&t=117) · `pi-jDHjR1ScChY-03`
+
+### Agents can orchestrate real-world automation, not just chat replies
+The speaker recounts installing an iPhone in a fridge to automatically order Diet Dr Pepper via Codex, then wiring that automation into Every Agent so anyone could order from Slack — turning a quirky personal hack into a team-accessible tool. This demonstrates the product isn't limited to text workflows: it can integrate external devices and services to automate supply, onboarding, or other operational tasks. The example shows how sharing such automations moves benefits from one person to the whole office.
+— Every · 2026-10-07 · guest: — · [▶ 0:27](https://www.youtube.com/watch?v=jDHjR1ScChY&t=27) · `pi-jDHjR1ScChY-04`
+
 ## Open questions
 - If every useful agent needs a human "gardener," is the FDE-replacement roadmap (`pi-2Ap1dnv-GXA-05`) optimistic on timing, or does the gardener role just migrate to fewer, higher-leverage people? Replit's "engineer-as-shepherd" framing (`pi-RdalLtvn2-M-05` in Leadership) is the strongest version of the second answer.
 
@@ -692,3 +728,5 @@ Tasks that were too costly for humans—writing meeting prep notes or monthly an
 - [Every — How a Frontier Team Can Help Your Company Keep Up With AI (2026-10-31)](../episodes/2026/2026-10-31--every--how-a-frontier-team-can-help-your-company-keep-up.md)
 - [a16z — The Frontier Ideas a16z Wants to Fund Now | Marc Andreessen, Ben Horowitz & Chris Dixon (2026-10-31)](../episodes/2026/2026-10-31--a16z--the-frontier-ideas-a16z-wants-to-fund-now-marc-and.md)
 - [a16z — Why a $1M Startup Wasn’t Worth Building in the Age of AI (2026-10-20)](../episodes/2026/2026-10-20--a16z--why-a-1m-startup-wasn-t-worth-building-in-the-age.md)
+- [a16z — What Happens When AI Agents Can Spend Your Money? (2026-10-16)](../episodes/2026/2026-10-16--a16z--what-happens-when-ai-agents-can-spend-your-money.md)
+- [Every — Introducing the Every Agent (2026-10-07)](../episodes/2026/2026-10-07--every--introducing-the-every-agent.md)
