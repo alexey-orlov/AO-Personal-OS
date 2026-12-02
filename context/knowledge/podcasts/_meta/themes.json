@@ -364,6 +364,13 @@
       "created": "2026-12-02",
       "aliases": [],
       "hint": "AI and transparency against healthcare cost structures — employer benefit/PBM/ASO contracts, published direct contracts, onshored modular drug manufacturing (Cost Plus-style)"
+    },
+    "llm-internals-and-interpretability": {
+      "title": "LLM internals & interpretability",
+      "status": "active",
+      "created": "2026-12-02",
+      "aliases": [],
+      "hint": "how LLMs are trained and what happens inside them — staged training, next-token prediction building world models and plans, interpretability that decodes and steers concepts, smooth scaling vs. emergent thresholds, models as actors/simulators"
     }
   }
 }
