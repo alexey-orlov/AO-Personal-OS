@@ -2,7 +2,7 @@
 
 _status: live theme — new-from-scratch school models built for the AI/Gen-Z era, challenging the traditional university credential_
 _slug: ai-era-education_
-_updated: 2026-09-24 · 9 insights from 2 episodes_
+_updated: 2026-12-02 · 14 insights from 3 episodes_
 
 ## The throughline
 Two independent voices converge on the same diagnosis from different angles: universities were built for an industrial-age labor market and actively fight the exploration and dissent that AI-era work now rewards. Ben Horowitz and Marc Andreessen's new academy (with Gagan Biyani) responds by building a project-based, employer-integrated school from scratch — a builder-only admissions filter, San Francisco itself as the campus, and a for-profit structure chosen to keep incentives pointed at student outcomes. Replit's Amjad Masad makes the structural critique explicit: grades, mandatory attendance, and rigid curricula suppress the outsider ideas AI-era work rewards, and he proposes AI-enabled project-based learning plus a two-year exploratory track (light-touch grants, not early VC money) as the middle path between forced conformity and premature commitment — extending the same logic to channeling technically curious, rule-bending youth into sanctioned cybersecurity sandboxes rather than punishment. Both threads share the founders' explicit thesis: skills training alone is insufficient — durable alternatives to university must also replicate its social/status/signaling package (brand, network, employer pipeline) to actually compete for talent.
@@ -49,6 +49,26 @@ Masad recommends a middle path: give young people roughly two years to explore f
 Rather than incarcerating technically curious kids who 'hack' systems, Masad advocates building sanctioned sandboxes, capture‑the‑flag platforms, bounty programs, and recruitment pipelines (for example from Roblox hacking communities) to redirect talent into security roles. He recounts conversations and examples where criminalization wastes talent and argues society urgently needs cyber‑security skills, so proactive engagement and employment is a better social return than punitive responses. The practical consequence is universities and cities should create safe experimental environments and hiring pathways for such youth.
 — a16z · 2026-09-23 · guest: Amjad Masad (Replit) · [▶ video](https://www.youtube.com/watch?v=Q8yFrGwIftE) · `pi-Q8yFrGwIftE-04`
 
+### Start entrepreneurship with paid, in-person services to force selling
+The school begins students on a $100 challenge: go sell a simple local service (they used window washing and chalk art) to learn customer-facing sales immediately. This removes paralysis about 'the idea' and forces students to practice asking for money, producing instant feedback and early wins—two students made $60 each on day one and others quickly copied successful tactics like buying a telescoping pole to reach higher windows. Starting small accelerates skill acquisition and reveals who can actually close customers before investing in complex ventures.
+— Every · 2026-12-01 · guest: Nat · [▶ 4:00](https://www.youtube.com/watch?v=OMhhf8PE6xI&t=240) · `pi-OMhhf8PE6xI-01`
+
+### Customer acquisition and sales are the core ‘scales’ of entrepreneurship
+The program frames entrepreneurship training like music: drill basic scales before improvising—here, the scales are methods to acquire customers (in-person sales, cold calling, social promotion). The curriculum sequences $100 (manual services), $1,000 (fixed‑price websites to practice selling and delivery using AI), and a $10,000 customer‑acquisition goal so students learn validation through real revenue and volume (e.g., cold‑calling hundreds to sell sites). Mastering these acquisition channels removes the distance between having an idea and proving it with paying customers.
+— Every · 2026-12-01 · guest: Nat · [▶ 9:28](https://www.youtube.com/watch?v=OMhhf8PE6xI&t=568) · `pi-OMhhf8PE6xI-02`
+
+### AI increases the value of organized expertise, not replace it
+The speaker argues that vanilla LLM prompts produce generic outputs; the real leverage comes from feeding models a structured, personalized knowledge base so they can amplify your unique views. They teach a 'brain lift' process—read primary sources, highlight, take organized notes, and surface opinions backed by evidence—because an LLM can then be steered to produce differentiated results that reflect your informed stance. This makes expertise and cultivated taste more valuable, since organized knowledge yields outsized returns when combined with AI.
+— Every · 2026-12-01 · guest: Nat · [▶ 11:00](https://www.youtube.com/watch?v=OMhhf8PE6xI&t=660) · `pi-OMhhf8PE6xI-03`
+
+### Give AI access only after students prove foundational skills
+The program gates AI tools behind milestone challenges to prevent premature reliance: students "don't get any AI stipend until they pass" the $100 challenge, then receive a $200/month AI stack; after the $1,000 challenge they get $500/month but must invoice through their business. This enforces token budgeting, basic business operations (bank account, invoices), and ensures students learn how to get real customer feedback before delegating work to AI.
+— Every · 2026-12-01 · guest: Nat · [▶ 19:13](https://www.youtube.com/watch?v=OMhhf8PE6xI&t=1153) · `pi-OMhhf8PE6xI-04`
+
+### AI can amplify individual creativity rather than homogenize teen culture
+Contrary to fears of cultural flattening, the program finds AI helps teens realize ideas they couldn't execute by hand—students are producing unusually sophisticated, design-forward websites and animations using AI tools. The teens are also intolerant of 'slop' and push for uniqueness; combined with personal taste (expertise with opinions), AI becomes a tool to express distinct styles instead of producing uniform output. That suggests AI may broaden avenues for individual expression when paired with strong judgment and craft.
+— Every · 2026-12-01 · guest: Nat · [▶ 25:36](https://www.youtube.com/watch?v=OMhhf8PE6xI&t=1536) · `pi-OMhhf8PE6xI-05`
+
 ## Related themes
 - [Vibe Coding & Non-Technical Builders](vibe-coding-and-non-technical-builders.md) — shared premise that AI collapses traditional skill/training barriers, applied here at the institutional level
 - [Governance & mission permanence](governance-and-mission-permanence.md) — a contrasting take on which ownership structure best protects an organization's mission
@@ -57,3 +77,4 @@ Rather than incarcerating technically curious kids who 'hack' systems, Masad adv
 ## Source episodes
 - [a16z — Why Education Has to Change (2026-09-22)](../episodes/2026/2026-09-22--a16z--why-education-has-to-change.md)
 - [a16z — Replit CEO Amjad Masad on What Young People Should Learn in the AI Era (2026-09-23)](../episodes/2026/2026-09-23--a16z--amjad-masad-on-what-young-people-should-learn.md)
+- [Every — Inside The School That Teaches Teenagers to Be Entrepreneurs (2026-12-01)](../episodes/2026/2026-12-01--every--inside-the-school-that-teaches-teenagers-to-be-ent.md)
