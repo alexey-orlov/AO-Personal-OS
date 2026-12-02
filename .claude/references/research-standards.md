@@ -41,7 +41,10 @@ notes, Telegram research summaries. Distilled from his Claude-Chat instructions
   head-on even when they're "different categories". Verify a product's *current* capability
   surface before ruling it in or out (vendors ship new modalities — e.g. a vision API adding
   streaming video); never assert "can't compete" from memory or without decomposing the use
-  case into sub-jobs and checking each. Say which dimension each side wins.
+  case into sub-jobs and checking each. Say which dimension each side wins. Judge competition by the delivery model too: a services or enablement offer
+  delivers a capability for the client, so a vendor shipping that capability is an input or a partner for it, not a
+  reason to reposition; recommend a positioning change only when a rival sells the same delivery model to the same
+  buyer (Alex, 2026-12-01, rejecting "vendors now sell the loop, so reposition the hardware Jumpstart").
 
 ## Specificity & gaps
 
