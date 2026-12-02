@@ -160,6 +160,15 @@ counts and the scaffolding, not the essence" and used internal vocabulary
   a pointer. State per-unit values from a neutral or the audience's market (US figures for this
   practice), never the source customer's home market, and drop rather than convert the source
   model's own figures.
+- **A result shown as proof is our own case, named, or our estimate, unnamed; never another
+  company's case** (2026-12-02, Alex on the use-case video, whose result read "Reported by Nissan"
+  and whose demo app showed a Claude model chip: "we can't mention Nissan, it's not our case … say
+  it's an estimated improvement"; "don't name Claude, a client may have something else"). A figure
+  taken from another company's public story keeps its number but becomes our estimate, with the
+  Estimate kind chip and no company named on screen or in a voice-over; its basis goes in the
+  provenance. The AI model or agent tool behind a demo goes unnamed as well, in copy, voice and the
+  UI chrome (model chips, logos, product names), since the client may run another. A platform the
+  offering is built on and sells, like Oracle or NVIDIA in the packs, stays named on its tech chips.
 - **A one-liner sells the business value, never the implementation** (2026-09-29, Alex on the
   Oracle mini-site, whose product and category one-liners described the machinery: *"from one
   governed gold layer"*, *"with NVIDIA cuOpt"*, *"a confidence score and a citation"*: "focus not
