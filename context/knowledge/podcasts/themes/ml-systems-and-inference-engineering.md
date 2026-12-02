@@ -2,7 +2,7 @@
 
 _status: live theme — the hands-on engineering layer beneath AI capability gains: decoding algorithms, GPU kernels, heterogeneous inference hardware, hardware/software co-design for speed and energy efficiency_
 _slug: ml-systems-and-inference-engineering_
-_updated: 2026-10-04 · 23 insights from 12 episodes_
+_updated: 2026-12-02 · 29 insights from 14 episodes_
 
 ## The throughline
 Two YC Paper Club sessions and a Jeff Dean interview lay out the stack from algorithm down to silicon. At the algorithm layer, speculative decoding variants (SSD) and diffusion-based planners (Diffusion MPC) trade extra compute for lower latency and fewer compounding errors, while regularizers (Sigg) and ensembling/distillation recipes buy outsized data and parameter efficiency when data or model size is constrained — the throughline being that inference speed is itself a capability, not just a cost line. At the systems layer, multi-GPU kernel design comes down to a handful of concrete trade-offs (transfer mechanism, comms/compute scheduling, buffer overhead), inference splits into heterogeneous phases (compute-bound prefill vs. bandwidth-bound decode) that want different accelerators, and whole RL simulators can be moved onto the GPU for 10–100× throughput gains. At the hardware layer, Jeff Dean's TPU history makes the underlying economics explicit: purpose-built low-precision chips beat general-purpose ones by 30–80× on energy and 20–30× on latency, and the deeper reason is that moving data costs roughly 1,000× more energy than operating on it — so most "model" problems that look intractable are actually I/O or power problems in disguise.
@@ -105,6 +105,30 @@ Speakers emphasize that the brain's efficiency (≈20 W) comes from co‑evolved
 They describe a JIT approach where a general model or agent recognizes a constrained use case and spawns/trains a small specialist model optimized for that task, analogous to a JIT compiler. That specialist is far cheaper to run, less capable of broad harms (e.g., command injection or unexpected behaviors), and simpler to align and maintain; Replit gives examples like training small classifiers (8B) to estimate costs or other categorical outputs. The pattern reduces "model debt" and yields models that remain useful longer for narrow business needs.
 — a16z · 2026-10-03 · guest: Amjad (Replit), Alex (OpenRouter) · [▶ video](https://www.youtube.com/watch?v=ekK8urKHPMQ) · `pi-ekK8urKHPMQ-03`
 
+### Owning chips (Graviton/Trainium) cuts inference costs ~30–40%
+Amazon acquired the Annapurna team and used it to vertically integrate processors: Graviton CPUs (widely used across EC2) and Trainium AI accelerators. Jassy claims these in-house chips deliver roughly 30–40% better price-performance versus comparable processors, which directly lowers the cost of inference—one of the biggest barriers to enterprises making AI pervasive. Lower inference cost makes it economically feasible for businesses to retool existing applications for AI rather than only building new, high-margin AI workloads.
+— a16z · 2026-10-31 · guest: Andy Jassy (Amazon) · [▶ 28:40](https://www.youtube.com/watch?v=-YMMRQ1qscI&t=1720) · `pi--YMMRQ1qscI-02`
+
+### Serving-side inference improvements can produce enormous margins
+Operational and software innovations on the inference path — caching, specialized kernels, compiler optimizations and cluster-level routing — can change unit economics dramatically. The speakers point to real-world examples (DeepSeek) where inference-focused engineering drove very high margins because it multiplies tokens produced per GPU hour without retraining models. That matters because it makes previously-expensive open models commercially viable and can outsize gains from further training.
+— Y Combinator · 2026-10-31 · guest: Dan Fu (Together AI), Jeff (Ollama), Joe (Luminal), Leon Shaw (SG Lang / ReadyStart) · [▶ 3:11](https://www.youtube.com/watch?v=mHNKuH-9OxU&t=191) · `pi-mHNKuH-9OxU-01`
+
+### Autoregressive decode is the dominant throughput bottleneck
+Prefill (processing the prompt) can hit millions of tokens/second with cache hits, but decode — generating tokens step-by-step — is much slower because it is memory-bound and reloads weights per step. The talk gives concrete numbers: prefill throughput (with cache hits) up to ~1.5 million tokens/sec vs decode ~14,000 tokens/sec, and time-to-first-token in the hundreds of ms, so most chip/architectural innovation targets accelerating decode. Understanding this separation is essential to prioritize optimizations that actually raise tokens-per-GPU-hour.
+— Y Combinator · 2026-10-31 · guest: Dan Fu (Together AI), Jeff (Ollama), Joe (Luminal), Leon Shaw (SG Lang / ReadyStart) · [▶ 6:17](https://www.youtube.com/watch?v=mHNKuH-9OxU&t=377) · `pi-mHNKuH-9OxU-02`
+
+### Long-lived KV caches are a cheap, massive multiplier of throughput
+Keeping per-user key-value (KV) caches hot dramatically reduces repeated prefill work: Together reports ~96% input-cache hit rates by retaining KV state for 72 hours across petabytes of usage. High hit rates turn prefill operations from costly repeated forward passes into cheap cache lookups, so retention policy and cache architecture (LRU, Redis/SSD tiers) directly convert into large throughput and cost savings. This is especially impactful for agent-style or multi-turn traffic patterns where context reuse is common.
+— Y Combinator · 2026-10-31 · guest: Dan Fu (Together AI), Jeff (Ollama), Joe (Luminal), Leon Shaw (SG Lang / ReadyStart) · [▶ 6:44](https://www.youtube.com/watch?v=mHNKuH-9OxU&t=404) · `pi-mHNKuH-9OxU-03`
+
+### Compilers that search on real hardware beat analytic cost models
+Luminal’s equality-saturation compiler approach builds a large space of equivalent kernel implementations and then evaluates candidates on the target hardware instead of relying solely on a static cost model. The panelists argue the pragmatic best cost model is empirical measurement: run profiling passes on real GPUs/ASICs and use that feedback to guide kernel selection and fusion. That makes compiler-driven kernel search (even if expensive at compile time) a direct path to measurable tokens-per-hour improvements across heterogeneous backends.
+— Y Combinator · 2026-10-31 · guest: Dan Fu (Together AI), Jeff (Ollama), Joe (Luminal), Leon Shaw (SG Lang / ReadyStart) · [▶ 1:18:26](https://www.youtube.com/watch?v=mHNKuH-9OxU&t=4706) · `pi-mHNKuH-9OxU-04`
+
+### Quality and behavior vary more across inference providers than models
+Open-model deployments differ substantially by provider because of divergent quantization recipes, kernels, routing, tool‑call handling and hardware choices; the speakers note the gap between the worst and best provider for the same model can exceed the closed-vs-open model gap. For builders that route across providers, cheap, continuous checks (distribution comparisons, next-token log‑probs, targeted evals and tool‑call verifiers) are needed to detect silent regressions and avoid compounding errors in long agent workflows. Monitoring and bespoke eval suites are necessary because public benchmarks are too expensive and easy-to-game.
+— Y Combinator · 2026-10-31 · guest: Dan Fu (Together AI), Jeff (Ollama), Joe (Luminal), Leon Shaw (SG Lang / ReadyStart) · [▶ 48:18](https://www.youtube.com/watch?v=mHNKuH-9OxU&t=2898) · `pi-mHNKuH-9OxU-05`
+
 ## Related themes
 - [Tech frontier & abundance](tech-frontier-and-abundance.md) — parent theme; split off 2026-08-25. The macro capability/compute/energy narrative (labs, benchmarks, AGI timelines, grid buildout, longevity, space) stays there; this page holds the hands-on decoding-algorithm/kernel/hardware-co-design layer beneath it.
 
@@ -121,3 +145,5 @@ They describe a JIT approach where a general model or agent recognizes a constra
 - [Every — How Sam Altman Actually Uses AI to Run OpenAI and His Life (2026-09-30)](../episodes/2026/2026-09-30--every--how-sam-altman-actually-uses-ai-to-run-openai-and.md)
 - [Y Combinator — What If We Stopped Using GPUs? | YC Paper Club (2026-10-02)](../episodes/2026/2026-10-02--yc--what-if-we-stopped-using-gpus-yc-paper-club.md)
 - [a16z — Why Specialized AI Could Beat The God Model (2026-10-03)](../episodes/2026/2026-10-03--a16z--why-specialized-ai-could-beat-the-god-model.md)
+- [a16z — Amazon CEO Andy Jassy on the $220 Billion AI Buildout (2026-10-31)](../episodes/2026/2026-10-31--a16z--amazon-ceo-andy-jassy-on-the-220-billion-ai-buildo.md)
+- [Y Combinator — Why Inference Matters 12x More Than Training | YC Paper Club (2026-10-31)](../episodes/2026/2026-10-31--yc--why-inference-matters-12x-more-than-training-yc-pa.md)

@@ -2,7 +2,7 @@
 
 _status: live theme — founder playbooks for building in atoms rather than bits: hard-tech durability, deep-tech operating cadence, industrial-scale/regulatory transformation_
 _slug: deep-tech-and-industrial-founders_
-_updated: 2026-12-02 · 20 insights from 10 episodes_
+_updated: 2026-12-02 · 21 insights from 11 episodes_
 
 ## The throughline
 Deep-tech and industrial founders face a different operating physics than software founders: durability requires a genuinely hard core — regulatory licenses, hardware physics, brutal B2B sales (Hodak) — that pure software can't fake, and that hard core demands its own operating cadence: fast iteration loops (Hodak's weekly-learning-rate rule) paired with purpose-built purchasing and budgeting infrastructure, because deep-tech teams buy thousands of physical things and naive expense controls either waste time or quietly blow through runway. Kalanick's arc across CloudKitchens/Adams shows the playbook this cadence enables: build in stealth to preserve internal focus while iterating on hard problems, pick an industry beachhead and dominate it before expanding horizontally and vertically, then expect and out-execute the social and political resistance — the 'final boss' — that industrial-scale transformation always provokes. Huang's Nvidia story and Boom's near-death persistence add the founder-character layer underneath all of this: technological leadership can be learned fast from fundamentals rather than credentialed in advance, and vertical integration (Boom's Superpower turbine spin-out, StarCloud's earliest-launch forcing function) can fund or de-risk the multi-year R&D runway hard tech requires — provided the mission is worth outlasting the worst days for.
@@ -98,6 +98,10 @@ AI and software are powerful enablers for physical industries primarily by digit
 Building first-of-kind physical systems takes long timelines, brutal on-the-ground work, and a founder-level obsession—teams must focus on one hard product until it works, as Castellian did for years on a hypersonic missile. The speakers stress that factories and mines demand travel, rough site conditions, and persistence, but that success yields deep process knowledge, supplier relationships, and repeatable capability that make subsequent products easier and more valuable. In short: mission-driven founders who endure the physical challenges unlock outsized company and national benefits.
 — a16z · 2026-11-01 · guest: — · [▶ 17:48](https://www.youtube.com/watch?v=cRJ7CfaK1Vc&t=1068) · `pi-cRJ7CfaK1Vc-05`
 
+### AI lets small teams build what previously required huge organizations
+They argue the math/hardware/software advances mean a 30-person team today can credibly build a full-stack device or product that a thousand-person org would have needed a decade ago, drastically lowering capital and coordination barriers. The evidence: rapid model improvements, open-source tooling, and examples like reverse-engineering tools (REA) that make hardware/software integration and iteration far cheaper and faster—so small teams can ship complex products and capture markets quickly. That shifts where defensibility and competitive advantage come from and makes audacious, multi-layered product plans viable.
+— a16z · 2026-10-31 · guest: Marc Andreessen (a16z), Ben Horowitz (a16z), Chris Dixon (a16z) · [▶ 17:30](https://www.youtube.com/watch?v=-9XQMHhpypc&t=1050) · `pi--9XQMHhpypc-02`
+
 ## Related themes
 - [Founders & fundraising](founders-and-fundraising.md) — parent theme; split off 2026-08-25. General founding, YC-style playbooks, and capital-raising threads stay there; this page holds only the hard-tech/industrial-transformation founder playbook.
 
@@ -112,3 +116,4 @@ Building first-of-kind physical systems takes long timelines, brutal on-the-grou
 - [a16z — Travis Kalanick on Building Atoms After Uber (2026-08-14)](../episodes/2026/2026-08-14--a16z--travis-kalanick-building-atoms-after-uber.md)
 - [Y Combinator — The State of Startups in 2026 (2026-09-17)](../episodes/2026/2026-09-17--yc--state-of-startups-in-2026.md)
 - [a16z — How to Build the Next SpaceX or Tesla (2026-11-01)](../episodes/2026/2026-11-01--a16z--how-to-build-the-next-spacex-or-tesla.md)
+- [a16z — The Frontier Ideas a16z Wants to Fund Now | Marc Andreessen, Ben Horowitz & Chris Dixon (2026-10-31)](../episodes/2026/2026-10-31--a16z--the-frontier-ideas-a16z-wants-to-fund-now-marc-and.md)

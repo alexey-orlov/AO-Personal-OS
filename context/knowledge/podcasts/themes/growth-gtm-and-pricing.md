@@ -425,6 +425,10 @@ Instead of immediately trying to monetize every extra token, implement guardrail
 The recommended path is to expose AI functionality without upfront charges (or via cost-plus) to learn how customers actually use it, then identify repeatable, high-value actions to convert into paid credits or consumption metrics. The speaker points to Figma’s approach—introduce AI, observe usage, then turn on credits and enforcement—as a case where free access revealed monetizable behaviors and accelerated growth. This staged approach avoids premature pricing errors and enables margin expansion later by replacing expensive frontier models with cheaper specialized models for defined tasks.
 — SaaStr AI · 2026-10-31 · guest: — · [▶ 24:40](https://www.youtube.com/watch?v=D-vmMW7Hd7g&t=1480) · `pi-D-vmMW7Hd7g-05`
 
+### AI is breaking the internet's distribution/ad-driven business model
+Chris frames the internet's old 'covenant'—sites trade content for distribution from search and social—as fraying because AI and agents return answers (or act) instead of sending clicks to origin sites. He cites early impacts like traffic drops to Stack Overflow when AI answers replace link referrals, and says this will force a decade-long reconfiguration of how attention, commerce, and knowledge are monetized. The short-term effect will be painful for incumbent attention businesses, but it's an opportunity for entrepreneurs to redesign internet economics from first principles.
+— a16z · 2026-10-31 · guest: Marc Andreessen (a16z), Ben Horowitz (a16z), Chris Dixon (a16z) · [▶ 46:49](https://www.youtube.com/watch?v=-9XQMHhpypc&t=2809) · `pi--9XQMHhpypc-05`
+
 ## Related themes
 - [Enterprise Sales Strategy & Playbook](enterprise-sales-playbook.md) — child theme; split off 2026-08-25. Lighthouse-vs-land-grab GTM strategy and Jen Abel's $100K+ enterprise-sales execution playbook (exec/N−1 targeting, intro calls, co-designed demos, pilots, procurement, win-rate) moved there.
 - [Tech frontier & abundance](tech-frontier-and-abundance.md) — token-economics story behind the GTM constraint
@@ -494,3 +498,4 @@ The recommended path is to expose AI functionality without upfront charges (or v
 - [SaaStr AI — The AI-First Seller: How Databricks Rebuilt Its Sales DNA at $190B with CRO Ron Gabrisko (2026-11-01)](../episodes/2026/2026-11-01--saastr--the-ai-first-seller-how-databricks-rebuilt-its-sal.md)
 - [Y Combinator — Why Everyone Is About To Have Their Own Database (2026-11-01)](../episodes/2026/2026-11-01--yc--why-everyone-is-about-to-have-their-own-database.md)
 - [SaaStr AI — How Clay, Figma, and Higgsfield Price AI, and How to (Finally) Get Your Pricing Right (2026-10-31)](../episodes/2026/2026-10-31--saastr--how-clay-figma-and-higgsfield-price-ai-and-how-to.md)
+- [a16z — The Frontier Ideas a16z Wants to Fund Now | Marc Andreessen, Ben Horowitz & Chris Dixon (2026-10-31)](../episodes/2026/2026-10-31--a16z--the-frontier-ideas-a16z-wants-to-fund-now-marc-and.md)

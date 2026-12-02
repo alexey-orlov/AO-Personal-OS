@@ -461,6 +461,10 @@ Cuban repeatedly states there will be two classes of companies and workers: thos
 The team distinguishes 'pirates'—people who try many fast, messy experiments—from 'architects' who take promising but brittle prototypes and turn them into maintainable systems. The frontier group deliberately throws away most experiments and only hands over polished patterns; architects step in right before handoff to refactor, add structure, and ensure the work will scale inside the organization. This division matters because discovery and integration are different skill sets: without architects, prototypes remain one-off demos and never deliver company-wide value.
 — Every · 2026-10-31 · guest: — · [▶ 2:57](https://www.youtube.com/watch?v=LZbjIE2LeTQ&t=177) · `pi-LZbjIE2LeTQ-01`
 
+### AI will shrink teams and require agent-native, cross-functional rewrites
+Jassy predicts smaller, more cross-functional teams because models and agents get builders 80% of the way there; he cites examples where tiny teams produced fast, working prototypes (Bedrock work and a weekend prototype by four or five people). He argues many companies will need to rewrite large parts of their codebase to be 'agent-capable' so applications can be updated rapidly (minutes) for security and correctness, and that many current roles (coding, customer service, research) will be reduced or reshaped. The organizational implication is a move toward agent-native design, faster iteration, and a premium on cross-disciplinary talent.
+— a16z · 2026-10-31 · guest: Andy Jassy (Amazon) · [▶ 39:29](https://www.youtube.com/watch?v=-YMMRQ1qscI&t=2369) · `pi--YMMRQ1qscI-04`
+
 ## Related themes
 - [AI agents & applications](ai-agents-and-applications.md) — the gardener/FDE roles agents create
 - [AI & the PM craft](ai-and-the-pm-craft.md) — which IC roles rise as the mix shifts
@@ -519,3 +523,4 @@ The team distinguishes 'pirates'—people who try many fast, messy experiments�
 - [a16z — How Kurtis Blow Inspired Nas and Lauryn Hill’s Classic (2026-11-02)](../episodes/2026/2026-11-02--a16z--how-kurtis-blow-inspired-nas-and-lauryn-hill-s-cla.md)
 - [a16z — Mark Cuban on Why AI Could Turn Solo Founders Into Trillionaires (2026-11-01)](../episodes/2026/2026-11-01--a16z--mark-cuban-on-why-ai-could-turn-solo-founders-into.md)
 - [Every — How a Frontier Team Can Help Your Company Keep Up With AI (2026-10-31)](../episodes/2026/2026-10-31--every--how-a-frontier-team-can-help-your-company-keep-up.md)
+- [a16z — Amazon CEO Andy Jassy on the $220 Billion AI Buildout (2026-10-31)](../episodes/2026/2026-10-31--a16z--amazon-ceo-andy-jassy-on-the-220-billion-ai-buildo.md)

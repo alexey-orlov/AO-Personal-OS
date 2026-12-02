@@ -2,7 +2,7 @@
 
 _status: live theme — founder communications, personal brand, new media vs. legacy PR, going direct_
 _slug: narrative-and-media-strategy_
-_updated: 2026-12-02 · 20 insights from 9 episodes_
+_updated: 2026-12-02 · 24 insights from 10 episodes_
 
 ## The throughline
 The media landscape has inverted: where legacy broadcast media demanded corporate polish and atomic soundbites, new media rewards sustained human conversations and strong personal identities. The unified playbook has four beats. (1) Lead with the person — audiences follow individuals (Elon, Palmer, Alex Karp) not logos, so deciding who carries the company's narrative publicly is a foundational strategic choice. (2) Go direct — own your channels (podcasts, newsletters, Substack, posts) rather than depending on legacy press to carry your message; this gives control over context and cadence. (3) Message before distribution — crystallize the desired outcome (hiring, fundraising, enterprise sales) and the audience it must move before chasing reach; distribution multiplies the message, good or bad. (4) Be interesting enough to be hated — neutral audiences mean invisibility; strategic controversy amplifies reach and builds distinct brand identity. (5) Attention is a capital asset — Anti Fund's thesis makes the economic argument explicit: cultural mindshare (the ability to drive taste and distribution) is a co-investment lever as tangible as cash, capable of accelerating category narratives and increasing startup expected value. Attention and capital are no longer separate inputs; the most powerful investors wield both. A third a16z voice sharpens the psychological corollary: the world 'can't be half and half' — prestige anxiety about legacy outlets is the residual drag that blocks full adoption, and the winning disposition is complete commitment to new formats paired with a bias for precedent-free production bets (a four-week virtual-production approved before anyone had done it before).
@@ -104,6 +104,22 @@ Kurtis Blow describes the 1970s Bronx as physically devastated — arson, burned
 Kurtis Blow’s original "If I Ruled the World" provided the lyrical and melodic seed later reworked by Nas and Lauryn Hill; Blow says he heard Lauryn Hill’s version on cassette, immediately recognized it, and predicted its commercial success. He called Sony after listening and told them with proper promotion it would sell massively — a prediction that proved true when the cover became a major hit. The episode shows how a 1980s single helped bridge early rap aesthetics into 1990s mainstream hip‑hop/pop success.
 — a16z · 2026-11-02 · guest: Kurtis Blow · [▶ 22:46](https://www.youtube.com/watch?v=_d83IiEU7_0&t=1366) · `pi-_d83IiEU7_0-04` (inferred fit)
 
+### Mini demos beat one-shot polished launches for finding users
+Faraz treats launches as daily or weekly demos designed to find actual users, not press. His Clicky demo — recorded five minutes before dinner — drove ~3 million views, ~7,000 downloads and ~100 people retained for several days; those retained users, not the view count, convinced him to keep building. The point: small, rapid demos reveal product-market fit and usable feedback faster than waiting for a single big media splash.
+— Y Combinator · 2026-10-31 · guest: Faraz (founder, Clicky/ZipSchool/Buildspace) · [▶ 3:12](https://www.youtube.com/watch?v=v12aSIZIXUs&t=192) · `pi-v12aSIZIXUs-01`
+
+### Start with a hook and script before you press record
+He writes short scripts and tests whether he (as an audience member) would 'stop' on the first line and first frame — that filter guides whether a video will perform. He plans the opening 10 seconds (what it is and why it matters), the visual first frame (e.g., zoomed Xcode to target developers) and the beats that keep the story moving; planning the hook lets you predict hits and avoid random luck. This pre-flight discipline makes off-the-cuff delivery feel natural while being deliberate about attention.
+— Y Combinator · 2026-10-31 · guest: Faraz (founder, Clicky/ZipSchool/Buildspace) · [▶ 8:50](https://www.youtube.com/watch?v=v12aSIZIXUs&t=530) · `pi-v12aSIZIXUs-02`
+
+### Audio and a filmmaker are the highest-leverage production investments
+Faraz says audio quality is the single most important production factor — good audio keeps viewers even if video looks rough — and recommends inexpensive dedicated mics (e.g., DJI) over built-in laptop microphones. Early hires included a filmmaker (Vikrant) whose shooting, editing and storytelling skills amplified the founder's ideas; that creative role freed the founder to focus on product while producing far more consistent, higher-quality demos. In short: cheap camera + great audio + a small film-minded teammate scales output and polish.
+— Y Combinator · 2026-10-31 · guest: Faraz (founder, Clicky/ZipSchool/Buildspace) · [▶ 41:48](https://www.youtube.com/watch?v=v12aSIZIXUs&t=2508) · `pi-v12aSIZIXUs-03`
+
+### Channels differ: YouTube converts reliably, Twitter often doesn't
+Different platforms drive very different downstream behavior: a tweet-loop viral video delivered 3M views but only ~7k downloads (well under 1% conversion), whereas a 20k-view YouTube video converted at ~20% for downloads. Instagram became Faraz's primary traffic source (~70% of traffic) and videos there can also perform strongly; the recommendation is to post widely and track conversion paths (link-in-bio variants) to discover which channel actually turns attention into users. Also: YouTube acts like a persistent library, while Twitter is ephemeral.
+— Y Combinator · 2026-10-31 · guest: Faraz (founder, Clicky/ZipSchool/Buildspace) · [▶ 31:31](https://www.youtube.com/watch?v=v12aSIZIXUs&t=1891) · `pi-v12aSIZIXUs-04`
+
 ## Related themes
 - [Founders & fundraising](founders-and-fundraising.md) — founder personal brand + company-building playbooks
 - [Growth, GTM & pricing](growth-gtm-and-pricing.md) — distribution, GTM motions, and channel fit
@@ -118,3 +134,4 @@ Kurtis Blow’s original "If I Ruled the World" provided the lyrical and melodic
 - [a16z — Jake Paul on Going From YouTube to Boxing to Investing (2026-06-22)](../episodes/2026/2026-06-22--a16z--jake-paul-youtube-boxing-investing-anti-fund.md)
 - [a16z — This is New Media (2026-06-26)](../episodes/2026/2026-06-26--a16z--this-is-new-media.md)
 - [a16z — How Kurtis Blow Inspired Nas and Lauryn Hill’s Classic (2026-11-02)](../episodes/2026/2026-11-02--a16z--how-kurtis-blow-inspired-nas-and-lauryn-hill-s-cla.md)
+- [Y Combinator — A Different Approach To Launch Videos (2026-10-31)](../episodes/2026/2026-10-31--yc--a-different-approach-to-launch-videos.md)
