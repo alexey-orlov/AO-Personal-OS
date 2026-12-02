@@ -14,7 +14,7 @@
     },
     {
       "id": "bf-sched-catchup",
-      "name": "Schedule 07:15 (catch-up)",
+      "name": "Schedule 05:15 PT (catch-up)",
       "type": "n8n-nodes-base.scheduleTrigger",
       "typeVersion": 1.2,
       "position": [
@@ -25,7 +25,7 @@
         "rule": {
           "interval": [
             {
-              "triggerAtHour": 7,
+              "triggerAtHour": 5,
               "triggerAtMinute": 15
             }
           ]
@@ -799,17 +799,6 @@
         ]
       ]
     },
-    "Schedule 07:15 (catch-up)": {
-      "main": [
-        [
-          {
-            "node": "Mode: catch-up",
-            "type": "main",
-            "index": 0
-          }
-        ]
-      ]
-    },
     "Every 10 min (silent batches)": {
       "main": [
         [
@@ -1142,11 +1131,22 @@
           }
         ]
       ]
+    },
+    "Schedule 05:15 PT (catch-up)": {
+      "main": [
+        [
+          {
+            "node": "Mode: catch-up",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
     }
   },
   "settings": {
     "executionOrder": "v1",
-    "timezone": "Europe/Kyiv",
+    "timezone": "America/Los_Angeles",
     "saveDataErrorExecution": "all",
     "saveDataSuccessExecution": "all",
     "saveManualExecutions": true,

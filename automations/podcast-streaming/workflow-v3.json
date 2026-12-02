@@ -14,7 +14,7 @@
     },
     {
       "id": "v3-sched-digest-001",
-      "name": "Schedule 07:00 (digest)",
+      "name": "Schedule 05:00 PT (digest)",
       "type": "n8n-nodes-base.scheduleTrigger",
       "typeVersion": 1.2,
       "position": [
@@ -25,7 +25,7 @@
         "rule": {
           "interval": [
             {
-              "triggerAtHour": 7
+              "triggerAtHour": 5
             }
           ]
         }
@@ -33,7 +33,7 @@
     },
     {
       "id": "v3-sched-disc-001",
-      "name": "Schedule 13:00/19:00 (discovery)",
+      "name": "Schedule 11:00/17:00 PT (discovery)",
       "type": "n8n-nodes-base.scheduleTrigger",
       "typeVersion": 1.2,
       "position": [
@@ -44,10 +44,10 @@
         "rule": {
           "interval": [
             {
-              "triggerAtHour": 13
+              "triggerAtHour": 11
             },
             {
-              "triggerAtHour": 19
+              "triggerAtHour": 17
             }
           ]
         }
@@ -935,28 +935,6 @@
         ]
       ]
     },
-    "Schedule 07:00 (digest)": {
-      "main": [
-        [
-          {
-            "node": "Mode: digest",
-            "type": "main",
-            "index": 0
-          }
-        ]
-      ]
-    },
-    "Schedule 13:00/19:00 (discovery)": {
-      "main": [
-        [
-          {
-            "node": "Mode: discover",
-            "type": "main",
-            "index": 0
-          }
-        ]
-      ]
-    },
     "Mode: digest": {
       "main": [
         [
@@ -1332,11 +1310,33 @@
           }
         ]
       ]
+    },
+    "Schedule 05:00 PT (digest)": {
+      "main": [
+        [
+          {
+            "node": "Mode: digest",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Schedule 11:00/17:00 PT (discovery)": {
+      "main": [
+        [
+          {
+            "node": "Mode: discover",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
     }
   },
   "settings": {
     "executionOrder": "v1",
-    "timezone": "Europe/Kyiv",
+    "timezone": "America/Los_Angeles",
     "saveDataErrorExecution": "all",
     "saveDataSuccessExecution": "all",
     "saveManualExecutions": true,
