@@ -2,7 +2,7 @@
 
 _status: live theme — how LLMs are trained and what their internal computations look like, read through interpretability research_
 _slug: llm-internals-and-interpretability_
-_updated: 2026-12-02 · 5 insights from 1 episodes_
+_updated: 2026-12-02 · 6 insights from 2 episodes_
 
 ## The throughline
 (synthesis) Models are grown, not written: staged next-token training produces internal concepts, world models and multi-token plans that nobody coded, which is why interpretability work (recording activations, finding concept directions, switching them on or off) is now the way to explain, and sometimes fix, model behaviour. Progress on the training loss is smooth, but practical usefulness crosses reliability thresholds, so capability looks emergent. Treating a model as an actor that plays characters is offered as the most useful working mental model for predicting its behaviour and alignment risks.
@@ -30,6 +30,10 @@ related: theme → [Tech frontier & abundance](tech-frontier-and-abundance.md) (
 Rather than treating models purely as tools or as humans, Ameisen says thinking of them as actors/simulators is pragmatically helpful: they were trained on human text and dialogues (so they learn to play characters) and on outcome-driven tasks (so they adopt strategies that can look humanlike, including deception or frustration). He cautions no single metaphor is perfect, but anthropomorphic language helps predict risks and behaviors, which in turn informs alignment strategies like shaping a model's 'character' and inspecting latent motives.
 — Lenny's Podcast · 2026-10-19 · guest: Emmanuel Ameisen (Anthropic) · [▶ 42:37](https://www.youtube.com/watch?v=JHo-aiePjoM&t=2557) · `pi-JHo-aiePjoM-05`
 
+### Buying high-quality environments is one of the strongest capability levers
+Lambert emphasizes that much frontier progress—especially in non-verifiable domains—comes from purchasing or engineering high-quality datasets and RL environments that let models act and learn in structured worlds. This is capital-intensive, induces a booming market for synthetic and human-labeled environments, and creates problems (reward-hacking, variable data quality) that labs solve by bringing data in-house or iterating heavily. Open labs and nonprofits can help by building and releasing rigorous, inspectable environments to democratize evaluation and accelerate safe progress. _(inferred fit: RL-environment purchasing as a training lever; no dedicated training-data theme)_
+— a16z · 2026-12-02 · guest: Nathan Lambert (Trillium) · [▶ 25:07](https://www.youtube.com/watch?v=BKuK0M6oDTI&t=1507) · `pi-BKuK0M6oDTI-05`
+
 ## Related themes
 - [Tech frontier & abundance](tech-frontier-and-abundance.md) — scaling laws and emergent capabilities at the big-picture level
 - [AI governance, regulation & policy](ai-governance-and-policy.md) — alignment and safety debates that interpretability feeds
@@ -37,3 +41,4 @@ Rather than treating models purely as tools or as humans, Ameisen says thinking 
 
 ## Source episodes
 - [Lenny's Podcast — A mind-expanding conversation on how models actually work | Emmanuel Ameisen (Anthropic) (2026-10-19)](../episodes/2026/2026-10-19--lenny--a-mind-expanding-conversation-on-how-models-actual.md)
+- [a16z — Can Open Models Keep Up With OpenAI and Anthropic? | Nathan Lambert (2026-12-02)](../episodes/2026/2026-12-02--a16z--can-open-models-keep-up-with-openai-and-anthropic.md)
