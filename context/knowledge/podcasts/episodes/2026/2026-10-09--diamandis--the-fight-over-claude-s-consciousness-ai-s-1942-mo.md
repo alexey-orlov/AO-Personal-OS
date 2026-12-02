@@ -1,6 +1,6 @@
 # Peter H. Diamandis — The Fight Over Claude's Consciousness, AI's 1942 Moment, & Why Altman Says "Accept Some Bad Things"
 
-_source: youtube · channel: Peter H. Diamandis · published: 2026-12-02 (capture date; publish date not in the batch)_
+_source: youtube · channel: Peter H. Diamandis · published: 2026-10-09_
 _video: https://www.youtube.com/watch?v=LRdb8UmPnh0_
 _guests: —_
 _captured: 2026-12-02 (Path A) · digest run 20261202T0646-silent_

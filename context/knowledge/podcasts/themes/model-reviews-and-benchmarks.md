@@ -231,23 +231,23 @@ Commentators reported GPT‑6.1 scored best on their standard suites (they cite 
 
 ### Muse Wonder is best-in-class for agentic workflows
 Across the How I AI bench Muse ranked first on multiple agentic tasks (inbox triage, billing ticket resolution, long-running research and email batching). In a concrete billing-ticket test Muse investigated, found the correct account, handled a duplicate refund, worked around a prompt-injection trap and closed the ticket — behavior the reviewer called the best among the models. That makes Muse a strong choice as a personal or orchestration agent where multi-step app navigation and decision-making matter.
-— How I AI · 2026-12-02 · guest: — · [▶ 8:00](https://www.youtube.com/watch?v=dChiPsd0uF4&t=480) · `pi-dChiPsd0uF4-01`
+— How I AI · 2026-10-15 · guest: — · [▶ 8:00](https://www.youtube.com/watch?v=dChiPsd0uF4&t=480) · `pi-dChiPsd0uF4-01`
 
 ### Muse bundles frontier capabilities: domain expertise, memory, sustained focus
 Meta advertises three ‘frontier’ capabilities and the bench shows it: Muse targets domain expertise (legal/finance/knowledge work), outperforms peers on memory use/creation, and exhibits an 'active focus' mode for sustained problem-solving. The reviewer notes Muse 'outperform[ed] all these other models on use and creation of memory' and that active focus materially helped on longer-running tests, implying it keeps context across sessions and spends extra effort on complex goals. Those features matter because they turn an LLM into a persistent assistant rather than a one-shot generator.
-— How I AI · 2026-12-02 · guest: — · [▶ 3:36](https://www.youtube.com/watch?v=dChiPsd0uF4&t=216) · `pi-dChiPsd0uF4-02`
+— How I AI · 2026-10-15 · guest: — · [▶ 3:36](https://www.youtube.com/watch?v=dChiPsd0uF4&t=216) · `pi-dChiPsd0uF4-02`
 
 ### Serviceable backend coding but weak front-end and creative outputs
 Muse is 'in the ballpark' for back-end feature implementation and code-audit tasks — the reviewer felt comfortable using it for architecture and back-end work — but consistently underperformed on prototypes, UI polish, and creative tasks. Examples: generated prototypes often had interactive errors, the ChatGPT site redesign came back with broken images and off-brand styling, and short-form video overlays and audio were described as 'crummy' or strange. For teams that need design-quality front-end assets or top-tier creative generation, the reviewer recommends alternatives (e.g., Opus 5.5).
-— How I AI · 2026-12-02 · guest: — · [▶ 9:14](https://www.youtube.com/watch?v=dChiPsd0uF4&t=554) · `pi-dChiPsd0uF4-03`
+— How I AI · 2026-10-15 · guest: — · [▶ 9:14](https://www.youtube.com/watch?v=dChiPsd0uF4&t=554) · `pi-dChiPsd0uF4-03`
 
 ### Getting started requires Muse Code and subscription friction
 To test Muse the reviewer had to subscribe to Meta's Muse offering and download Muse Code; they describe Muse Code as an agentic coding harness that was 'deeply unimpressive' but functional. They avoided interacting with it directly by giving Claude Code headless access, which highlights that practical adoption currently demands extra tooling and a subscription step rather than instant API access. That provisioning cost and developer UX matter for teams evaluating how easily Muse can slot into existing agent pipelines.
-— How I AI · 2026-12-02 · guest: — · [▶ 4:41](https://www.youtube.com/watch?v=dChiPsd0uF4&t=281) · `pi-dChiPsd0uF4-04`
+— How I AI · 2026-10-15 · guest: — · [▶ 4:41](https://www.youtube.com/watch?v=dChiPsd0uF4&t=281) · `pi-dChiPsd0uF4-04`
 
 ### Very fast on short tasks; slower but more deliberate on long tasks
 The reviewer observed Muse is 'zippy' on one-shot, small tasks (drawing characters, short prototypes) but spends noticeably more time on agentic or long-running tasks — consistent with Muse's claimed 'active focus' behavior. Practically, that means excellent responsiveness during interactive loops but longer runtimes when Muse is executing complex multi-step plans or sustained research. Teams should therefore expect low-latency interactions for quick queries and longer waits for deeper, agentic operations.
-— How I AI · 2026-12-02 · guest: — · [▶ 22:11](https://www.youtube.com/watch?v=dChiPsd0uF4&t=1331) · `pi-dChiPsd0uF4-05`
+— How I AI · 2026-10-15 · guest: — · [▶ 22:11](https://www.youtube.com/watch?v=dChiPsd0uF4&t=1331) · `pi-dChiPsd0uF4-05`
 
 ## Open questions
 - The same week Opus 4.8 set SWEBench Pro records (`pi-aMyubFA106U-01` in Tech frontier), this reviewer found it "100% made up things based on hypothesis not data." What's the bridge between benchmark scores and real iteration ROI? Benchmarks test one-shot completion; practitioners test loops — the datasets may be measuring different things.
@@ -288,4 +288,4 @@ The reviewer observed Muse is 'zippy' on one-shot, small tasks (drawing characte
 - [How I AI — I benchmarked the NEW Sonnet 5. The results shocked me. (2026-06-30)](../episodes/2026/2026-06-30--howiai--benchmarked-new-sonnet-5-results-shocked-me.md)
 - [Every — LET'S RIP FABLE TOKENS FROM THE JACUZZI (2026-07-02)](../episodes/2026/2026-07-02--every--lets-rip-fable-tokens-from-the-jacuzzi.md)
 - [Every — LIVE: DevDay 2026 (2026-10-01)](../episodes/2026/2026-10-01--every--live-devday-2026.md)
-- [How I AI — Is Meta’s Muse Wonder model any good? (2026-12-02)](../episodes/2026/2026-12-02--howiai--is-meta-s-muse-wonder-model-any-good.md)
+- [How I AI — Is Meta’s Muse Wonder model any good? (2026-12-02)](../episodes/2026/2026-10-15--howiai--is-meta-s-muse-wonder-model-any-good.md)

@@ -1,6 +1,6 @@
 # Aakash Gupta — If This Video Doesn’t Make You a Product Builder, I’ll Delete My Channel
 
-_source: youtube · channel: Aakash Gupta · published: 2026-12-02 (capture date; publish date not in the batch)_
+_source: youtube · channel: Aakash Gupta · published: 2026-10-10_
 _video: https://www.youtube.com/watch?v=vTGNp7iqsLY_
 _guests: Ankut Shukla (Hello PM)_
 _captured: 2026-12-02 (Path A) · digest run 20261202T0636-silent_

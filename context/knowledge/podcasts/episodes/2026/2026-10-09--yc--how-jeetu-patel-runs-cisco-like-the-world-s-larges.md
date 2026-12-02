@@ -1,6 +1,6 @@
 # Y Combinator — How Jeetu Patel Runs Cisco Like the World’s Largest Startup
 
-_source: youtube · channel: Y Combinator · published: 2026-12-02 (capture date; publish date not in the batch)_
+_source: youtube · channel: Y Combinator · published: 2026-10-09_
 _video: https://www.youtube.com/watch?v=ofxAtQhV-xA_
 _guests: Jeetu Patel (Cisco)_
 _captured: 2026-12-02 (Path A) · digest run 20261202T0646-silent_

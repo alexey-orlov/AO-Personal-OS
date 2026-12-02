@@ -1,6 +1,6 @@
 # a16z — Building the Cloud for AI Agents | AWS CEO Matt Garman
 
-_source: youtube · channel: a16z · published: 2026-12-02 (capture date; publish date not in the batch)_
+_source: youtube · channel: a16z · published: 2026-10-09_
 _video: https://www.youtube.com/watch?v=rn_afJaPldg_
 _guests: Matt Garman (AWS)_
 _captured: 2026-12-02 (Path A) · digest run 20261202T0646-silent_

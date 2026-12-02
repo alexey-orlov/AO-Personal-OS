@@ -91,7 +91,7 @@ Reddit built an MCP (mapping/control plane) that connects Figma tokens/component
 
 ### AI accelerates prototyping dramatically but the last 10–20% still matters
 Ankut demonstrates this with a build: using Claude/Cloud Code he drafted specs, iterated slices overnight, and deployed a production email platform (Postbox) with the model doing roughly 80% of the heavy lifting while he handled the final fixes and security/ops work. The payoff is speed and cost control (he reduced reliance on a third‑party email platform and cut infrastructure cost estimates from an initial $420 down to ~$110 by optimizing the stack), but he stresses that human attention to the final 10–20% of edge cases, testing, and hardening is critical for production readiness.
-— Aakash Gupta · 2026-12-02 · guest: Ankut Shukla (Hello PM) · [▶ 49:54](https://www.youtube.com/watch?v=vTGNp7iqsLY&t=2994) · `pi-vTGNp7iqsLY-03`
+— Aakash Gupta · 2026-10-10 · guest: Ankut Shukla (Hello PM) · [▶ 49:54](https://www.youtube.com/watch?v=vTGNp7iqsLY&t=2994) · `pi-vTGNp7iqsLY-03`
 
 ## Related themes
 - [AI & the PM craft](ai-and-the-pm-craft.md) — parent theme; split off 2026-08-25. PM-specific AI craft (prototyping, model selection, curation, org-level workflow) stays there; this page isolates the non-engineer/non-PM builder pattern.
@@ -109,4 +109,4 @@ Ankut demonstrates this with a build: using Claude/Cloud Code he drafted specs, 
 - [Every — How a Frontier Team Can Help Your Company Keep Up With AI (2026-10-31)](../episodes/2026/2026-10-31--every--how-a-frontier-team-can-help-your-company-keep-up.md)
 - [Y Combinator — Magic Patterns CEO Reviews Startup Websites (2026-10-31)](../episodes/2026/2026-10-31--yc--magic-patterns-ceo-reviews-startup-websites.md)
 - [How I AI — How Reddit’s designers build ultra-realistic prototypes with Figma + Cursor (2026-10-31)](../episodes/2026/2026-10-31--howiai--how-reddit-s-designers-build-ultra-realistic-proto.md)
-- [Aakash Gupta — If This Video Doesn’t Make You a Product Builder, I’ll Delete My Channel (2026-12-02)](../episodes/2026/2026-12-02--aakash--if-this-video-doesn-t-make-you-a-product-builder-i.md)
+- [Aakash Gupta — If This Video Doesn’t Make You a Product Builder, I’ll Delete My Channel (2026-12-02)](../episodes/2026/2026-10-10--aakash--if-this-video-doesn-t-make-you-a-product-builder-i.md)

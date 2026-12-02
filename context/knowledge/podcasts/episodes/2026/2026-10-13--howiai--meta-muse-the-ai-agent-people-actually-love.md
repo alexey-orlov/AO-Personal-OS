@@ -1,6 +1,6 @@
 # How I AI — Meta Muse: the AI agent people actually love
 
-_source: youtube · channel: How I AI · published: 2026-12-02 (capture date; publish date not in the batch)_
+_source: youtube · channel: How I AI · published: 2026-10-13_
 _video: https://www.youtube.com/watch?v=4TOLm1g-gCE_
 _guests: Alex (Muse)_
 _captured: 2026-12-02 (Path A) · digest run 20261202T0636-silent_

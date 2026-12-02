@@ -310,15 +310,15 @@ related: theme → [Hiring & recruiting craft](hiring-and-recruiting-craft.md) (
 
 ### AI skills are already demanded in a large share of PM jobs
 Ankut analyzed 12,500 real job descriptions and found that for more than 30% of PM openings employers explicitly ask for AI-related skills; companies value not just tool knowledge but AI judgment about what problems to solve. That demand translates to a measurable pay premium: AI/AI‑adjacent PM roles commonly pay 20%+ more than traditional PMs, with U.S. medians around $195k and senior/leader roles reported in ranges up to $250k–$560k (and top labs reaching 800k–900k). In India he cites starter offers ~12–16 LPA and senior total comp at leading firms that can approach high six figures in rupees, showing this is global, not just Silicon Valley, demand.
-— Aakash Gupta · 2026-12-02 · guest: Ankut Shukla (Hello PM) · [▶ 3:57](https://www.youtube.com/watch?v=vTGNp7iqsLY&t=237) · `pi-vTGNp7iqsLY-01`
+— Aakash Gupta · 2026-10-10 · guest: Ankut Shukla (Hello PM) · [▶ 3:57](https://www.youtube.com/watch?v=vTGNp7iqsLY&t=237) · `pi-vTGNp7iqsLY-01`
 
 ### The real hireable skill is choosing the right AI use case, not prompt tricks
 Across the job descriptions Ankut found that the highest-value skill employers want is 'identifying the right use case for AI' — the product judgment that decides which problems should (and should not) be solved with AI. He argues the non-obvious ROI: engineering and prompt-work can be outsourced or handled by engineers, but companies pay a premium for PMs who can map business problems to AI possibilities, quantify expected ROI, and design workflows that actually deliver value.
-— Aakash Gupta · 2026-12-02 · guest: Ankut Shukla (Hello PM) · [▶ 25:44](https://www.youtube.com/watch?v=vTGNp7iqsLY&t=1544) · `pi-vTGNp7iqsLY-02`
+— Aakash Gupta · 2026-10-10 · guest: Ankut Shukla (Hello PM) · [▶ 25:44](https://www.youtube.com/watch?v=vTGNp7iqsLY&t=1544) · `pi-vTGNp7iqsLY-02`
 
 ### Follow a practical tooling ladder: prompts → skills → connectors → production
 Ankut lays out a five‑level model: level 0 = ad‑hoc prompting, level 1 = reusable prompts/custom GPTs or Google Gems, level 2 = skills + connectors (e.g., Gmail, Slack, Amplitude) for automation, level 3 = white‑coding/low‑code (Google AI Studio) and level 5 = full production with cursor/MCPS and cloud infra. The implication is tactical: prove use cases and ROI before investing in deep engineering; big ROI comes from packaging repeatable prompts into skills and wiring data/connectors, not chasing every new tool.
-— Aakash Gupta · 2026-12-02 · guest: Ankut Shukla (Hello PM) · [▶ 26:53](https://www.youtube.com/watch?v=vTGNp7iqsLY&t=1613) · `pi-vTGNp7iqsLY-04`
+— Aakash Gupta · 2026-10-10 · guest: Ankut Shukla (Hello PM) · [▶ 26:53](https://www.youtube.com/watch?v=vTGNp7iqsLY&t=1613) · `pi-vTGNp7iqsLY-04`
 
 ## Related themes
 - [AI agents & applications](ai-agents-and-applications.md) — the surfaces PMs build in
@@ -363,4 +363,4 @@ Ankut lays out a five‑level model: level 0 = ad‑hoc prompting, level 1 = reu
 - [Lenny's Podcast — Why Claude can’t be your PM (yet) | Anthropic CPO Panel (2026-09-29)](../episodes/2026/2026-09-29--lenny--why-claude-can-t-be-your-pm-yet-anthropic-cpo-pane.md)
 - [Aakash Gupta — I Met Hims and Hers CPO to Master AI PM | Dheerja Kaur (Hims & Hers CPO) (2026-12-01)](../episodes/2026/2026-12-01--aakash--i-met-hims-and-hers-cpo-to-master-ai-pm-dheerja-ka.md)
 - [Aakash Gupta — Masterclass: Interview Homework for PMs (2026-11-01)](../episodes/2026/2026-11-01--aakash--masterclass-interview-homework-for-pms.md)
-- [Aakash Gupta — If This Video Doesn’t Make You a Product Builder, I’ll Delete My Channel (2026-12-02)](../episodes/2026/2026-12-02--aakash--if-this-video-doesn-t-make-you-a-product-builder-i.md)
+- [Aakash Gupta — If This Video Doesn’t Make You a Product Builder, I’ll Delete My Channel (2026-12-02)](../episodes/2026/2026-10-10--aakash--if-this-video-doesn-t-make-you-a-product-builder-i.md)

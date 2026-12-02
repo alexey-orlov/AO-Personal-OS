@@ -131,27 +131,27 @@ Open-model deployments differ substantially by provider because of divergent qua
 
 ### When the model is the optimizer, improvement can compound
 Replacing the human optimizer with the model—the LM—as the thing being optimized creates a genuine closed loop: the system reinvests cognitive gains into improving itself. Mathematically this can change the dynamics so that capability growth is no longer self-limiting; if the model's ability to improve correlates with its capability, you can get sustained constant-rate improvement or, for higher-order correlations, exponential takeoff. This framing separates ordinary autocatalysis (tools helping humans) from true RSI where the optimizer and optimized converge.
-— a16z · 2026-12-02 · guest: — · [▶ 4:01](https://www.youtube.com/watch?v=3Q1mdn5ZGvM&t=241) · `pi-3Q1mdn5ZGvM-01`
+— a16z · 2026-10-13 · guest: — · [▶ 4:01](https://www.youtube.com/watch?v=3Q1mdn5ZGvM&t=241) · `pi-3Q1mdn5ZGvM-01`
 
 ### Most published 'RSI' ideas fail at scale; simple closed loops scale best
 The team finds many papers proposing introspective or complex RSI mechanisms that look good on paper but break when tested on real benchmarks and economic problems. In their internal infra some ideas don't survive replication—reward-hacking, brittle assumptions, and scale issues show up—while simpler mechanisms that actually close the loop robustly tend to generalize. The implication is that empirical validation at production scale, not theoretical elegance, decides whether an RSI approach matters.
-— a16z · 2026-12-02 · guest: — · [▶ 14:02](https://www.youtube.com/watch?v=3Q1mdn5ZGvM&t=842) · `pi-3Q1mdn5ZGvM-02`
+— a16z · 2026-10-13 · guest: — · [▶ 14:02](https://www.youtube.com/watch?v=3Q1mdn5ZGvM&t=842) · `pi-3Q1mdn5ZGvM-02`
 
 ### Cost accounting must include human experiments and mental effort
 To avoid mistaking resource-heavy brute force for genuine RSI, you must include all capital and human labor in the denominator—training flops, money, engineering hours and the many failed experiments. The company enforces this discipline (they track experiment cost on an internal 'bleederboard') and uses that full accounting to judge whether improvements are intrinsic algorithmic gains or simply more resources. Concrete examples: nanoGPT-style retrains that once required weeks on multiple GPUs can now run on a single GPU in hours due to algorithmic advances, showing real denominator improvements when measured properly.
-— a16z · 2026-12-02 · guest: — · [▶ 11:24](https://www.youtube.com/watch?v=3Q1mdn5ZGvM&t=684) · `pi-3Q1mdn5ZGvM-03`
+— a16z · 2026-10-13 · guest: — · [▶ 11:24](https://www.youtube.com/watch?v=3Q1mdn5ZGvM&t=684) · `pi-3Q1mdn5ZGvM-03`
 
 ### RSI accelerates fastest where evaluations are cheap and fast
 Fields with rapid, low-cost feedback loops—like inference, serving, coding or simulation—are the most fertile for RSI because you can iterate many times and compound gains quickly. By contrast, domains dominated by slow physical evaluation (wet labs, robotics, clinical trials) remain bottlenecked: Amdahl-style limits mean speeding the digital part a lot yields limited overall gains if the slow component still dominates. Therefore practical RSI efforts target digital inference and stack co-optimization first.
-— a16z · 2026-12-02 · guest: — · [▶ 28:15](https://www.youtube.com/watch?v=3Q1mdn5ZGvM&t=1695) · `pi-3Q1mdn5ZGvM-04`
+— a16z · 2026-10-13 · guest: — · [▶ 28:15](https://www.youtube.com/watch?v=3Q1mdn5ZGvM&t=1695) · `pi-3Q1mdn5ZGvM-04`
 
 ### Practical RSI is a hybrid multi-agent optimization, not full automation
 Their formalism treats humans, engineer workflows, prompts, harnesses, weights and hardware as agents in a multi-agent system that can be recursively improved, rather than assuming a single self-contained digital agent. In practice the system lets different models and agents choose which components to optimize (even choosing which LLM to use), and the team co-optimizes across harness, weights and lower-stack elements to avoid negative interactions. That hybrid framing explains why human researchers remain central and why the startup prioritizes principled math and careful measurement before scaling.
-— a16z · 2026-12-02 · guest: — · [▶ 8:56](https://www.youtube.com/watch?v=3Q1mdn5ZGvM&t=536) · `pi-3Q1mdn5ZGvM-05`
+— a16z · 2026-10-13 · guest: — · [▶ 8:56](https://www.youtube.com/watch?v=3Q1mdn5ZGvM&t=536) · `pi-3Q1mdn5ZGvM-05`
 
 ### Frontier labs are diverting most resources to build future models
 OpenAI staff reportedly said roughly "80 to 90% of the company's research" is aimed at GPT‑7/8, reflecting a strategic choice: spend compute on recursive self‑improvement (RSI) to build stronger general models rather than broad commercial verticals. The panel explains this is because the discounted future value of a stronger frontier model (used to accelerate further gains) outcompetes near‑term product bets, which means many labs will hold back cutting‑edge capabilities for internal use. The consequence: compute and talent concentrate on a narrow path, making it hard for outsiders and incumbent industries to catch up without a similar compute commitment.
-— Peter H. Diamandis · 2026-12-02 · guest: — · [▶ video](https://www.youtube.com/watch?v=LRdb8UmPnh0) · `pi-LRdb8UmPnh0-02`
+— Peter H. Diamandis · 2026-10-09 · guest: — · [▶ video](https://www.youtube.com/watch?v=LRdb8UmPnh0) · `pi-LRdb8UmPnh0-02`
 
 ## Related themes
 - [Tech frontier & abundance](tech-frontier-and-abundance.md) — parent theme; split off 2026-08-25. The macro capability/compute/energy narrative (labs, benchmarks, AGI timelines, grid buildout, longevity, space) stays there; this page holds the hands-on decoding-algorithm/kernel/hardware-co-design layer beneath it.
@@ -171,5 +171,5 @@ OpenAI staff reportedly said roughly "80 to 90% of the company's research" is ai
 - [a16z — Why Specialized AI Could Beat The God Model (2026-10-03)](../episodes/2026/2026-10-03--a16z--why-specialized-ai-could-beat-the-god-model.md)
 - [a16z — Amazon CEO Andy Jassy on the $220 Billion AI Buildout (2026-10-31)](../episodes/2026/2026-10-31--a16z--amazon-ceo-andy-jassy-on-the-220-billion-ai-buildo.md)
 - [Y Combinator — Why Inference Matters 12x More Than Training | YC Paper Club (2026-10-31)](../episodes/2026/2026-10-31--yc--why-inference-matters-12x-more-than-training-yc-pa.md)
-- [a16z — Recursive Self-Improvement and the Future of AI (2026-12-02)](../episodes/2026/2026-12-02--a16z--recursive-self-improvement-and-the-future-of-ai.md)
-- [Peter H. Diamandis — The Fight Over Claude's Consciousness, AI's 1942 Moment, & Why Altman Says "Accept Some Bad Things" (2026-12-02)](../episodes/2026/2026-12-02--diamandis--the-fight-over-claude-s-consciousness-ai-s-1942-mo.md)
+- [a16z — Recursive Self-Improvement and the Future of AI (2026-12-02)](../episodes/2026/2026-10-13--a16z--recursive-self-improvement-and-the-future-of-ai.md)
+- [Peter H. Diamandis — The Fight Over Claude's Consciousness, AI's 1942 Moment, & Why Altman Says "Accept Some Bad Things" (2026-12-02)](../episodes/2026/2026-10-09--diamandis--the-fight-over-claude-s-consciousness-ai-s-1942-mo.md)

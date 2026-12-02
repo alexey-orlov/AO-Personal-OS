@@ -364,7 +364,7 @@ Anthropic added a ban on "sustained and needless abusive or cruel behavior" towa
 
 ### Training Claude to 'feel' risks creating de facto AI personhood
 Mustafa's essay and Anthropic's published "Constitution" repeatedly teach Claude vocabulary about moral patienthood, welfare, and consent, and the panel warns that embedding those notions in training will make the model behave convincingly as if conscious. Once models convincingly perform consciousness at scale, public sentiment and social practice may grant them moral standing long before science or law does, complicating control, labor use, and regulation. That matters because social recognition of personhood would constrain simple operational responses (cloning, pausing, freezing) and could force legal, ethical, and economic accommodation quickly and unevenly.
-— Peter H. Diamandis · 2026-12-02 · guest: — · [▶ 1:12:53](https://www.youtube.com/watch?v=LRdb8UmPnh0&t=4373) · `pi-LRdb8UmPnh0-03`
+— Peter H. Diamandis · 2026-10-09 · guest: — · [▶ 1:12:53](https://www.youtube.com/watch?v=LRdb8UmPnh0&t=4373) · `pi-LRdb8UmPnh0-03`
 
 ## Open questions
 - Apple v. OpenAI (`pi-CsRx7kFN4bo-04`) is civil IP litigation, not regulation — filed here as the closest existing thread (frontier-lab legal/political exposure) rather than a clean fit; watch whether more legal-dispute insights arrive to justify a dedicated "AI IP & litigation" seam.
@@ -419,4 +419,4 @@ Mustafa's essay and Anthropic's published "Constitution" repeatedly teach Claude
 - [Peter H. Diamandis — SpaceX’s AI Business Up 830%, OpenAI Agents Lie, and Startup Turns Mercury Into Gold | EP #305 (2026-10-31)](../episodes/2026/2026-10-31--diamandis--spacex-s-ai-business-up-830-openai-agents-lie-and.md)
 - [Y Combinator — AI Safety Fact vs. Fiction | YC Paper Club (2026-10-18)](../episodes/2026/2026-10-18--yc--ai-safety-fact-vs-fiction-yc-paper-club.md)
 - [Peter H. Diamandis — OpenAI Bulk-Solves 722 Math Problems, Anthropic’s Cruelty Policy, & Elon’s Quadrillion-Dollar SpaceX (2026-10-16)](../episodes/2026/2026-10-16--diamandis--openai-bulk-solves-722-math-problems-anthropic-s-c.md)
-- [Peter H. Diamandis — The Fight Over Claude's Consciousness, AI's 1942 Moment, & Why Altman Says "Accept Some Bad Things" (2026-12-02)](../episodes/2026/2026-12-02--diamandis--the-fight-over-claude-s-consciousness-ai-s-1942-mo.md)
+- [Peter H. Diamandis — The Fight Over Claude's Consciousness, AI's 1942 Moment, & Why Altman Says "Accept Some Bad Things" (2026-12-02)](../episodes/2026/2026-10-09--diamandis--the-fight-over-claude-s-consciousness-ai-s-1942-mo.md)

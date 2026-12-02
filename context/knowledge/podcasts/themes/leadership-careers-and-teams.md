@@ -471,35 +471,35 @@ In the guest's experience, competent engineers become much more productive with 
 
 ### Every company needs a labs-style frontier function now
 Because base technology and model capabilities are shifting so quickly, Josh says organizations must have a team whose job is to continuously experiment at the frontier and surface what becomes newly possible before competitors or startups do. That team watches demos, runs rapid prototypes, and either graduates successful projects into core products or signals the rest of the company to adopt the capability. Without that always-on frontier group, large firms risk being surprised by phase shifts and losing advantage despite having distribution.
-— Lenny's Podcast · 2026-12-02 · guest: Josh Woodward (VP Google Labs) · [▶ 3:07](https://www.youtube.com/watch?v=3I6QYkccd3o&t=187) · `pi-3I6QYkccd3o-01`
+— Lenny's Podcast · 2026-10-12 · guest: Josh Woodward (VP Google Labs) · [▶ 3:07](https://www.youtube.com/watch?v=3I6QYkccd3o&t=187) · `pi-3I6QYkccd3o-01`
 
 ### A lab must be independent but able to graduate work into the company
 Josh warns many corporate labs fail because they either become isolated toys or can't bridge to the core business; successful labs balance independence (room to be weird) with clear pathways for graduation and commercialization. He recommends clarity about the lab's objective — whether to graduate ideas into existing products or invent new product lines — and leaders who can translate frontier work into business priorities. Without that bridge, good discoveries often fizzle or spin out.
-— Lenny's Podcast · 2026-12-02 · guest: Josh Woodward (VP Google Labs) · [▶ 45:05](https://www.youtube.com/watch?v=3I6QYkccd3o&t=2705) · `pi-3I6QYkccd3o-04`
+— Lenny's Podcast · 2026-10-12 · guest: Josh Woodward (VP Google Labs) · [▶ 45:05](https://www.youtube.com/watch?v=3I6QYkccd3o&t=2705) · `pi-3I6QYkccd3o-04`
 
 ### Top skills now: rapid unlearning, "explosive endurance," and trust-building
 Josh looks for people who can learn fast and also unlearn quickly when prototypes fail, who can sprint repeatedly without burning out (what he calls "explosive endurance"), and who scale trust across collaborators and AI agents. These traits matter because execution costs fall and teams will form small, fluid squads that must pivot and collaborate widely; technical skill alone is insufficient. Hiring should favor builders who ship prototypes, bridge specialties, and sustain intense, iterative work over time.
-— Lenny's Podcast · 2026-12-02 · guest: Josh Woodward (VP Google Labs) · [▶ 32:16](https://www.youtube.com/watch?v=3I6QYkccd3o&t=1936) · `pi-3I6QYkccd3o-05`
+— Lenny's Podcast · 2026-10-12 · guest: Josh Woodward (VP Google Labs) · [▶ 32:16](https://www.youtube.com/watch?v=3I6QYkccd3o&t=1936) · `pi-3I6QYkccd3o-05`
 
 ### You need teams and new hiring patterns, not just lone '10x AI builders'
 Atlassian experimented with 'AI builders'—people across PM, design, and engineering who code with AI—and found short-term speed gains but longer-term coordination problems when 'everyone rowed but no one steered.' They shifted hiring toward more juniors (who experiment with AI more) paired with seniors who control quality, and created synchronized programs like an 'AI builder week' to spread tools and guardrails. The implication: scale AI by creating 10x teams, shared norms, and steward roles, not by assuming every role will be a single AI superbuilder.
-— SaaStr AI · 2026-12-02 · guest: — · [▶ 21:37](https://www.youtube.com/watch?v=XQcthndWMuQ&t=1297) · `pi-XQcthndWMuQ-05`
+— SaaStr AI · 2026-10-10 · guest: — · [▶ 21:37](https://www.youtube.com/watch?v=XQcthndWMuQ&t=1297) · `pi-XQcthndWMuQ-05`
 
 ### AI raises managers' leverage but doesn't replace human judgment
 Willie argues engineering management remains a people-centered job, but agents increase a manager's field-of-view by consolidating Slack, emails, meeting notes and surfacing anomalies or routing issues. He gives examples: a custom '10 feed' that aggregates signals, agent-based anomaly detection and intelligent on-call routing, and automated summaries that free managers for high-leverage conversations. The net effect is fewer manual ops but the same core managerial tasks: spotting bottlenecks, setting vision, and making contextual judgments.
-— Every · 2026-12-02 · guest: Willie Williams (Every) · [▶ 24:27](https://www.youtube.com/watch?v=_pcy1_jU27k&t=1467) · `pi-_pcy1_jU27k-04`
+— Every · 2026-10-09 · guest: Willie Williams (Every) · [▶ 24:27](https://www.youtube.com/watch?v=_pcy1_jU27k&t=1467) · `pi-_pcy1_jU27k-04`
 
 ### Operate with startup speed and enterprise scale simultaneously
 Patel's core operating thesis is to 'operate like the world's largest startup' — combining the velocity and experimentation of a startup with the engineering scale and execution of a 60k+ person company. He says speed alone makes you a startup and scale alone makes you a big company; the competitive advantage is when you do both, which he treats as essential to capture multi‑year AI infrastructure opportunities. This explains why he pushes founder‑mode leadership while balancing seasoned operators across his leadership 'rule of thirds.'
-— Y Combinator · 2026-12-02 · guest: Jeetu Patel (Cisco) · [▶ 6:29](https://www.youtube.com/watch?v=ofxAtQhV-xA&t=389) · `pi-ofxAtQhV-xA-01`
+— Y Combinator · 2026-10-09 · guest: Jeetu Patel (Cisco) · [▶ 6:29](https://www.youtube.com/watch?v=ofxAtQhV-xA&t=389) · `pi-ofxAtQhV-xA-01`
 
 ### Cisco made AI fluency mandatory: 'Use it or lose your job'
 To accelerate adoption, Patel went top‑down and told employees that not using AI would render them irrelevant — explicitly saying employees who don't adopt AI 'will lose your job' — and backed that with tooling and unconstrained access (unlimited tokens initially). This was intended to overcome fear, force hands‑on experimentation, and move thousands of engineers quickly from curiosity to competency; he gives a concrete example of a skeptic refactoring ~500k lines of code into ~120k in two weeks after adopting models.
-— Y Combinator · 2026-12-02 · guest: Jeetu Patel (Cisco) · [▶ 10:19](https://www.youtube.com/watch?v=ofxAtQhV-xA&t=619) · `pi-ofxAtQhV-xA-04`
+— Y Combinator · 2026-10-09 · guest: Jeetu Patel (Cisco) · [▶ 10:19](https://www.youtube.com/watch?v=ofxAtQhV-xA&t=619) · `pi-ofxAtQhV-xA-04`
 
 ### Protected, CEO‑level autonomy and culture engineering are essential and rare
 Successful moonshot units must be sequestered from the parent company's short‑term pressures and have leaders who craft a culture that tolerates rapid learning and failure; without that protection, corporate immune systems tend to absorb and kill risky projects. Teller illustrates the problem with a simple experiment: executives will choose a billion‑dollar, 1-in‑100 chance upside (rationally better on expected value) in the room, but hands go down when asked if their managers would actually back it — showing cultural support matters more than money.
-— Peter H. Diamandis · 2026-12-02 · guest: Astro Teller (X / Alphabet) · [▶ 17:02](https://www.youtube.com/watch?v=FO8VXvS8aw4&t=1022) · `pi-FO8VXvS8aw4-04`
+— Peter H. Diamandis · 2026-10-07 · guest: Astro Teller (X / Alphabet) · [▶ 17:02](https://www.youtube.com/watch?v=FO8VXvS8aw4&t=1022) · `pi-FO8VXvS8aw4-04`
 
 ## Related themes
 - [AI agents & applications](ai-agents-and-applications.md) — the gardener/FDE roles agents create
@@ -561,8 +561,8 @@ Successful moonshot units must be sequestered from the parent company's short‑
 - [Every — How a Frontier Team Can Help Your Company Keep Up With AI (2026-10-31)](../episodes/2026/2026-10-31--every--how-a-frontier-team-can-help-your-company-keep-up.md)
 - [a16z — Amazon CEO Andy Jassy on the $220 Billion AI Buildout (2026-10-31)](../episodes/2026/2026-10-31--a16z--amazon-ceo-andy-jassy-on-the-220-billion-ai-buildo.md)
 - [a16z — Why AI Can Write Code But Can’t Keep It Running (Yet) (2026-10-17)](../episodes/2026/2026-10-17--a16z--why-ai-can-write-code-but-can-t-keep-it-running-ye.md)
-- [Lenny's Podcast — Why every company now needs to think and operate like a lab team | Josh Woodward (VP Google Labs) (2026-12-02)](../episodes/2026/2026-12-02--lenny--why-every-company-now-needs-to-think-and-operate-l.md)
-- [SaaStr AI — How Atlassian Ships AI Across 20 Products and 5 Million Users (2026-12-02)](../episodes/2026/2026-12-02--saastr--how-atlassian-ships-ai-across-20-products-and-5-mi.md)
-- [Every — OpenAI Dots Took Over Our Company (2026-12-02)](../episodes/2026/2026-12-02--every--openai-dots-took-over-our-company.md)
-- [Y Combinator — How Jeetu Patel Runs Cisco Like the World’s Largest Startup (2026-12-02)](../episodes/2026/2026-12-02--yc--how-jeetu-patel-runs-cisco-like-the-world-s-larges.md)
-- [Peter H. Diamandis — Astro Teller: Inside Google X's 2,000-Idea Moonshot Factory & How Google Brain Made the T in ChatGPT (2026-12-02)](../episodes/2026/2026-12-02--diamandis--astro-teller-inside-google-x-s-2-000-idea-moonshot.md)
+- [Lenny's Podcast — Why every company now needs to think and operate like a lab team | Josh Woodward (VP Google Labs) (2026-12-02)](../episodes/2026/2026-10-12--lenny--why-every-company-now-needs-to-think-and-operate-l.md)
+- [SaaStr AI — How Atlassian Ships AI Across 20 Products and 5 Million Users (2026-12-02)](../episodes/2026/2026-10-10--saastr--how-atlassian-ships-ai-across-20-products-and-5-mi.md)
+- [Every — OpenAI Dots Took Over Our Company (2026-12-02)](../episodes/2026/2026-10-09--every--openai-dots-took-over-our-company.md)
+- [Y Combinator — How Jeetu Patel Runs Cisco Like the World’s Largest Startup (2026-12-02)](../episodes/2026/2026-10-09--yc--how-jeetu-patel-runs-cisco-like-the-world-s-larges.md)
+- [Peter H. Diamandis — Astro Teller: Inside Google X's 2,000-Idea Moonshot Factory & How Google Brain Made the T in ChatGPT (2026-12-02)](../episodes/2026/2026-10-07--diamandis--astro-teller-inside-google-x-s-2-000-idea-moonshot.md)

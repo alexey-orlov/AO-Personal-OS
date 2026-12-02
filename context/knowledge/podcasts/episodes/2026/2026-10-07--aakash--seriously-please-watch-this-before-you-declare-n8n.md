@@ -1,6 +1,6 @@
 # Aakash Gupta — Seriously, Please Watch This Before You Declare n8n Dead
 
-_source: youtube · channel: Aakash Gupta · published: 2026-12-02 (capture date; publish date not in the batch)_
+_source: youtube · channel: Aakash Gupta · published: 2026-10-07_
 _video: https://www.youtube.com/watch?v=PkoX6R5sn8Y_
 _guests: Yan (n8n)_
 _captured: 2026-12-02 (Path A) · digest run 20261202T0646-silent_

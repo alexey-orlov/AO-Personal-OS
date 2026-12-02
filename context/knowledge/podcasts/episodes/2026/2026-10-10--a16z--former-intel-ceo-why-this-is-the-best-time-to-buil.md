@@ -1,6 +1,6 @@
 # a16z — Former Intel CEO: Why This is the Best Time to Build Hardware
 
-_source: youtube · channel: a16z · published: 2026-12-02 (capture date; publish date not in the batch)_
+_source: youtube · channel: a16z · published: 2026-10-10_
 _video: https://www.youtube.com/watch?v=1Q_7yU7FZ1k_
 _guests: Pat Gelsinger (Intel, VMware)_
 _captured: 2026-12-02 (Path A) · digest run 20261202T0646-silent_

@@ -98,23 +98,23 @@ Moonshot AI’s Kimmy K3.1 Pro (2.8T parameters, 104B active, 1M-token context) 
 
 ### Open models can catch up but will lag on compute and data
 Release of model weights is often a practical commercialization shortcut—especially for Chinese labs—because it gets them into the global conversation and lets startups build on their work. However, frontier labs have far more compute and integrated inference stacks, so open builders tend to occupy a 'near-frontier' tier: good enough for many tasks, cheaper to access, but behind on the highest-margin, hardest-to-serve use cases that require massive training budgets or proprietary datasets. Over time the market will stratify into closed frontier models (highest margins), near-frontier open models, and niche fine-tuned offerings.
-— a16z · 2026-12-02 · guest: Nathan Lambert (Trillium) · [▶ 4:22](https://www.youtube.com/watch?v=BKuK0M6oDTI&t=262) · `pi-BKuK0M6oDTI-01`
+— a16z · 2026-10-15 · guest: Nathan Lambert (Trillium) · [▶ 4:22](https://www.youtube.com/watch?v=BKuK0M6oDTI&t=262) · `pi-BKuK0M6oDTI-01`
 
 ### Distillation helps but its real-world impact is uncertain
 Many assume distilling outputs from a strong teacher model is the key lever that lets open teams close gaps, but Lambert notes public literature shows practical limits: post-training that produced early gains (SFT/RLHF on teacher outputs) doesn't map cleanly to modern reasoning behaviors. He points to the prevalence of outdated teacher models in open recipes, opaque mid-training tricks at frontier labs, and proxy/API scraping in some Chinese labs; his reading suggests distillation can buy months of catch-up but with large error bars and hard-to-quantify effects.
-— a16z · 2026-12-02 · guest: Nathan Lambert (Trillium) · [▶ 7:47](https://www.youtube.com/watch?v=BKuK0M6oDTI&t=467) · `pi-BKuK0M6oDTI-02`
+— a16z · 2026-10-15 · guest: Nathan Lambert (Trillium) · [▶ 7:47](https://www.youtube.com/watch?v=BKuK0M6oDTI&t=467) · `pi-BKuK0M6oDTI-02`
 
 ### Frontier labs' scaling breakthroughs produce a revenue-compute flywheel
 OpenAI and Anthropic made paradigm-level moves (e.g., the reasoning-model revolution and inference scaling laws) that changed how the industry thinks about capabilities and deployment. Those breakthroughs let them attract huge capital, build inference infrastructure, sell high-value services (coding is the standout example), and reinvest revenue into more compute and data—creating a self-reinforcing 'flywheel' that makes it easier for them to stay first on the most valuable markets.
-— a16z · 2026-12-02 · guest: Nathan Lambert (Trillium) · [▶ 3:25](https://www.youtube.com/watch?v=BKuK0M6oDTI&t=205) · `pi-BKuK0M6oDTI-03`
+— a16z · 2026-10-15 · guest: Nathan Lambert (Trillium) · [▶ 3:25](https://www.youtube.com/watch?v=BKuK0M6oDTI&t=205) · `pi-BKuK0M6oDTI-03`
 
 ### Open ecosystem is slower but grants real ownership to users
 Open-model stacks involve separate players—model builders, inference providers, post-training shops, and data vendors—so the feedback loops to a single open lab are weaker and revenue accrues more diffusely, which slows iteration. The payoff is that customers can obtain 'real ownership'—weights they can run on their hardware without API terms—which matters for enterprises with private data or special compliance needs, and it enables startups to capture value through fine-tuning and custom deployments.
-— a16z · 2026-12-02 · guest: Nathan Lambert (Trillium) · [▶ 21:13](https://www.youtube.com/watch?v=BKuK0M6oDTI&t=1273) · `pi-BKuK0M6oDTI-04`
+— a16z · 2026-10-15 · guest: Nathan Lambert (Trillium) · [▶ 21:13](https://www.youtube.com/watch?v=BKuK0M6oDTI&t=1273) · `pi-BKuK0M6oDTI-04`
 
 ### The U.S. is treating AI like a Manhattan Project race
 Panelists argue recent moves—installing the DNI to chair a 120‑day Super Intelligence Force and public statements that emphasize winning the AI race—amount to a 1942/Manhattan Project posture. Alex frames the appointment of DNI Clayton and the White House push as a clear signal the administration intends to accelerate AI development internationally rather than slow it, which will shape Congressional, industry, and foreign-state responses. That matters because it reframes AI as a geopolitical industrial policy issue, increasing the odds of aggressive public/private mobilization and an arms‑race dynamic rather than cooperative global constraint.
-— Peter H. Diamandis · 2026-12-02 · guest: — · [▶ 26:16](https://www.youtube.com/watch?v=LRdb8UmPnh0&t=1576) · `pi-LRdb8UmPnh0-01`
+— Peter H. Diamandis · 2026-10-09 · guest: — · [▶ 26:16](https://www.youtube.com/watch?v=LRdb8UmPnh0&t=1576) · `pi-LRdb8UmPnh0-01`
 
 ## Related themes
 - [AI governance, regulation & policy](ai-governance-and-policy.md) — parent theme; split off 2026-08-25. Voluntary-review architecture, golden-share proposals, RSI-driven pause requests, biosafety and cybersecurity incident response, and general regulatory philosophy stay there.
@@ -133,5 +133,5 @@ Panelists argue recent moves—installing the DNI to chair a 120‑day Super Int
 - [Peter H. Diamandis — The $10B Satellite Empire Putting AI in Orbit, Why Chips Beat Rockets & China's #1 Open Model | #266 (2026-06-26)](../episodes/2026/2026-06-26--diamandis--10b-satellite-empire-ai-in-orbit-ep-266.md)
 - [Peter H. Diamandis — SpaceX IPOs at $2.89T, US Govt Suspends Fable & Mythos 5 (2026-06-18)](../episodes/2026/2026-06-18--diamandis--spacex-ipo-289t-us-govt-suspends-fable-mythos.md)
 - [Peter H. Diamandis — Anthropic’s $2T IPO, Elon Predicts Neocloud Death, and China’s Kimi Catches Up | #306 (2026-11-01)](../episodes/2026/2026-11-01--diamandis--anthropic-s-2t-ipo-elon-predicts-neocloud-death-an.md)
-- [a16z — Can Open Models Keep Up With OpenAI and Anthropic? | Nathan Lambert (2026-12-02)](../episodes/2026/2026-12-02--a16z--can-open-models-keep-up-with-openai-and-anthropic.md)
-- [Peter H. Diamandis — The Fight Over Claude's Consciousness, AI's 1942 Moment, & Why Altman Says "Accept Some Bad Things" (2026-12-02)](../episodes/2026/2026-12-02--diamandis--the-fight-over-claude-s-consciousness-ai-s-1942-mo.md)
+- [a16z — Can Open Models Keep Up With OpenAI and Anthropic? | Nathan Lambert (2026-12-02)](../episodes/2026/2026-10-15--a16z--can-open-models-keep-up-with-openai-and-anthropic.md)
+- [Peter H. Diamandis — The Fight Over Claude's Consciousness, AI's 1942 Moment, & Why Altman Says "Accept Some Bad Things" (2026-12-02)](../episodes/2026/2026-10-09--diamandis--the-fight-over-claude-s-consciousness-ai-s-1942-mo.md)

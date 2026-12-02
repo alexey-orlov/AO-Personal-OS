@@ -407,7 +407,7 @@ Factorial Capital is structured as a solo GP backed by many technical venture pa
 
 ### Startups provide ~30–40% of AWS revenue
 Garman estimates roughly 30–40% of AWS revenue comes from companies that began as startups, so AWS treats startups as both customers and R&D partners. AWS invests heavily in making onboarding, architecture advice, and scaling tools available because today's startups are frequently tomorrow's large enterprise customers and push the envelope on new technologies. This justifies preferential programs and long-term capacity planning aimed at nurturing the ecosystem.
-— a16z · 2026-12-02 · guest: Matt Garman (AWS) · [▶ 3:48](https://www.youtube.com/watch?v=rn_afJaPldg&t=228) · `pi-rn_afJaPldg-01`
+— a16z · 2026-10-09 · guest: Matt Garman (AWS) · [▶ 3:48](https://www.youtube.com/watch?v=rn_afJaPldg&t=228) · `pi-rn_afJaPldg-01`
 
 ## Related themes
 - [Deep tech, hardware & industrial founders](deep-tech-and-industrial-founders.md) — child theme; split off 2026-08-25. Hard-tech/industrial founder playbooks (Hodak, Boom/Scholl, StarCloud, Nvidia/Huang, Kalanick) moved there; software/AI-native fundraising and ambition advice stays here.
@@ -457,4 +457,4 @@ Garman estimates roughly 30–40% of AWS revenue comes from companies that began
 - [a16z — The Frontier Ideas a16z Wants to Fund Now | Marc Andreessen, Ben Horowitz & Chris Dixon (2026-10-31)](../episodes/2026/2026-10-31--a16z--the-frontier-ideas-a16z-wants-to-fund-now-marc-and.md)
 - [a16z — Why a $1M Startup Wasn’t Worth Building in the Age of AI (2026-10-20)](../episodes/2026/2026-10-20--a16z--why-a-1m-startup-wasn-t-worth-building-in-the-age.md)
 - [Every — Gemini 4 Argon Can Finally Compete With Claude and ChatGPT (2026-10-16)](../episodes/2026/2026-10-16--every--gemini-4-argon-can-finally-compete-with-claude-and.md)
-- [a16z — Building the Cloud for AI Agents | AWS CEO Matt Garman (2026-12-02)](../episodes/2026/2026-12-02--a16z--building-the-cloud-for-ai-agents-aws-ceo-matt-garm.md)
+- [a16z — Building the Cloud for AI Agents | AWS CEO Matt Garman (2026-12-02)](../episodes/2026/2026-10-09--a16z--building-the-cloud-for-ai-agents-aws-ceo-matt-garm.md)

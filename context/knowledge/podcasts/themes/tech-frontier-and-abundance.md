@@ -506,7 +506,7 @@ As AI and robots take over repetitive and many skilled tasks, human work will in
 
 ### Google Brain industrialized neural nets and created foundational AI components
 Google Brain, started out of X with figures like Andrew Ng and Jeff Dean, scaled neural networks tens of thousands of times beyond academic experiments and built enabling infrastructure (TPUs) and architectures (the Transformer). Teller credits that work as the seed crystal for today's AI wave — the Transformer is literally the 'T' in ChatGPT — showing how a long, patient internal research effort can transform an entire company's future.
-— Peter H. Diamandis · 2026-12-02 · guest: Astro Teller (X / Alphabet) · [▶ 8:22](https://www.youtube.com/watch?v=FO8VXvS8aw4&t=502) · `pi-FO8VXvS8aw4-03`
+— Peter H. Diamandis · 2026-10-07 · guest: Astro Teller (X / Alphabet) · [▶ 8:22](https://www.youtube.com/watch?v=FO8VXvS8aw4&t=502) · `pi-FO8VXvS8aw4-03`
 
 ## Open questions
 - Resolved 2026-08-25: the two YC Paper Club episodes' kernels/heterogeneous-inference/GPU-simulator insights, plus Jeff Dean's hardware-co-design insights, split to [ML Systems & Inference Engineering](ml-systems-and-inference-engineering.md). Resolved 2026-09-11: `pi-3rWSvrFahIY-01` (protein LMs scaling) converged with the rest of the bio-AI cluster and split to [Longevity & AI-accelerated biotech](longevity-and-biotech.md).
@@ -583,4 +583,4 @@ Google Brain, started out of X with figures like Andrew Ng and Jeff Dean, scaled
 - [a16z — Amazon CEO Andy Jassy on the $220 Billion AI Buildout (2026-10-31)](../episodes/2026/2026-10-31--a16z--amazon-ceo-andy-jassy-on-the-220-billion-ai-buildo.md)
 - [Peter H. Diamandis — SpaceX’s AI Business Up 830%, OpenAI Agents Lie, and Startup Turns Mercury Into Gold | EP #305 (2026-10-31)](../episodes/2026/2026-10-31--diamandis--spacex-s-ai-business-up-830-openai-agents-lie-and.md)
 - [Peter H. Diamandis — Flying Tesla Car, Robot Brains Halving in Cost Every 3 Weeks, and Why Incentives Decide AI Alignment (2026-10-19)](../episodes/2026/2026-10-19--diamandis--flying-tesla-car-robot-brains-halving-in-cost-ever.md)
-- [Peter H. Diamandis — Astro Teller: Inside Google X's 2,000-Idea Moonshot Factory & How Google Brain Made the T in ChatGPT (2026-12-02)](../episodes/2026/2026-12-02--diamandis--astro-teller-inside-google-x-s-2-000-idea-moonshot.md)
+- [Peter H. Diamandis — Astro Teller: Inside Google X's 2,000-Idea Moonshot Factory & How Google Brain Made the T in ChatGPT (2026-12-02)](../episodes/2026/2026-10-07--diamandis--astro-teller-inside-google-x-s-2-000-idea-moonshot.md)

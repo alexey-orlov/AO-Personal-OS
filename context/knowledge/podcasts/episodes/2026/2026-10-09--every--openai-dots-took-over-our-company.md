@@ -1,6 +1,6 @@
 # Every — OpenAI Dots Took Over Our Company
 
-_source: youtube · channel: Every · published: 2026-12-02 (capture date; publish date not in the batch)_
+_source: youtube · channel: Every · published: 2026-10-09_
 _video: https://www.youtube.com/watch?v=_pcy1_jU27k_
 _guests: Willie Williams (Every)_
 _captured: 2026-12-02 (Path A) · digest run 20261202T0646-silent_

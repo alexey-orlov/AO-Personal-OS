@@ -624,12 +624,12 @@ When an agent spends for you, networks must answer three checks: Is the card val
 ### Prompting in public makes AI adoption contagious at work
 Every Agent is designed so people can 'prompt in public' inside Slack, meaning colleagues watch live use of an individual's AI setup and then copy or adopt it. The transcript argues this visibility is the key barrier to broader adoption — people who see a marketer or CEO use an agent can reproduce that behavior instead of being baffled by a private setup. Making usage observable turns a lone power-user into an on-the-job teacher and accelerates org-wide uptake.
 — Every · 2026-10-07 · guest: — · [▶ 1:04](https://www.youtube.com/watch?v=jDHjR1ScChY&t=64) · `pi-jDHjR1ScChY-01`
-— also: Every · 2026-12-02 · guest: — · [▶ 6:12](https://www.youtube.com/watch?v=qQTlYjSL1Rc&t=372) · `pi-qQTlYjSL1Rc-01` (same Every Agent prompt-in-public claim from the company livestream: a public "Kate" editing pass on a 10,000-word draft drove internal uptake)
+— also: Every · 2026-10-11 · guest: — · [▶ 6:12](https://www.youtube.com/watch?v=qQTlYjSL1Rc&t=372) · `pi-qQTlYjSL1Rc-01` (same Every Agent prompt-in-public claim from the company livestream: a public "Kate" editing pass on a 10,000-word draft drove internal uptake)
 
 ### Personal AI setups become sharable, repeatable company systems
 The speaker gives concrete roles — marketers, CEOs, HR, data scientists — that can package their custom workflows (style-guarded content pipelines, decision-alignment checks, onboarding flows, daily metric summaries) and share them across the company. That means a single expert's Codex or Claude pipeline becomes a company-wide tool, preserving their guardrails and saving others the time of rebuilding the same automation. The non-obvious payoff is not just speed but standardization of quality and decisions.
 — Every · 2026-10-07 · guest: — · [▶ 1:20](https://www.youtube.com/watch?v=jDHjR1ScChY&t=80) · `pi-jDHjR1ScChY-02`
-— also: Every · 2026-12-02 · guest: — · [▶ 9:09](https://www.youtube.com/watch?v=qQTlYjSL1Rc&t=549) · `pi-qQTlYjSL1Rc-02` (same expert-workflow-as-shared-skill claim, livestream version: the "Kate pass" replays the editor-in-chief's historical edits; designers ship brand-format skills)
+— also: Every · 2026-10-11 · guest: — · [▶ 9:09](https://www.youtube.com/watch?v=qQTlYjSL1Rc&t=549) · `pi-qQTlYjSL1Rc-02` (same expert-workflow-as-shared-skill claim, livestream version: the "Kate pass" replays the editor-in-chief's historical edits; designers ship brand-format skills)
 
 ### Agent features actively keep workflows current and actionable
 Every Agent includes 'Frontier Alerts' that surface new published articles relevant to workflows and also detects 'open loops' — Slack items you haven't replied to — and nudges you. Those capabilities reduce cognitive load and information drift by pushing timely, actionable signals into the same place you work, so teams stay at the 'edge of AI' without manual monitoring. The combination of proactive alerts and open-loop detection is positioned as a practical productivity multiplier.
@@ -641,35 +641,35 @@ The speaker recounts installing an iPhone in a fridge to automatically order Die
 
 ### Agents can run end-to-end content workflows autonomously.
 Beyond small automations, the Every Agent executes multi-step pipelines: detect a new speaker, pull LinkedIn headshot and title, generate a Figma asset via a plugin, and ship a PR to update the website. Douglas showed this exact flow for conference speaker assets, proving the agent can integrate Slack triggers, design tools, and deployment steps. The non-obvious implication is that agents remove operational handoffs that normally block content velocity.
-— Every · 2026-12-02 · guest: — · [▶ 16:19](https://www.youtube.com/watch?v=qQTlYjSL1Rc&t=979) · `pi-qQTlYjSL1Rc-03`
+— Every · 2026-10-11 · guest: — · [▶ 16:19](https://www.youtube.com/watch?v=qQTlYjSL1Rc&t=979) · `pi-qQTlYjSL1Rc-03`
 
 ### Agent skill visibility and permissions follow Slack channel visibility.
 Skills created in public channels become company-available, whereas those created in DMs remain personal—so the Slack permission model directly maps to skill sharing and governance. Lauren explains this structure during Q&A, which makes it straightforward for teams to control who can see and reuse automations. That alignment simplifies permission reasoning and lowers admin overhead for organizations already organized around Slack.
-— Every · 2026-12-02 · guest: — · [▶ 24:34](https://www.youtube.com/watch?v=qQTlYjSL1Rc&t=1474) · `pi-qQTlYjSL1Rc-04`
+— Every · 2026-10-11 · guest: — · [▶ 24:34](https://www.youtube.com/watch?v=qQTlYjSL1Rc&t=1474) · `pi-qQTlYjSL1Rc-04`
 
 ### Chat is the universal interface for discovering AI product needs
 Atlassian added a single chat layer (Rovo) across its 20 apps and millions of users, and used the prompts people typed to discover concrete product priorities. For example, users asked the whiteboard chat to cluster sticky notes into themes—this led directly to a UI feature that lets people select cards and group them into themes. The lesson: shipping a universal conversational surface rapidly surfaces real use cases you should productize rather than guessing from first principles.
-— SaaStr AI · 2026-12-02 · guest: — · [▶ 5:14](https://www.youtube.com/watch?v=XQcthndWMuQ&t=314) · `pi-XQcthndWMuQ-01`
+— SaaStr AI · 2026-10-10 · guest: — · [▶ 5:14](https://www.youtube.com/watch?v=XQcthndWMuQ&t=314) · `pi-XQcthndWMuQ-01`
 
 ### Concrete prompts in chat should be productized into UI features
 When users typed elaborate requests—e.g., asking the whiteboard chat to "group" dozens of sticky notes—product teams implemented a specific feature to group selected cards into themes and then push selected items into a Jira backlog. That pivot from freeform prompt to a dedicated button/workflow reduced failure modes (trying to fill a form via chat) and accelerated adoption, showing why discovery via chat should often lead to discrete UI affordances.
-— SaaStr AI · 2026-12-02 · guest: — · [▶ 6:58](https://www.youtube.com/watch?v=XQcthndWMuQ&t=418) · `pi-XQcthndWMuQ-02`
+— SaaStr AI · 2026-10-10 · guest: — · [▶ 6:58](https://www.youtube.com/watch?v=XQcthndWMuQ&t=418) · `pi-XQcthndWMuQ-02`
 
 ### Some workflows should flow from conversation to UI and back
 Atlassian observed use cases that begin in chat (extract insights from Salesforce/Google Drive) then render into a whiteboard or task list, and later return to conversational interaction for iteration. They deliberately support these handoffs—conversation → dedicated experience → conversation—because some tasks are best started by natural language but finished or inspected in richer UIs. Recognizing and designing these handoffs avoids the false choice of headless chat vs fully native UI.
-— SaaStr AI · 2026-12-02 · guest: — · [▶ 10:00](https://www.youtube.com/watch?v=XQcthndWMuQ&t=600) · `pi-XQcthndWMuQ-03`
+— SaaStr AI · 2026-10-10 · guest: — · [▶ 10:00](https://www.youtube.com/watch?v=XQcthndWMuQ&t=600) · `pi-XQcthndWMuQ-03`
 
 ### Bolting agents onto existing workflows is often the fastest win
 Instead of rebuilding every product from scratch, Atlassian added agent squares into durable workflows (notably in Jira) so customers could automate existing human-driven processes—e.g., agents creating tickets, kicking off marketing agents that call Canva, or chaining multiple agents for end-to-end work. The real-world result: customers quickly built multi-agent workflows, validating that augmenting current workflows with AI agents can scale value fast and reveal new automation patterns.
-— SaaStr AI · 2026-12-02 · guest: — · [▶ 16:52](https://www.youtube.com/watch?v=XQcthndWMuQ&t=1012) · `pi-XQcthndWMuQ-04`
+— SaaStr AI · 2026-10-10 · guest: — · [▶ 16:52](https://www.youtube.com/watch?v=XQcthndWMuQ&t=1012) · `pi-XQcthndWMuQ-04`
 
 ### A single company agent outperforms many personal agents at work
 Every moved from many individual 'claws' to a single Every Agent because personal agents were costly to maintain and produced chaos (many bots, naming confusion, security headaches). The team found shared investment in one agent delivers collective learning, consistent workflows, and easier operations—Every's company agent is now used many times a day and would 'kind of fall over' the company if it stopped. That demonstrates why team-level agents often beat a proliferation of bespoke personal bots in a professional setting.
-— Every · 2026-12-02 · guest: Willie Williams (Every) · [▶ 10:49](https://www.youtube.com/watch?v=_pcy1_jU27k&t=649) · `pi-_pcy1_jU27k-02`
+— Every · 2026-10-09 · guest: Willie Williams (Every) · [▶ 10:49](https://www.youtube.com/watch?v=_pcy1_jU27k&t=649) · `pi-_pcy1_jU27k-02`
 
 ### AI is now core: most n8n workflows embed AI agents
 Yan highlights that about 80% of n8n workflows now use AI agents, meaning AI shifted from optional add-on to the central automation building block for existing users. Crucially, this adoption came from existing tinkerers and customers embedding agents into production workflows, not just new signups — n8n made it easy to combine models, fallbacks, deterministic nodes, and human approvals. This model flexibility (switching models, fallbacks, routing) is a selling point because models change rapidly and teams want the ability to pick the right model for cost, latency, or capability.
-— Aakash Gupta · 2026-12-02 · guest: Yan (n8n) · [▶ 43:29](https://www.youtube.com/watch?v=PkoX6R5sn8Y&t=2609) · `pi-PkoX6R5sn8Y-03`
+— Aakash Gupta · 2026-10-07 · guest: Yan (n8n) · [▶ 43:29](https://www.youtube.com/watch?v=PkoX6R5sn8Y&t=2609) · `pi-PkoX6R5sn8Y-03`
 
 ## Open questions
 - If every useful agent needs a human "gardener," is the FDE-replacement roadmap (`pi-2Ap1dnv-GXA-05`) optimistic on timing, or does the gardener role just migrate to fewer, higher-leverage people? Replit's "engineer-as-shepherd" framing (`pi-RdalLtvn2-M-05` in Leadership) is the strongest version of the second answer.
@@ -764,7 +764,7 @@ Yan highlights that about 80% of n8n workflows now use AI agents, meaning AI shi
 - [a16z — Why a $1M Startup Wasn’t Worth Building in the Age of AI (2026-10-20)](../episodes/2026/2026-10-20--a16z--why-a-1m-startup-wasn-t-worth-building-in-the-age.md)
 - [a16z — What Happens When AI Agents Can Spend Your Money? (2026-10-16)](../episodes/2026/2026-10-16--a16z--what-happens-when-ai-agents-can-spend-your-money.md)
 - [Every — Introducing the Every Agent (2026-10-07)](../episodes/2026/2026-10-07--every--introducing-the-every-agent.md)
-- [Every — Working With Agents in Slack (2026-12-02)](../episodes/2026/2026-12-02--every--working-with-agents-in-slack.md)
-- [SaaStr AI — How Atlassian Ships AI Across 20 Products and 5 Million Users (2026-12-02)](../episodes/2026/2026-12-02--saastr--how-atlassian-ships-ai-across-20-products-and-5-mi.md)
-- [Every — OpenAI Dots Took Over Our Company (2026-12-02)](../episodes/2026/2026-12-02--every--openai-dots-took-over-our-company.md)
-- [Aakash Gupta — Seriously, Please Watch This Before You Declare n8n Dead (2026-12-02)](../episodes/2026/2026-12-02--aakash--seriously-please-watch-this-before-you-declare-n8n.md)
+- [Every — Working With Agents in Slack (2026-12-02)](../episodes/2026/2026-10-11--every--working-with-agents-in-slack.md)
+- [SaaStr AI — How Atlassian Ships AI Across 20 Products and 5 Million Users (2026-12-02)](../episodes/2026/2026-10-10--saastr--how-atlassian-ships-ai-across-20-products-and-5-mi.md)
+- [Every — OpenAI Dots Took Over Our Company (2026-12-02)](../episodes/2026/2026-10-09--every--openai-dots-took-over-our-company.md)
+- [Aakash Gupta — Seriously, Please Watch This Before You Declare n8n Dead (2026-12-02)](../episodes/2026/2026-10-07--aakash--seriously-please-watch-this-before-you-declare-n8n.md)

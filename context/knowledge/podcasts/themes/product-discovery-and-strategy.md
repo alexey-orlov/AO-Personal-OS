@@ -331,23 +331,23 @@ Tim recommends building 'audience trees' to slice broad markets into narrow, tes
 
 ### Make an explicit "what's almost possible" list and watch for phase shifts
 Rather than waiting for inspiration, Labs maintains a running list of capabilities that are close to feasible and monitors when those cross a threshold — a phase shift — that makes new product classes viable. Josh uses this tactic to decide when to form a team and sprint (examples include Notebook/LM podcasts, Flow, AI Studio, and Google Beam). This turns discovery from a random event into a predictable scouting process you can act on quickly.
-— Lenny's Podcast · 2026-12-02 · guest: Josh Woodward (VP Google Labs) · [▶ 8:16](https://www.youtube.com/watch?v=3I6QYkccd3o&t=496) · `pi-3I6QYkccd3o-02`
+— Lenny's Podcast · 2026-10-12 · guest: Josh Woodward (VP Google Labs) · [▶ 8:16](https://www.youtube.com/watch?v=3I6QYkccd3o&t=496) · `pi-3I6QYkccd3o-02`
 
 ### Early PMF signal: whether prototypes make people literally lean in
 In the zero-to-one stage, Josh treats quantitative metrics as secondary and looks for visceral reactions when showing prototypes — "eyes lighting up" or people leaning in — as the truest early sign of product-market fit. He contrasts that with later-stage metrics (DAU, retention) and stresses prototypes as the fastest way to reveal whether a user problem is being solved. This means labs should prioritize rapid, tangible demos over polished analytics initially.
-— Lenny's Podcast · 2026-12-02 · guest: Josh Woodward (VP Google Labs) · [▶ 15:47](https://www.youtube.com/watch?v=3I6QYkccd3o&t=947) · `pi-3I6QYkccd3o-03`
+— Lenny's Podcast · 2026-10-12 · guest: Josh Woodward (VP Google Labs) · [▶ 15:47](https://www.youtube.com/watch?v=3I6QYkccd3o&t=947) · `pi-3I6QYkccd3o-03`
 
 ### X runs a high‑volume funnel where ~2% of coded projects graduate
 X gives most early bets code names and tracks throughput: about 100–200 ideas a year get a code name, and roughly 5–6 of those graduate to become long‑running 'moonshots' — roughly a 2% hit rate. That discipline creates many fast failures while producing the occasional outsized success (e.g., Waymo, Google Brain) and justifies continuing the program because the expected value of rare big wins outweighs many small, guaranteed returns.
-— Peter H. Diamandis · 2026-12-02 · guest: Astro Teller (X / Alphabet) · [▶ 5:39](https://www.youtube.com/watch?v=FO8VXvS8aw4&t=339) · `pi-FO8VXvS8aw4-01`
+— Peter H. Diamandis · 2026-10-07 · guest: Astro Teller (X / Alphabet) · [▶ 5:39](https://www.youtube.com/watch?v=FO8VXvS8aw4&t=339) · `pi-FO8VXvS8aw4-01`
 
 ### Kill ideas early by applying hard techno‑economic first principles
 Teller insists many seemingly promising projects fail on techno‑economics once you model best‑case material costs, weight, and realistic price customers will pay; those should be stopped quickly. He gives clean water as an example: to truly change the world desalination or atmospheric capture must hit ≈$0.01 per liter all‑in — anything like $0.10/liter won’t scale into a global solution, so X repeatedly tests and kills the approaches that can’t plausibly reach those numbers.
-— Peter H. Diamandis · 2026-12-02 · guest: Astro Teller (X / Alphabet) · [▶ 9:38](https://www.youtube.com/watch?v=FO8VXvS8aw4&t=578) · `pi-FO8VXvS8aw4-02`
+— Peter H. Diamandis · 2026-10-07 · guest: Astro Teller (X / Alphabet) · [▶ 9:38](https://www.youtube.com/watch?v=FO8VXvS8aw4&t=578) · `pi-FO8VXvS8aw4-02`
 
 ### Cost to de‑risk moonshots has fallen ≈3x in 16 years, aided by AI and small teams
 Teller reports X’s cost to reach graduating projects has dropped by roughly a factor of three over 16 years, driven by learning how to run the process efficiently, earlier graduation, and AI tools that speed prototyping and analysis. He pairs that with a practice of keeping teams tiny (Google Brain graduated with ~18 people) — arguing the combo lowers the price of trying audacious things and enables higher audacity per dollar.
-— Peter H. Diamandis · 2026-12-02 · guest: Astro Teller (X / Alphabet) · [▶ 20:35](https://www.youtube.com/watch?v=FO8VXvS8aw4&t=1235) · `pi-FO8VXvS8aw4-05`
+— Peter H. Diamandis · 2026-10-07 · guest: Astro Teller (X / Alphabet) · [▶ 20:35](https://www.youtube.com/watch?v=FO8VXvS8aw4&t=1235) · `pi-FO8VXvS8aw4-05`
 
 ## Related themes
 - [User-level analytics & dot plots](user-level-analytics-and-dot-plots.md) — the granular measurement method split out 2026-07-11
@@ -398,5 +398,5 @@ Teller reports X’s cost to reach graduating projects has dropped by roughly a 
 - [Y Combinator — Magic Patterns CEO Reviews Startup Websites (2026-10-31)](../episodes/2026/2026-10-31--yc--magic-patterns-ceo-reviews-startup-websites.md)
 - [Lenny's Podcast — An 86-minute guide to finding PMF | Rob Snyder (Author, The Power of Pull) (2026-10-31)](../episodes/2026/2026-10-31--lenny--an-86-minute-guide-to-finding-pmf-rob-snyder-autho.md)
 - [Aakash Gupta — How You Need to Think About Product Strategy in the Age of AI (2026-10-16)](../episodes/2026/2026-10-16--aakash--how-you-need-to-think-about-product-strategy-in-th.md)
-- [Lenny's Podcast — Why every company now needs to think and operate like a lab team | Josh Woodward (VP Google Labs) (2026-12-02)](../episodes/2026/2026-12-02--lenny--why-every-company-now-needs-to-think-and-operate-l.md)
-- [Peter H. Diamandis — Astro Teller: Inside Google X's 2,000-Idea Moonshot Factory & How Google Brain Made the T in ChatGPT (2026-12-02)](../episodes/2026/2026-12-02--diamandis--astro-teller-inside-google-x-s-2-000-idea-moonshot.md)
+- [Lenny's Podcast — Why every company now needs to think and operate like a lab team | Josh Woodward (VP Google Labs) (2026-12-02)](../episodes/2026/2026-10-12--lenny--why-every-company-now-needs-to-think-and-operate-l.md)
+- [Peter H. Diamandis — Astro Teller: Inside Google X's 2,000-Idea Moonshot Factory & How Google Brain Made the T in ChatGPT (2026-12-02)](../episodes/2026/2026-10-07--diamandis--astro-teller-inside-google-x-s-2-000-idea-moonshot.md)

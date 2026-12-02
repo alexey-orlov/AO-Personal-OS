@@ -550,23 +550,23 @@ The guest frames success in coding tools as a consequence of code being a constr
 
 ### AWS is building an agent-specific context layer for data
 AWS is optimizing existing services and adding new layers (e.g., a preview service called AWS Context plus agent core and Bedrock) so agents can traverse disparate data stores—S3, Aurora and others—without human mediation. Agents have different performance requirements (notably tail latencies) and access patterns, so Context provides a searchable cross-link layer while AWS tunes latency and throughput to keep agent workflows from blocking. This matters because agents need fast, unified access to many data sources to act autonomously and reliably.
-— a16z · 2026-12-02 · guest: Matt Garman (AWS) · [▶ 8:09](https://www.youtube.com/watch?v=rn_afJaPldg&t=489) · `pi-rn_afJaPldg-02`
+— a16z · 2026-10-09 · guest: Matt Garman (AWS) · [▶ 8:09](https://www.youtube.com/watch?v=rn_afJaPldg&t=489) · `pi-rn_afJaPldg-02`
 
 ### Agents require ephemeral sandboxes and time-limited permissions
 Many agent workflows create transient resources (short-lived databases, compute sandboxes) that don't need the durability or cost of a production Aurora cluster, so AWS is rethinking trade-offs between speed, cost and durability. Garman points to new building blocks—compute sandboxes, fine-grained agent permissions, and microVMs like Firecracker—to enable rapid spin-up, strong isolation, and short-lived role permissions rather than broad, long-lived access. Solving this reduces wasted resources and prevents agents from gaining excessive privileges that could lead to catastrophic mistakes.
-— a16z · 2026-12-02 · guest: Matt Garman (AWS) · [▶ 14:58](https://www.youtube.com/watch?v=rn_afJaPldg&t=898) · `pi-rn_afJaPldg-03`
+— a16z · 2026-10-09 · guest: Matt Garman (AWS) · [▶ 14:58](https://www.youtube.com/watch?v=rn_afJaPldg&t=898) · `pi-rn_afJaPldg-03`
 
 ### Trusted delegation — AI safety — will decide winners and losers
 Patel argues that the ability to trust agentic systems (trusted delegation) versus untrusted delegation will separate market leaders from catastrophic failure; enterprise adoption hinges on visibility, identity, inventorying agents, red‑teaming models, and runtime guardrails. Cisco is productizing that stack as 'AI defense' (and agent monitoring) combining networking, security and Splunk observability so companies can deploy agents at machine scale without losing control. He frames safety as both a market necessity and a product opportunity.
-— Y Combinator · 2026-12-02 · guest: Jeetu Patel (Cisco) · [▶ 25:56](https://www.youtube.com/watch?v=ofxAtQhV-xA&t=1556) · `pi-ofxAtQhV-xA-03`
+— Y Combinator · 2026-10-09 · guest: Jeetu Patel (Cisco) · [▶ 25:56](https://www.youtube.com/watch?v=ofxAtQhV-xA&t=1556) · `pi-ofxAtQhV-xA-03`
 
 ### n8n is an orchestration and audibility layer, not a code generator
 Yan argues n8n should be thought of as a visual orchestration canvas that connects models, tools, and data while exposing exactly what ran, when, and why — unlike Cloud Code which generates large, opaque codebases. That matters because business-critical workflows need deterministic logic, human-in-the-loop approvals, and the ability for multiple people (technical and nontechnical) to inspect, debug, and re-run steps; otherwise a fast prototype becomes an uninspectable black box. He gives examples such as approval nodes, execution logs that show inputs/outputs, and the ability to hand workflows to teammates without a full rebuild.
-— Aakash Gupta · 2026-12-02 · guest: Yan (n8n) · [▶ 3:27](https://www.youtube.com/watch?v=PkoX6R5sn8Y&t=207) · `pi-PkoX6R5sn8Y-01`
+— Aakash Gupta · 2026-10-07 · guest: Yan (n8n) · [▶ 3:27](https://www.youtube.com/watch?v=PkoX6R5sn8Y&t=207) · `pi-PkoX6R5sn8Y-01`
 
 ### Self-hosting plus tested tool nodes delivers enterprise reliability
 Yan emphasizes that n8n can run on a customer’s infrastructure and that many of their tools are centrally maintained, tested code nodes — so enterprises can keep data local, avoid external outages, and benefit from consistent tool behavior. Combined with platform features like retries, execution histories, and versioned workflows, this reduces operational fragility and makes audits, debugging, and reruns practical for compliance-sensitive use cases. He cites integrations with SAP and customers like Mercedes and model companies using n8n for security/compliance as evidence of enterprise suitability.
-— Aakash Gupta · 2026-12-02 · guest: Yan (n8n) · [▶ 23:17](https://www.youtube.com/watch?v=PkoX6R5sn8Y&t=1397) · `pi-PkoX6R5sn8Y-04`
+— Aakash Gupta · 2026-10-07 · guest: Yan (n8n) · [▶ 23:17](https://www.youtube.com/watch?v=PkoX6R5sn8Y&t=1397) · `pi-PkoX6R5sn8Y-04`
 
 ## Related themes
 - [Eval design & agentic evaluation practice](eval-design-and-practice.md) — split 2026-08-25: eval-suite/prompt-set design, automated scoring, benchmark gaming, judge-rubric calibration
@@ -647,6 +647,6 @@ Yan emphasizes that n8n can run on a customer’s infrastructure and that many o
 - [Peter H. Diamandis — Anthropic’s $2T IPO, Elon Predicts Neocloud Death, and China’s Kimi Catches Up | #306 (2026-11-01)](../episodes/2026/2026-11-01--diamandis--anthropic-s-2t-ipo-elon-predicts-neocloud-death-an.md)
 - [Every — How a Frontier Team Can Help Your Company Keep Up With AI (2026-10-31)](../episodes/2026/2026-10-31--every--how-a-frontier-team-can-help-your-company-keep-up.md)
 - [a16z — Why AI Can Write Code But Can’t Keep It Running (Yet) (2026-10-17)](../episodes/2026/2026-10-17--a16z--why-ai-can-write-code-but-can-t-keep-it-running-ye.md)
-- [a16z — Building the Cloud for AI Agents | AWS CEO Matt Garman (2026-12-02)](../episodes/2026/2026-12-02--a16z--building-the-cloud-for-ai-agents-aws-ceo-matt-garm.md)
-- [Y Combinator — How Jeetu Patel Runs Cisco Like the World’s Largest Startup (2026-12-02)](../episodes/2026/2026-12-02--yc--how-jeetu-patel-runs-cisco-like-the-world-s-larges.md)
-- [Aakash Gupta — Seriously, Please Watch This Before You Declare n8n Dead (2026-12-02)](../episodes/2026/2026-12-02--aakash--seriously-please-watch-this-before-you-declare-n8n.md)
+- [a16z — Building the Cloud for AI Agents | AWS CEO Matt Garman (2026-12-02)](../episodes/2026/2026-10-09--a16z--building-the-cloud-for-ai-agents-aws-ceo-matt-garm.md)
+- [Y Combinator — How Jeetu Patel Runs Cisco Like the World’s Largest Startup (2026-12-02)](../episodes/2026/2026-10-09--yc--how-jeetu-patel-runs-cisco-like-the-world-s-larges.md)
+- [Aakash Gupta — Seriously, Please Watch This Before You Declare n8n Dead (2026-12-02)](../episodes/2026/2026-10-07--aakash--seriously-please-watch-this-before-you-declare-n8n.md)

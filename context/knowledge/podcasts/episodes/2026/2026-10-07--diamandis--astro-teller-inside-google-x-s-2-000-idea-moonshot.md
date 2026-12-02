@@ -1,6 +1,6 @@
 # Peter H. Diamandis — Astro Teller: Inside Google X's 2,000-Idea Moonshot Factory & How Google Brain Made the T in ChatGPT
 
-_source: youtube · channel: Peter H. Diamandis · published: 2026-12-02 (capture date; publish date not in the batch)_
+_source: youtube · channel: Peter H. Diamandis · published: 2026-10-07_
 _video: https://www.youtube.com/watch?v=FO8VXvS8aw4_
 _guests: Astro Teller (X / Alphabet)_
 _captured: 2026-12-02 (Path A) · digest run 20261202T0646-silent_

@@ -208,31 +208,31 @@ Meta’s Muse Wonder emphasizes 'active memory' that remembers user preferences 
 
 ### Design Muse as a conversational entity, not a tool UI
 Muse is intentionally framed as an exchange with an entity—complete with an avatar, message bubbles, and proactive status updates—so interactions feel like messaging with a helpful person. That design choice guided many UI decisions (e.g., when and how the agent interrupts, how progress is shown) and lowers friction for non-technical users by matching familiar social patterns instead of software-centric metaphors. Making the agent feel like a person also shapes expectations for responsiveness and follow-up behavior.
-— How I AI · 2026-12-02 · guest: Alex (Muse) · [▶ 4:39](https://www.youtube.com/watch?v=4TOLm1g-gCE&t=279) · `pi-4TOLm1g-gCE-01`
+— How I AI · 2026-10-13 · guest: Alex (Muse) · [▶ 4:39](https://www.youtube.com/watch?v=4TOLm1g-gCE&t=279) · `pi-4TOLm1g-gCE-01`
 
 ### Progressive disclosure fixes latency and trust problems
 Muse shows lightweight, human-readable status first (e.g., "Jollybot is working") and lets users drill down to emoji summaries, activity lists, and finally full audit traces like curls and code. This layered approach keeps the UI friendly for average users while preserving debugging and auditability for power users and security needs. It reduces perceived waiting time and prevents noisy chain-of-thought details from overwhelming people who don't need them.
-— How I AI · 2026-12-02 · guest: Alex (Muse) · [▶ 7:54](https://www.youtube.com/watch?v=4TOLm1g-gCE&t=474) · `pi-4TOLm1g-gCE-02`
+— How I AI · 2026-10-13 · guest: Alex (Muse) · [▶ 7:54](https://www.youtube.com/watch?v=4TOLm1g-gCE&t=474) · `pi-4TOLm1g-gCE-02`
 
 ### Personal character + new primitives beat enterprise metaphors
 Rather than elevating files, threads, or diffs, Muse foregrounds a character (your 'muse'), a main chat plus side chats, an ideas surface, and a personalized feed—choices aimed at consumers. Alex shows how his mom even apologized to her muse, illustrating that this persona-focused approach makes the agent accessible to people who wouldn't use traditional AI tools. The result is an agent that users emotionally engage with and that surfaces relevant actions tailored to individual habits.
-— How I AI · 2026-12-02 · guest: Alex (Muse) · [▶ 6:44](https://www.youtube.com/watch?v=4TOLm1g-gCE&t=404) · `pi-4TOLm1g-gCE-03`
+— How I AI · 2026-10-13 · guest: Alex (Muse) · [▶ 6:44](https://www.youtube.com/watch?v=4TOLm1g-gCE&t=404) · `pi-4TOLm1g-gCE-03`
 
 ### Connectors (Instagram, Pinterest) turn scattered visuals into actions
 Muse can log into services like Instagram and Pinterest, ingest saved visual content, and reorganize it into folders, shopping suggestions, or creative concept prompts. Alex demonstrates a 'Sky Mall' catalog rendered from Instagram saves and weekly price-check triggers, showing how previously buried personal data becomes actionable recommendations and timely alerts. This capability unlocks consumer workflows—shopping, home projects, gift hunting—that were hard to automate before.
-— How I AI · 2026-12-02 · guest: Alex (Muse) · [▶ 15:41](https://www.youtube.com/watch?v=4TOLm1g-gCE&t=941) · `pi-4TOLm1g-gCE-04`
+— How I AI · 2026-10-13 · guest: Alex (Muse) · [▶ 15:41](https://www.youtube.com/watch?v=4TOLm1g-gCE&t=941) · `pi-4TOLm1g-gCE-04`
 
 ### Hobby tracking: transform raw sensor and play data into insight
 For hobbies like golf and chess, Muse ingests activity logs and device metrics (shot-by-shot golf data, chess.com games) to produce weekly recaps, practice breakdowns, and trend visualizations that reveal what to improve. Instead of just showing a score, Muse turns monolithic numbers into narratives and actionable suggestions (e.g., where a round lost strokes) so users can iterate on long-term goals like lowering a handicap. These surfaces act like an automated coach that both motivates and diagnoses performance.
-— How I AI · 2026-12-02 · guest: Alex (Muse) · [▶ 24:29](https://www.youtube.com/watch?v=4TOLm1g-gCE&t=1469) · `pi-4TOLm1g-gCE-05`
+— How I AI · 2026-10-13 · guest: Alex (Muse) · [▶ 24:29](https://www.youtube.com/watch?v=4TOLm1g-gCE&t=1469) · `pi-4TOLm1g-gCE-05`
 
 ### Persistent proactive agents will become the default AI interface
 The host reports that dots already replaced his main ChatGPT interaction and predicts broad adoption: "in a year, this is the default way that you're interacting with all your AIs." He lists concrete, everyday uses—scanning school emails, catching Slack access requests, handling video-edit notes by voice—which show dots acting proactively across devices. The combination of persistence, proactivity, and integration into existing ecosystems (Slack, email, phone) is why they reduce friction and feel like the natural next interface for AI.
-— Every · 2026-12-02 · guest: Willie Williams (Every) · [▶ 3:22](https://www.youtube.com/watch?v=_pcy1_jU27k&t=202) · `pi-_pcy1_jU27k-01`
+— Every · 2026-10-09 · guest: Willie Williams (Every) · [▶ 3:22](https://www.youtube.com/watch?v=_pcy1_jU27k&t=202) · `pi-_pcy1_jU27k-01`
 
 ### Proactive agents let you ignore noise and only surface what matters
 Dots and company agents act as filters: the host used his dot to post model-test results to Slack and only get pinged about responses, which kept him from being sucked into distraction. Willie explains Every Agent's feed/alert model (e.g., frontier alerts) and how newer APIs make intelligent, timely routing possible. That proactivity converts streams (Slack, X, email) into concise, actionable notifications — reducing cognitive load and improving decision timing.
-— Every · 2026-12-02 · guest: Willie Williams (Every) · [▶ 1:55](https://www.youtube.com/watch?v=_pcy1_jU27k&t=115) · `pi-_pcy1_jU27k-03`
+— Every · 2026-10-09 · guest: Willie Williams (Every) · [▶ 1:55](https://www.youtube.com/watch?v=_pcy1_jU27k&t=115) · `pi-_pcy1_jU27k-03`
 
 ## Related themes
 - [AI agents & applications](ai-agents-and-applications.md) — parent theme: enterprise and workflow agents; this cluster was split out of it
@@ -265,5 +265,5 @@ Dots and company agents act as filters: the host used his dot to post model-test
 - [Y Combinator — Why Everyone Is About To Have Their Own Database (2026-11-01)](../episodes/2026/2026-11-01--yc--why-everyone-is-about-to-have-their-own-database.md)
 - [How I AI — I tested Claude Duet. Is it worth switching from Grok Bot? (2026-10-31)](../episodes/2026/2026-10-31--howiai--i-tested-claude-duet-is-it-worth-switching-from-gr.md)
 - [Peter H. Diamandis — OpenAI Bulk-Solves 722 Math Problems, Anthropic’s Cruelty Policy, & Elon’s Quadrillion-Dollar SpaceX (2026-10-16)](../episodes/2026/2026-10-16--diamandis--openai-bulk-solves-722-math-problems-anthropic-s-c.md)
-- [How I AI — Meta Muse: the AI agent people actually love (2026-12-02)](../episodes/2026/2026-12-02--howiai--meta-muse-the-ai-agent-people-actually-love.md)
-- [Every — OpenAI Dots Took Over Our Company (2026-12-02)](../episodes/2026/2026-12-02--every--openai-dots-took-over-our-company.md)
+- [How I AI — Meta Muse: the AI agent people actually love (2026-12-02)](../episodes/2026/2026-10-13--howiai--meta-muse-the-ai-agent-people-actually-love.md)
+- [Every — OpenAI Dots Took Over Our Company (2026-12-02)](../episodes/2026/2026-10-09--every--openai-dots-took-over-our-company.md)

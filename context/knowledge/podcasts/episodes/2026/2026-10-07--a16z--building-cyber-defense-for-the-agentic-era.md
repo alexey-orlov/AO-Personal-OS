@@ -1,6 +1,6 @@
 # a16z — Building Cyber Defense for the Agentic Era
 
-_source: youtube · channel: a16z · published: 2026-12-02 (capture date; publish date not in the batch)_
+_source: youtube · channel: a16z · published: 2026-10-07_
 _video: https://www.youtube.com/watch?v=cJsHel27Z6M_
 _guests: —_
 _captured: 2026-12-02 (Path A) · digest run 20261202T0646-silent_

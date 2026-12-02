@@ -32,7 +32,7 @@ Rather than treating models purely as tools or as humans, Ameisen says thinking 
 
 ### Buying high-quality environments is one of the strongest capability levers
 Lambert emphasizes that much frontier progress—especially in non-verifiable domains—comes from purchasing or engineering high-quality datasets and RL environments that let models act and learn in structured worlds. This is capital-intensive, induces a booming market for synthetic and human-labeled environments, and creates problems (reward-hacking, variable data quality) that labs solve by bringing data in-house or iterating heavily. Open labs and nonprofits can help by building and releasing rigorous, inspectable environments to democratize evaluation and accelerate safe progress. _(inferred fit: RL-environment purchasing as a training lever; no dedicated training-data theme)_
-— a16z · 2026-12-02 · guest: Nathan Lambert (Trillium) · [▶ 25:07](https://www.youtube.com/watch?v=BKuK0M6oDTI&t=1507) · `pi-BKuK0M6oDTI-05`
+— a16z · 2026-10-15 · guest: Nathan Lambert (Trillium) · [▶ 25:07](https://www.youtube.com/watch?v=BKuK0M6oDTI&t=1507) · `pi-BKuK0M6oDTI-05`
 
 ## Related themes
 - [Tech frontier & abundance](tech-frontier-and-abundance.md) — scaling laws and emergent capabilities at the big-picture level
@@ -41,4 +41,4 @@ Lambert emphasizes that much frontier progress—especially in non-verifiable do
 
 ## Source episodes
 - [Lenny's Podcast — A mind-expanding conversation on how models actually work | Emmanuel Ameisen (Anthropic) (2026-10-19)](../episodes/2026/2026-10-19--lenny--a-mind-expanding-conversation-on-how-models-actual.md)
-- [a16z — Can Open Models Keep Up With OpenAI and Anthropic? | Nathan Lambert (2026-12-02)](../episodes/2026/2026-12-02--a16z--can-open-models-keep-up-with-openai-and-anthropic.md)
+- [a16z — Can Open Models Keep Up With OpenAI and Anthropic? | Nathan Lambert (2026-12-02)](../episodes/2026/2026-10-15--a16z--can-open-models-keep-up-with-openai-and-anthropic.md)

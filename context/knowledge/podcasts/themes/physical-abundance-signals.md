@@ -145,7 +145,7 @@ A benchmark from Robo Dojo showed the cost for a frontier model to complete a ro
 
 ### Tesla's Optimus plans could industrialize humanoid robots at scale
 Tesla is building a 7 million sq ft factory in Texas with a stated "target capacity of 10 million Optimus robots per year," while current global robot shipments are in the tens of thousands—an extreme disparity the hosts emphasize. If produced and commercialized, humanoid robots at that scale would change labor markets, supply chains, and urban life: robots could shift from niche industrial roles into construction, logistics, and household tasks and potentially overtake automotive revenue within years. The implication: physical instantiation of AI (robots, drones) will be the moment many people "feel" the singularity, and it will force rapid social, regulatory, and economic adaptation.
-— Peter H. Diamandis · 2026-12-02 · guest: — · [▶ video](https://www.youtube.com/watch?v=LRdb8UmPnh0) · `pi-LRdb8UmPnh0-05`
+— Peter H. Diamandis · 2026-10-09 · guest: — · [▶ video](https://www.youtube.com/watch?v=LRdb8UmPnh0) · `pi-LRdb8UmPnh0-05`
 
 ## Related themes
 - [Robot learning: world models, simulation & foundation-model controllers](robot-learning-world-models-and-simulation.md) — child theme; split off 2026-11-25. The robot-learning research cluster (Amilabs world models, Scenix and Atlas real-to-sim, the YC Paper Club robot-policy papers, the robot-use-agents panel, GPT-6 Astra's DriveBench demo) moved there.
@@ -169,4 +169,4 @@ Tesla is building a 7 million sq ft factory in Texas with a stated "target capac
 - [a16z — Building a Company in Stealth | Travis Kalanick with a16z (2026-07-22)](../episodes/2026/2026-07-22--a16z--building-a-company-in-stealth-travis-kalanick.md)
 - [Y Combinator — Why Physical AI Is the Next Platform Shift (2026-07-25)](../episodes/2026/2026-07-25--yc--why-physical-ai-is-the-next-platform-shift.md)
 - [Peter H. Diamandis — Flying Tesla Car, Robot Brains Halving in Cost Every 3 Weeks, and Why Incentives Decide AI Alignment (2026-10-19)](../episodes/2026/2026-10-19--diamandis--flying-tesla-car-robot-brains-halving-in-cost-ever.md)
-- [Peter H. Diamandis — The Fight Over Claude's Consciousness, AI's 1942 Moment, & Why Altman Says "Accept Some Bad Things" (2026-12-02)](../episodes/2026/2026-12-02--diamandis--the-fight-over-claude-s-consciousness-ai-s-1942-mo.md)
+- [Peter H. Diamandis — The Fight Over Claude's Consciousness, AI's 1942 Moment, & Why Altman Says "Accept Some Bad Things" (2026-12-02)](../episodes/2026/2026-10-09--diamandis--the-fight-over-claude-s-consciousness-ai-s-1942-mo.md)

@@ -435,11 +435,11 @@ Agents already make concrete, opinionated vendor picks: in one example the agent
 
 ### No token-markup pricing passes model cost improvements to users.
 Every's pricing includes 0% markup on model usage, so customers pay the same model costs Every incurs rather than an inflated per-token fee. Dan argues this alignment prevents the company from profiting off escalating usage and ensures model efficiency gains (cheaper, faster models) translate to customer savings. The practical effect is lower risk for teams experimenting with agent-driven workflows and an incentive for Every to recommend the most appropriate models rather than the most profitable.
-— Every · 2026-12-02 · guest: — · [▶ 30:34](https://www.youtube.com/watch?v=qQTlYjSL1Rc&t=1834) · `pi-qQTlYjSL1Rc-05`
+— Every · 2026-10-11 · guest: — · [▶ 30:34](https://www.youtube.com/watch?v=qQTlYjSL1Rc&t=1834) · `pi-qQTlYjSL1Rc-05`
 
 ### n8n has transformed AI interest into real enterprise growth
 Yan reports striking growth metrics — revenues increased 10x year-over-year and the company is now 'way across 100 million' ARR while serving roughly 1.5 million active users and 1,200 enterprise customers. He says that this is driven not by hype but by customers using n8n for ROI-focused, mission-critical automation (examples: security orchestration, DevOps, onboarding/offboarding) where reliability and auditable results matter. The point is n8n isn't a niche hobby project: it’s being adopted at scale by enterprises that need predictable outcomes.
-— Aakash Gupta · 2026-12-02 · guest: Yan (n8n) · [▶ 6:02](https://www.youtube.com/watch?v=PkoX6R5sn8Y&t=362) · `pi-PkoX6R5sn8Y-02`
+— Aakash Gupta · 2026-10-07 · guest: Yan (n8n) · [▶ 6:02](https://www.youtube.com/watch?v=PkoX6R5sn8Y&t=362) · `pi-PkoX6R5sn8Y-02`
 
 ## Related themes
 - [Enterprise Sales Strategy & Playbook](enterprise-sales-playbook.md) — child theme; split off 2026-08-25. Lighthouse-vs-land-grab GTM strategy and Jen Abel's $100K+ enterprise-sales execution playbook (exec/N−1 targeting, intro calls, co-designed demos, pilots, procurement, win-rate) moved there.
@@ -512,5 +512,5 @@ Yan reports striking growth metrics — revenues increased 10x year-over-year an
 - [SaaStr AI — How Clay, Figma, and Higgsfield Price AI, and How to (Finally) Get Your Pricing Right (2026-10-31)](../episodes/2026/2026-10-31--saastr--how-clay-figma-and-higgsfield-price-ai-and-how-to.md)
 - [a16z — The Frontier Ideas a16z Wants to Fund Now | Marc Andreessen, Ben Horowitz & Chris Dixon (2026-10-31)](../episodes/2026/2026-10-31--a16z--the-frontier-ideas-a16z-wants-to-fund-now-marc-and.md)
 - [SaaStr AI — Claudeforce vs. Replit vs. Lovable. Who wins? (2026-10-17)](../episodes/2026/2026-10-17--saastr--claudeforce-vs-replit-vs-lovable-who-wins.md)
-- [Every — Working With Agents in Slack (2026-12-02)](../episodes/2026/2026-12-02--every--working-with-agents-in-slack.md)
-- [Aakash Gupta — Seriously, Please Watch This Before You Declare n8n Dead (2026-12-02)](../episodes/2026/2026-12-02--aakash--seriously-please-watch-this-before-you-declare-n8n.md)
+- [Every — Working With Agents in Slack (2026-12-02)](../episodes/2026/2026-10-11--every--working-with-agents-in-slack.md)
+- [Aakash Gupta — Seriously, Please Watch This Before You Declare n8n Dead (2026-12-02)](../episodes/2026/2026-10-07--aakash--seriously-please-watch-this-before-you-declare-n8n.md)
