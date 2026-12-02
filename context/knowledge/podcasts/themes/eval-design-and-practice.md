@@ -2,7 +2,7 @@
 
 _status: live theme — the concrete craft of building, scoring, and maintaining eval suites for agentic AI: dataset/prompt-set design, automated scoring, benchmark gaming, judge-rubric calibration, "evals as the new PRD"_
 _slug: eval-design-and-practice_
-_updated: 2026-12-02 · 25 insights (26 attributions — two insights double-cited) from 18 episodes_
+_updated: 2026-12-02 · 26 insights (27 attributions — two insights double-cited) from 19 episodes_
 
 ## The throughline
 
@@ -132,6 +132,10 @@ Close, direct user relationships are now essential because agent failures are su
 Kaur emphasizes that building safe, useful AI products requires live eval loops: offline tests, an Evals team, and an LLM judge that scores responses in production before they hit customers. Product managers must also craft personalization rubrics and conversational guides (e.g., nine dimensions like context, treatment awareness, emotional tone) so the model balances clinical accuracy with warmth and brand voice—this is how you turn sterile clinical outputs into a human-feeling companion. The payoff is tangible: in early experiments Hims saw 3x customer engagement and the AI resolved roughly 80% of conversations without immediate human intervention.
 — Aakash Gupta · 2026-12-01 · guest: Dheerja Kaur (Hims & Hers CPO) · [▶ 16:31](https://www.youtube.com/watch?v=OSnO198v4HA&t=991) · `pi-OSnO198v4HA-03`
 
+### Train an LLM judge first, then use it to optimize your task
+The recommended optimizer→evaluator pattern: label a small dataset, use DSPy to train an LLM judge (the proxy metric), and then use that judge to guide automated optimization of the original task. In the demo the judge improved from ~80% to 100% after optimization, and the humanizer task (which initially only fooled the judge 10% of the time) rose to ~70% after optimizer passes; the process took about 15 minutes and roughly $1 in OpenAI credits. This converts subjective evaluation into an objective, automatable loop so you can iterate affordably and measure ROI.
+— Every · 2026-11-01 · guest: Isaac (Compound), Drew (Compound) · [▶ 34:01](https://www.youtube.com/watch?v=k1mmJaqQky0&t=2041) · `pi-k1mmJaqQky0-03`
+
 ## Related themes
 - [Agent engineering & production infra](agent-engineering-patterns.md) — parent theme; split off 2026-08-25. Production infra, guardrail/governance patterns, and the still-unresolved headless/infra/stair-step, multimodel-orchestration, and agentic-web-protocols clusters stay there.
 
@@ -154,3 +158,4 @@ Kaur emphasizes that building safe, useful AI products requires live eval loops:
 - [Aakash Gupta — Zapier's CEO Will Grade Your AI PM Skills Live | Wade Foster (2026-09-24)](../episodes/2026/2026-09-24--aakash--zapiers-ceo-will-grade-your-ai-pm-skills-live.md)
 - [Lenny's Podcast — Where AI products go next: voice, agents, and self-driving software | Tara Sesha and Nan Yu (OpenAI) (2026-09-29)](../episodes/2026/2026-09-29--lenny--where-ai-products-go-next-voice-agents-and-self-dr.md)
 - [Aakash Gupta — I Met Hims and Hers CPO to Master AI PM | Dheerja Kaur (Hims & Hers CPO) (2026-12-01)](../episodes/2026/2026-12-01--aakash--i-met-hims-and-hers-cpo-to-master-ai-pm-dheerja-ka.md)
+- [Every — Context Engineering With DSPy (2026-11-01)](../episodes/2026/2026-11-01--every--context-engineering-with-dspy.md)

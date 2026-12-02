@@ -2,7 +2,7 @@
 
 _status: live theme — how to choose the right enterprise sales motion (lighthouse vs. land-grab) and execute it — exec/N−1 targeting, intro-call discipline, co-designed demos, time-boxed pilots/POCs, procurement ownership, win-rate benchmarking_
 _slug: enterprise-sales-playbook_
-_updated: 2026-08-25 · 11 insights from 2 episodes_
+_updated: 2026-12-02 · 13 insights from 3 episodes_
 
 ## The throughline
 Enterprise sales splits into two distinct motions before a single call is made: land-grab markets are won by proving ROI math against an existing budget line (regulatory mandates like the ELD rule can turn a whole category into one overnight), while lighthouse markets — high buyer exposure, slow-traveling proof — demand a missionary motion anchored on marquee reference customers (Harvey, Further AI) and tightly time-boxed, success-criteria-bound POCs. Once a startup is actually inside a lighthouse or $100K+ deal, Jen Abel's execution playbook takes over: enter only through the executive or their N−1 (the "pincher" model), treat the unscripted intro call as the richest source of intel rather than a demo opportunity, co-design the group demo with an internal champion so it reads as theirs, and run short 48–72-hour pilots with predefined success metrics. Closing is then reframed as project management — owning procurement papering and redlines — with a healthy 25–35% win rate as the pricing discipline benchmark, not the near-100% that signals underpricing.
@@ -63,9 +63,18 @@ Conversion from qualified opportunity to signed contract should land around 25�
 — Lenny's Podcast · 2026-08-23 · guest: Jen Abel · [▶ 68:33](https://www.youtube.com/watch?v=YS9In813jJ0&t=4113) · `pi-YS9In813jJ0-06`
 related: [Enterprise sales is project management—own papering and procurement](#enterprise-sales-is-project-managementown-papering-and-procurement)
 
+### Top sellers must be AI-first and build technical demos themselves
+Databricks requires account executives to be both technically fluent and AI-capable: they run Databricks internally, use the Genie product on their phones, and build customer-specific demos (example: Pepsi or Rivian demos) rather than relying on slides. The company tests these skills in interviews—asking for a CEO-level AI vision for an account and a live Genie-built demo—because selling now requires explaining business outcomes to executives, not just pitching features.
+— SaaStr AI · 2026-11-01 · guest: Ron Gabrisko (Databricks) · [▶ 3:16](https://www.youtube.com/watch?v=Pb9JiWvxikg&t=196) · `pi-Pb9JiWvxikg-01`
+
+### Reps should spend most of their time customer-facing; AI frees that time
+Gabrisko's rule of thumb is to spend Mondays and Fridays on prep/admin and be on the road Tuesday–Thursday, aiming for at least 60% in-person customer time; automation (agents for proposals, research, and outreach) frees reps to do higher-ROI relationship work. The point: AI should shift seller activity back toward live selling—'sell from your feet, not from your seat'—so teams focus on strategic conversations with CEOs, CIOs, and business stakeholders.
+— SaaStr AI · 2026-11-01 · guest: Ron Gabrisko (Databricks) · [▶ 10:30](https://www.youtube.com/watch?v=Pb9JiWvxikg&t=630) · `pi-Pb9JiWvxikg-03`
+
 ## Related themes
 - [Growth, GTM & pricing](growth-gtm-and-pricing.md) — parent theme; split off 2026-08-25. Self-service/agent-driven acquisition, pricing and token economics, distribution channels, and early-stage founder-led outreach stay there.
 
 ## Source episodes
 - [Lenny's Podcast — How to close $100K+ enterprise deals, step by step | Jen Abel (2026-08-23)](../episodes/2026/2026-08-23--lenny--how-to-close-100k-enterprise-deals-step-by-step.md)
 - [a16z — Choosing Your Sales Strategy: Lighthouse vs. Landgrab (2026-08-13)](../episodes/2026/2026-08-13--a16z--choosing-your-sales-strategy-lighthouse-vs-landgrab.md)
+- [SaaStr AI — The AI-First Seller: How Databricks Rebuilt Its Sales DNA at $190B with CRO Ron Gabrisko (2026-11-01)](../episodes/2026/2026-11-01--saastr--the-ai-first-seller-how-databricks-rebuilt-its-sal.md)

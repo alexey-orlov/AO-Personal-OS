@@ -2,7 +2,7 @@
 
 _status: live theme — AI agents doing go-to-market work: lead qualification, inbound chat, outbound, renewals, marketing ops, and headless CRM_
 _slug: agents-in-gtm-and-revenue-ops_
-_updated: 2026-10-25 · 19 insights from 14 episodes · split 2026-10-25 from Growth, GTM & pricing_
+_updated: 2026-12-02 · 20 insights from 15 episodes · split 2026-10-25 from Growth, GTM & pricing_
 
 ## The throughline
 _Synthesis, not evidence._ Across these cases (chiefly SaaStr's own agent stack), agents win on narrow, recurring GTM tasks — inbound qualification, outbound follow-up, renewals, newsletters, ad ops — at a fraction of human cost, and they work best when the CRM is exposed headlessly so one central agent can orchestrate; the limiting factor is the sales organisation's process quality, not demand.
@@ -103,6 +103,10 @@ Rather than forcing reps to log into Salesforce, they built a headless layer (10
 — SaaStr AI · 2026-09-18 · guest: — · [▶ 5:51](https://www.youtube.com/watch?v=_4ArZ5j6tkA&t=351) · `pi-_4ArZ5j6tkA-04`
 related: [Headless integrations let people use CRM data without logging into Salesforce](#headless-integrations-let-people-use-crm-data-without-logging-into-salesforce) (same headless-Salesforce/10K architecture, now aggregating 30+ systems rather than a single Replit/Slack integration)
 
+### AI automation lifts SDR productivity so teams can stay lean
+Databricks reports SDR headcount has remained flat while per-rep productivity has soared because AI agents automate account research, personalized outreach, and campaign orchestration. That yields much higher response rates (customized outreach producing 6–10% vs. legacy 1–2%), and another guest cited one SDR generating roughly 400 outbound opportunities per month as an existence proof of how automation scales pipeline.
+— SaaStr AI · 2026-11-01 · guest: Ron Gabrisko (Databricks) · [▶ 12:55](https://www.youtube.com/watch?v=Pb9JiWvxikg&t=775) · `pi-Pb9JiWvxikg-02`
+
 ## Related themes
 - [Growth, GTM & pricing](growth-gtm-and-pricing.md) — parent; split off 2026-10-25. Distribution, pricing, early-customer acquisition, open-weights economics
 - [Enterprise Sales Strategy & Playbook](enterprise-sales-playbook.md) — human-led enterprise sales execution
@@ -123,3 +127,4 @@ related: [Headless integrations let people use CRM data without logging into Sal
 - [SaaStr AI — 8,000 Leads No One Was Calling. +50% Conversions. How PayPal Rolled Out Agentforce (2026-06-26)](../episodes/2026/2026-06-26--saastr--8000-leads-no-one-was-calling-paypal-agentforce.md)
 - [SaaStr AI — Vercel Took a 10-Person SDR Team Down to 1. The Whole Thing Costs $5,000 a Year. (2026-06-26)](../episodes/2026/2026-06-26--saastr--vercel-10-person-sdr-team-down-to-1.md)
 - [SaaStr AI — The Agents #008: Agents Are Merging, Not Multiplying. Plus, Sam Blond on Why Outbound Isn't Dead. (2026-07-01)](../episodes/2026/2026-07-01--saastr--agents-merging-not-multiplying-sam-blond-outbound.md)
+- [SaaStr AI — The AI-First Seller: How Databricks Rebuilt Its Sales DNA at $190B with CRO Ron Gabrisko (2026-11-01)](../episodes/2026/2026-11-01--saastr--the-ai-first-seller-how-databricks-rebuilt-its-sal.md)
