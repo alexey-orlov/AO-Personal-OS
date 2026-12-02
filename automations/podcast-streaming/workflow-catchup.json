@@ -1,0 +1,1158 @@
+{
+  "name": "Podcast catch-up (backfill)",
+  "nodes": [
+    {
+      "id": "bf-manual",
+      "name": "When clicking ‘Execute workflow’",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        -160
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "bf-sched-catchup",
+      "name": "Schedule 07:15 (catch-up)",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "triggerAtHour": 7,
+              "triggerAtMinute": 15
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "bf-sched-silent",
+      "name": "Every 10 min (silent batches)",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        0,
+        200
+      ],
+      "disabled": true,
+      "notes": "Enable only while the silent queue runs (RapidAPI on Pro), then disable: every tick is an n8n execution.",
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "minutes",
+              "minutesInterval": 10
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "bf-mode-catchup",
+      "name": "Mode: catch-up",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        220,
+        -80
+      ],
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "bm-1",
+              "name": "mode",
+              "value": "catchup",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {}
+      }
+    },
+    {
+      "id": "bf-mode-silent",
+      "name": "Mode: silent",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        220,
+        200
+      ],
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "bm-2",
+              "name": "mode",
+              "value": "silent",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {}
+      }
+    },
+    {
+      "id": "bf-next",
+      "name": "Next batch",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        440,
+        0
+      ],
+      "parameters": {
+        "jsCode": "// Episodes the daily digest sent WITHOUT summaries while OpenAI credits were\n// out (2026-10-07 .. 2026-12-01), re-run once. Two queues:\n//   catchup: Telegram cards, PER_RUN a day, newest first, + knowledge base\n//   silent : knowledge base only, quick batches, no messages\n// Ledger in workflowStaticData (status 'discovered' -> 'sent'), same shape as\n// the daily workflow's, so the cloned nodes (retry counters) work unchanged.\n// To reuse for a future gap: replace LIST, reset static data, see README.\nconst LIST = [\n{\n\"videoId\": \"7DID1W1d7Pc\",\n\"title\": \"5 AI video workflows I actually use\",\n\"url\": \"https://www.youtube.com/watch?v=7DID1W1d7Pc\",\n\"channelName\": \"How I AI\",\n\"published\": 1796083200000,\n\"queue\": \"catchup\"\n},\n{\n\"videoId\": \"B73FE9Pypt0\",\n\"title\": \"How To Build The Future: Supabase\",\n\"url\": \"https://www.youtube.com/watch?v=B73FE9Pypt0\",\n\"channelName\": \"Y Combinator\",\n\"published\": 1796083200000,\n\"queue\": \"catchup\"\n},\n{\n\"videoId\": \"F-mPAkW9QoE\",\n\"title\": \"OpenAI, Anthropic, and the Race to Build a Lasting Advantage\",\n\"url\": \"https://www.youtube.com/watch?v=F-mPAkW9QoE\",\n\"channelName\": \"a16z\",\n\"published\": 1796083200000,\n\"queue\": \"catchup\"\n},\n{\n\"videoId\": \"izuAcwXLDso\",\n\"title\": \"Coding is solved: Now what do we do? | Simon Willison\",\n\"url\": \"https://www.youtube.com/watch?v=izuAcwXLDso\",\n\"channelName\": \"Lenny's Podcast\",\n\"published\": 1795996800000,\n\"queue\": \"catchup\"\n},\n{\n\"videoId\": \"2e0fJekCBxk\",\n\"title\": \"We Built An AI Coworker At YC That You Can Use For Free\",\n\"url\": \"https://www.youtube.com/watch?v=2e0fJekCBxk\",\n\"channelName\": \"Y Combinator\",\n\"published\": 1795910400000,\n\"queue\": \"catchup\"\n},\n{\n\"videoId\": \"svdww-tW3Ys\",\n\"title\": \"Longevity Update: Age Reversal Timelines, GLP-1s vs. AI, and the First Human Trials | David Sinclair\",\n\"url\": \"https://www.youtube.com/watch?v=svdww-tW3Ys\",\n\"channelName\": \"Peter H. Diamandis\",\n\"published\": 1795910400000,\n\"queue\": \"catchup\"\n},\n{\n\"videoId\": \"xdcC1VjJ4jU\",\n\"title\": \"The 7% Alive for the Singularity, Curing All Disease & Bringing Back the Dead | Thanksgiving EP #316\",\n\"url\": \"https://www.youtube.com/watch?v=xdcC1VjJ4jU\",\n\"channelName\": \"Peter H. Diamandis\",\n\"published\": 1795737600000,\n\"queue\": \"catchup\"\n},\n{\n\"videoId\": \"HnUtw3IWT3k\",\n\"title\": \"Gemini 4 Neon beat GPT-6.2 and Claude in my 25-task AI benchmark\",\n\"url\": \"https://www.youtube.com/watch?v=HnUtw3IWT3k\",\n\"channelName\": \"How I AI\",\n\"published\": 1795651200000,\n\"queue\": \"catchup\"\n},\n{\n\"videoId\": \"FX5PQjxdo9Q\",\n\"title\": \"Neil deGrasse Tyson Judged 5 Visions of the Future. One Won $3.5M.\",\n\"url\": \"https://www.youtube.com/watch?v=FX5PQjxdo9Q\",\n\"channelName\": \"Peter H. Diamandis\",\n\"published\": 1795651200000,\n\"queue\": \"catchup\"\n},\n{\n\"videoId\": \"DuYVOYsoJcw\",\n\"title\": \"He built a personal AI Chief of Staff with OpenClaw\",\n\"url\": \"https://www.youtube.com/watch?v=DuYVOYsoJcw\",\n\"channelName\": \"How I AI\",\n\"published\": 1795564800000,\n\"queue\": \"catchup\"\n},\n{\n\"videoId\": \"RwYz8XhZiu0\",\n\"title\": \"Why OpenAI Acquired a Biotech Startup\",\n\"url\": \"https://www.youtube.com/watch?v=RwYz8XhZiu0\",\n\"channelName\": \"a16z\",\n\"published\": 1795564800000,\n\"queue\": \"catchup\"\n},\n{\n\"videoId\": \"MnGPn36NgK8\",\n\"title\": \"FAANG PM Reveals How to Build & Evaluate AI Agents (and Get Paid $1M+)\",\n\"url\": \"https://www.youtube.com/watch?v=MnGPn36NgK8\",\n\"channelName\": \"Aakash Gupta\",\n\"published\": 1795564800000,\n\"queue\": \"catchup\"\n},\n{\n\"videoId\": \"-ieJwYq4j-o\",\n\"title\": \"How To Build A Jet Engine From Scratch\",\n\"url\": \"https://www.youtube.com/watch?v=-ieJwYq4j-o\",\n\"channelName\": \"Y Combinator\",\n\"published\": 1795564800000,\n\"queue\": \"catchup\"\n},\n{\n\"videoId\": \"jSceRLMu8Fg\",\n\"title\": \"Readers Don't Trust AI Writing\",\n\"url\": \"https://www.youtube.com/watch?v=jSceRLMu8Fg\",\n\"channelName\": \"Every\",\n\"published\": 1795564800000,\n\"queue\": \"catchup\"\n},\n{\n\"videoId\": \"CDN5X5z4gLw\",\n\"title\": \"Trump Brings Back Jensen, OpenAI Pitches an AI Speed Limit, and AI Passes the Mirror Test | EP #315\",\n\"url\": \"https://www.youtube.com/watch?v=CDN5X5z4gLw\",\n\"channelName\": \"Peter H. Diamandis\",\n\"published\": 1795564800000,\n\"queue\": \"catchup\"\n},\n{\n\"videoId\": \"hRtmV1mCBSE\",\n\"title\": \"The new rules of product management in the AI era | Sherif Mansour (Head of AI, Atlassian)\",\n\"url\": \"https://www.youtube.com/watch?v=hRtmV1mCBSE\",\n\"channelName\": \"Lenny's Podcast\",\n\"published\": 1795478400000,\n\"queue\": \"catchup\"\n},\n{\n\"videoId\": \"-xQPRlk7VRE\",\n\"title\": \"The Claude Code Setup That Fixes Production While Engineers Sleep\",\n\"url\": \"https://www.youtube.com/watch?v=-xQPRlk7VRE\",\n\"channelName\": \"Aakash Gupta\",\n\"published\": 1795392000000,\n\"queue\": \"catchup\"\n},\n{\n\"videoId\": \"_7FICfOHTV8\",\n\"title\": \"Steve Jurvetson: IPO-ing the Singularity, SpaceX Bet VCs Rejected, & Voyager’s 1 Light Day | EP #314\",\n\"url\": \"https://www.youtube.com/watch?v=_7FICfOHTV8\",\n\"channelName\": \"Peter H. Diamandis\",\n\"published\": 1795392000000,\n\"queue\": \"catchup\"\n},\n{\n\"videoId\": \"TtOoLanFzGw\",\n\"title\": \"Why AI Has DHH Working 16-Hour Days\",\n\"url\": \"https://www.youtube.com/watch?v=TtOoLanFzGw\",\n\"channelName\": \"a16z\",\n\"published\": 1795305600000,\n\"queue\": \"catchup\"\n},\n{\n\"videoId\": \"6-Aic69mz2c\",\n\"title\": \"Retesting GPT-6.2 Astra & Sol\",\n\"url\": \"https://www.youtube.com/watch?v=6-Aic69mz2c\",\n\"channelName\": \"Every\",\n\"published\": 1795219200000,\n\"queue\": \"catchup\"\n},\n{\n\"videoId\": \"PGWvMrF4XIA\",\n\"title\": \"Notion’s Founder on the One Thing Your AI Is Missing\",\n\"url\": \"https://www.youtube.com/watch?v=PGWvMrF4XIA\",\n\"channelName\": \"Every\",\n\"published\": 1795219200000,\n\"queue\": \"catchup\"\n},\n{\n\"videoId\": \"iA2gdwTWJ_E\",\n\"title\": \"Anthropic’s $72M Average Employee, SpaceX Catches Starship, and One Hack Hits 178 Sites | LIVE\",\n\"url\": \"https://www.youtube.com/watch?v=iA2gdwTWJ_E\",\n\"channelName\": \"Peter H. Diamandis\",\n\"published\": 1795219200000,\n\"queue\": \"catchup\"\n},\n{\n\"videoId\": \"lwfewYL7X0o\",\n\"title\": \"YC Debates: Should We Slow Down AI?\",\n\"url\": \"https://www.youtube.com/watch?v=lwfewYL7X0o\",\n\"channelName\": \"Y Combinator\",\n\"published\": 1795219200000,\n\"queue\": \"catchup\"\n},\n{\n\"videoId\": \"gDW9An30_c0\",\n\"title\": \"Why Nick Bostrom Thinks Superintelligence Could End Aging\",\n\"url\": \"https://www.youtube.com/watch?v=gDW9An30_c0\",\n\"channelName\": \"a16z\",\n\"published\": 1795219200000,\n\"queue\": \"catchup\"\n},\n{\n\"videoId\": \"SMDmpHAWAck\",\n\"title\": \"SpaceX Catches Starship, Anthropic’s $72M Average Employee, and One Hack Hits 178 Sites\",\n\"url\": \"https://www.youtube.com/watch?v=SMDmpHAWAck\",\n\"channelName\": \"Peter H. Diamandis\",\n\"published\": 1795219200000,\n\"queue\": \"catchup\"\n},\n{\n\"videoId\": \"h_aA1-R70E8\",\n\"title\": \"OpenAI’s Cofounder & Research Chief Explain Self-Improving AI\",\n\"url\": \"https://www.youtube.com/watch?v=h_aA1-R70E8\",\n\"channelName\": \"a16z\",\n\"published\": 1795132800000,\n\"queue\": \"catchup\"\n},\n{\n\"videoId\": \"6Sz_8EhZWAc\",\n\"title\": \"We Tested OpenAI's GPT-6.2 Astra For 2 Weeks\",\n\"url\": \"https://www.youtube.com/watch?v=6Sz_8EhZWAc\",\n\"channelName\": \"Every\",\n\"published\": 1795132800000,\n\"queue\": \"catchup\"\n},\n{\n\"videoId\": \"zDU_nw2TNOU\",\n\"title\": \"I Was a VC at Founders Fund. Here's What Everyone Gets Wrong with Sam Blond, CEO of Monaco\",\n\"url\": \"https://www.youtube.com/watch?v=zDU_nw2TNOU\",\n\"channelName\": \"SaaStr AI\",\n\"published\": 1795132800000,\n\"queue\": \"catchup\"\n},\n{\n\"videoId\": \"0Hvs6-XODgU\",\n\"title\": \"How To Build The Future: Eric Glyman, Co-CEO of Ramp\",\n\"url\": \"https://www.youtube.com/watch?v=0Hvs6-XODgU\",\n\"channelName\": \"Y Combinator\",\n\"published\": 1795132800000,\n\"queue\": \"catchup\"\n},\n{\n\"videoId\": \"kBJe4H_WobA\",\n\"title\": \"What It Takes to Build an AI That Actually Knows You\",\n\"url\": \"https://www.youtube.com/watch?v=kBJe4H_WobA\",\n\"channelName\": \"a16z\",\n\"published\": 1795132800000,\n\"queue\": \"catchup\"\n},\n{\n\"videoId\": \"E864U582FVY\",\n\"title\": \"Robotic Deep-Dive: Beating China, the Race Against Tesla, & New Robotics Timeline With Brett Adcock\",\n\"url\": \"https://www.youtube.com/watch?v=E864U582FVY\",\n\"channelName\": \"Peter H. Diamandis\",\n\"published\": 1795046400000,\n\"queue\": \"catchup\"\n},\n{\n\"videoId\": \"7rNz3bheY6k\",\n\"title\": \"Giving Everyone AI Tools Isn’t Enough\",\n\"url\": \"https://www.youtube.com/watch?v=7rNz3bheY6k\",\n\"channelName\": \"Every\",\n\"published\": 1795046400000,\n\"queue\": \"catchup\"\n},\n{\n\"videoId\": \"ZDpP7JXPlhc\",\n\"title\": \"How I fight token fraud as an AI founder\",\n\"url\": \"https://www.youtube.com/watch?v=ZDpP7JXPlhc\",\n\"channelName\": \"How I AI\",\n\"published\": 1794960000000,\n\"queue\": \"catchup\"\n},\n{\n\"videoId\": \"g_67TmQ8lGY\",\n\"title\": \"What History Tells Us About the AI Revolution | Tyler Cowen & Alex Imas\",\n\"url\": \"https://www.youtube.com/watch?v=g_67TmQ8lGY\",\n\"channelName\": \"a16z\",\n\"published\": 1794960000000,\n\"queue\": \"catchup\"\n},\n{\n\"videoId\": \"y1-9yeYLJUo\",\n\"title\": \"The Rise Of AI Coworkers\",\n\"url\": \"https://www.youtube.com/watch?v=y1-9yeYLJUo\",\n\"channelName\": \"Y Combinator\",\n\"published\": 1794873600000,\n\"queue\": \"catchup\"\n},\n{\n\"videoId\": \"WY0cdD4gNoQ\",\n\"title\": \"Meta’s Muse: How we launched the most successful consumer product this year | Mona Sarantakos\",\n\"url\": \"https://www.youtube.com/watch?v=WY0cdD4gNoQ\",\n\"channelName\": \"Lenny's Podcast\",\n\"published\": 1794873600000,\n\"queue\": \"catchup\"\n},\n{\n\"videoId\": \"Q-IcEcSXN1I\",\n\"title\": \"Your Next Software Builder Already Works for You\",\n\"url\": \"https://www.youtube.com/watch?v=Q-IcEcSXN1I\",\n\"channelName\": \"Every\",\n\"published\": 1794787200000,\n\"queue\": \"catchup\"\n},\n{\n\"videoId\": \"GZrDapFXk0I\",\n\"title\": \"Jensen’s Departure, NVIDIA’s succession plan, AI doomer response, and Demis talks RSI | #311 (Live)\",\n\"url\": \"https://www.youtube.com/watch?v=GZrDapFXk0I\",\n\"channelName\": \"Peter H. Diamandis\",\n\"published\": 1794787200000,\n\"queue\": \"catchup\"\n},\n{\n\"videoId\": \"JpyhPePe150\",\n\"title\": \"Build a Claude Code Agent That Talks to Your Churned Customers\",\n\"url\": \"https://www.youtube.com/watch?v=JpyhPePe150\",\n\"channelName\": \"Aakash Gupta\",\n\"published\": 1794787200000,\n\"queue\": \"catchup\"\n},\n{\n\"videoId\": \"JpJUHOe8bDo\",\n\"title\": \"Grok Bot: What Changes When You Can Build AI Teammates\",\n\"url\": \"https://www.youtube.com/watch?v=JpJUHOe8bDo\",\n\"channelName\": \"Y Combinator\",\n\"published\": 1794787200000,\n\"queue\": \"catchup\"\n},\n{\n\"videoId\": \"PbD9pVXxsYM\",\n\"title\": \"Cyberattacks Used to Take Months. AI Can Do It in Minutes.\",\n\"url\": \"https://www.youtube.com/watch?v=PbD9pVXxsYM\",\n\"channelName\": \"a16z\",\n\"published\": 1794700800000,\n\"queue\": \"catchup\"\n},\n{\n\"videoId\": \"tW8c-9vrgfk\",\n\"title\": \"Welcome to our live show!\",\n\"url\": \"https://www.youtube.com/watch?v=tW8c-9vrgfk\",\n\"channelName\": \"Peter H. Diamandis\",\n\"published\": 1794700800000,\n\"queue\": \"catchup\"\n},\n{\n\"videoId\": \"iXWSYlAX5Lg\",\n\"title\": \"Inside Theranos with ex-Employee Tyler Shultz\",\n\"url\": \"https://www.youtube.com/watch?v=iXWSYlAX5Lg\",\n\"channelName\": \"Y Combinator\",\n\"published\": 1794614400000,\n\"queue\": \"catchup\"\n},\n{\n\"videoId\": \"ILQwMvCA2_o\",\n\"title\": \"Jensen’s Spy Probe, Anthropic’s Debut Week, and Elon’s 30M Robot Workforce | #310\",\n\"url\": \"https://www.youtube.com/watch?v=ILQwMvCA2_o\",\n\"channelName\": \"Peter H. Diamandis\",\n\"published\": 1794614400000,\n\"queue\": \"catchup\"\n},\n{\n\"videoId\": \"HDRy6XmE2RQ\",\n\"title\": \"How AI Could Bring Halo and Other Classic Games Back to Life\",\n\"url\": \"https://www.youtube.com/watch?v=HDRy6XmE2RQ\",\n\"channelName\": \"a16z\",\n\"published\": 1794614400000,\n\"queue\": \"catchup\"\n},\n{\n\"videoId\": \"vPBUYcJIk1c\",\n\"title\": \"Can SaaS survive the AI era?\",\n\"url\": \"https://www.youtube.com/watch?v=vPBUYcJIk1c\",\n\"channelName\": \"Aakash Gupta\",\n\"published\": 1794528000000,\n\"queue\": \"catchup\"\n},\n{\n\"videoId\": \"wdyOjcCj2hw\",\n\"title\": \"Claude Code + Obsidian: My family’s AI brain\",\n\"url\": \"https://www.youtube.com/watch?v=wdyOjcCj2hw\",\n\"channelName\": \"How I AI\",\n\"published\": 1794528000000,\n\"queue\": \"catchup\"\n},\n{\n\"videoId\": \"7w4Em1JQkYE\",\n\"title\": \"Per-Seat Pricing Is Dead. Why Speed is the Moat l The Agents #018 with Ulrik Lehrskov-Schmidt\",\n\"url\": \"https://www.youtube.com/watch?v=7w4Em1JQkYE\",\n\"channelName\": \"SaaStr AI\",\n\"published\": 1794528000000,\n\"queue\": \"catchup\"\n},\n{\n\"videoId\": \"WstNofgQF5Q\",\n\"title\": \"A New Vision for Human Work After Automation\",\n\"url\": \"https://www.youtube.com/watch?v=WstNofgQF5Q\",\n\"channelName\": \"Every\",\n\"published\": 1794528000000,\n\"queue\": \"catchup\"\n},\n{\n\"videoId\": \"LI3lxzHfRrU\",\n\"title\": \"Mike Volpi on Why AI Infrastructure Will Outlast the Hype Cycle\",\n\"url\": \"https://www.youtube.com/watch?v=LI3lxzHfRrU\",\n\"channelName\": \"a16z\",\n\"published\": 1794528000000,\n\"queue\": \"catchup\"\n},\n{\n\"videoId\": \"GHSXnRIbLw4\",\n\"title\": \"We Tested Fable 5.2 Early. It’s a BEAST.\",\n\"url\": \"https://www.youtube.com/watch?v=GHSXnRIbLw4\",\n\"channelName\": \"Every\",\n\"published\": 1794441600000,\n\"queue\": \"catchup\"\n},\n{\n\"videoId\": \"1gYQc4CL_oo\",\n\"title\": \"I was a Claude hater. Fable 5.2 changed my mind.\",\n\"url\": \"https://www.youtube.com/watch?v=1gYQc4CL_oo\",\n\"channelName\": \"How I AI\",\n\"published\": 1794441600000,\n\"queue\": \"catchup\"\n},\n{\n\"videoId\": \"VkvCrIc3jfU\",\n\"title\": \"Fable 5.2 Vibe Check\",\n\"url\": \"https://www.youtube.com/watch?v=VkvCrIc3jfU\",\n\"channelName\": \"Every\",\n\"published\": 1794441600000,\n\"queue\": \"catchup\"\n},\n{\n\"videoId\": \"s4lXP9IuHjk\",\n\"title\": \"Where Startups Can Win Beyond OpenAI and Anthropic | HubSpot’s Dharmesh Shah\",\n\"url\": \"https://www.youtube.com/watch?v=s4lXP9IuHjk\",\n\"channelName\": \"a16z\",\n\"published\": 1794441600000,\n\"queue\": \"catchup\"\n},\n{\n\"videoId\": \"G8rzzawst4s\",\n\"title\": \"LIVE Vibe Check: Gemini 4 Carbon\",\n\"url\": \"https://www.youtube.com/watch?v=G8rzzawst4s\",\n\"channelName\": \"Every\",\n\"published\": 1794441600000,\n\"queue\": \"catchup\"\n},\n{\n\"videoId\": \"zBROTIiHusc\",\n\"title\": \"1,000 days of Duolingo didn't work. So he built his own app with Codex.\",\n\"url\": \"https://www.youtube.com/watch?v=zBROTIiHusc\",\n\"channelName\": \"How I AI\",\n\"published\": 1794355200000,\n\"queue\": \"catchup\"\n},\n{\n\"videoId\": \"qGf2Yvan4Wg\",\n\"title\": \"Why PMs are suddenly valuable again | Tulsee Doshi (Head of Product, Gemini)\",\n\"url\": \"https://www.youtube.com/watch?v=qGf2Yvan4Wg\",\n\"channelName\": \"Lenny's Podcast\",\n\"published\": 1794268800000,\n\"queue\": \"catchup\"\n},\n{\n\"videoId\": \"-XL2gClQ2gg\",\n\"title\": \"Is AI Now Good Enough To Cure Cancer? | YC Paper Club\",\n\"url\": \"https://www.youtube.com/watch?v=-XL2gClQ2gg\",\n\"channelName\": \"Y Combinator\",\n\"published\": 1794268800000,\n\"queue\": \"catchup\"\n},\n{\n\"videoId\": \"4OPw7-HHKdI\",\n\"title\": \"How to Ace Director, VP and CPO Interviews (Former CPO Mock Interview)\",\n\"url\": \"https://www.youtube.com/watch?v=4OPw7-HHKdI\",\n\"channelName\": \"Aakash Gupta\",\n\"published\": 1794182400000,\n\"queue\": \"catchup\"\n},\n{\n\"videoId\": \"Q78dJ0vkWe8\",\n\"title\": \"How To Build The Future: Paul Graham & Amjad Masad\",\n\"url\": \"https://www.youtube.com/watch?v=Q78dJ0vkWe8\",\n\"channelName\": \"Y Combinator\",\n\"published\": 1794182400000,\n\"queue\": \"catchup\"\n},\n{\n\"videoId\": \"WF-ADiC7Khs\",\n\"title\": \"Anthropic’s IPO in Question, Midterms Hit AI, Nasdaq Drops 5%, and RSI Accelerates | #309\",\n\"url\": \"https://www.youtube.com/watch?v=WF-ADiC7Khs\",\n\"channelName\": \"Peter H. Diamandis\",\n\"published\": 1794182400000,\n\"queue\": \"catchup\"\n},\n{\n\"videoId\": \"t6D6IhLv8tI\",\n\"title\": \"Thesis: 2027 - LIVE from Brooklyn!\",\n\"url\": \"https://www.youtube.com/watch?v=t6D6IhLv8tI\",\n\"channelName\": \"Every\",\n\"published\": 1794096000000,\n\"queue\": \"catchup\"\n},\n{\n\"videoId\": \"y4BdOtm40SA\",\n\"title\": \"Inside Salesforce’s Acquisition Strategy for the AI Era\",\n\"url\": \"https://www.youtube.com/watch?v=y4BdOtm40SA\",\n\"channelName\": \"a16z\",\n\"published\": 1794096000000,\n\"queue\": \"catchup\"\n},\n{\n\"videoId\": \"NYGf--dBeHA\",\n\"title\": \"Bringing Supersonic Flight To The People\",\n\"url\": \"https://www.youtube.com/watch?v=NYGf--dBeHA\",\n\"channelName\": \"Y Combinator\",\n\"published\": 1794096000000,\n\"queue\": \"catchup\"\n},\n{\n\"videoId\": \"IOp5N4GxE6E\",\n\"title\": \"The Inside Story of the 50 Who Built Modern AI With Kevin Roose\",\n\"url\": \"https://www.youtube.com/watch?v=IOp5N4GxE6E\",\n\"channelName\": \"Every\",\n\"published\": 1794009600000,\n\"queue\": \"catchup\"\n},\n{\n\"videoId\": \"x09f_BuJsoY\",\n\"title\": \"Big Tech’s $3T AI Bet, Claude Writes 90% of Anthropic’s Code, AIs Editing AI Brains | EP #308\",\n\"url\": \"https://www.youtube.com/watch?v=x09f_BuJsoY\",\n\"channelName\": \"Peter H. Diamandis\",\n\"published\": 1794009600000,\n\"queue\": \"catchup\"\n},\n{\n\"videoId\": \"NBpOxEuVo3w\",\n\"title\": \"Thesis: 2027 - LIVE from Brooklyn!\",\n\"url\": \"https://www.youtube.com/watch?v=NBpOxEuVo3w\",\n\"channelName\": \"Every\",\n\"published\": 1794009600000,\n\"queue\": \"catchup\"\n},\n{\n\"videoId\": \"AkhXALWj9lo\",\n\"title\": \"Thesis: 2027 - LIVE from Brooklyn!\",\n\"url\": \"https://www.youtube.com/watch?v=AkhXALWj9lo\",\n\"channelName\": \"Every\",\n\"published\": 1794009600000,\n\"queue\": \"catchup\"\n},\n{\n\"videoId\": \"9iAQdKxyiQc\",\n\"title\": \"How AI Is Turning Figma’s Finance Team Into Builders\",\n\"url\": \"https://www.youtube.com/watch?v=9iAQdKxyiQc\",\n\"channelName\": \"a16z\",\n\"published\": 1794009600000,\n\"queue\": \"catchup\"\n},\n{\n\"videoId\": \"D7pWsEhsaFk\",\n\"title\": \"Writing automation workshop with Mike Taylor at Every Think Week\",\n\"url\": \"https://www.youtube.com/watch?v=D7pWsEhsaFk\",\n\"channelName\": \"Every\",\n\"published\": 1793923200000,\n\"queue\": \"catchup\"\n},\n{\n\"videoId\": \"_jBa_YEobGI\",\n\"title\": \"What an AI-Native Product Team Actually Looks Like at Salesforce\",\n\"url\": \"https://www.youtube.com/watch?v=_jBa_YEobGI\",\n\"channelName\": \"Aakash Gupta\",\n\"published\": 1793923200000,\n\"queue\": \"catchup\"\n},\n{\n\"videoId\": \"n-Y9kcUUvo0\",\n\"title\": \"Writing automation workshop with Mike Taylor at Every Think Week\",\n\"url\": \"https://www.youtube.com/watch?v=n-Y9kcUUvo0\",\n\"channelName\": \"Every\",\n\"published\": 1793923200000,\n\"queue\": \"catchup\"\n},\n{\n\"videoId\": \"u-8KpXcPYCw\",\n\"title\": \"How To Go From Researcher to Founder | Startup School\",\n\"url\": \"https://www.youtube.com/watch?v=u-8KpXcPYCw\",\n\"channelName\": \"Y Combinator\",\n\"published\": 1793923200000,\n\"queue\": \"catchup\"\n},\n{\n\"videoId\": \"wXHLbr4W-8s\",\n\"title\": \"Going from 10 to 1 SDRs. How We Deployed AI Across our Sales Org with Vercel's COO\",\n\"url\": \"https://www.youtube.com/watch?v=wXHLbr4W-8s\",\n\"channelName\": \"SaaStr AI\",\n\"published\": 1793923200000,\n\"queue\": \"catchup\"\n},\n{\n\"videoId\": \"dSiTwPl0t1U\",\n\"title\": \"The New AI Agents That Shop, Plan, and Gossip\",\n\"url\": \"https://www.youtube.com/watch?v=dSiTwPl0t1U\",\n\"channelName\": \"a16z\",\n\"published\": 1793923200000,\n\"queue\": \"catchup\"\n},\n{\n\"videoId\": \"bbgdpt0XZ8c\",\n\"title\": \"Every Think Week: Monologue HARDWARE?!\",\n\"url\": \"https://www.youtube.com/watch?v=bbgdpt0XZ8c\",\n\"channelName\": \"Every\",\n\"published\": 1793836800000,\n\"queue\": \"catchup\"\n},\n{\n\"videoId\": \"Ezi-nwe6LlY\",\n\"title\": \"Andrew Huberman on Focus, Energy, and Performing at Your Best\",\n\"url\": \"https://www.youtube.com/watch?v=Ezi-nwe6LlY\",\n\"channelName\": \"a16z\",\n\"published\": 1793836800000,\n\"queue\": \"catchup\"\n},\n{\n\"videoId\": \"ztt8irafLMQ\",\n\"title\": \"Inside Figma’s PM OS: skills, agents, and Auto XP\",\n\"url\": \"https://www.youtube.com/watch?v=ztt8irafLMQ\",\n\"channelName\": \"How I AI\",\n\"published\": 1793750400000,\n\"queue\": \"catchup\"\n},\n{\n\"videoId\": \"lXkjXSul6yg\",\n\"title\": \"What iPhone Packaging Reveals About the Robotics Opportunity\",\n\"url\": \"https://www.youtube.com/watch?v=lXkjXSul6yg\",\n\"channelName\": \"a16z\",\n\"published\": 1793750400000,\n\"queue\": \"catchup\"\n},\n{\n\"videoId\": \"NVzgt2AEvDg\",\n\"title\": \"Infrastructure for the AI Coding Era\",\n\"url\": \"https://www.youtube.com/watch?v=NVzgt2AEvDg\",\n\"channelName\": \"Y Combinator\",\n\"published\": 1793750400000,\n\"queue\": \"catchup\"\n},\n{\n\"videoId\": \"yHMU5ql7O6o\",\n\"title\": \"AI’s Stock Market Fallout, Google’s Profit Problem, and Altman’s “Hold My Beer” Moment | #307\",\n\"url\": \"https://www.youtube.com/watch?v=yHMU5ql7O6o\",\n\"channelName\": \"Peter H. Diamandis\",\n\"published\": 1793664000000,\n\"queue\": \"catchup\"\n},\n{\n\"videoId\": \"KzS5Qs7vSMg\",\n\"title\": \"86 minutes of paid-UGC alpha | Hector Serrano (Wispr Flow)\",\n\"url\": \"https://www.youtube.com/watch?v=KzS5Qs7vSMg\",\n\"channelName\": \"Lenny's Podcast\",\n\"published\": 1793664000000,\n\"queue\": \"catchup\"\n},\n{\n\"videoId\": \"_d83IiEU7_0\",\n\"title\": \"How Kurtis Blow Inspired Nas and Lauryn Hill’s Classic\",\n\"url\": \"https://www.youtube.com/watch?v=_d83IiEU7_0\",\n\"channelName\": \"a16z\",\n\"published\": 1793577600000,\n\"queue\": \"silent\"\n},\n{\n\"videoId\": \"eojywvxqoLc\",\n\"title\": \"The New Full-Stack Designer\",\n\"url\": \"https://www.youtube.com/watch?v=eojywvxqoLc\",\n\"channelName\": \"Y Combinator\",\n\"published\": 1793491200000,\n\"queue\": \"silent\"\n},\n{\n\"videoId\": \"9v42ZOdiBJY\",\n\"title\": \"Why OpenAI Is Racing to Make Computer Use Superhuman\",\n\"url\": \"https://www.youtube.com/watch?v=9v42ZOdiBJY\",\n\"channelName\": \"a16z\",\n\"published\": 1793491200000,\n\"queue\": \"silent\"\n},\n{\n\"videoId\": \"G1uZZG6s7cc\",\n\"title\": \"Zynga Founder: Your Product Strategy Framework is WRONG\",\n\"url\": \"https://www.youtube.com/watch?v=G1uZZG6s7cc\",\n\"channelName\": \"Aakash Gupta\",\n\"published\": 1793491200000,\n\"queue\": \"silent\"\n},\n{\n\"videoId\": \"T4u2FoIm3pw\",\n\"title\": \"The AI School Kids Love More Than Vacation | Alpha School's Joe Liemandt\",\n\"url\": \"https://www.youtube.com/watch?v=T4u2FoIm3pw\",\n\"channelName\": \"a16z\",\n\"published\": 1793491200000,\n\"queue\": \"silent\"\n},\n{\n\"videoId\": \"k1mmJaqQky0\",\n\"title\": \"Context Engineering With DSPy\",\n\"url\": \"https://www.youtube.com/watch?v=k1mmJaqQky0\",\n\"channelName\": \"Every\",\n\"published\": 1793491200000,\n\"queue\": \"silent\"\n},\n{\n\"videoId\": \"hnCoQ5wB-GU\",\n\"title\": \"I tested 4 AI agents on 9 real tasks. Here’s who won.\",\n\"url\": \"https://www.youtube.com/watch?v=hnCoQ5wB-GU\",\n\"channelName\": \"How I AI\",\n\"published\": 1793491200000,\n\"queue\": \"silent\"\n},\n{\n\"videoId\": \"Pb9JiWvxikg\",\n\"title\": \"The AI-First Seller: How Databricks Rebuilt Its Sales DNA at $190B with CRO Ron Gabrisko\",\n\"url\": \"https://www.youtube.com/watch?v=Pb9JiWvxikg\",\n\"channelName\": \"SaaStr AI\",\n\"published\": 1793491200000,\n\"queue\": \"silent\"\n},\n{\n\"videoId\": \"5UWDUD6qaM4\",\n\"title\": \"Mark Cuban on Why AI Could Turn Solo Founders Into Trillionaires\",\n\"url\": \"https://www.youtube.com/watch?v=5UWDUD6qaM4\",\n\"channelName\": \"a16z\",\n\"published\": 1793491200000,\n\"queue\": \"silent\"\n},\n{\n\"videoId\": \"WXELsIk4o0g\",\n\"title\": \"Anthropic’s $2T IPO, Elon Predicts Neocloud Death, and China’s Kimi Catches Up | #306\",\n\"url\": \"https://www.youtube.com/watch?v=WXELsIk4o0g\",\n\"channelName\": \"Peter H. Diamandis\",\n\"published\": 1793491200000,\n\"queue\": \"silent\"\n},\n{\n\"videoId\": \"lE-a6pNmTso\",\n\"title\": \"Can You Use AI To Make Good Art? — With Fred Graver\",\n\"url\": \"https://www.youtube.com/watch?v=lE-a6pNmTso\",\n\"channelName\": \"Every\",\n\"published\": 1793491200000,\n\"queue\": \"silent\"\n},\n{\n\"videoId\": \"89GDesx-hTw\",\n\"title\": \"Human in the loop - 4 levels of automation\",\n\"url\": \"https://www.youtube.com/watch?v=89GDesx-hTw\",\n\"channelName\": \"Every\",\n\"published\": 1793491200000,\n\"queue\": \"silent\"\n},\n{\n\"videoId\": \"cRJ7CfaK1Vc\",\n\"title\": \"How to Build the Next SpaceX or Tesla\",\n\"url\": \"https://www.youtube.com/watch?v=cRJ7CfaK1Vc\",\n\"channelName\": \"a16z\",\n\"published\": 1793491200000,\n\"queue\": \"silent\"\n},\n{\n\"videoId\": \"Jz2cFhcohm0\",\n\"title\": \"Masterclass: Interview Homework for PMs\",\n\"url\": \"https://www.youtube.com/watch?v=Jz2cFhcohm0\",\n\"channelName\": \"Aakash Gupta\",\n\"published\": 1793491200000,\n\"queue\": \"silent\"\n},\n{\n\"videoId\": \"vl7HiMdGfjo\",\n\"title\": \"Why Everyone Is About To Have Their Own Database\",\n\"url\": \"https://www.youtube.com/watch?v=vl7HiMdGfjo\",\n\"channelName\": \"Y Combinator\",\n\"published\": 1793491200000,\n\"queue\": \"silent\"\n},\n{\n\"videoId\": \"iRMmPjunm3Q\",\n\"title\": \"Why AI Could Turn Small Law Firms Into Billion-Dollar Businesses\",\n\"url\": \"https://www.youtube.com/watch?v=iRMmPjunm3Q\",\n\"channelName\": \"a16z\",\n\"published\": 1793491200000,\n\"queue\": \"silent\"\n},\n{\n\"videoId\": \"LZbjIE2LeTQ\",\n\"title\": \"How a Frontier Team Can Help Your Company Keep Up With AI\",\n\"url\": \"https://www.youtube.com/watch?v=LZbjIE2LeTQ\",\n\"channelName\": \"Every\",\n\"published\": 1793404800000,\n\"queue\": \"silent\"\n},\n{\n\"videoId\": \"kAwG9E1W_ME\",\n\"title\": \"Chamath: Bitcoin Goes to Zero, Robots vs. $40T Debt, Elon’s SpaceX Shares for 72M Kids | EP #304\",\n\"url\": \"https://www.youtube.com/watch?v=kAwG9E1W_ME\",\n\"channelName\": \"Peter H. Diamandis\",\n\"published\": 1793404800000,\n\"queue\": \"silent\"\n},\n{\n\"videoId\": \"HYb5w4PfPZM\",\n\"title\": \"I tested Claude Duet. Is it worth switching from Grok Bot?\",\n\"url\": \"https://www.youtube.com/watch?v=HYb5w4PfPZM\",\n\"channelName\": \"How I AI\",\n\"published\": 1793404800000,\n\"queue\": \"silent\"\n},\n{\n\"videoId\": \"D-vmMW7Hd7g\",\n\"title\": \"How Clay, Figma, and Higgsfield Price AI, and How to (Finally) Get Your Pricing Right\",\n\"url\": \"https://www.youtube.com/watch?v=D-vmMW7Hd7g\",\n\"channelName\": \"SaaStr AI\",\n\"published\": 1793404800000,\n\"queue\": \"silent\"\n},\n{\n\"videoId\": \"iSZ_uTpziEw\",\n\"title\": \"Reps Work Around Bad Data. Agents Can't. How We Used Data Science\",\n\"url\": \"https://www.youtube.com/watch?v=iSZ_uTpziEw\",\n\"channelName\": \"SaaStr AI\",\n\"published\": 1793404800000,\n\"queue\": \"silent\"\n},\n{\n\"videoId\": \"wWBzIWyciXE\",\n\"title\": \"Half Your CRM Is Wrong: AI Prospecting in a World of 49% Exec Turnover\",\n\"url\": \"https://www.youtube.com/watch?v=wWBzIWyciXE\",\n\"channelName\": \"SaaStr AI\",\n\"published\": 1793404800000,\n\"queue\": \"silent\"\n},\n{\n\"videoId\": \"2tZT2-pS_pI\",\n\"title\": \"Magic Patterns CEO Reviews Startup Websites\",\n\"url\": \"https://www.youtube.com/watch?v=2tZT2-pS_pI\",\n\"channelName\": \"Y Combinator\",\n\"published\": 1793404800000,\n\"queue\": \"silent\"\n},\n{\n\"videoId\": \"-9XQMHhpypc\",\n\"title\": \"The Frontier Ideas a16z Wants to Fund Now | Marc Andreessen, Ben Horowitz & Chris Dixon\",\n\"url\": \"https://www.youtube.com/watch?v=-9XQMHhpypc\",\n\"channelName\": \"a16z\",\n\"published\": 1793404800000,\n\"queue\": \"silent\"\n},\n{\n\"videoId\": \"n08SkoyEZ8k\",\n\"title\": \"The AEO Playbook: How to Get Picked by Agents | The Agents #17\",\n\"url\": \"https://www.youtube.com/watch?v=n08SkoyEZ8k\",\n\"channelName\": \"SaaStr AI\",\n\"published\": 1793404800000,\n\"queue\": \"silent\"\n},\n{\n\"videoId\": \"v12aSIZIXUs\",\n\"title\": \"A Different Approach To Launch Videos\",\n\"url\": \"https://www.youtube.com/watch?v=v12aSIZIXUs\",\n\"channelName\": \"Y Combinator\",\n\"published\": 1793404800000,\n\"queue\": \"silent\"\n},\n{\n\"videoId\": \"-YMMRQ1qscI\",\n\"title\": \"Amazon CEO Andy Jassy on the $220 Billion AI Buildout\",\n\"url\": \"https://www.youtube.com/watch?v=-YMMRQ1qscI\",\n\"channelName\": \"a16z\",\n\"published\": 1793404800000,\n\"queue\": \"silent\"\n},\n{\n\"videoId\": \"LeSIe50WfLI\",\n\"title\": \"SpaceX’s AI Business Up 830%, OpenAI Agents Lie, and Startup Turns Mercury Into Gold | EP #305\",\n\"url\": \"https://www.youtube.com/watch?v=LeSIe50WfLI\",\n\"channelName\": \"Peter H. Diamandis\",\n\"published\": 1793404800000,\n\"queue\": \"silent\"\n},\n{\n\"videoId\": \"mHNKuH-9OxU\",\n\"title\": \"Why Inference Matters 12x More Than Training | YC Paper Club\",\n\"url\": \"https://www.youtube.com/watch?v=mHNKuH-9OxU\",\n\"channelName\": \"Y Combinator\",\n\"published\": 1793404800000,\n\"queue\": \"silent\"\n},\n{\n\"videoId\": \"19qrLchbQEc\",\n\"title\": \"An 86-minute guide to finding PMF | Rob Snyder (Author, The Power of Pull)\",\n\"url\": \"https://www.youtube.com/watch?v=19qrLchbQEc\",\n\"channelName\": \"Lenny's Podcast\",\n\"published\": 1793404800000,\n\"queue\": \"silent\"\n},\n{\n\"videoId\": \"zF-J3rMbzZw\",\n\"title\": \"How Reddit’s designers build ultra-realistic prototypes with Figma + Cursor\",\n\"url\": \"https://www.youtube.com/watch?v=zF-J3rMbzZw\",\n\"channelName\": \"How I AI\",\n\"published\": 1793404800000,\n\"queue\": \"silent\"\n},\n{\n\"videoId\": \"FTbkpiKWLKw\",\n\"title\": \"Build a Growth Operating System in Claude Code, Step by Step\",\n\"url\": \"https://www.youtube.com/watch?v=FTbkpiKWLKw\",\n\"channelName\": \"Aakash Gupta\",\n\"published\": 1792713600000,\n\"queue\": \"silent\"\n},\n{\n\"videoId\": \"Al76TQXJY_U\",\n\"title\": \"The Agents Live: The Agent-Led Growth Playbook\",\n\"url\": \"https://www.youtube.com/watch?v=Al76TQXJY_U\",\n\"channelName\": \"SaaStr AI\",\n\"published\": 1792713600000,\n\"queue\": \"silent\"\n},\n{\n\"videoId\": \"9n0MI4D7TCM\",\n\"title\": \"Should You Trust ChatGPT With Your Health?\",\n\"url\": \"https://www.youtube.com/watch?v=9n0MI4D7TCM\",\n\"channelName\": \"a16z\",\n\"published\": 1792627200000,\n\"queue\": \"silent\"\n},\n{\n\"videoId\": \"UF08V1XIUmw\",\n\"title\": \"Claude Code for creators: AI editing is here\",\n\"url\": \"https://www.youtube.com/watch?v=UF08V1XIUmw\",\n\"channelName\": \"How I AI\",\n\"published\": 1792454400000,\n\"queue\": \"silent\"\n},\n{\n\"videoId\": \"o_5f4N6Nq80\",\n\"title\": \"Why a $1M Startup Wasn’t Worth Building in the Age of AI\",\n\"url\": \"https://www.youtube.com/watch?v=o_5f4N6Nq80\",\n\"channelName\": \"a16z\",\n\"published\": 1792454400000,\n\"queue\": \"silent\"\n},\n{\n\"videoId\": \"dthaDyttHns\",\n\"title\": \"Flying Tesla Car, Robot Brains Halving in Cost Every 3 Weeks, and Why Incentives Decide AI Alignment\",\n\"url\": \"https://www.youtube.com/watch?v=dthaDyttHns\",\n\"channelName\": \"Peter H. Diamandis\",\n\"published\": 1792368000000,\n\"queue\": \"silent\"\n},\n{\n\"videoId\": \"JHo-aiePjoM\",\n\"title\": \"A mind-expanding conversation on how models actually work | Emmanuel Ameisen (Anthropic)\",\n\"url\": \"https://www.youtube.com/watch?v=JHo-aiePjoM\",\n\"channelName\": \"Lenny's Podcast\",\n\"published\": 1792368000000,\n\"queue\": \"silent\"\n},\n{\n\"videoId\": \"X7oI4Umt3DU\",\n\"title\": \"AI Safety Fact vs. Fiction | YC Paper Club\",\n\"url\": \"https://www.youtube.com/watch?v=X7oI4Umt3DU\",\n\"channelName\": \"Y Combinator\",\n\"published\": 1792281600000,\n\"queue\": \"silent\"\n},\n{\n\"videoId\": \"CDyiW-N0LOk\",\n\"title\": \"Claudeforce vs. Replit vs. Lovable. Who wins?\",\n\"url\": \"https://www.youtube.com/watch?v=CDyiW-N0LOk\",\n\"channelName\": \"SaaStr AI\",\n\"published\": 1792195200000,\n\"queue\": \"silent\"\n},\n{\n\"videoId\": \"blkIGLlZePg\",\n\"title\": \"Why AI Can Write Code But Can’t Keep It Running (Yet)\",\n\"url\": \"https://www.youtube.com/watch?v=blkIGLlZePg\",\n\"channelName\": \"a16z\",\n\"published\": 1792195200000,\n\"queue\": \"silent\"\n},\n{\n\"videoId\": \"RbUHf4HeBzo\",\n\"title\": \"Gemini 4 Argon Can Finally Compete With Claude and ChatGPT\",\n\"url\": \"https://www.youtube.com/watch?v=RbUHf4HeBzo\",\n\"channelName\": \"Every\",\n\"published\": 1792108800000,\n\"queue\": \"silent\"\n},\n{\n\"videoId\": \"u2NFqrbvAeY\",\n\"title\": \"How You Need to Think About Product Strategy in the Age of AI\",\n\"url\": \"https://www.youtube.com/watch?v=u2NFqrbvAeY\",\n\"channelName\": \"Aakash Gupta\",\n\"published\": 1792108800000,\n\"queue\": \"silent\"\n},\n{\n\"videoId\": \"q8cb1XL9sXA\",\n\"title\": \"What Happens When AI Agents Can Spend Your Money?\",\n\"url\": \"https://www.youtube.com/watch?v=q8cb1XL9sXA\",\n\"channelName\": \"a16z\",\n\"published\": 1792108800000,\n\"queue\": \"silent\"\n},\n{\n\"videoId\": \"A5YVqEpbgaU\",\n\"title\": \"OpenAI Bulk-Solves 722 Math Problems, Anthropic’s Cruelty Policy, & Elon’s Quadrillion-Dollar SpaceX\",\n\"url\": \"https://www.youtube.com/watch?v=A5YVqEpbgaU\",\n\"channelName\": \"Peter H. Diamandis\",\n\"published\": 1792108800000,\n\"queue\": \"silent\"\n},\n{\n\"videoId\": \"27D9MwGRb6I\",\n\"title\": \"We Tested Gemini 4 Argon For A Week! It's Surprisingly Good\",\n\"url\": \"https://www.youtube.com/watch?v=27D9MwGRb6I\",\n\"channelName\": \"Every\",\n\"published\": 1792022400000,\n\"queue\": \"silent\"\n},\n{\n\"videoId\": \"FOZtCJcS1gI\",\n\"title\": \"VIBE CHECK: GEMINI 4—GOOGLE IS BACK\",\n\"url\": \"https://www.youtube.com/watch?v=FOZtCJcS1gI\",\n\"channelName\": \"Every\",\n\"published\": 1792022400000,\n\"queue\": \"silent\"\n},\n{\n\"videoId\": \"dChiPsd0uF4\",\n\"title\": \"Is Meta’s Muse Wonder model any good?\",\n\"url\": \"https://www.youtube.com/watch?v=dChiPsd0uF4\",\n\"channelName\": \"How I AI\",\n\"published\": 1792022400000,\n\"queue\": \"silent\"\n},\n{\n\"videoId\": \"BKuK0M6oDTI\",\n\"title\": \"Can Open Models Keep Up With OpenAI and Anthropic? | Nathan Lambert\",\n\"url\": \"https://www.youtube.com/watch?v=BKuK0M6oDTI\",\n\"channelName\": \"a16z\",\n\"published\": 1792022400000,\n\"queue\": \"silent\"\n},\n{\n\"videoId\": \"4TOLm1g-gCE\",\n\"title\": \"Meta Muse: the AI agent people actually love\",\n\"url\": \"https://www.youtube.com/watch?v=4TOLm1g-gCE\",\n\"channelName\": \"How I AI\",\n\"published\": 1791849600000,\n\"queue\": \"silent\"\n},\n{\n\"videoId\": \"3Q1mdn5ZGvM\",\n\"title\": \"Recursive Self-Improvement and the Future of AI\",\n\"url\": \"https://www.youtube.com/watch?v=3Q1mdn5ZGvM\",\n\"channelName\": \"a16z\",\n\"published\": 1791849600000,\n\"queue\": \"silent\"\n},\n{\n\"videoId\": \"3I6QYkccd3o\",\n\"title\": \"Why every company now needs to think and operate like a lab team | Josh Woodward (VP Google Labs)\",\n\"url\": \"https://www.youtube.com/watch?v=3I6QYkccd3o\",\n\"channelName\": \"Lenny's Podcast\",\n\"published\": 1791763200000,\n\"queue\": \"silent\"\n},\n{\n\"videoId\": \"qQTlYjSL1Rc\",\n\"title\": \"Working With Agents in Slack\",\n\"url\": \"https://www.youtube.com/watch?v=qQTlYjSL1Rc\",\n\"channelName\": \"Every\",\n\"published\": 1791676800000,\n\"queue\": \"silent\"\n},\n{\n\"videoId\": \"vTGNp7iqsLY\",\n\"title\": \"If This Video Doesn’t Make You a Product Builder, I’ll Delete My Channel\",\n\"url\": \"https://www.youtube.com/watch?v=vTGNp7iqsLY\",\n\"channelName\": \"Aakash Gupta\",\n\"published\": 1791590400000,\n\"queue\": \"silent\"\n},\n{\n\"videoId\": \"XQcthndWMuQ\",\n\"title\": \"How Atlassian Ships AI Across 20 Products and 5 Million Users\",\n\"url\": \"https://www.youtube.com/watch?v=XQcthndWMuQ\",\n\"channelName\": \"SaaStr AI\",\n\"published\": 1791590400000,\n\"queue\": \"silent\"\n},\n{\n\"videoId\": \"1Q_7yU7FZ1k\",\n\"title\": \"Former Intel CEO: Why This is the Best Time to Build Hardware\",\n\"url\": \"https://www.youtube.com/watch?v=1Q_7yU7FZ1k\",\n\"channelName\": \"a16z\",\n\"published\": 1791590400000,\n\"queue\": \"silent\"\n},\n{\n\"videoId\": \"_pcy1_jU27k\",\n\"title\": \"OpenAI Dots Took Over Our Company\",\n\"url\": \"https://www.youtube.com/watch?v=_pcy1_jU27k\",\n\"channelName\": \"Every\",\n\"published\": 1791504000000,\n\"queue\": \"silent\"\n},\n{\n\"videoId\": \"LRdb8UmPnh0\",\n\"title\": \"The Fight Over Claude's Consciousness, AI's 1942 Moment, & Why Altman Says \\\"Accept Some Bad Things\\\"\",\n\"url\": \"https://www.youtube.com/watch?v=LRdb8UmPnh0\",\n\"channelName\": \"Peter H. Diamandis\",\n\"published\": 1791504000000,\n\"queue\": \"silent\"\n},\n{\n\"videoId\": \"rn_afJaPldg\",\n\"title\": \"Building the Cloud for AI Agents | AWS CEO Matt Garman\",\n\"url\": \"https://www.youtube.com/watch?v=rn_afJaPldg\",\n\"channelName\": \"a16z\",\n\"published\": 1791504000000,\n\"queue\": \"silent\"\n},\n{\n\"videoId\": \"ofxAtQhV-xA\",\n\"title\": \"How Jeetu Patel Runs Cisco Like the World’s Largest Startup\",\n\"url\": \"https://www.youtube.com/watch?v=ofxAtQhV-xA\",\n\"channelName\": \"Y Combinator\",\n\"published\": 1791504000000,\n\"queue\": \"silent\"\n},\n{\n\"videoId\": \"FO8VXvS8aw4\",\n\"title\": \"Astro Teller: Inside Google X's 2,000-Idea Moonshot Factory & How Google Brain Made the T in ChatGPT\",\n\"url\": \"https://www.youtube.com/watch?v=FO8VXvS8aw4\",\n\"channelName\": \"Peter H. Diamandis\",\n\"published\": 1791331200000,\n\"queue\": \"silent\"\n},\n{\n\"videoId\": \"PkoX6R5sn8Y\",\n\"title\": \"Seriously, Please Watch This Before You Declare n8n Dead\",\n\"url\": \"https://www.youtube.com/watch?v=PkoX6R5sn8Y\",\n\"channelName\": \"Aakash Gupta\",\n\"published\": 1791331200000,\n\"queue\": \"silent\"\n},\n{\n\"videoId\": \"cJsHel27Z6M\",\n\"title\": \"Building Cyber Defense for the Agentic Era\",\n\"url\": \"https://www.youtube.com/watch?v=cJsHel27Z6M\",\n\"channelName\": \"a16z\",\n\"published\": 1791331200000,\n\"queue\": \"silent\"\n},\n{\n\"videoId\": \"jDHjR1ScChY\",\n\"title\": \"Introducing the Every Agent\",\n\"url\": \"https://www.youtube.com/watch?v=jDHjR1ScChY\",\n\"channelName\": \"Every\",\n\"published\": 1791331200000,\n\"queue\": \"silent\"\n}\n];\nconst mode = (($input.first() || {}).json || {}).mode || 'catchup';\nconst PER_RUN = mode === 'silent' ? 8 : 4;\nconst sd = $getWorkflowStaticData('global');\nif (!sd.videos) sd.videos = {};\nconst now = Date.now();\nfor (const v of LIST) {\n  if (!sd.videos[v.videoId]) sd.videos[v.videoId] = { videoId: v.videoId, title: v.title, url: v.url, channelName: v.channelName, published: v.published, queue: v.queue, status: 'discovered', firstSeenMs: now };\n}\nconst todo = LIST.filter(v => v.queue === mode && sd.videos[v.videoId].status === 'discovered');\nif (!todo.length) return [];\nconst batch = todo.slice(0, PER_RUN);\nreturn batch.map(v => ({ json: { videoId: v.videoId, title: v.title, url: v.url, published: v.published, firstSeenMs: v.published,\n  channelName: v.channelName, mode, _remaining: todo.length - batch.length, _healthWarning: '' } }));"
+      }
+    },
+    {
+      "id": "bf-modelhealth",
+      "name": "Model health",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        660,
+        0
+      ],
+      "executeOnce": true,
+      "onError": "continueRegularOutput",
+      "notes": "Circuit breaker: one tiny OpenAI call before any transcript is fetched. Keep the model in sync with 'Message a model'.",
+      "credentials": {
+        "openAiApi": {
+          "id": "Fi6TbL0LxDnwnyFv",
+          "name": "OpenAi account"
+        }
+      },
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.openai.com/v1/chat/completions",
+        "authentication": "predefinedCredentialType",
+        "nodeCredentialType": "openAiApi",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\"model\": \"gpt-5-mini\", \"messages\": [{\"role\": \"user\", \"content\": \"Reply with the single word OK.\"}], \"max_completion_tokens\": 300}",
+        "options": {
+          "response": {
+            "response": {
+              "fullResponse": true,
+              "neverError": true
+            }
+          },
+          "timeout": 60000
+        }
+      }
+    },
+    {
+      "id": "bf-modelok",
+      "name": "Model OK?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        880,
+        0
+      ],
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "mo-1",
+              "leftValue": "={{ $json.statusCode === 200 }}",
+              "rightValue": "",
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      }
+    },
+    {
+      "id": "bf-plan",
+      "name": "Transcript plan",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1100,
+        0
+      ],
+      "executeOnce": true,
+      "onError": "continueRegularOutput",
+      "notes": "Plan check: one transcript request; read the plan's monthly limit from RapidAPI's headers.",
+      "credentials": {
+        "httpHeaderAuth": {
+          "id": "7eF0BoxAPfAa5s2I",
+          "name": "rapidapi_header"
+        }
+      },
+      "parameters": {
+        "url": "=https://youtube-transcript3.p.rapidapi.com/api/transcript?videoId={{ $('Next batch').first().json.videoId }}&lang=en",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "options": {
+          "response": {
+            "response": {
+              "fullResponse": true,
+              "neverError": true
+            }
+          },
+          "timeout": 60000
+        }
+      }
+    },
+    {
+      "id": "bf-planok",
+      "name": "Plan OK?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        1320,
+        0
+      ],
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "po-1",
+              "leftValue": "={{ Number(($json.headers || {})['x-ratelimit-requests-limit'] || 0) >= 1000 }}",
+              "rightValue": "",
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      }
+    },
+    {
+      "id": "bf-planalert-js",
+      "name": "Plan alert",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1540,
+        160
+      ],
+      "parameters": {
+        "jsCode": "// The transcript API answered the plan check with a small plan (the free one:\n// 100 requests a month, which the daily digest needs for itself) or not at\n// all. Nothing else was fetched. One reminder per reason per 72h.\nfunction esc(s) { return (s || '').toString().replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }\nconst sd = $getWorkflowStaticData('global');\nconst now = Date.now();\nconst r = $input.first().json || {};\nconst lim = Number((r.headers || {})['x-ratelimit-requests-limit']) || 0;\nconst reason = lim ? ('plan limit ' + lim) : ('transcript API ' + (r.statusCode || 'error'));\nif (sd.lastPlanAlert && sd.lastPlanAlert.reason === reason && now - sd.lastPlanAlert.at < 72 * 3600e3) return [];\nsd.lastPlanAlert = { reason, at: now };\nconst mode = ($('Next batch').first().json.mode || 'catchup');\nconst what = mode === 'silent' ? 'knowledge-base backfill' : 'catch-up';\nconst text = (lim && lim < 1000)\n  ? '<b>🗂 Podcast ' + what + ' is waiting</b>\\nThe transcript API is on the free plan (' + lim + ' requests a month), which the daily digest needs for itself. Upgrade RapidAPI → youtube-transcript3 to Pro ($5/mo, 10,000 requests) and it starts at the next run.'\n  : '<b>🗂 Podcast ' + what + ' is waiting</b>\\nThe transcript API did not answer the plan check (' + esc(reason) + '). The next run retries.';\nreturn [{ json: { text } }];"
+      }
+    },
+    {
+      "id": "bf-restore",
+      "name": "Restore batch",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1540,
+        -160
+      ],
+      "parameters": {
+        "jsCode": "// Both checks passed: pass this run's batch on to the transcript + summary path.\nreturn $('Next batch').all().map(it => ({ json: it.json, pairedItem: { item: 0 } }));"
+      }
+    },
+    {
+      "id": "bf-setmeta",
+      "name": "Set meta",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        1760,
+        -160
+      ],
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "sm-1",
+              "name": "meta.title",
+              "value": "={{ $json.title }}",
+              "type": "string"
+            },
+            {
+              "id": "sm-2",
+              "name": "meta.url",
+              "value": "={{ $json.url }}",
+              "type": "string"
+            },
+            {
+              "id": "sm-3",
+              "name": "meta.videoId",
+              "value": "={{ $json.videoId }}",
+              "type": "string"
+            },
+            {
+              "id": "sm-4",
+              "name": "meta.channelName",
+              "value": "={{ $json.channelName }}",
+              "type": "string"
+            },
+            {
+              "id": "sm-5",
+              "name": "meta.published",
+              "value": "={{ $json.published ?? 0 }}",
+              "type": "number"
+            },
+            {
+              "id": "sm-6",
+              "name": "meta.firstSeenMs",
+              "value": "={{ $json.firstSeenMs ?? 0 }}",
+              "type": "number"
+            }
+          ]
+        },
+        "options": {}
+      }
+    },
+    {
+      "id": "bf-transcript",
+      "name": "Fetch transcript",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1980,
+        0
+      ],
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 5000,
+      "onError": "continueRegularOutput",
+      "credentials": {
+        "httpHeaderAuth": {
+          "id": "7eF0BoxAPfAa5s2I",
+          "name": "rapidapi_header"
+        }
+      },
+      "parameters": {
+        "url": "=https://youtube-transcript3.p.rapidapi.com/api/transcript?videoId={{ $json.meta.videoId }}&lang=en",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "options": {
+          "batching": {
+            "batch": {
+              "batchSize": 1,
+              "batchInterval": 1500
+            }
+          },
+          "timeout": 60000
+        }
+      }
+    },
+    {
+      "id": "bf-mergemeta",
+      "name": "Merge meta + transcript",
+      "type": "n8n-nodes-base.merge",
+      "typeVersion": 3.2,
+      "position": [
+        2200,
+        -160
+      ],
+      "parameters": {
+        "mode": "combine",
+        "combineBy": "combineByPosition",
+        "options": {
+          "clashHandling": {
+            "values": {
+              "resolveClash": "preferInput1",
+              "overrideEmpty": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "bf-parsetrans",
+      "name": "Parse transcript",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        2420,
+        -160
+      ],
+      "parameters": {
+        "jsCode": "function decodeEntities(s) {\n  if (!s || typeof s !== 'string') return s;\n  return s.replace(/&amp;/g,'&').replace(/&lt;/g,'<').replace(/&gt;/g,'>')\n          .replace(/&quot;/g,'\"').replace(/&#39;/g,\"'\").replace(/&nbsp;/g,' ');\n}\n\nfunction toSeconds(seg) {\n  let v = null;\n  if (seg.start != null)        v = Number(seg.start);\n  else if (seg.offset != null)  v = Number(seg.offset);\n  else if (seg.tStartMs != null)v = Number(seg.tStartMs) / 1000;\n  else if (seg.startMs != null) v = Number(seg.startMs) / 1000;\n  else if (seg.begin != null)   v = Number(seg.begin);\n  else if (seg.startTime!=null) v = Number(seg.startTime);\n  if (v == null || isNaN(v)) return null;\n  if (v > 100000) v = v / 1000;\n  return Math.max(0, Math.floor(v));\n}\n\nfunction normTok(s) {\n  return (s || '').toString().toLowerCase().replace(/[^a-z0-9\\s]/g, ' ').replace(/\\s+/g, ' ').trim();\n}\n\nfunction montageEndIndex(segments) {\n  const REGION = 180;\n  const GAP    = 120;\n  const MIN_RECUR = 3;\n  const LONG   = 600;\n  const MAX_FRAC = 0.4;\n\n  const dur = segments.reduce((m, s) => (s.t != null && s.t > m ? s.t : m), 0);\n  if (dur <= LONG) return -1;\n\n  const toks = [];\n  for (let i = 0; i < segments.length; i++) {\n    const t = segments[i].t;\n    for (const w of normTok(segments[i].text).split(' ')) if (w) toks.push({ w, t });\n  }\n  const grams = new Map();\n  for (let i = 0; i + 3 < toks.length; i++) {\n    if (toks[i].t == null) continue;\n    const key = toks[i].w + ' ' + toks[i+1].w + ' ' + toks[i+2].w + ' ' + toks[i+3].w;\n    let arr = grams.get(key); if (!arr) { arr = []; grams.set(key, arr); }\n    arr.push(toks[i].t);\n  }\n  function recurs(seg) {\n    if (seg.t == null || seg.t >= REGION) return false;\n    const w = normTok(seg.text).split(' ').filter(Boolean);\n    if (w.length < 4) return false;\n    for (let i = 0; i + 3 < w.length; i++) {\n      const arr = grams.get(w[i] + ' ' + w[i+1] + ' ' + w[i+2] + ' ' + w[i+3]);\n      if (arr && arr.some(t => t >= seg.t + GAP)) return true;\n    }\n    return false;\n  }\n\n  let lastIdx = -1, count = 0;\n  for (let i = 0; i < segments.length; i++) {\n    const s = segments[i];\n    if (s.t != null && s.t >= REGION) break;\n    if (recurs(s)) { lastIdx = i; count++; }\n  }\n  if (count < MIN_RECUR) return -1;\n  if (lastIdx + 1 > segments.length * MAX_FRAC) return -1;\n  return lastIdx;\n}\n\nconst out = [];\nfor (const it of items) {\n  const j = it.json || {};\n  const meta = j.meta || {};\n\n  let segs = [];\n  if (Array.isArray(j)) segs = j;\n  else if (Array.isArray(j.transcript)) segs = j.transcript;\n  else if (Array.isArray(j.data)) segs = j.data;\n  else if (Array.isArray(j.result)) segs = j.result;\n  else {\n    for (const k of Object.keys(j)) {\n      if (Array.isArray(j[k]) && j[k].length && typeof j[k][0]?.text === 'string') { segs = j[k]; break; }\n    }\n  }\n\n  let segments = [];\n  for (const s of segs) {\n    let text = decodeEntities((s.text || s.caption || '').toString());\n    text = text.replace(/>>/g, ' ').replace(/\\s+/g, ' ').trim();\n    if (!text) continue;\n    segments.push({ t: toSeconds(s), text });\n  }\n\n  const mEnd = montageEndIndex(segments);\n  if (mEnd >= 0) segments = segments.slice(mEnd + 1);\n\n  const fe = j.error ? (typeof j.error === 'string' ? j.error : JSON.stringify(j.error)) : '';\n  const fetchError = (fe || '').toString().slice(0, 400);\n  const joined = segments.length\n    ? segments.map(s => s.text).join(' ').replace(/\\s+/g,' ').trim()\n    : '';\n\n  out.push({\n    json: {\n      videoId: meta.videoId || j.videoId || j.id || '',\n      title:   meta.title   || j.title   || '',\n      url:     meta.url     || j.url     || j.link || '',\n      channelName: meta.channelName || '',\n      published: meta.published || null,\n      firstSeenMs: meta.firstSeenMs || null,\n      transcriptText: (joined || '').trim(),\n      segments,\n      fetchError\n    }\n  });\n}\nreturn out;"
+      }
+    },
+    {
+      "id": "bf-hastrans",
+      "name": "Has transcript?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        2640,
+        -160
+      ],
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "ht-1",
+              "leftValue": "={{ $json.transcriptText }}",
+              "rightValue": "",
+              "operator": {
+                "type": "string",
+                "operation": "notEmpty",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      }
+    },
+    {
+      "id": "bf-model",
+      "name": "Message a model",
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "position": [
+        2860,
+        0
+      ],
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 5000,
+      "onError": "continueRegularOutput",
+      "credentials": {
+        "openAiApi": {
+          "id": "Fi6TbL0LxDnwnyFv",
+          "name": "OpenAi account"
+        }
+      },
+      "parameters": {
+        "modelId": {
+          "__rl": true,
+          "value": "gpt-5-mini",
+          "mode": "list",
+          "cachedResultName": "GPT-5-MINI"
+        },
+        "messages": {
+          "values": [
+            {
+              "content": "=You turn a video transcript into a short briefing for a sharp reader who did NOT\nwatch it and wants to UNDERSTAND the ideas well enough to repeat them — not skim a list.\n\nReturn valid JSON only. No markdown, no preamble. Exactly this shape:\n{\n  \"videoTitle\": \"<title>\",\n  \"videoUrl\": \"<url>\",\n  \"summary\": \"<2-4 plain-English sentences: what the video is about and its central argument/throughline>\",\n  \"guests\": [\"<external guest name with optional affiliation, e.g. 'Vinod Khosla (Khosla Ventures)'>\"],\n  \"insights\": [\n    {\n      \"headline\": \"<the idea as a CLAIM in <=12 words, not a topic>\",\n      \"detail\": \"<2-4 sentences: state the idea, then the reasoning, evidence, example, or number behind it, and why it matters or what's non-obvious. Must stand alone — the reader has no other context.>\",\n      \"anchorQuote\": \"<5-12 words copied VERBATIM from the transcript, marking where this idea STARTS being discussed>\"\n    }\n  ]\n}\n\nHow to choose and write insights:\n- Depth over count. 3-6 insights total. A few well-explained ideas beat eight fragments. Cut anything generic.\n- Every insight carries its own context. Never a bare claim — always include the WHY: the argument, mechanism, example, or figure. If you can't explain why it's true or why it matters, drop it.\n- Prioritize the surprising, contrarian, or load-bearing points — the ones that change how the reader thinks. Skip intros, throat-clearing, and obvious statements.\n- Be concrete. Name the actual company, person, number, or example from the transcript. Replace \"various / some experts / many\" with the specific instance, or omit.\n- Headlines are claims, not topics: \"Defense software could be a trillion-dollar category\" — NOT \"On defense software.\"\n\nguests rules:\n- List ONLY external interviewees — never the host(s) or the podcast brand itself.\n- Use the name as said in the episode; optionally append the org in parens, e.g. \"Vinod Khosla (Khosla Ventures)\".\n- Return [] if it's a solo monologue, if guests aren't clearly named, or if you're not confident.\n\nanchorQuote rules (this powers a clickable timestamp, so accuracy matters more than elegance):\n- Copy it CHARACTER-FOR-CHARACTER from the transcript — same words, same order. Do NOT paraphrase, fix grammar, or add punctuation.\n- Pick the spot where the point is FIRST made, and choose a DISTINCTIVE phrase (avoid generic words like \"and so the thing is\") so it can be located unambiguously.\n- 5-12 words. If you genuinely cannot find a matching span, set anchorQuote to \"\".\n\nOutput valid JSON only. No extra fields.",
+              "role": "system"
+            },
+            {
+              "content": "=Title: {{$json[\"title\"]}}\nURL: {{$json[\"url\"]}}\n\nTranscript:\n{{$json[\"transcriptText\"]}}\n"
+            }
+          ]
+        },
+        "options": {}
+      }
+    },
+    {
+      "id": "bf-join",
+      "name": "Join model + segments",
+      "type": "n8n-nodes-base.merge",
+      "typeVersion": 3.2,
+      "position": [
+        3080,
+        -160
+      ],
+      "parameters": {
+        "mode": "combine",
+        "combineBy": "combineByPosition",
+        "options": {
+          "clashHandling": {
+            "values": {
+              "resolveClash": "preferInput1",
+              "overrideEmpty": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "bf-resolve",
+      "name": "Resolve insights",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        3300,
+        -160
+      ],
+      "parameters": {
+        "jsCode": "// Build insightsObj { videoTitle, videoUrl, summary, insights[{headline,detail,anchorQuote,tSeconds,link}] }\n// Resolves a real timestamp per anchorQuote from `segments`, defeating cold-open teasers.\n\nfunction coerceObjectFrom(any) {\n  if (!any) return null;\n  if (typeof any === 'object') return any;\n  if (typeof any === 'string') {\n    try { return JSON.parse(any); } catch {}\n    const m = any.match(/\\{[\\s\\S]*\\}$/);\n    if (m) { try { return JSON.parse(m[0]); } catch {} }\n  }\n  return null;\n}\n\nfunction norm(s) {\n  return (s || '').toString().toLowerCase().replace(/[^a-z0-9\\s]/g, ' ').replace(/\\s+/g, ' ').trim();\n}\n\nfunction buildCharIndex(segments) {\n  const charSeg = []; let concat = '';\n  for (let i = 0; i < segments.length; i++) {\n    const t = norm(segments[i].text);\n    if (!t) continue;\n    if (concat) { concat += ' '; charSeg.push(i); }\n    for (let c = 0; c < t.length; c++) { concat += t[c]; charSeg.push(i); }\n  }\n  return { concat, charSeg };\n}\n\nfunction tokenStream(segments) {\n  const toks = [];\n  for (let i = 0; i < segments.length; i++) {\n    const t = norm(segments[i].text); if (!t) continue;\n    for (const w of t.split(' ')) if (w) toks.push({ w, seg: i });\n  }\n  return toks;\n}\n\nfunction startSec(segments, segIdx) {\n  for (let i = segIdx; i >= 0; i--) if (segments[i] && segments[i].t != null) return segments[i].t;\n  for (let i = segIdx; i < segments.length; i++) if (segments[i] && segments[i].t != null) return segments[i].t;\n  return null;\n}\n\nfunction resolveTimestamp(anchor, segments) {\n  if (!anchor || !Array.isArray(segments) || !segments.length) return null;\n  const a = norm(anchor);\n  const at = a.split(' ').filter(Boolean);\n  if (at.length < 2) return null;\n\n  const { concat, charSeg } = buildCharIndex(segments);\n  const videoDuration = segments.reduce((m, s) => (s.t != null && s.t > m ? s.t : m), 0);\n\n  function occurrences(needle) {\n    const res = []; let from = 0, i;\n    while ((i = concat.indexOf(needle, from)) >= 0) { res.push(startSec(segments, charSeg[i])); from = i + 1; }\n    return res.filter(t => t != null);\n  }\n  function pick(secs) {\n    if (!secs.length) return null;\n    const uniq = Array.from(new Set(secs)).sort((x, y) => x - y);\n    const TEASER = 90, LONG = 600;\n    if (uniq.length >= 2 && uniq[0] < TEASER && videoDuration > LONG) {\n      const later = uniq.find(t => t >= TEASER);\n      return later != null ? later : uniq[uniq.length - 1];\n    }\n    return uniq[0];\n  }\n\n  let secs = occurrences(a);\n  if (secs.length) return pick(secs);\n\n  for (let n = Math.min(at.length, 8); n >= 3; n--) {\n    secs = occurrences(at.slice(0, n).join(' '));\n    if (secs.length) return pick(secs);\n  }\n\n  const toks = tokenStream(segments);\n  const want = new Set(at);\n  const L = at.length;\n  const scored = []; let bestScore = 0;\n  for (let i = 0; i < toks.length; i++) {\n    const end = Math.min(toks.length, i + L);\n    const local = new Set(); let score = 0;\n    for (let k = i; k < end; k++) {\n      if (want.has(toks[k].w) && !local.has(toks[k].w)) { score++; local.add(toks[k].w); }\n    }\n    if (score > bestScore) bestScore = score;\n    if (score / L >= 0.6) scored.push({ score, seg: toks[i].seg });\n  }\n  if (bestScore / L >= 0.6) {\n    const top = scored.filter(s => s.score === bestScore)\n                      .map(s => startSec(segments, s.seg))\n                      .filter(t => t != null);\n    if (top.length) return pick(top);\n  }\n  return null;\n}\n\nfunction addTimestamp(url, sec) {\n  if (sec == null || !url) return url || '';\n  const s = Math.max(0, Math.floor(sec));\n  const sep = url.includes('?') ? '&' : '?';\n  return url + sep + 't=' + s;\n}\n\nconst out = [];\nfor (const it of items) {\n  const row = it.json || {};\n  const segments = Array.isArray(row.segments) ? row.segments : [];\n  const inputTitle = row.title || row.videoTitle || row.meta?.title || '';\n  const inputUrl   = row.url   || row.videoUrl   || row.meta?.url   || '';\n\n  const raw =\n    row?.choices?.[0]?.message?.content ||\n    row?.message?.content ||\n    row?.response ||\n    row?.body ||\n    (typeof row === 'string' ? row : null);\n\n  let parsed = coerceObjectFrom(raw) || {};\n  parsed.videoTitle = (parsed.videoTitle || inputTitle || '').toString().trim();\n  parsed.videoUrl   = (parsed.videoUrl   || inputUrl   || '').toString().trim();\n\n  let summary = '';\n  if (typeof parsed.summary === 'string') summary = parsed.summary.trim();\n  else if (typeof parsed.description === 'string') summary = parsed.description.trim();\n\n  const rawInsights = Array.isArray(parsed.insights) ? parsed.insights : [];\n\n  // Model failure (error, empty or unparseable reply): keep the video queued\n  // and retry at the next digest instead of sending a summary-less card; after\n  // 3 failed digests send it link-only so one bad video cannot jam the queue.\n  if (!rawInsights.length && !summary) {\n    const vid = (row.videoId || row.meta?.videoId || '').toString();\n    const chan = (row.meta?.channelName || row.channelName || '').toString();\n    const errMsg = ((typeof row.error === 'string' ? row.error : (row.error && (row.error.message || JSON.stringify(row.error)))) || 'model reply had no usable JSON').toString().slice(0, 200);\n    const ledger = $getWorkflowStaticData('global').videos || {};\n    const rec = ledger[vid];\n    const fails = rec ? (rec.modelFails = (rec.modelFails || 0) + 1) : 3;\n    if (rec) rec.lastModelError = errMsg;\n    if (fails < 3) {\n      out.push({ json: { _omit: true, _pending: true, _modelRetry: true, videoId: vid, title: inputTitle, channelName: chan, modelError: errMsg } });\n      continue;\n    }\n    out.push({ json: { videoId: vid, title: inputTitle, url: inputUrl, channelName: chan, published: row.published || null, _linkOnly: true,\n      insightsObj: { videoTitle: inputTitle, videoUrl: inputUrl, channelName: chan, guests: [], summary: 'Summary failed 3 times (' + errMsg.slice(0, 120) + ') — link only.', insights: [] } } });\n    continue;\n  }\n  const conv = rawInsights.map(item => {\n    if (!item) return null;\n    if (typeof item === 'string') return { headline: item.replace(/\\s+/g,' ').trim(), detail: '', anchorQuote: '' };\n    if (typeof item === 'object') {\n      const headline    = (item.headline || item.claim || item.text || item.insight || '').toString().replace(/\\s+/g,' ').trim();\n      const detail      = (item.detail || item.explanation || item.why || item.body || '').toString().replace(/\\s+/g,' ').trim();\n      const anchorQuote = (item.anchorQuote || item.quote || item.anchor || '').toString().replace(/\\s+/g,' ').trim();\n      if (!headline && !detail) return null;\n      return { headline, detail, anchorQuote };\n    }\n    return null;\n  }).filter(Boolean);\n\n  const seenH = new Set(); const deduped = [];\n  for (const x of conv) {\n    const key = x.headline.toLowerCase();\n    if (key && seenH.has(key)) continue;\n    if (key) seenH.add(key);\n    deduped.push(x);\n    if (deduped.length >= 8) break;\n  }\n\n  for (const x of deduped) {\n    const sec = resolveTimestamp(x.anchorQuote, segments);\n    x.tSeconds = (sec == null ? null : sec);\n    x.link = (sec == null ? '' : addTimestamp(parsed.videoUrl, sec));\n  }\n\n  if (!summary && row.transcriptText && row.transcriptText.length) {\n    const t = row.transcriptText.replace(/\\s+/g,' ').trim();\n    const sentences = t.match(/[^.!?]+[.!?]+|[^.!?]+$/g) || [];\n    summary = sentences.slice(0, 2).join(' ').trim();\n    if (summary.length > 320) summary = summary.slice(0, 317) + '…';\n  }\n\n  const guests = Array.isArray(parsed.guests)\n    ? parsed.guests.filter(g => typeof g === 'string' && g.trim()).map(g => g.trim())\n    : [];\n  const channelName = (row.meta?.channelName || row.channelName || '').toString().trim();\n  const final = {\n    videoTitle: parsed.videoTitle || '',\n    videoUrl: parsed.videoUrl || '',\n    channelName,\n    guests,\n    summary: summary || '',\n    insights: deduped\n  };\n  out.push({ json: { ...row, insightsObj: final } });\n}\n\nreturn out;"
+      }
+    },
+    {
+      "id": "bf-notrans",
+      "name": "No-transcript handler",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        2860,
+        -320
+      ],
+      "parameters": {
+        "jsCode": "// Videos without a transcript: younger than 36h stay in the ledger and are\n// retried at the next digest (_omit); older ones go out link-only so nothing\n// is ever silently dropped. A refused transcript request (HTTP 429, e.g. the\n// RapidAPI free plan's 100/month quota) keeps the video queued whatever its\n// age and is flagged (_quota) so the digest footer names the cause and the fix.\nconst now = Date.now();\nconst MAX_WAIT_MS = 36 * 3600 * 1000;\nconst out = [];\nfor (const it of items) {\n  const j = it.json || {};\n  const fe = (j.fetchError || '').toString();\n  if (/quota|\\b429\\b|too many requests/i.test(fe)) {\n    out.push({ json: { _omit: true, _pending: true, _quota: true, videoId: j.videoId, title: j.title, channelName: j.channelName, fetchError: fe.slice(0, 200) } });\n    continue;\n  }\n  const ref = Number(j.published) || Number(j.firstSeenMs) || 0;\n  const age = ref ? (now - ref) : Infinity;\n  if (age < MAX_WAIT_MS) {\n    out.push({ json: { _omit: true, _pending: true, videoId: j.videoId, title: j.title, channelName: j.channelName } });\n  } else {\n    out.push({ json: {\n      videoId: j.videoId,\n      title: j.title,\n      url: j.url,\n      channelName: j.channelName,\n      published: j.published,\n      _linkOnly: true,\n      insightsObj: {\n        videoTitle: j.title,\n        videoUrl: j.url,\n        channelName: j.channelName,\n        guests: [],\n        summary: 'No transcript available — link only.',\n        insights: []\n      }\n    }});\n  }\n}\nreturn out;"
+      }
+    },
+    {
+      "id": "bf-combine",
+      "name": "Combine ready videos",
+      "type": "n8n-nodes-base.merge",
+      "typeVersion": 3.2,
+      "position": [
+        3520,
+        -160
+      ],
+      "parameters": {
+        "mode": "append"
+      }
+    },
+    {
+      "id": "bf-kbjson",
+      "name": "Build KB JSON",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        3740,
+        -320
+      ],
+      "parameters": {
+        "jsCode": "// Side-channel capture for the podcast knowledge base (automations/podcast-knowledge).\n// Reads the pristine per-video output of 'Resolve insights' (has videoId + anchorQuote,\n// which Build Digest drops) and emits one JSON file for the morning's digest, to be PUT\n// into the repo at context/knowledge/podcasts/_inbox/<runStamp>.json.\nfunction toISODate(v) {\n  if (v == null || v === '') return null;\n  let n = Number(v);\n  if (!isNaN(n) && n > 0) { if (n < 1e12) n = n * 1000; const d = new Date(n); if (!isNaN(d.getTime())) return d.toISOString().slice(0, 10); }\n  const d2 = new Date(v); return isNaN(d2.getTime()) ? null : d2.toISOString().slice(0, 10);\n}\nconst now = new Date();\nconst runStamp = now.toISOString().replace(/[-:]/g, '').slice(0, 13); // e.g. 20260611T0700\nlet rows = [];\ntry { rows = $('Resolve insights').all().map(it => it.json); } catch (e) { rows = []; }\nconst episodes = rows\n  .filter(r => r && r.insightsObj && !r._omit && Array.isArray(r.insightsObj.insights) && r.insightsObj.insights.length)\n  .map(r => {\n    const o = r.insightsObj;\n    return {\n      videoId: r.videoId || '',\n      videoTitle: o.videoTitle || r.title || '',\n      videoUrl: o.videoUrl || r.url || '',\n      channelName: o.channelName || r.channelName || '',\n      publishedDate: toISODate(r.published),\n      guests: Array.isArray(o.guests) ? o.guests : [],\n      summary: o.summary || '',\n      insights: (o.insights || []).map(i => ({\n        headline: i.headline || '',\n        detail: i.detail || '',\n        anchorQuote: i.anchorQuote || '',\n        tSeconds: (i.tSeconds == null ? null : i.tSeconds),\n        link: i.link || ''\n      }))\n    };\n  });\nif (!episodes.length) return [{ json: { skip: true } }];\nconst payload = { schema: 1, generatedAt: now.toISOString(), runStamp: runStamp + '-' + (($('Next batch').first().json.mode) || 'catchup'), episodes: episodes };\nconst mode = ($('Next batch').first().json.mode || 'catchup');\nconst path = 'context/knowledge/podcasts/_inbox/' + runStamp + '-' + mode + '.json';\nconst content = Buffer.from(JSON.stringify(payload, null, 2)).toString('base64');\nreturn [{ json: { path: path, content: content, message: 'feat(podcasts): capture ' + mode + ' batch ' + runStamp } }];"
+      },
+      "onError": "continueRegularOutput"
+    },
+    {
+      "id": "bf-capture",
+      "name": "Capture?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        3960,
+        -320
+      ],
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "cp-1",
+              "leftValue": "={{ $json.skip !== true }}",
+              "rightValue": "",
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      }
+    },
+    {
+      "id": "bf-kbput",
+      "name": "PUT to GitHub",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        4180,
+        -400
+      ],
+      "parameters": {
+        "method": "PUT",
+        "url": "=https://api.github.com/repos/alexey-orlov/AO-Personal-OS/contents/{{ $json.path }}",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Accept",
+              "value": "application/vnd.github+json"
+            },
+            {
+              "name": "User-Agent",
+              "value": "n8n-ao-podcast-kb"
+            },
+            {
+              "name": "X-GitHub-Api-Version",
+              "value": "2022-11-28"
+            }
+          ]
+        },
+        "sendBody": true,
+        "contentType": "json",
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ message: $json.message, content: $json.content, branch: 'main' }) }}",
+        "options": {
+          "timeout": 30000
+        }
+      },
+      "credentials": {
+        "httpHeaderAuth": {
+          "id": "BNjgcEg64fLzU1gU",
+          "name": "GitHub PAT (AO-Personal-OS) v2"
+        }
+      },
+      "onError": "continueRegularOutput"
+    },
+    {
+      "id": "bf-markdone",
+      "name": "Mark done",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        4400,
+        -320
+      ],
+      "parameters": {
+        "jsCode": "// After the knowledge-base capture (PUT to GitHub) or a batch with nothing to\n// capture. silent mode: this is the batch's only output, so a video is done\n// once its insights are in the repo, or when it has nothing to capture\n// (link-only). Pending videos (summary retry, transcript wait) stay queued.\n// catch-up mode: Telegram delivery marks videos sent (Mark sent); here we only\n// raise an alert when the capture failed.\nfunction esc(s) { return (s || '').toString().replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }\nconst sd = $getWorkflowStaticData('global');\nconst mode = ($('Next batch').first().json.mode || 'catchup');\nlet rows = [];\ntry { rows = $('Combine ready videos').all().map(i => i.json); } catch (e) { rows = []; }\nconst put = ($input.first() && $input.first().json) || {};\nconst skipped = put.skip === true;\nconst failed = !skipped && (!!put.error || !(put.content && put.commit));\nconst out = [];\nif (failed) {\n  const msg = (typeof put.error === 'string' ? put.error : JSON.stringify(put.error || put)).slice(0, 220);\n  out.push({ json: { text: '<b>⚠️ Podcast ' + (mode === 'silent' ? 'knowledge-base backfill' : 'catch-up') + ': capture to the knowledge base failed</b>\\nGitHub: ' + esc(msg) + '\\n'\n    + (mode === 'silent' ? 'The batch stays queued and retries at the next run.' : 'The cards went to Telegram; these episodes are missing from the knowledge base.') } });\n}\nif (mode === 'silent' && !failed) {\n  const now = Date.now();\n  for (const r of rows) {\n    if (!r || r._omit) continue;\n    const id = r.videoId;\n    if (id && sd.videos && sd.videos[id]) { sd.videos[id].status = 'sent'; sd.videos[id].sentAtMs = now; }\n  }\n}\nreturn out;"
+      }
+    },
+    {
+      "id": "bf-notify",
+      "name": "Notify?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        3740,
+        0
+      ],
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "nt-1",
+              "leftValue": "={{ $('Next batch').first().json.mode === 'catchup' }}",
+              "rightValue": "",
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      }
+    },
+    {
+      "id": "bf-buildtg",
+      "name": "Build catch-up message",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        3960,
+        0
+      ],
+      "parameters": {
+        "jsCode": "// Build Telegram message(s). Tracks which videoIds are inside each message so\n// 'Mark sent' can update the ledger only for messages that actually delivered.\nfunction esc(s) {\n  return (s || '').toString().replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');\n}\nfunction hhmmss(sec) {\n  if (sec == null || isNaN(sec)) return '';\n  sec = Math.floor(sec);\n  const h = Math.floor(sec/3600), m = Math.floor((sec%3600)/60), s = sec%60;\n  const mm = String(m).padStart(2,'0'), ss = String(s).padStart(2,'0');\n  return h ? `${h}:${mm}:${ss}` : `${m}:${ss}`;\n}\nfunction tighten(text, maxChars) {\n  if (!text) return '';\n  const t = text.replace(/\\s+/g, ' ').trim();\n  if (t.length <= maxChars) return t;\n  const sentences = t.match(/[^.!?]+[.!?]+|[^.!?]+$/g) || [t];\n  let acc = '';\n  for (const s of sentences) {\n    const next = acc ? acc + ' ' + s.trim() : s.trim();\n    if (next.length > maxChars) break;\n    acc = next;\n  }\n  if (!acc) acc = t.slice(0, maxChars - 1).replace(/\\s+\\S*$/, '') + '…';\n  return acc;\n}\n\nconst SOFT_LIMIT   = 3800;\nconst HOOK_MAX     = 180;\nconst DETAIL_MAX   = 240;\nconst MAX_TAKEAWAYS = 5;\n\nconst blocks = [];\nconst seen = new Set();\nlet pending = 0, modelRetry = 0, quotaWait = 0;\nlet modelErr = '';\n\nfor (const it of items) {\n  const row = it.json || {};\n  if (row._omit) {\n    if (row._modelRetry) { modelRetry++; if (!modelErr) modelErr = (row.modelError || '').toString(); }\n    else if (row._quota) quotaWait++;\n    else if (row._pending) pending++;\n    continue;\n  }\n  const obj = row.insightsObj;\n  if (!obj) continue;\n\n  const title = (obj.videoTitle || row.title || 'Untitled').toString();\n  const url   = (obj.videoUrl   || row.url   || '').toString();\n  const key   = (url || title).toLowerCase();\n  if (seen.has(key)) continue;\n  seen.add(key);\n\n  const summary  = (obj.summary || '').toString().trim();\n  const hook     = tighten(summary, HOOK_MAX);\n  const insights = Array.isArray(obj.insights) ? obj.insights.slice(0, MAX_TAKEAWAYS) : [];\n\n  const channelName = (obj.channelName || row.channelName || '').toString().trim();\n  const guests      = Array.isArray(obj.guests) ? obj.guests.filter(g => typeof g === 'string' && g.trim()) : [];\n  const channelPrefix = channelName ? `<b>${esc(channelName)}</b> · ` : '';\n  const pubD = row.published ? new Date(Number(row.published)) : null;\n  const dateTag = pubD && !isNaN(pubD) ? ` · <i>${pubD.toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' })}</i>` : '';\n  let block = `🎙 ${channelPrefix}<b><a href=\"${esc(url)}\">${esc(title)}</a></b>${dateTag}\\n`;\n  if (guests.length) block += `<i>with ${esc(guests.join(', '))}</i>\\n`;\n  if (hook) block += `${esc(hook)}\\n`;\n  if (insights.length) {\n    block += `\\n`;\n    for (const s of insights) {\n      const headline = (s.headline || '').toString().trim();\n      const detail   = tighten((s.detail || '').toString().trim(), DETAIL_MAX);\n      const link     = (s.link || '').toString().trim();\n      const tSec     = (s.tSeconds == null ? null : Number(s.tSeconds));\n      if (!headline && !detail) continue;\n      block += `→ <b>${esc(headline)}</b>`;\n      if (detail) block += ` — ${esc(detail)}`;\n      if (link && tSec != null && isFinite(tSec)) {\n        block += ` <a href=\"${esc(link)}\">[${esc(hhmmss(tSec))}]</a>`;\n      }\n      block += `\\n`;\n    }\n  }\n  blocks.push({ html: block.trim(), videoId: (row.videoId || '').toString() });\n}\n\nlet hw = '';\nlet left = 0;\ntry { left = Number($('Next batch').first().json._remaining) || 0; } catch (e) {}\n\nlet footer = '';\nif (pending) footer += `\\n\\n⏳ ${pending} video(s) waiting for transcripts — will retry at the next digest.`;\nif (modelRetry) footer += `\\n\\n⚠️ Summaries failed for ${modelRetry} episode(s)${modelErr ? ' (' + esc(modelErr.slice(0, 160)) + ')' : ''}. They stay queued and retry at the next digest; after 3 failures they go out link-only.`;\nif (quotaWait) footer += `\\n\\n⚠️ The transcript API refused ${quotaWait} request(s) (HTTP 429; the RapidAPI free plan allows 100 a month). These episodes stay queued until it accepts requests again. Fix: RapidAPI → youtube-transcript3 → Pro plan ($5/mo, 10,000 requests).`;\nif (!left && !pending && !modelRetry && !quotaWait) footer += `\\n\\n✅ Catch-up complete.`;\n\nif (!blocks.length) {\n  let txt = `<b>🗂 Podcast catch-up</b>\\n<i>Nothing ready in this batch · ${left} left.</i>${footer}`;\n  return [{ json: { telegramHtml: txt, messageIndex: 0, messageCount: 1, videoIds: [] } }];\n}\n\nconst HEADER = `<b>🗂 Podcast catch-up</b>\\n<i>${blocks.length} ${blocks.length === 1 ? 'episode' : 'episodes'} you missed · ${left ? left + ' left' : 'last batch'}</i>`;\nconst messages = [];\nlet current = HEADER;\nlet currentIds = [];\nfor (const b of blocks) {\n  const joined = `${current}\\n\\n${b.html}`;\n  if (joined.length > SOFT_LIMIT && current !== HEADER) {\n    messages.push({ html: current, videoIds: currentIds });\n    current = b.html;\n    currentIds = [b.videoId];\n  } else {\n    current = joined;\n    currentIds.push(b.videoId);\n  }\n}\nif (current && current !== HEADER) messages.push({ html: current, videoIds: currentIds });\n\nif (footer && messages.length) messages[messages.length - 1].html += footer;\n\nreturn messages.map((m, i) => ({\n  json: { telegramHtml: m.html, messageIndex: i, messageCount: messages.length, videoIds: m.videoIds.filter(Boolean) }\n}));"
+      }
+    },
+    {
+      "id": "bf-sendtg",
+      "name": "Send catch-up",
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1.2,
+      "position": [
+        4180,
+        0
+      ],
+      "onError": "continueRegularOutput",
+      "credentials": {
+        "telegramApi": {
+          "id": "FnBXEhAZd1GlsgSP",
+          "name": "Telegram bot (AO)"
+        }
+      },
+      "parameters": {
+        "chatId": "REDACTED_GROUP_CHAT_ID",
+        "text": "={{ $json.telegramHtml }}",
+        "additionalFields": {
+          "disable_web_page_preview": true,
+          "parse_mode": "HTML",
+          "message_thread_id": 5
+        },
+        "resource": "message",
+        "operation": "sendMessage"
+      }
+    },
+    {
+      "id": "bf-marksent",
+      "name": "Mark sent",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        4400,
+        0
+      ],
+      "parameters": {
+        "jsCode": "// Mark videos as sent in the ledger — only for Telegram messages that\n// actually delivered. Failed messages leave their videos 'discovered',\n// so the next digest retries them automatically.\nconst sd = $getWorkflowStaticData('global');\nif (!sd.videos) sd.videos = {};\nconst built = $('Build catch-up message').all();\nconst now = Date.now();\nlet marked = 0;\nconst failedMessages = [];\nitems.forEach((it, i) => {\n  const r = it.json || {};\n  const failed = !!r.error || r.ok === false;\n  if (failed) { failedMessages.push(i); return; }\n  const ids = (built[i] && built[i].json && built[i].json.videoIds) || [];\n  for (const id of ids) {\n    if (sd.videos[id]) { sd.videos[id].status = 'sent'; sd.videos[id].sentAtMs = now; marked++; }\n  }\n});\nreturn [{ json: { marked, failedMessages } }];"
+      }
+    },
+    {
+      "id": "bf-planalert",
+      "name": "Send plan alert",
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1.2,
+      "position": [
+        1760,
+        160
+      ],
+      "onError": "continueRegularOutput",
+      "credentials": {
+        "telegramApi": {
+          "id": "FnBXEhAZd1GlsgSP",
+          "name": "Telegram bot (AO)"
+        }
+      },
+      "parameters": {
+        "resource": "message",
+        "operation": "sendMessage",
+        "chatId": "REDACTED_GROUP_CHAT_ID",
+        "text": "={{ $json.text }}",
+        "additionalFields": {
+          "disable_web_page_preview": true,
+          "parse_mode": "HTML",
+          "message_thread_id": 5
+        }
+      }
+    },
+    {
+      "id": "bf-kbalert",
+      "name": "Send capture alert",
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1.2,
+      "position": [
+        4620,
+        -320
+      ],
+      "onError": "continueRegularOutput",
+      "credentials": {
+        "telegramApi": {
+          "id": "FnBXEhAZd1GlsgSP",
+          "name": "Telegram bot (AO)"
+        }
+      },
+      "parameters": {
+        "resource": "message",
+        "operation": "sendMessage",
+        "chatId": "REDACTED_GROUP_CHAT_ID",
+        "text": "={{ $json.text }}",
+        "additionalFields": {
+          "disable_web_page_preview": true,
+          "parse_mode": "HTML",
+          "message_thread_id": 5
+        }
+      }
+    }
+  ],
+  "connections": {
+    "When clicking ‘Execute workflow’": {
+      "main": [
+        [
+          {
+            "node": "Mode: catch-up",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Schedule 07:15 (catch-up)": {
+      "main": [
+        [
+          {
+            "node": "Mode: catch-up",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Every 10 min (silent batches)": {
+      "main": [
+        [
+          {
+            "node": "Mode: silent",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Mode: catch-up": {
+      "main": [
+        [
+          {
+            "node": "Next batch",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Mode: silent": {
+      "main": [
+        [
+          {
+            "node": "Next batch",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Next batch": {
+      "main": [
+        [
+          {
+            "node": "Model health",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Model health": {
+      "main": [
+        [
+          {
+            "node": "Model OK?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Model OK?": {
+      "main": [
+        [
+          {
+            "node": "Transcript plan",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Transcript plan": {
+      "main": [
+        [
+          {
+            "node": "Plan OK?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Plan OK?": {
+      "main": [
+        [
+          {
+            "node": "Restore batch",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Plan alert",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Plan alert": {
+      "main": [
+        [
+          {
+            "node": "Send plan alert",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Restore batch": {
+      "main": [
+        [
+          {
+            "node": "Set meta",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Set meta": {
+      "main": [
+        [
+          {
+            "node": "Fetch transcript",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Merge meta + transcript",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Fetch transcript": {
+      "main": [
+        [
+          {
+            "node": "Merge meta + transcript",
+            "type": "main",
+            "index": 1
+          }
+        ]
+      ]
+    },
+    "Merge meta + transcript": {
+      "main": [
+        [
+          {
+            "node": "Parse transcript",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Parse transcript": {
+      "main": [
+        [
+          {
+            "node": "Has transcript?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Has transcript?": {
+      "main": [
+        [
+          {
+            "node": "Message a model",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Join model + segments",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "No-transcript handler",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Message a model": {
+      "main": [
+        [
+          {
+            "node": "Join model + segments",
+            "type": "main",
+            "index": 1
+          }
+        ]
+      ]
+    },
+    "Join model + segments": {
+      "main": [
+        [
+          {
+            "node": "Resolve insights",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Resolve insights": {
+      "main": [
+        [
+          {
+            "node": "Combine ready videos",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "No-transcript handler": {
+      "main": [
+        [
+          {
+            "node": "Combine ready videos",
+            "type": "main",
+            "index": 1
+          }
+        ]
+      ]
+    },
+    "Combine ready videos": {
+      "main": [
+        [
+          {
+            "node": "Build KB JSON",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Notify?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Build KB JSON": {
+      "main": [
+        [
+          {
+            "node": "Capture?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Capture?": {
+      "main": [
+        [
+          {
+            "node": "PUT to GitHub",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Mark done",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "PUT to GitHub": {
+      "main": [
+        [
+          {
+            "node": "Mark done",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Mark done": {
+      "main": [
+        [
+          {
+            "node": "Send capture alert",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Notify?": {
+      "main": [
+        [
+          {
+            "node": "Build catch-up message",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Build catch-up message": {
+      "main": [
+        [
+          {
+            "node": "Send catch-up",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Send catch-up": {
+      "main": [
+        [
+          {
+            "node": "Mark sent",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Europe/Kyiv",
+    "saveDataErrorExecution": "all",
+    "saveDataSuccessExecution": "all",
+    "saveManualExecutions": true,
+    "saveExecutionProgress": true,
+    "errorWorkflow": "k2xuGa0yG0pQFVff",
+    "callerPolicy": "workflowsFromSameOwner",
+    "availableInMCP": false
+  }
+}
