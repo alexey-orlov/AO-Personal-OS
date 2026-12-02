@@ -200,17 +200,32 @@ Rules the app keeps, so the engine can trust the data:
    "next_time": <the engine's next_time>}}` (pinned with `if_version`); the
    app's session summary shows each exercise's next weights from it. Commit `data/history.json`,
    `outputs/personal-trainer/plans/` and the outbox card.
-1b. **Machine names from label photos.** `ArtifactData list media`; for
-   each item with `added_by: me` and no `label_read_at`, download the photo
-   (`Artifact read` with `path` = its `asset_id`) and look at it. Where it
-   shows the maker's label (logo, placard, model plate), take the maker,
-   line and product name exactly as printed («MATRIX AURA // CHEST PRESS» →
-   `Matrix Aura Chest Press`) and record it with
-   `python3 automations/personal-trainer/trainer.py gym --name <media doc id>="<name>"`
-   (the doc id is the exercise id). Then update `media/<id>`, pinned:
-   that item gets `label_read_at` and `label` (the name, or `null` when no
-   label is readable). Never record a name the photo doesn't print. Step 2
-   carries the names to the app, where they replace the generic US names.
+1b. **Names and weights from Alex's photos.** `ArtifactData list media`; for
+   each item with `added_by: me` and no `label_read_at` or no
+   `weights_read_at`, download the photo (`Artifact read` with `path` = its
+   `asset_id`) and look at it. The doc id is the exercise id.
+   - **Name** (no `label_read_at` yet): where it shows the maker's label
+     (logo, placard, model plate), take the maker, line and product name
+     exactly as printed («MATRIX AURA // CHEST PRESS» → `Matrix Aura Chest
+     Press`) and record it with
+     `python3 automations/personal-trainer/trainer.py gym --name <doc id>="<name>"`.
+   - **Weights** (no `weights_read_at` yet): where it shows a weight stack,
+     record every number printed on its plates, lightest to heaviest, plus
+     any add-on weight on the machine:
+     `trainer.py gym --weights '{"key": "<doc id>", "lb": [..], "addons": [..], "complete": <bool>, "photo": "<asset_id>"}'`.
+     A dumbbell, kettlebell, plate or med-ball rack goes under `"key": "db"`
+     (per dumbbell), `"kb"`, `"plate"` or `"ball"`, whatever exercise the
+     photo was added to. `complete` is true only when the whole stack or
+     rack is in frame; a partial photo counts only within its range and the
+     next photos join it. Numbers in lb as printed: a stack or rack marked
+     in kg, or a number that stays unreadable, is reported in the summary,
+     not recorded.
+   Then update `media/<id>`, pinned: that item gets `label_read_at` and
+   `label` (the name, or `null`), and `weights_read_at` and `weights` (what
+   was recorded, e.g. "stack 15–225 by 15, +7.5 add-on", or `null`). Never
+   record a name or a weight the photo doesn't print. Step 2 carries both to
+   the app: the names replace the generic US names, and the briefs, the
+   app's ± buttons and the dumbbell picks use only weights this gym has.
 2. **Push fresh data.** `app_sync.py export <dir> [--today D]` writes
    `config/*` (records included) and `briefs/*` bodies (it runs `trainer.py
    brief` for the three days at normal and low readiness; a `--today` on or
@@ -348,7 +363,8 @@ that kind of machine: Matrix for weight stacks, Hoist for plate-loaded),
 "Technique tips from Claude" (quick tier, from the catalog cues; cached
 24 h), "Ask the trainer to find a demo" (a `media_requests` row the next
 sync fills) and "Add a photo or video" (shrunk to 1600 px before it goes
-up to `assets`).
+up to `assets`; a label, weight stack or rack in it is read at the next
+sync, step 1b).
 
 ## Testing a change (app or engine)
 

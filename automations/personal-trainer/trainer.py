@@ -203,14 +203,47 @@ class Catalog:
         return Catalog.gym_names.get(e.get("id")) or e.get("en_short") or re.split(r"\s*[(,]", e.get("en", ""))[0].strip()
 
 
+PLATE_CLASSES = ("plates", "plates_big", "smith")
+# `gym --weights` keys for free weights: the gym.json list each photo fills, and its equipment key
+IMPLEMENT_KEYS = {"db": ("db_lb", "db"), "kb": ("kb_lb", "kb"), "plate": ("plate_lb", "plate"), "ball": ("ball_lb", "med_ball")}
+
+
+def lb_val(x):
+    """A weight as printed in lb: 27.5 stays 27.5, 25.0 becomes 25 (two decimals keep 1.25-lb plates)."""
+    x = round(float(x), 2)
+    return int(x) if x.is_integer() else x
+
+
+def weight_list(spec):
+    """The weights a photo showed, sorted, add-ons included: (list, complete) or None.
+    spec = {"lb": [...], "addons": [...], "complete": bool} (gym.json stacks_lb entries)."""
+    if not spec or not spec.get("lb"):
+        return None
+    base = [float(x) for x in spec["lb"]]
+    vals = {lb_val(b) for b in base} | {lb_val(b + float(a)) for b in base for a in spec.get("addons") or []}
+    return sorted(vals), bool(spec.get("complete"))
+
+
+def nearest(vals, x):
+    """The listed weight closest to x; a tie goes to the heavier one, as the grid rounds half up."""
+    return min(vals, key=lambda v: (abs(v - x), -v))
+
+
 class Units:
-    """Weights in the current gym's own units: kg (Kyiv) or lb (US)."""
+    """Weights in the current gym's own units: kg (Kyiv) or lb (US). Where a photo of a machine's stack was read
+    (gym.json `stacks_lb`), its weights are the ones that exist: values snap to them and a step is the next one up.
+    Elsewhere the grid and the step class apply, as before any photo."""
 
     def __init__(self, cfg):
         self.cfg = cfg
         self.lb = cfg.get("units") == "lb"
         self.round_lb = cfg.get("round_lb", 5)
-        self.grid = cfg.get("grid_lb", {})
+        self.grid = dict(cfg.get("grid_lb", {}))
+        plates = cfg.get("plate_lb")
+        if plates and ((cfg.get("weights_src") or {}).get("plate") or {}).get("complete"):   # all plates seen: a side takes the smallest
+            for k in PLATE_CLASSES:
+                self.grid[k] = lb_val(2 * min(float(p) for p in plates))
+        self.stacks = cfg.get("stacks_lb") or {}
 
     def name(self):
         return "lb" if self.lb else "kg"
@@ -218,18 +251,44 @@ class Units:
     def _g(self, ex):
         return self.grid.get((ex or {}).get("step_class", ""), self.round_lb)
 
+    def avail(self, ex):
+        """(weights, complete) this gym's machine for the exercise really has, read off a photo; None = use the grid."""
+        if not self.lb or not ex:
+            return None
+        own = weight_list(self.stacks.get(ex.get("id")))
+        if own:
+            return own
+        if ex.get("step_class") == "db_each" and self.cfg.get("db_lb"):   # a dumbbell exercise: the gym's rack
+            src = (self.cfg.get("weights_src") or {}).get("db") or {}
+            return weight_list({"lb": self.cfg["db_lb"], "complete": src.get("complete")})
+        return None
+
+    def _on(self, ex, lb):
+        """The machine's weights when lb lies where its photo shows the stack (a complete stack covers every lb)."""
+        av = self.avail(ex)
+        if not av:
+            return None
+        vals, complete = av
+        return vals if complete or vals[0] - 1e-9 <= lb <= vals[-1] + 1e-9 else None
+
     def from_kg(self, kg, ex=None):
         if kg is None:
             return None
         if self.lb:
+            vals = self._on(ex, kg * KG_LB)
+            if vals:
+                return nearest(vals, kg * KG_LB)
             g = self._g(ex)
-            return int(g * math.floor(kg * KG_LB / g + 0.5))
+            return lb_val(g * math.floor(kg * KG_LB / g + 0.5))
         return round(kg * 2) / 2
 
     def floor_from_kg(self, kg, ex=None):
         if self.lb:
+            vals = self._on(ex, kg * KG_LB)
+            if vals:
+                return max([v for v in vals if v <= kg * KG_LB + 1e-9] or vals[:1])
             g = self._g(ex)
-            return int(g * math.floor(kg * KG_LB / g + 1e-9))
+            return lb_val(g * math.floor(kg * KG_LB / g + 1e-9))
         return math.floor(kg * 2 + 1e-9) / 2
 
     def to_kg(self, u):
@@ -239,6 +298,40 @@ class Units:
         if self.lb:
             return self.cfg.get("steps_lb", {}).get(ex.get("step_class", "stack"), 10)
         return ex.get("kyiv_step_kg", 2.5)
+
+    def up(self, w, ex, n=1):
+        """n steps heavier: the n-th weight above w on the machine's own stack, else n steps of the step class."""
+        if n <= 0:
+            return w
+        vals = self._on(ex, w)
+        if vals:
+            above = [v for v in vals if v > w + 1e-9]
+            if len(above) >= n:
+                return above[n - 1]
+            if self.avail(ex)[1]:
+                return vals[-1]   # the top of the stack: there is nothing heavier
+        return w + n * self.step(ex)
+
+    def down(self, w, ex, n=1):
+        """n steps lighter, never below the lightest weight (one step on the grid, the top plate on a read stack)."""
+        if n <= 0:
+            return w
+        vals = self._on(ex, w)
+        if vals:
+            below = [v for v in vals if v < w - 1e-9]
+            if len(below) >= n:
+                return below[-n]
+            if self.avail(ex)[1]:
+                return vals[0]
+        step = self.step(ex)
+        return max(w - n * step, step)
+
+    def lightest(self, ex, i=0):
+        """The (i+1)-th lightest weight: the stack's own when its photo showed all of it, else (i+1) steps."""
+        av = self.avail(ex)
+        if av and av[1]:
+            return av[0][min(i, len(av[0]) - 1)]
+        return (i + 1) * self.step(ex)
 
     def pair(self, vals):
         vals = [clean_num(v) for v in vals]
@@ -262,9 +355,18 @@ def implement(kg, load, gym, cap_kg=None):
     if load in ("db_each", "db_single", "db_pair_total"):
         per = kg / 2 if load == "db_pair_total" else kg
         cap = (cap_kg / 2 if load == "db_pair_total" else cap_kg) if cap_kg else None
-        lb = int(step * round(per * KG_LB / step))
-        while cap and lb > step and lb / KG_LB > cap * 1.1:
-            lb -= step
+        # the dumbbells on this gym's rack (a photo read into gym.json db_lb), where it covers the weight
+        rack = weight_list({"lb": gym.get("db_lb"), "complete": ((gym.get("weights_src") or {}).get("db") or {}).get("complete")}) \
+            if lbgym else None
+        if rack and (rack[1] or rack[0][0] - 1e-9 <= per * KG_LB <= rack[0][-1] + 1e-9):
+            vals = rack[0]
+            lb = nearest(vals, per * KG_LB)
+            while cap and lb > vals[0] and lb / KG_LB > cap * 1.1:
+                lb = max(v for v in vals if v < lb)
+        else:
+            lb = int(step * round(per * KG_LB / step))
+            while cap and lb > step and lb / KG_LB > cap * 1.1:
+                lb -= step
         per_kg = clean_num(round(lb / KG_LB)) if lbgym else clean_num(per)
         if load == "db_single":
             return f"{per_kg} кг", f"{lb}-lb DB"
@@ -621,10 +723,11 @@ def resolve(st, ex_id):
 
 
 # ---------------------------------------------------------------- progression
-def shape(ex, top, step, ramp_first=None):
+def shape(ex, top, U, ramp_first=None):
+    """The sets' weights: a pyramid climbs one step a set to the top; otherwise the first set (ramp) then the top."""
     sets = ex.get("sets", 3)
     if ex["scheme"] == "pyramid":
-        return [max(top - step * (sets - 1 - i), step) for i in range(sets)]
+        return [U.down(top, ex, sets - 1 - i) if i < sets - 1 else max(top, U.lightest(ex)) for i in range(sets)]
     first = top if ramp_first is None else ramp_first
     return [first] + [top] * (sets - 1)
 
@@ -687,7 +790,7 @@ def suggest(st, ex, origin=None):
     F0 = U.from_kg(last.ws, ex)
 
     def ramp(top, first_steps=1):
-        return shape(ex, top, step, None if ex["scheme"] == "pyramid" else max(top - first_steps * step, step))
+        return shape(ex, top, U, None if ex["scheme"] == "pyramid" else U.down(top, ex, first_steps))
 
     def wt(kg):
         return f"{U.from_kg(kg, ex)} lb" if U.lb else f"{clean_num(kg)} кг"
@@ -696,19 +799,19 @@ def suggest(st, ex, origin=None):
         res.update(action=action, why=why, reps=reps or res["reps"], **U.pair(weights))
         joints_hit = sorted(set(ex.get("joints", [])) & set(st.recent_pain))
         if action in ("step_up", "close_ramp", "re_entry_up") and (st.readiness == "low" or joints_hit):
-            keep = shape(ex, W0, step, F0 if F0 < W0 else None)
+            keep = shape(ex, W0, U, F0 if F0 < W0 else None)
             reason = "самочувствие слабое" if st.readiness == "low" else \
                 f"{JOINTS.get(joints_hit[0], joints_hit[0])} жаловалось {st.recent_pain[joints_hit[0]]}"
             res.update(action="hold", why=f"{why}; {reason} — без прибавки", **U.pair(keep))
         if action == "calibrate" and st.readiness == "low":
             res.update(why=why + "; самочувствие слабое — на шаг легче",
-                       **U.pair([max(w - step, step) for w in weights]))
+                       **U.pair([U.down(w, ex) for w in weights]))
         return with_cue(res["action"])
 
     # A. first time on this gym's machine: the old gym's numbers are only a start
     if not cur:
         k = TRANSFER.get(transfer, 0.75)
-        top = max(U.floor_from_kg(last.we * f * k, ex), 2 * step)
+        top = max(U.floor_from_kg(last.we * f * k, ex), U.lightest(ex, 1))
         src = f"{st.cat.strength[ex.get('calibrate_from') or origin]['ru']} " if anchor else ""
         why = (f"новый тренажёр: в Киеве {src}{clean_num(last.we)} кг ({ddmm(last.date)}) → "
                f"старт −{round((1 - f * k) * 100)} %")
@@ -730,11 +833,11 @@ def suggest(st, ex, origin=None):
 
     # C. feedback and missed reps come before any increase
     if fb == "fail" or (fb == "hard" and fb_prev == "hard"):
-        return done("step_back", shape(ex, max(W - step, step), step), "в прошлый раз не дожал — шаг назад")
+        return done("step_back", shape(ex, U.down(W, ex), U), "в прошлый раз не дожал — шаг назад")
     if fb == "hard" or missed:
         why = ("в прошлый раз было тяжело — держим вес" if fb == "hard"
                else f"не все повторы ({last.reps}) — держим вес, добираем повторы")
-        return done("hold", shape(ex, W, step, F if F < W else None), why)
+        return done("hold", shape(ex, W, U, F if F < W else None), why)
 
     # D. climbing back to the weight before a break or the gym change (first 3 sessions)
     marks = [b for b in global_breaks(st) if b <= last.date]
@@ -747,9 +850,9 @@ def suggest(st, ex, origin=None):
         if before and len(own_since) <= 3 and (not below_top or fb == "easy"):
             target = U.from_kg(before[-1].we, ex)
             if W < target:
-                jump = 2 if fb == "easy" and W + 2 * step <= target else 1
-                nxt = min(W + jump * step, target)
-                return done("re_entry_up", ramp(nxt) if ex["scheme"] != "pyramid" else shape(ex, nxt, step),
+                jump = 2 if fb == "easy" and U.up(W, ex, 2) <= target else 1
+                nxt = min(U.up(W, ex, jump), target)
+                return done("re_entry_up", ramp(nxt) if ex["scheme"] != "pyramid" else shape(ex, nxt, U),
                             f"возврат к весу до перерыва ({clean_num(before[-1].we)} кг в Киеве): +{jump} шаг")
 
     # E. normal slow progression
@@ -761,16 +864,16 @@ def suggest(st, ex, origin=None):
                 break
             flat_n += 1
         if fb == "easy" or (flat_n >= need and not below_top):
-            return done("step_up", shape(ex, W + step, step),
+            return done("step_up", shape(ex, U.up(W, ex), U),
                         f"верх {wt(last.we)} " + ("было легко" if fb == "easy" else "сделан") + " → +1 шаг")
         if below_top:
-            return done("add_reps", shape(ex, W, step), f"вес тот же, верхний подход до {hi} повторов", rep_txt)
-        return done("hold", shape(ex, W, step), f"верх {wt(last.we)} — ещё {need - flat_n} трен. до прибавки")
+            return done("add_reps", shape(ex, W, U), f"вес тот же, верхний подход до {hi} повторов", rep_txt)
+        return done("hold", shape(ex, W, U), f"верх {wt(last.we)} — ещё {need - flat_n} трен. до прибавки")
     if F < W:
-        nf = min(W, F + step)
-        return done("close_ramp", shape(ex, W, step, nf if nf < W else None), "1-й подход подтягиваем к рабочему весу")
+        nf = min(W, U.up(F, ex))
+        return done("close_ramp", shape(ex, W, U, nf if nf < W else None), "1-й подход подтягиваем к рабочему весу")
     if below_top:
-        return done("add_reps", shape(ex, W, step), f"вес тот же, добрать до {hi} повторов", str(hi))
+        return done("add_reps", shape(ex, W, U), f"вес тот же, добрать до {hi} повторов", str(hi))
     flat_n = 0
     for o in reversed(cur):
         pr = parse_reps(o.reps)
@@ -781,9 +884,9 @@ def suggest(st, ex, origin=None):
         else:
             break
     if flat_n >= need:
-        return done("step_up", shape(ex, W + step, step, W),
+        return done("step_up", shape(ex, U.up(W, ex), U, W),
                     f"{wt(last.we)} × {hi} — {flat_n} раза → +1 шаг на 2-м и 3-м подходе", rep_txt)
-    return done("hold", shape(ex, W, step), f"{wt(last.we)} — ещё {need - flat_n} ровн. трен. до прибавки")
+    return done("hold", shape(ex, W, U), f"{wt(last.we)} — ещё {need - flat_n} ровн. трен. до прибавки")
 
 
 # ---------------------------------------------------------------- warm-up
@@ -1582,8 +1685,41 @@ def cmd_gym(a):
             die(f"--name needs id=Maker name with a catalog id, got {n!r}")
         names[i] = label.strip()
         m[i] = "have"
+    stacks = cfg.setdefault("stacks_lb", {}) if a.weights else cfg.get("stacks_lb", {})
+    src = cfg.setdefault("weights_src", {}) if a.weights else cfg.get("weights_src", {})
+    for w in a.weights or []:   # the weights a photo shows: a machine's stack, or the dumbbell / kettlebell / plate / ball rack
+        try:
+            spec = json.loads(w)
+            key, vals = spec["key"], sorted({lb_val(v) for v in spec["lb"]})
+            addons = sorted({lb_val(v) for v in spec.get("addons") or []})
+        except (ValueError, KeyError, TypeError) as e:
+            die(f'--weights needs {{"key": id|db|kb|plate|ball, "lb": [..], "addons": [..], "complete": bool, "photo": asset id}}: {e}')
+        if not vals or min(vals) <= 0 or (addons and min(addons) <= 0):
+            die(f"--weights {key}: weights must be positive lb, as printed")
+        complete = bool(spec.get("complete"))
+        read = {k: v for k, v in {"photo": spec.get("photo"), "read_at": date.today().isoformat(), "note": spec.get("note")}.items() if v}
+        if key in cat.strength:
+            old = stacks.get(key) or {}
+            if not complete and old.get("lb"):   # part of the stack in frame: add to what earlier photos showed
+                complete = bool(old.get("complete")) and set(vals) <= set(old["lb"])
+                vals, addons = sorted(set(vals) | set(old["lb"])), sorted(set(addons) | set(old.get("addons") or []))
+            stacks[key] = {"lb": vals, **({"addons": addons} if addons else {}), "complete": complete, **read}
+            m[key] = "have"
+        elif key in IMPLEMENT_KEYS:
+            if addons:
+                die(f"--weights {key}: add-ons are for a machine's stack")
+            lst, equip = IMPLEMENT_KEYS[key]
+            if not complete and (src.get(key) or {}).get("photo") and cfg.get(lst):   # a rack in parts: join the photos
+                complete = bool(src[key].get("complete")) and set(vals) <= set(cfg[lst])
+                vals = sorted(set(vals) | {lb_val(v) for v in cfg[lst]})
+            cfg[lst] = vals
+            src[key] = {"complete": complete, **read}
+            eq[equip] = "have"
+        else:
+            die(f"--weights: unknown key {key!r} (a catalog exercise id, or db, kb, plate, ball)")
     save_json(GYM_F, g)
-    out({"gym": cfg["name"], "machines": m, "substitutions": subs, "equipment": eq, "names": names})
+    out({"gym": cfg["name"], "machines": m, "substitutions": subs, "equipment": eq, "names": names,
+         "stacks_lb": stacks, "weights_src": src, **{lst: cfg.get(lst) for lst, _ in IMPLEMENT_KEYS.values() if cfg.get(lst)}})
 
 
 # ---------------------------------------------------------------- history I/O
@@ -1757,6 +1893,7 @@ def main():
     gy.add_argument("--use", nargs="*")
     gy.add_argument("--equip", nargs="*")
     gy.add_argument("--name", nargs="*", help='id="Maker name as printed on the machine"')
+    gy.add_argument("--weights", nargs="*", help='JSON per photo: {"key": id|db|kb|plate|ball, "lb": [..], "addons": [..], "complete": bool, "photo": asset id}')
     lb = sub.add_parser("lb")
     lb.add_argument("kg")
     lb.add_argument("--load", default="stack")

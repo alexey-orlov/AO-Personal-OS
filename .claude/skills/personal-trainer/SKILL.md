@@ -91,3 +91,9 @@ the maker prints on the machine in his gym («Matrix Aura Chest Press»,
 then show it. Until a label confirms it, the catalog's generic name (`gym`
 output `names` lists the confirmed ones), and no brand that hasn't been
 seen in that gym.
+
+Weights the gym has (Alex, 2026-12-02): a photo of a machine's stack or of
+the dumbbell, kettlebell, plate or ball rack, or his words about them, go
+in with `python3 $T gym --weights '<json>'` (format: app README, step 1b).
+From then on every plan, the app's ± buttons and the dumbbell picks use
+only weights that gym has; without one, the step-class grid as before.

@@ -34,6 +34,7 @@ python3 $T check .work/plan.json                  # exit 1 on errors; warnings j
 python3 $T render .work/plan.json [--fmt md|text] [--save] [--only warmup|strength|crossfit]
 echo '{...}' | python3 $T feedback 2026-11-24     # prints next_time; marks machines he trained on as have
 python3 $T gym --missing chest_supported_tbar --have hack_squat --use X=Y --equip rope=have
+python3 $T gym --weights '{"key": "lat_pulldown", "lb": [15, 30, 45], "addons": [7.5], "complete": false, "photo": "<asset id>"}'   # a stack or rack off a photo (key: id | db | kb | plate | ball)
 python3 $T sync                                   # full refresh with the Sheets token
 python3 $T import-grid a.json b.json [--replace]  # Sheets-connector responses, stitched by range
 python3 $T ingest < gym-log-payload.json          # one session (gym-log calls this after each log)
@@ -100,6 +101,14 @@ on 10 lb, i.e. 5 lb a side).
    flat sessions (upper body 3, leg isolation 2, hack squat and abduction 1;
    `easy` takes one off) → one step up on sets 2–3. `readiness low` holds
    every weight and puts a calibration one step lighter.
+6. A step is a weight the gym really has, once a photo showed it
+   (`gym --weights`, read at the app sync): on a machine with a read stack
+   (`gym.json` `stacks_lb`, add-ons included) weights snap to its plates
+   and one step is the next plate; dumbbell exercises and dumbbell picks
+   use the rack (`db_lb`), kettlebells, plates and balls their lists, and
+   plate-loaded machines a grid of two of the smallest plates once all
+   plates were seen. A partial photo counts only within its range. Without
+   a photo, the step class and grid apply, unchanged.
 
 Backtest against the trainer's own choices, 14.09–30.10 (79 exercise
 entries): top weight within one step in 72, exact in 46; the misses are

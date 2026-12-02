@@ -201,6 +201,29 @@ the machines already calibrated there instead of a fixed 0.75. The app's
 change note that evening called the 32% "learned from Mon and Tue"; it was
 the fixed rule, and the note was wrong.
 
+## Real weights from photos (2026-12-02)
+
+Alex: "take a picture of weights available … build exercises with knowledge
+of the weights increments available". Evidence it matters: on 30.11 the plan
+said 20 lb for the crossfit dumbbells and he used 27.5 lb, a weight the
+5-lb grid cannot express (12.5 kg came out as "2×30-lb DB").
+
+- A list, not a step size: the reader transcribes the numbers printed on
+  the plates or rack, which is all a photo proves; uneven stacks, add-ons
+  and racks that change step at 50 lb fit without special cases.
+- One step = the next weight the machine has: the same rule as the Kyiv
+  stacks, where the trainer moved one tile at a time (52/59/66/73).
+- A partial photo counts only within its range; outside it the grid stays,
+  so a half-framed stack never invents its missing plates.
+- No new screen: photos go in through the existing "Add a photo" in an
+  exercise's detail view and are read at the nightly sync (step 1b), which
+  already reads machine labels the same way.
+- Checks: without photo data the backtest, every brief (3 days × normal,
+  low, lower-back pain) and the `lb` picks are byte-identical to before;
+  in the app harness with a test stack (15-lb plates, +7.5 add-on) and rack,
+  ± walked 135 → 142.5 → 150 → … → 127.5, DB fly stepped 35 → 37.5, and
+  the page's plan check gave 0 errors on all three days.
+
 ## Open questions for Alex
 
 - «Экстензия сидя с гантелью (10 кг)»: which movement exactly (US name)?
