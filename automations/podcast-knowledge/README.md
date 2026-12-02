@@ -3,8 +3,8 @@
 Turns the daily `podcast-streaming` digest into a navigable, clustered insight base under `context/knowledge/podcasts/`. Two stages, both cloud (laptop-independent):
 
 ```
-n8n  (07:00 Kyiv, cloud) ──PUT JSON──▶  context/knowledge/podcasts/_inbox/<stamp>.json   (Path A capture)
-claude.ai routine (~08:03 Kyiv, cloud) ─▶  /podcast-insights sweep  → folds into themes/, refreshes index.md, commits
+n8n  (05:00 Pacific, cloud) ──PUT JSON──▶  context/knowledge/podcasts/_inbox/<stamp>.json   (Path A capture)
+claude.ai routine (~08:03 Kyiv = 22:03 Pacific, cloud) ─▶  /podcast-insights sweep  → folds into themes/, refreshes index.md, commits
 ```
 
 - **Engine** = the `podcast-insights` skill (`.claude/skills/podcast-insights/SKILL.md`). It routes each insight to a theme (or creates one), dedups/merges across episodes, rewrites only touched theme pages + the index, and updates the ledger. Idempotent; zero-episode days are a no-op.
