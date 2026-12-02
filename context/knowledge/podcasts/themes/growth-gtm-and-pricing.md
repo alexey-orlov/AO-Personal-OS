@@ -399,6 +399,15 @@ Rather than trying to beat New York’s crowded scene head‑on, Kurtis delibera
 Databricks attributes long-term growth to its consumption model (DBUs): as customer data and query volume grow, vendor usage and revenue grow in tandem, and that alignment is now critical with agent-driven workloads. Gabrisko advises finding the base unit of delivered value, avoiding mixing seat fees that block adoption, offering low-friction pay-as-you-go entry, and applying multipliers for add-on value—lessons reinforced by an example where removing per-user fees dramatically increased consumption.
 — SaaStr AI · 2026-11-01 · guest: Ron Gabrisko (Databricks) · [▶ 28:56](https://www.youtube.com/watch?v=Pb9JiWvxikg&t=1736) · `pi-Pb9JiWvxikg-04`
 
+### Open source plus code-first design made Supabase an agent default
+Supabase's commitment to open source and a code-first, CLI-native experience made it attractive to LLM agents and developer-builders who prefer inspectable, programmable stacks. Paul notes they supported and helped maintain Postgres and other community tools, which spread adoption across communities and let agents inspect source when troubleshooting—important for agent reliability and enterprise security demands. The non-obvious result: open source was not just ethos but product-market fit for automated agents that need to read and fix things themselves.
+— Y Combinator · 2026-11-01 · guest: Paul (Supabase) · [▶ 3:10](https://www.youtube.com/watch?v=vl7HiMdGfjo&t=190) · `pi-vl7HiMdGfjo-02`
+related: [AI agents became Supabase's primary distribution channel](#ai-agents-became-supabase's-primary-distribution-channel) (same company, earlier episode: the code-first/open-source design is why agents pick it)
+
+### To win agent adoption you must re-engineer tooling for agents
+Paul argues tooling must be redesigned for agents rather than human-only interactions: make APIs code-first, CLIs sandboxable, and error messages actionable so an agent can self-remediate. Supabase dug into error messaging to include explicit remediation steps and built eval suites that let agents test, iterate, and auto-improve workflows; they also shifted product QA toward agent-centric use cases. The non-obvious point is that small UX changes (clear remedial error guidance, infra-as-code patterns) greatly reduce agent abandonment and are now essential product workstreams.
+— Y Combinator · 2026-11-01 · guest: Paul (Supabase) · [▶ 30:08](https://www.youtube.com/watch?v=vl7HiMdGfjo&t=1808) · `pi-vl7HiMdGfjo-04`
+
 ## Related themes
 - [Enterprise Sales Strategy & Playbook](enterprise-sales-playbook.md) — child theme; split off 2026-08-25. Lighthouse-vs-land-grab GTM strategy and Jen Abel's $100K+ enterprise-sales execution playbook (exec/N−1 targeting, intro calls, co-designed demos, pilots, procurement, win-rate) moved there.
 - [Tech frontier & abundance](tech-frontier-and-abundance.md) — token-economics story behind the GTM constraint
@@ -466,3 +475,4 @@ Databricks attributes long-term growth to its consumption model (DBUs): as custo
 - [Y Combinator — How To Build The Future: Supabase (2026-12-01)](../episodes/2026/2026-12-01--yc--how-to-build-the-future-supabase.md)
 - [a16z — How Kurtis Blow Inspired Nas and Lauryn Hill’s Classic (2026-11-02)](../episodes/2026/2026-11-02--a16z--how-kurtis-blow-inspired-nas-and-lauryn-hill-s-cla.md)
 - [SaaStr AI — The AI-First Seller: How Databricks Rebuilt Its Sales DNA at $190B with CRO Ron Gabrisko (2026-11-01)](../episodes/2026/2026-11-01--saastr--the-ai-first-seller-how-databricks-rebuilt-its-sal.md)
+- [Y Combinator — Why Everyone Is About To Have Their Own Database (2026-11-01)](../episodes/2026/2026-11-01--yc--why-everyone-is-about-to-have-their-own-database.md)

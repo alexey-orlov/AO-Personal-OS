@@ -2,7 +2,7 @@
 
 _status: live theme — personal agents, consumer agent products (Muse, Dots, Grok Bot), and the memory, permission and voice patterns that make them trusted_
 _slug: personal-and-consumer-ai-agents_
-_updated: 2026-12-02 · 38 insights from 22 episodes · split 2026-10-11 from AI agents & applications_
+_updated: 2026-12-02 · 39 insights from 23 episodes · split 2026-10-11 from AI agents & applications_
 
 ## The throughline
 _Synthesis, not evidence._ A personal agent is a different product from an enterprise agent: it earns trust through user-editable identity and memory, a visible activity feed, goals as a first-class primitive and progressive permission prompts; it wins on distribution and interaction surface (voice, chat) rather than raw capability; and it runs on the user's own data and accounts, which raises the question of whether personal AGI must be owned infrastructure rather than a rented product.
@@ -178,6 +178,10 @@ The benchmark repeatedly failed or downgraded agents when connectors or permissi
 — How I AI · 2026-11-01 · guest: — · [▶ 32:51](https://www.youtube.com/watch?v=hnCoQ5wB-GU&t=1971) · `pi-hnCoQ5wB-GU-04`
 related: [A consumer-facing benchmark reveals practical agent gaps](#a-consumer-facing-benchmark-reveals-practical-agent-gaps) (connector/permission gaps as the recurring benchmark failure)
 
+### Everyone with AI access will likely host a personal database
+Paul predicts a future where individuals—powered by AI agents—store health, finance, files and other personal data in their own databases so agents can act on rich, personal context. He cites examples like a taxi driver who built a local Uber-like app from his phone and his own Gbrain personal CRM that aggregates email, files, calendar and health data; Supabase is already launching ~1 million databases per week and models projects where billions could be created monthly. This matters because it reframes databases from centralized corporate infrastructure into durable personal infrastructure that agents will use as their primary store of truth.
+— Y Combinator · 2026-11-01 · guest: Paul (Supabase) · [▶ 14:16](https://www.youtube.com/watch?v=vl7HiMdGfjo&t=856) · `pi-vl7HiMdGfjo-01`
+
 ## Related themes
 - [AI agents & applications](ai-agents-and-applications.md) — parent theme: enterprise and workflow agents; this cluster was split out of it
 - [Agent engineering & production infra](agent-engineering-patterns.md) — the plumbing behind these products
@@ -206,3 +210,4 @@ related: [A consumer-facing benchmark reveals practical agent gaps](#a-consumer-
 - [a16z — The Current State of Consumer AI (2026-10-05)](../episodes/2026/2026-10-05--a16z--the-current-state-of-consumer-ai.md)
 - [How I AI — How the OpenAI team uses ChatGPT Sites daily (2026-10-05)](../episodes/2026/2026-10-05--howiai--how-the-openai-team-uses-chatgpt-sites-daily.md)
 - [How I AI — I tested 4 AI agents on 9 real tasks. Here’s who won. (2026-11-01)](../episodes/2026/2026-11-01--howiai--i-tested-4-ai-agents-on-9-real-tasks-here-s-who-wo.md)
+- [Y Combinator — Why Everyone Is About To Have Their Own Database (2026-11-01)](../episodes/2026/2026-11-01--yc--why-everyone-is-about-to-have-their-own-database.md)

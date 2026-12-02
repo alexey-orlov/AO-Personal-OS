@@ -2,7 +2,7 @@
 
 _status: live theme — how AI reshapes product management work, skills, workflows, and roles_
 _slug: ai-and-the-pm-craft_
-_updated: 2026-12-02 · 62 insights from 36 episodes — recluster (2026-08-25): split → vibe-coding-and-non-technical-builders (non-engineer/non-PM builders using AI as stepwise architect-engineer)_
+_updated: 2026-12-02 · 64 insights from 36 episodes — recluster (2026-08-25): split → vibe-coding-and-non-technical-builders (non-engineer/non-PM builders using AI as stepwise architect-engineer)_
 
 ## The throughline
 PMs and full-stack designers gain leverage in the coding-agent era because the gap between "knowing what to build" and "shipping it" collapses. The skill shift is from raw implementation to defining what to build, evaluating quality, and designing where humans and agents collaborate — Shipper bets PMs who "ride the models" out-ship engineers, and an OpenAI PM uses Codex to drive prototypes to 70–80% completion and replace PRDs with runnable artifacts. The same craft scales up the org chart: Customer.io's VP of Product rebuilds a third of an all-hands deck in a morning, but only by treating Claude like an eager junior — rolling context in, forcing clarifying questions, blocking premature deliverables — and the leader's residual value collapses to two choices: *which sources* (recordings, docs, metrics) and *which target form* (deck, Notion page, one-pager). The model-selection beat also sharpens: Fable's "seasoned engineer" verbosity wrecks PRDs, so pair Mythos-class models with cheaper Opus/Sonnet by task type. Ambrosino (OpenAI Codex) sharpens the picture from the supply side: when dozens of people inside a company can stand up polished prototypes from the same idea, implementation is no longer the bottleneck — *curation* is: deciding which of ~90 explorations to keep, fold together, or refine. The same abundance makes design and taste distinctly non-automatable: aesthetic judgment, novelty, and system-level UI coherence lack the grading signals needed to train models to generalize, so models copy patterns (Linear-clone proliferation) but cannot generate the novelty or cross-component semantic reasoning that defines good design. The operational kit that recurs: hyper-literal prompts, screenshots-as-examples, prototypes-not-PRDs, a beginner's mindset, and the discipline to restrain the model until the foundations are set — the non-engineer/non-PM version of this same builder pattern now lives in [Vibe Coding & Non-Technical Builders](vibe-coding-and-non-technical-builders.md).
@@ -299,6 +299,15 @@ Anthropic describes placing projects on hold as a valid tactic when models aren�
 Instead of long PRD cycles, Hims' teams check clinical protocols and specs into Git, auto-generate PRs and iterate rapidly—moving from spec to code in hours or minutes—while keeping planning and regulatory review where necessary. That code-centric workflow plus a shared context layer (single sources for experiments, monitoring, and decisions) reduces handoffs, keeps legal/clinical partners embedded, and speeds experimentation—though company-level planning still uses more traditional cadence. The approach treats clinical protocols as code, enabling repeatable, auditable changes important in regulated healthcare.
 — Aakash Gupta · 2026-12-01 · guest: Dheerja Kaur (Hims & Hers CPO) · [▶ 22:05](https://www.youtube.com/watch?v=OSnO198v4HA&t=1325) · `pi-OSnO198v4HA-04`
 
+### Top candidates use AI as a thought partner with a human-in-the-loop
+Strong submissions constrain AI to proposal/suggestion roles and set hard rules and escalation paths so humans make final decisions, which limits hallucination risk and demonstrates production maturity. The incident-triage POC example showed a candidate who explicitly separated POC vs production needs, required AI suggestions to pass thresholds, included audit trails and compliance quotes, and kept humans as the final arbiters—this level of operational detail won shortlist attention.
+— Aakash Gupta · 2026-11-01 · guest: Sumanth · [▶ 16:08](https://www.youtube.com/watch?v=Jz2cFhcohm0&t=968) · `pi-Jz2cFhcohm0-02`
+
+### Evals and product economics determine whether AI features are viable
+Many candidates stop after claiming accuracy gains; the hiring signal that separates good from elite is an explicit evaluation methodology and cost model (e.g., cost-per-request, telemetry, success metrics). The speaker emphasizes that 'that 20%'—the evals and economics—is often missed, and decks that include realistic eval plans and economics are far more likely to survive automated and human screening.
+— Aakash Gupta · 2026-11-01 · guest: Sumanth · [▶ 19:52](https://www.youtube.com/watch?v=Jz2cFhcohm0&t=1192) · `pi-Jz2cFhcohm0-03`
+related: theme → [Hiring & recruiting craft](hiring-and-recruiting-craft.md) (same episode's homework-selection advice)
+
 ## Related themes
 - [AI agents & applications](ai-agents-and-applications.md) — the surfaces PMs build in
 - [Leadership, careers & teams](leadership-careers-and-teams.md) — how the manager/IC mix is shifting alongside
@@ -341,3 +350,4 @@ Instead of long PRD cycles, Hims' teams check clinical protocols and specs into 
 - [Lenny's Podcast — Context is now the product: Product leadership when software can build itself | Karri Saarinen (2026-09-29)](../episodes/2026/2026-09-29--lenny--context-is-now-the-product-product-leadership-when.md)
 - [Lenny's Podcast — Why Claude can’t be your PM (yet) | Anthropic CPO Panel (2026-09-29)](../episodes/2026/2026-09-29--lenny--why-claude-can-t-be-your-pm-yet-anthropic-cpo-pane.md)
 - [Aakash Gupta — I Met Hims and Hers CPO to Master AI PM | Dheerja Kaur (Hims & Hers CPO) (2026-12-01)](../episodes/2026/2026-12-01--aakash--i-met-hims-and-hers-cpo-to-master-ai-pm-dheerja-ka.md)
+- [Aakash Gupta — Masterclass: Interview Homework for PMs (2026-11-01)](../episodes/2026/2026-11-01--aakash--masterclass-interview-homework-for-pms.md)

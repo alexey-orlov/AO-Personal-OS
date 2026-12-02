@@ -357,6 +357,13 @@
       "aliases": [],
       "hint": "robot learning research: world models, real-to-sim-to-real simulation, robot policies (memory, reasoning, zero-shot), pretrained LLMs as robot controllers / code-as-policies — distinct from the physical-economy market and hardware-company material in physical-abundance-signals",
       "note": "split from physical-abundance-signals, 2026-11-25"
+    },
+    "healthcare-costs-and-drug-supply": {
+      "title": "Healthcare costs, contracts & drug supply",
+      "status": "active",
+      "created": "2026-12-02",
+      "aliases": [],
+      "hint": "AI and transparency against healthcare cost structures — employer benefit/PBM/ASO contracts, published direct contracts, onshored modular drug manufacturing (Cost Plus-style)"
     }
   }
 }

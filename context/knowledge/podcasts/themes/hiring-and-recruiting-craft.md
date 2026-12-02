@@ -2,7 +2,7 @@
 
 _status: live theme — sourcing, screening, deciding, and closing talent in the AI era_
 _slug: hiring-and-recruiting-craft_
-_updated: 2026-12-02 · 22 insights from 13 episodes_
+_updated: 2026-12-02 · 25 insights from 14 episodes_
 
 ## The throughline
 Across five founders/talent leaders, the craft of hiring splits into distinct, addressable stages: sourcing (Snowflake/Lemkin promote existing internal 'tool nerds' into new roles rather than posting externally; Ward scopes a targeted top-1% list and relentlessly courts it rather than trusting a passive funnel), screening (Hodak distributes top-of-funnel judgment across 7-8 employee voters and uses AI-resistant homework scored on objective metrics; Ward leans on long work-sample trials as the strongest predictor of on-the-job success), deciding (Datadog's Pomel and Encord both argue for hiring and firing fast — act on early signal rather than rationalizing sunk cost), and closing (Ward treats closing as a continuous, team-orchestrated process — daily standups, personalized rituals — not a single offer-stage sales pitch). Two structural claims cut across all of this: recruiting itself deserves strategic, well-compensated ownership rather than being treated as scheduling overhead (Ward), and simple cultural filters — like PhotoRoom's English-fluency requirement — can proxy for harder-to-screen traits like global ambition. Hodak's continuous peer-weighted review (IGEN) extends the same distribute-and-quantify-judgment logic from hiring into ongoing performance management.
@@ -112,6 +112,19 @@ The speakers propose turning scattered, private signals into a liquid market of 
 Supabase intentionally hired maintainers and contributors globally, adopted asynchronous, documentation-driven processes, and eschewed geo-based pay ("we don't do geo-based um compensation"), enabling them to recruit high-quality talent from obscure geographies. That model reduced location bias, increased ownership from contributors, and let them scale engineering capacity without conforming to Silicon Valley norms — a practical lever for building a distributed dev-tools company.
 — Y Combinator · 2026-12-01 · guest: — · [▶ 22:17](https://www.youtube.com/watch?v=B73FE9Pypt0&t=1337) · `pi-B73FE9Pypt0-04`
 
+### AI-native and smaller tech companies use take-home PM homework
+Companies that are AI-native or have smaller interview teams are more likely to require take-home assignments to assess real, functional AI product skills and to filter candidates before committing interview time. Examples called out include OpenAI, Anthropic, Razorpay, CrowdStrike, and Retool; by contrast, large FAANG firms usually avoid take-homes for senior hires (with exceptions at early-career levels). Knowing which companies will give homework helps you decide where to invest the time.
+— Aakash Gupta · 2026-11-01 · guest: Sumanth · [▶ 3:48](https://www.youtube.com/watch?v=Jz2cFhcohm0&t=228) · `pi-Jz2cFhcohm0-01`
+related: theme → [AI & the PM craft](ai-and-the-pm-craft.md) (same episode: evals + cost model as the elite-submission signal)
+
+### Only accept homework where you have a clear domain advantage
+Choose assignments that leverage your existing experience, contacts, or domain insight to create differentiated work quickly—otherwise the opportunity cost is high. The insurance data-product example succeeded because the candidate had industry contacts, could extract real insights from supplied tables, and combined primary and multi-agent secondary research to validate signals; the coach recommends selectively taking on projects where you can produce unique, credible evidence.
+— Aakash Gupta · 2026-11-01 · guest: Sumanth · [▶ 27:10](https://www.youtube.com/watch?v=Jz2cFhcohm0&t=1630) · `pi-Jz2cFhcohm0-04`
+
+### Follow prompt constraints; submit concise deliverables with links
+Adhering exactly to requested length or format (e.g., one- or two-page limit) is itself evaluated; if you need to show more, include links to prototypes or appendices rather than exceeding the deliverable. The practical pattern shown: complete the constrained submission neatly, then add links to deeper research or prototypes so reviewers see discipline and can drill down if they want.
+— Aakash Gupta · 2026-11-01 · guest: Sumanth · [▶ 47:14](https://www.youtube.com/watch?v=Jz2cFhcohm0&t=2834) · `pi-Jz2cFhcohm0-05`
+
 ## Related themes
 - [Leadership, careers & teams](leadership-careers-and-teams.md) — parent theme; split off 2026-08-11. Org design, role-fluidity, and manager-effectiveness threads stay there.
 - [Founders & fundraising](founders-and-fundraising.md) — ambition/culture threads that intersect with hiring filters (PhotoRoom)
@@ -130,3 +143,4 @@ Supabase intentionally hired maintainers and contributors globally, adopted asyn
 - [SaaStr AI — Agents Didn't Kill Sales. They Just Exposed It with SaaStr CEO and Founder Jason Lemkin (2026-07-07)](../episodes/2026/2026-07-07--saastr--agents-didnt-kill-sales-they-just-exposed-it-jason-lemkin.md)
 - [SaaStr AI — The Dashboard Is Dead: What Snowflake's CMO Does Instead (2026-06-18)](../episodes/2026/2026-06-18--saastr--the-dashboard-is-dead-snowflake-cmo-instead.md)
 - [Y Combinator — How To Build The Future: Supabase (2026-12-01)](../episodes/2026/2026-12-01--yc--how-to-build-the-future-supabase.md)
+- [Aakash Gupta — Masterclass: Interview Homework for PMs (2026-11-01)](../episodes/2026/2026-11-01--aakash--masterclass-interview-homework-for-pms.md)
