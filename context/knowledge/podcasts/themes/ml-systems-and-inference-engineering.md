@@ -2,7 +2,7 @@
 
 _status: live theme — the hands-on engineering layer beneath AI capability gains: decoding algorithms, GPU kernels, heterogeneous inference hardware, hardware/software co-design for speed and energy efficiency_
 _slug: ml-systems-and-inference-engineering_
-_updated: 2026-12-02 · 34 insights from 15 episodes_
+_updated: 2026-12-02 · 35 insights from 16 episodes_
 
 ## The throughline
 Two YC Paper Club sessions and a Jeff Dean interview lay out the stack from algorithm down to silicon. At the algorithm layer, speculative decoding variants (SSD) and diffusion-based planners (Diffusion MPC) trade extra compute for lower latency and fewer compounding errors, while regularizers (Sigg) and ensembling/distillation recipes buy outsized data and parameter efficiency when data or model size is constrained — the throughline being that inference speed is itself a capability, not just a cost line. At the systems layer, multi-GPU kernel design comes down to a handful of concrete trade-offs (transfer mechanism, comms/compute scheduling, buffer overhead), inference splits into heterogeneous phases (compute-bound prefill vs. bandwidth-bound decode) that want different accelerators, and whole RL simulators can be moved onto the GPU for 10–100× throughput gains. At the hardware layer, Jeff Dean's TPU history makes the underlying economics explicit: purpose-built low-precision chips beat general-purpose ones by 30–80× on energy and 20–30× on latency, and the deeper reason is that moving data costs roughly 1,000× more energy than operating on it — so most "model" problems that look intractable are actually I/O or power problems in disguise.
@@ -149,6 +149,10 @@ Fields with rapid, low-cost feedback loops—like inference, serving, coding or 
 Their formalism treats humans, engineer workflows, prompts, harnesses, weights and hardware as agents in a multi-agent system that can be recursively improved, rather than assuming a single self-contained digital agent. In practice the system lets different models and agents choose which components to optimize (even choosing which LLM to use), and the team co-optimizes across harness, weights and lower-stack elements to avoid negative interactions. That hybrid framing explains why human researchers remain central and why the startup prioritizes principled math and careful measurement before scaling.
 — a16z · 2026-12-02 · guest: — · [▶ 8:56](https://www.youtube.com/watch?v=3Q1mdn5ZGvM&t=536) · `pi-3Q1mdn5ZGvM-05`
 
+### Frontier labs are diverting most resources to build future models
+OpenAI staff reportedly said roughly "80 to 90% of the company's research" is aimed at GPT‑7/8, reflecting a strategic choice: spend compute on recursive self‑improvement (RSI) to build stronger general models rather than broad commercial verticals. The panel explains this is because the discounted future value of a stronger frontier model (used to accelerate further gains) outcompetes near‑term product bets, which means many labs will hold back cutting‑edge capabilities for internal use. The consequence: compute and talent concentrate on a narrow path, making it hard for outsiders and incumbent industries to catch up without a similar compute commitment.
+— Peter H. Diamandis · 2026-12-02 · guest: — · [▶ video](https://www.youtube.com/watch?v=LRdb8UmPnh0) · `pi-LRdb8UmPnh0-02`
+
 ## Related themes
 - [Tech frontier & abundance](tech-frontier-and-abundance.md) — parent theme; split off 2026-08-25. The macro capability/compute/energy narrative (labs, benchmarks, AGI timelines, grid buildout, longevity, space) stays there; this page holds the hands-on decoding-algorithm/kernel/hardware-co-design layer beneath it.
 
@@ -168,3 +172,4 @@ Their formalism treats humans, engineer workflows, prompts, harnesses, weights a
 - [a16z — Amazon CEO Andy Jassy on the $220 Billion AI Buildout (2026-10-31)](../episodes/2026/2026-10-31--a16z--amazon-ceo-andy-jassy-on-the-220-billion-ai-buildo.md)
 - [Y Combinator — Why Inference Matters 12x More Than Training | YC Paper Club (2026-10-31)](../episodes/2026/2026-10-31--yc--why-inference-matters-12x-more-than-training-yc-pa.md)
 - [a16z — Recursive Self-Improvement and the Future of AI (2026-12-02)](../episodes/2026/2026-12-02--a16z--recursive-self-improvement-and-the-future-of-ai.md)
+- [Peter H. Diamandis — The Fight Over Claude's Consciousness, AI's 1942 Moment, & Why Altman Says "Accept Some Bad Things" (2026-12-02)](../episodes/2026/2026-12-02--diamandis--the-fight-over-claude-s-consciousness-ai-s-1942-mo.md)
