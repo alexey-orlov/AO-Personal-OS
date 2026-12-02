@@ -41,4 +41,5 @@ In the tracker's priority order. "Folded" is the `tracking` version the wiki ref
 
 Wiki changes made by a run that could not write the tracker. The next run with `ArtifactData` pushes them and clears the line.
 
--
+- generac (2026-12-02, [call](../areas/softserve/calls/jumpstart-pm/2026-12-02_102739_default_20261202102402298B13DE.md)): notes → the tailored deck was reviewed with Oksana 12-02; next, Alex sends her a draft ecobee email to take the account beyond IoT; the Thu 12-03 follow-up sets the January firmware tasks. Status stays `board` (no client meeting with the offer agreed, so `client` isn't met).
+- blackberry (2026-12-02, same call): notes → the tailored QNX deck was reviewed with Oksana 12-02; next, Alex sends her a draft QNX email, then the deck goes to Andy Gryc. Re-judge status: Oksana asked for client-facing material (the draft email) to take to QNX, which meets `board`; set it if the doc is below.

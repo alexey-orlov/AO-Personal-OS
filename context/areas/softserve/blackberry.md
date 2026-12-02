@@ -1,7 +1,7 @@
 # BlackBerry: Secure Communications services account, QNX and AI-adoption pursuits
 
-_status: a 10+-year services account on BlackBerry's Secure Communications products that keeps renewing (FY27 extensions ~$1.15M won 2026-03) but has lost every recent new bid, the latest being AtHoc's $600K follow-on and $85K POC on 2026-11-05 ("client priorities/org change"). Two expansion pursuits, neither with revenue: QNX embedded (three CRM opportunities at 1-Qualify, closes pushed to Jan–Feb 2027) and AI adoption (VP Paul O'Hagan's 2025 ask). QNX treats subcontractors as competitors (Oksana, 2026-11-22), so capacity sales stall there; the main contact, Andy Gryc, QNX's Developer Ecosystem Director (its lead of enablement and popularization), can open doors inside QNX once SoftServe has a sharp offer, and Alex's take is that an AI enablement program reads differently. That offer is now a tailored QNX deck (2026-11-26): enablement of QNX's own engineers on the 7.1-to-8.0 driver port, test evidence for safety-certified releases (people sign the record) and bring-up on released chips, with no hardware. Next: a review with Oksana on Wed 2026-12-02 (30 minutes booked on 11-27 for both tailored decks, QNX and ecobee; not yet accepted), then Andy Gryc. The re:Invent meeting with Jason Whissell, proposed for 2026-12-01, is off (Alex, 2026-11-30)._
-_updated: 2026-11-30_
+_status: a 10+-year services account on BlackBerry's Secure Communications products that keeps renewing (FY27 extensions ~$1.15M won 2026-03) but has lost every recent new bid, the latest being AtHoc's $600K follow-on and $85K POC on 2026-11-05 ("client priorities/org change"). Two expansion pursuits, neither with revenue: QNX embedded (three CRM opportunities at 1-Qualify, closes pushed to Jan–Feb 2027) and AI adoption (VP Paul O'Hagan's 2025 ask). QNX treats subcontractors as competitors (Oksana, 2026-11-22), so capacity sales stall there; the main contact, Andy Gryc, QNX's Developer Ecosystem Director (its lead of enablement and popularization), can open doors inside QNX once SoftServe has a sharp offer, and Alex's take is that an AI enablement program reads differently. That offer is now a tailored QNX deck (2026-11-26): enablement of QNX's own engineers on the 7.1-to-8.0 driver port, test evidence for safety-certified releases (people sign the record) and bring-up on released chips, with no hardware. Alex went through it with Oksana on 2026-12-02, together with the ecobee deck; only the call's last six minutes were recorded: she said the material helps her take the conversation beyond IoT, and Alex owes her a draft email for QNX ([call](calls/jumpstart-pm/2026-12-02_102739_default_20261202102402298B13DE.md)). Next: that email, then Andy Gryc. The re:Invent meeting with Jason Whissell, proposed for 2026-12-01, is off (Alex, 2026-11-30)._
+_updated: 2026-12-02_
 _tracker: [California Jumpstart Outreach](https://claude.ai/artifact/5spjsfxGjGhj9ynmkh67qe), doc `blackberry`: the live status, next step, contacts and account summary · registry and sync ledger: [outreach-tracker](../../_meta/outreach-tracker.md)_
 
 ## Snapshot
@@ -33,7 +33,7 @@ _tracker: [California Jumpstart Outreach](https://claude.ai/artifact/5spjsfxGjGh
 ## Open loops
 
 Mine:
-- **The tailored QNX deck: review it with Oksana on Wed 2026-12-02, 09:00–09:30** ("tailored offerings for QNX (Blackberry) and Ecobee (Generac)": the tailored offers and next steps; invite sent 2026-11-27, no reply yet), **then send it to Andy Gryc** to carry to the right people inside QNX (OneDrive `Current offerings/AI Jumpstart for Hardware & Embedded R&D/Customer decks/`). (chat, 2026-11-26 and 2026-11-27)
+- **Send Oksana the draft QNX email** she will use to take the account beyond IoT (no date set; agreed at the 2026-12-02 deck review, [call](calls/jumpstart-pm/2026-12-02_102739_default_20261202102402298B13DE.md)), **then the tailored deck to Andy Gryc** to carry to the right people inside QNX (OneDrive `Current offerings/AI Jumpstart for Hardware & Embedded R&D/Customer decks/`). (chat, 2026-11-26)
 
 Theirs:
 -
@@ -42,9 +42,11 @@ Gaps:
 - Sat Gill's role (no public trace).
 - How Pursuit 2 ended: what SoftServe answered Paul O'Hagan in 2025-09 to 11 (the paste stops mid-way).
 - Paul O'Hagan's title: "VP" per the account team; public sources place him at BlackBerry without one.
+- The 12-02 review's main discussion (unrecorded): Oksana's view of the QNX deck and the next steps agreed; whether QNX contacts attend the industry event she is at (a reception 12-02, a lunch for ~14 on 12-03).
 
 ## Activity
 
+- 2026-12-02 — [Deck review with Oksana](calls/jumpstart-pm/2026-12-02_102739_default_20261202102402298B13DE.md) — only the close recorded: the material helps her go beyond IoT; Alex sends her draft emails for QNX and ecobee.
 - 2026-11-30 — re:Invent meeting dropped (chat, 2026-11-30) — Alex: the meeting with Jason Whissell will not happen; tracker milestone cleared, open loops closed.
 - 2026-11-27 — Deck review booked (chat, 2026-11-27) — 30 minutes with Oksana on Wed 12-02 for the tailored QNX and ecobee offers and next steps; she hasn't replied yet.
 - 2026-11-26 — QNX customer deck (chat, 2026-11-26) — "Agentic Engineering Jumpstart for Embedded Software", built with the customer-deck kit and reviewed by a simulated VP of Core Product Engineering and a designer: the 8.0 port leads, the evidence card is run by verification engineers with people signing the record, bring-up runs on a released chip (pre-release silicon is under the vendor's NDA), enablement only, no hardware. Sources in the kit's PROVENANCE.md.
