@@ -2,7 +2,7 @@
 
 _status: live theme — the concrete craft of building, scoring, and maintaining eval suites for agentic AI: dataset/prompt-set design, automated scoring, benchmark gaming, judge-rubric calibration, "evals as the new PRD"_
 _slug: eval-design-and-practice_
-_updated: 2026-09-30 · 24 insights (25 attributions — two insights double-cited) from 17 episodes_
+_updated: 2026-12-02 · 25 insights (26 attributions — two insights double-cited) from 18 episodes_
 
 ## The throughline
 
@@ -128,6 +128,10 @@ Operationalizing agents requires deterministic tracing, automated evaluation, an
 Close, direct user relationships are now essential because agent failures are subtle and require detailed follow-ups; being DM‑accessible surfaces the concrete examples researchers need. The speakers emphasize that product people should bring specific use cases, session logs, and ideally authored evals so research can turn user failures into training signals. Writing evaluations and reproducing user scenarios accelerates the post‑training loop that improves model behavior. _(inferred fit)_
 — Lenny's Podcast · 2026-09-29 · guest: Tara Sesha (OpenAI), Nan Yu (OpenAI) · [▶ 18:47](https://www.youtube.com/watch?v=-ciSTkEVy30&t=1127) · `pi--ciSTkEVy30-04`
 
+### Eval-driven development plus personalization rubrics are core AI-PM skills
+Kaur emphasizes that building safe, useful AI products requires live eval loops: offline tests, an Evals team, and an LLM judge that scores responses in production before they hit customers. Product managers must also craft personalization rubrics and conversational guides (e.g., nine dimensions like context, treatment awareness, emotional tone) so the model balances clinical accuracy with warmth and brand voice—this is how you turn sterile clinical outputs into a human-feeling companion. The payoff is tangible: in early experiments Hims saw 3x customer engagement and the AI resolved roughly 80% of conversations without immediate human intervention.
+— Aakash Gupta · 2026-12-01 · guest: Dheerja Kaur (Hims & Hers CPO) · [▶ 16:31](https://www.youtube.com/watch?v=OSnO198v4HA&t=991) · `pi-OSnO198v4HA-03`
+
 ## Related themes
 - [Agent engineering & production infra](agent-engineering-patterns.md) — parent theme; split off 2026-08-25. Production infra, guardrail/governance patterns, and the still-unresolved headless/infra/stair-step, multimodel-orchestration, and agentic-web-protocols clusters stay there.
 
@@ -149,3 +153,4 @@ Close, direct user relationships are now essential because agent failures are su
 - [Aakash Gupta — How to Build an AI-Native Product Team in 2026 | Charles Zedlewski | Product Growth (2026-09-14)](../episodes/2026/2026-09-14--aakash--how-to-build-an-ai-native-product-team-2026.md)
 - [Aakash Gupta — Zapier's CEO Will Grade Your AI PM Skills Live | Wade Foster (2026-09-24)](../episodes/2026/2026-09-24--aakash--zapiers-ceo-will-grade-your-ai-pm-skills-live.md)
 - [Lenny's Podcast — Where AI products go next: voice, agents, and self-driving software | Tara Sesha and Nan Yu (OpenAI) (2026-09-29)](../episodes/2026/2026-09-29--lenny--where-ai-products-go-next-voice-agents-and-self-dr.md)
+- [Aakash Gupta — I Met Hims and Hers CPO to Master AI PM | Dheerja Kaur (Hims & Hers CPO) (2026-12-01)](../episodes/2026/2026-12-01--aakash--i-met-hims-and-hers-cpo-to-master-ai-pm-dheerja-ka.md)

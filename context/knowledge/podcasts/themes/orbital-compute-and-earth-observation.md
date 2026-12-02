@@ -2,7 +2,7 @@
 
 _status: live theme — satellite imagery archives paired with LLMs, and the emerging economics of running compute in orbit_
 _slug: orbital-compute-and-earth-observation_
-_updated: 2026-08-06 · 8 insights from 3 episodes · (split from tech-frontier-and-abundance, 2026-07-11)_
+_updated: 2026-12-02 · 9 insights from 4 episodes · (split from tech-frontier-and-abundance, 2026-07-11)_
 
 ## The throughline
 Two companies are independently proving the same thesis from opposite ends. Planet's "large earth models" pair a unique, ~150 PB daily-refreshed global imagery archive (~200 satellites, ~25 TB/day) with LLMs so users can ask concrete physical questions about any point on Earth — and Planet's own economics study argues that once launch costs fall to ~$200–300/kg, running energy-heavy compute in orbit (abundant solar, no terrestrial power/water constraints) becomes cheaper than ground data centers. StarCloud has already moved this from thesis to demonstrated production: StarCloud-1 flew an NVIDIA H100, trained a tiny GPT model in orbit, and ran inference on SAR imagery, with StarCloud-3 sized to pack ~50 units per Starship launch (~10 MW per launch). Together they show orbital compute is no longer speculative — it's a working, if early, deployment path for data-center capacity that terrestrial grids and land can't supply fast enough.
@@ -46,6 +46,10 @@ Philip argues that rising political and regulatory headwinds — for example, ba
 — Y Combinator · 2026-08-05 · guest: Philip (StarCloud) · [▶ 15:15](https://www.youtube.com/watch?v=A9JDkiYEhfY&t=915) · `pi-A9JDkiYEhfY-05`
 related: [Putting compute in orbit cuts latency and could become cheaper than ground data centers](#putting-compute-in-orbit-cuts-latency-and-could-become-cheaper-than-ground-data-centers) (Planet's economics argument for orbital compute; this insight adds the regulatory-push side of the same demand case)
 
+### SpaceX got FCC approval to deploy a million StarMine compute satellites
+The FCC authorized SpaceX to field up to one million 'Star Mind' satellites (100k by 2035, 500k by 2038, 1M by 2040), each roughly 2–3 tons and packed with space-optimized GPUs. The hosts translate that into launch scale (tens of thousands of launches over 14 years, rising from ~5 to ~20 launches/day) and huge compute implications — a Dyson‑swarm could deliver tens to thousands of times today's terrestrial AI compute, while creating single‑orbit vulnerabilities (ASAT debris risk) and new geopolitical leverage.
+— Peter H. Diamandis · 2026-12-01 · guest: — · [▶ 47:23](https://www.youtube.com/watch?v=k4hlccDXyIM&t=2843) · `pi-k4hlccDXyIM-03`
+
 ## Related themes
 - [Tech frontier & abundance](tech-frontier-and-abundance.md) — parent theme; the compute-supply-constraint backdrop this cluster responds to
 
@@ -53,3 +57,4 @@ related: [Putting compute in orbit cuts latency and could become cheaper than gr
 - [Y Combinator — Building the First Data Centers in Space (2026-08-05)](../episodes/2026/2026-08-05--yc--building-the-first-data-centers-in-space.md)
 - [Peter H. Diamandis — The $10B Satellite Empire Putting AI in Orbit, Why Chips Beat Rockets & China's #1 Open Model | #266 (2026-06-26)](../episodes/2026/2026-06-26--diamandis--10b-satellite-empire-ai-in-orbit-ep-266.md)
 - [Peter H. Diamandis — Sonnet 5 Drops, Fable 5 Will Return & Fusion's First Plant Gets Licensed W/ Philip Johnston | #268 (2026-07-01)](../episodes/2026/2026-07-01--diamandis--sonnet-5-drops-fable-5-fusion-plant-licensed-268.md)
+- [Peter H. Diamandis — Anthropic Hits the Brakes, SpaceX Gets 1 Million Satellites, and AI’s Encryption Scare | EP #318 (2026-12-01)](../episodes/2026/2026-12-01--diamandis--anthropic-hits-the-brakes-spacex-gets-1-million-sa.md)

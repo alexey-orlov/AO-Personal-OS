@@ -2,7 +2,7 @@
 
 _status: live theme — sourcing, screening, deciding, and closing talent in the AI era_
 _slug: hiring-and-recruiting-craft_
-_updated: 2026-09-26 · 21 insights from 12 episodes_
+_updated: 2026-12-02 · 22 insights from 13 episodes_
 
 ## The throughline
 Across five founders/talent leaders, the craft of hiring splits into distinct, addressable stages: sourcing (Snowflake/Lemkin promote existing internal 'tool nerds' into new roles rather than posting externally; Ward scopes a targeted top-1% list and relentlessly courts it rather than trusting a passive funnel), screening (Hodak distributes top-of-funnel judgment across 7-8 employee voters and uses AI-resistant homework scored on objective metrics; Ward leans on long work-sample trials as the strongest predictor of on-the-job success), deciding (Datadog's Pomel and Encord both argue for hiring and firing fast — act on early signal rather than rationalizing sunk cost), and closing (Ward treats closing as a continuous, team-orchestrated process — daily standups, personalized rituals — not a single offer-stage sales pitch). Two structural claims cut across all of this: recruiting itself deserves strategic, well-compensated ownership rather than being treated as scheduling overhead (Ward), and simple cultural filters — like PhotoRoom's English-fluency requirement — can proxy for harder-to-screen traits like global ambition. Hodak's continuous peer-weighted review (IGEN) extends the same distribute-and-quantify-judgment logic from hiring into ongoing performance management.
@@ -108,6 +108,10 @@ The hosts emphasize that early discovery confers practical advantages: if you're
 The speakers propose turning scattered, private signals into a liquid market of reputation so under-discovered people gain visibility and opportunities. By surfacing validated endorsements and contextual metadata (who worked with whom, who vouched in what capacity), Cosign aims to correct current imbalances where only a few insiders know whom to trust. Increased liquidity means talented engineers, designers, or operators who previously lacked awareness will be easier to hire or fund, leveling access and improving matching efficiency.
 — a16z · 2026-09-25 · guest: — · anchor: "نحن نعمل على جعل سوق السمعة أكثر كفاءة، وأكثر سيولة" · [▶ video](https://www.youtube.com/watch?v=-ywZlfznTa4) · `pi--ywZlfznTa4-05`
 
+### Remote, written-first culture plus equal pay widened the hiring funnel
+Supabase intentionally hired maintainers and contributors globally, adopted asynchronous, documentation-driven processes, and eschewed geo-based pay ("we don't do geo-based um compensation"), enabling them to recruit high-quality talent from obscure geographies. That model reduced location bias, increased ownership from contributors, and let them scale engineering capacity without conforming to Silicon Valley norms — a practical lever for building a distributed dev-tools company.
+— Y Combinator · 2026-12-01 · guest: — · [▶ 22:17](https://www.youtube.com/watch?v=B73FE9Pypt0&t=1337) · `pi-B73FE9Pypt0-04`
+
 ## Related themes
 - [Leadership, careers & teams](leadership-careers-and-teams.md) — parent theme; split off 2026-08-11. Org design, role-fluidity, and manager-effectiveness threads stay there.
 - [Founders & fundraising](founders-and-fundraising.md) — ambition/culture threads that intersect with hiring filters (PhotoRoom)
@@ -125,3 +129,4 @@ The speakers propose turning scattered, private signals into a liquid market of 
 - [Y Combinator — How Two French Engineers In New York Built The Company That Monitors The Entire Cloud (2026-07-24)](../episodes/2026/2026-07-24--yc--how-two-french-engineers-built-datadog.md)
 - [SaaStr AI — Agents Didn't Kill Sales. They Just Exposed It with SaaStr CEO and Founder Jason Lemkin (2026-07-07)](../episodes/2026/2026-07-07--saastr--agents-didnt-kill-sales-they-just-exposed-it-jason-lemkin.md)
 - [SaaStr AI — The Dashboard Is Dead: What Snowflake's CMO Does Instead (2026-06-18)](../episodes/2026/2026-06-18--saastr--the-dashboard-is-dead-snowflake-cmo-instead.md)
+- [Y Combinator — How To Build The Future: Supabase (2026-12-01)](../episodes/2026/2026-12-01--yc--how-to-build-the-future-supabase.md)
