@@ -228,6 +228,11 @@ said 20 lb for the crossfit dumbbells and he used 27.5 lb, a weight the
   walking lunges as the pair's total, "20 lb", which read like one 20-lb
   dumbbell (Alex, 2026-12-02). The logged kg of walking lunges stays the
   pair's total: his 2×27.5 lb that day is 25 kg in the sheet and history.
+- Crossfit dumbbell ceilings stay at the Kyiv levels (catalog `max_kg`:
+  walking lunges 15 kg for the pair, step-ups 10 kg per dumbbell), although
+  he did 2×27.5 lb on both on 30.11: free weights stay light for the lower
+  back, and that combo took 11:52 of its 12′ cap (Alex, 2026-12-02). A
+  heavier log is no reason to raise them.
 
 ## Open questions for Alex
 
