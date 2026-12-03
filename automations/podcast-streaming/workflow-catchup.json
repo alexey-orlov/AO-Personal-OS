@@ -124,21 +124,21 @@
       ],
       "executeOnce": true,
       "onError": "continueRegularOutput",
-      "notes": "Circuit breaker: one tiny OpenAI call before any transcript is fetched. Keep the model in sync with 'Message a model'.",
+      "notes": "Circuit breaker: one tiny Claude API call before any transcript is fetched. Keep the model in sync with 'Build Claude request'.",
       "credentials": {
-        "openAiApi": {
-          "id": "Fi6TbL0LxDnwnyFv",
-          "name": "OpenAi account"
+        "anthropicApi": {
+          "id": "4EAaVPXLZaQfMLb0",
+          "name": "Anthropic account"
         }
       },
       "parameters": {
         "method": "POST",
-        "url": "https://api.openai.com/v1/chat/completions",
+        "url": "https://api.anthropic.com/v1/messages",
         "authentication": "predefinedCredentialType",
-        "nodeCredentialType": "openAiApi",
+        "nodeCredentialType": "anthropicApi",
         "sendBody": true,
         "specifyBody": "json",
-        "jsonBody": "{\"model\": \"gpt-5-mini\", \"messages\": [{\"role\": \"user\", \"content\": \"Reply with the single word OK.\"}], \"max_completion_tokens\": 300}",
+        "jsonBody": "{\"model\": \"claude-opus-5-5\", \"max_tokens\": 300, \"output_config\": {\"effort\": \"low\"}, \"messages\": [{\"role\": \"user\", \"content\": \"Reply with the single word OK.\"}]}",
         "options": {
           "response": {
             "response": {
@@ -147,6 +147,15 @@
             }
           },
           "timeout": 60000
+        },
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "anthropic-version",
+              "value": "2026-10-21"
+            }
+          ]
         }
       }
     },
@@ -434,46 +443,6 @@
       }
     },
     {
-      "id": "bf-model",
-      "name": "Message a model",
-      "type": "@n8n/n8n-nodes-langchain.openAi",
-      "typeVersion": 1.8,
-      "position": [
-        2860,
-        0
-      ],
-      "retryOnFail": true,
-      "maxTries": 3,
-      "waitBetweenTries": 5000,
-      "onError": "continueRegularOutput",
-      "credentials": {
-        "openAiApi": {
-          "id": "Fi6TbL0LxDnwnyFv",
-          "name": "OpenAi account"
-        }
-      },
-      "parameters": {
-        "modelId": {
-          "__rl": true,
-          "value": "gpt-5-mini",
-          "mode": "list",
-          "cachedResultName": "GPT-5-MINI"
-        },
-        "messages": {
-          "values": [
-            {
-              "content": "=You turn a video transcript into a short briefing for a sharp reader who did NOT\nwatch it and wants to UNDERSTAND the ideas well enough to repeat them — not skim a list.\n\nReturn valid JSON only. No markdown, no preamble. Exactly this shape:\n{\n  \"videoTitle\": \"<title>\",\n  \"videoUrl\": \"<url>\",\n  \"summary\": \"<2-4 plain-English sentences: what the video is about and its central argument/throughline>\",\n  \"guests\": [\"<external guest name with optional affiliation, e.g. 'Vinod Khosla (Khosla Ventures)'>\"],\n  \"insights\": [\n    {\n      \"headline\": \"<the idea as a CLAIM in <=12 words, not a topic>\",\n      \"detail\": \"<2-4 sentences: state the idea, then the reasoning, evidence, example, or number behind it, and why it matters or what's non-obvious. Must stand alone — the reader has no other context.>\",\n      \"anchorQuote\": \"<5-12 words copied VERBATIM from the transcript, marking where this idea STARTS being discussed>\"\n    }\n  ]\n}\n\nHow to choose and write insights:\n- Depth over count. 3-6 insights total. A few well-explained ideas beat eight fragments. Cut anything generic.\n- Every insight carries its own context. Never a bare claim — always include the WHY: the argument, mechanism, example, or figure. If you can't explain why it's true or why it matters, drop it.\n- Prioritize the surprising, contrarian, or load-bearing points — the ones that change how the reader thinks. Skip intros, throat-clearing, and obvious statements.\n- Be concrete. Name the actual company, person, number, or example from the transcript. Replace \"various / some experts / many\" with the specific instance, or omit.\n- Headlines are claims, not topics: \"Defense software could be a trillion-dollar category\" — NOT \"On defense software.\"\n\nguests rules:\n- List ONLY external interviewees — never the host(s) or the podcast brand itself.\n- Use the name as said in the episode; optionally append the org in parens, e.g. \"Vinod Khosla (Khosla Ventures)\".\n- Return [] if it's a solo monologue, if guests aren't clearly named, or if you're not confident.\n\nanchorQuote rules (this powers a clickable timestamp, so accuracy matters more than elegance):\n- Copy it CHARACTER-FOR-CHARACTER from the transcript — same words, same order. Do NOT paraphrase, fix grammar, or add punctuation.\n- Pick the spot where the point is FIRST made, and choose a DISTINCTIVE phrase (avoid generic words like \"and so the thing is\") so it can be located unambiguously.\n- 5-12 words. If you genuinely cannot find a matching span, set anchorQuote to \"\".\n\nOutput valid JSON only. No extra fields.",
-              "role": "system"
-            },
-            {
-              "content": "=Title: {{$json[\"title\"]}}\nURL: {{$json[\"url\"]}}\n\nTranscript:\n{{$json[\"transcriptText\"]}}\n"
-            }
-          ]
-        },
-        "options": {}
-      }
-    },
-    {
       "id": "bf-join",
       "name": "Join model + segments",
       "type": "n8n-nodes-base.merge",
@@ -505,7 +474,7 @@
         -160
       ],
       "parameters": {
-        "jsCode": "// Build insightsObj { videoTitle, videoUrl, summary, insights[{headline,detail,anchorQuote,tSeconds,link}] }\n// Resolves a real timestamp per anchorQuote from `segments`, defeating cold-open teasers.\n\nfunction coerceObjectFrom(any) {\n  if (!any) return null;\n  if (typeof any === 'object') return any;\n  if (typeof any === 'string') {\n    try { return JSON.parse(any); } catch {}\n    const m = any.match(/\\{[\\s\\S]*\\}$/);\n    if (m) { try { return JSON.parse(m[0]); } catch {} }\n  }\n  return null;\n}\n\nfunction norm(s) {\n  return (s || '').toString().toLowerCase().replace(/[^a-z0-9\\s]/g, ' ').replace(/\\s+/g, ' ').trim();\n}\n\nfunction buildCharIndex(segments) {\n  const charSeg = []; let concat = '';\n  for (let i = 0; i < segments.length; i++) {\n    const t = norm(segments[i].text);\n    if (!t) continue;\n    if (concat) { concat += ' '; charSeg.push(i); }\n    for (let c = 0; c < t.length; c++) { concat += t[c]; charSeg.push(i); }\n  }\n  return { concat, charSeg };\n}\n\nfunction tokenStream(segments) {\n  const toks = [];\n  for (let i = 0; i < segments.length; i++) {\n    const t = norm(segments[i].text); if (!t) continue;\n    for (const w of t.split(' ')) if (w) toks.push({ w, seg: i });\n  }\n  return toks;\n}\n\nfunction startSec(segments, segIdx) {\n  for (let i = segIdx; i >= 0; i--) if (segments[i] && segments[i].t != null) return segments[i].t;\n  for (let i = segIdx; i < segments.length; i++) if (segments[i] && segments[i].t != null) return segments[i].t;\n  return null;\n}\n\nfunction resolveTimestamp(anchor, segments) {\n  if (!anchor || !Array.isArray(segments) || !segments.length) return null;\n  const a = norm(anchor);\n  const at = a.split(' ').filter(Boolean);\n  if (at.length < 2) return null;\n\n  const { concat, charSeg } = buildCharIndex(segments);\n  const videoDuration = segments.reduce((m, s) => (s.t != null && s.t > m ? s.t : m), 0);\n\n  function occurrences(needle) {\n    const res = []; let from = 0, i;\n    while ((i = concat.indexOf(needle, from)) >= 0) { res.push(startSec(segments, charSeg[i])); from = i + 1; }\n    return res.filter(t => t != null);\n  }\n  function pick(secs) {\n    if (!secs.length) return null;\n    const uniq = Array.from(new Set(secs)).sort((x, y) => x - y);\n    const TEASER = 90, LONG = 600;\n    if (uniq.length >= 2 && uniq[0] < TEASER && videoDuration > LONG) {\n      const later = uniq.find(t => t >= TEASER);\n      return later != null ? later : uniq[uniq.length - 1];\n    }\n    return uniq[0];\n  }\n\n  let secs = occurrences(a);\n  if (secs.length) return pick(secs);\n\n  for (let n = Math.min(at.length, 8); n >= 3; n--) {\n    secs = occurrences(at.slice(0, n).join(' '));\n    if (secs.length) return pick(secs);\n  }\n\n  const toks = tokenStream(segments);\n  const want = new Set(at);\n  const L = at.length;\n  const scored = []; let bestScore = 0;\n  for (let i = 0; i < toks.length; i++) {\n    const end = Math.min(toks.length, i + L);\n    const local = new Set(); let score = 0;\n    for (let k = i; k < end; k++) {\n      if (want.has(toks[k].w) && !local.has(toks[k].w)) { score++; local.add(toks[k].w); }\n    }\n    if (score > bestScore) bestScore = score;\n    if (score / L >= 0.6) scored.push({ score, seg: toks[i].seg });\n  }\n  if (bestScore / L >= 0.6) {\n    const top = scored.filter(s => s.score === bestScore)\n                      .map(s => startSec(segments, s.seg))\n                      .filter(t => t != null);\n    if (top.length) return pick(top);\n  }\n  return null;\n}\n\nfunction addTimestamp(url, sec) {\n  if (sec == null || !url) return url || '';\n  const s = Math.max(0, Math.floor(sec));\n  const sep = url.includes('?') ? '&' : '?';\n  return url + sep + 't=' + s;\n}\n\nconst out = [];\nfor (const it of items) {\n  const row = it.json || {};\n  const segments = Array.isArray(row.segments) ? row.segments : [];\n  const inputTitle = row.title || row.videoTitle || row.meta?.title || '';\n  const inputUrl   = row.url   || row.videoUrl   || row.meta?.url   || '';\n\n  const raw =\n    row?.choices?.[0]?.message?.content ||\n    row?.message?.content ||\n    row?.response ||\n    row?.body ||\n    (typeof row === 'string' ? row : null);\n\n  let parsed = coerceObjectFrom(raw) || {};\n  parsed.videoTitle = (parsed.videoTitle || inputTitle || '').toString().trim();\n  parsed.videoUrl   = (parsed.videoUrl   || inputUrl   || '').toString().trim();\n\n  let summary = '';\n  if (typeof parsed.summary === 'string') summary = parsed.summary.trim();\n  else if (typeof parsed.description === 'string') summary = parsed.description.trim();\n\n  const rawInsights = Array.isArray(parsed.insights) ? parsed.insights : [];\n\n  // Model failure (error, empty or unparseable reply): keep the video queued\n  // and retry at the next digest instead of sending a summary-less card; after\n  // 3 failed digests send it link-only so one bad video cannot jam the queue.\n  if (!rawInsights.length && !summary) {\n    const vid = (row.videoId || row.meta?.videoId || '').toString();\n    const chan = (row.meta?.channelName || row.channelName || '').toString();\n    const errMsg = ((typeof row.error === 'string' ? row.error : (row.error && (row.error.message || JSON.stringify(row.error)))) || 'model reply had no usable JSON').toString().slice(0, 200);\n    const ledger = $getWorkflowStaticData('global').videos || {};\n    const rec = ledger[vid];\n    const fails = rec ? (rec.modelFails = (rec.modelFails || 0) + 1) : 3;\n    if (rec) rec.lastModelError = errMsg;\n    if (fails < 3) {\n      out.push({ json: { _omit: true, _pending: true, _modelRetry: true, videoId: vid, title: inputTitle, channelName: chan, modelError: errMsg } });\n      continue;\n    }\n    out.push({ json: { videoId: vid, title: inputTitle, url: inputUrl, channelName: chan, published: row.published || null, _linkOnly: true,\n      insightsObj: { videoTitle: inputTitle, videoUrl: inputUrl, channelName: chan, guests: [], summary: 'Summary failed 3 times (' + errMsg.slice(0, 120) + ') — link only.', insights: [] } } });\n    continue;\n  }\n  const conv = rawInsights.map(item => {\n    if (!item) return null;\n    if (typeof item === 'string') return { headline: item.replace(/\\s+/g,' ').trim(), detail: '', anchorQuote: '' };\n    if (typeof item === 'object') {\n      const headline    = (item.headline || item.claim || item.text || item.insight || '').toString().replace(/\\s+/g,' ').trim();\n      const detail      = (item.detail || item.explanation || item.why || item.body || '').toString().replace(/\\s+/g,' ').trim();\n      const anchorQuote = (item.anchorQuote || item.quote || item.anchor || '').toString().replace(/\\s+/g,' ').trim();\n      if (!headline && !detail) return null;\n      return { headline, detail, anchorQuote };\n    }\n    return null;\n  }).filter(Boolean);\n\n  const seenH = new Set(); const deduped = [];\n  for (const x of conv) {\n    const key = x.headline.toLowerCase();\n    if (key && seenH.has(key)) continue;\n    if (key) seenH.add(key);\n    deduped.push(x);\n    if (deduped.length >= 8) break;\n  }\n\n  for (const x of deduped) {\n    const sec = resolveTimestamp(x.anchorQuote, segments);\n    x.tSeconds = (sec == null ? null : sec);\n    x.link = (sec == null ? '' : addTimestamp(parsed.videoUrl, sec));\n  }\n\n  if (!summary && row.transcriptText && row.transcriptText.length) {\n    const t = row.transcriptText.replace(/\\s+/g,' ').trim();\n    const sentences = t.match(/[^.!?]+[.!?]+|[^.!?]+$/g) || [];\n    summary = sentences.slice(0, 2).join(' ').trim();\n    if (summary.length > 320) summary = summary.slice(0, 317) + '…';\n  }\n\n  const guests = Array.isArray(parsed.guests)\n    ? parsed.guests.filter(g => typeof g === 'string' && g.trim()).map(g => g.trim())\n    : [];\n  const channelName = (row.meta?.channelName || row.channelName || '').toString().trim();\n  const final = {\n    videoTitle: parsed.videoTitle || '',\n    videoUrl: parsed.videoUrl || '',\n    channelName,\n    guests,\n    summary: summary || '',\n    insights: deduped\n  };\n  out.push({ json: { ...row, insightsObj: final } });\n}\n\nreturn out;"
+        "jsCode": "// Build insightsObj { videoTitle, videoUrl, summary, insights[{headline,detail,anchorQuote,tSeconds,link}] }\n// Resolves a real timestamp per anchorQuote from `segments`, defeating cold-open teasers.\n\nfunction coerceObjectFrom(any) {\n  if (!any) return null;\n  if (typeof any === 'object') return any;\n  if (typeof any === 'string') {\n    try { return JSON.parse(any); } catch {}\n    const m = any.match(/\\{[\\s\\S]*\\}$/);\n    if (m) { try { return JSON.parse(m[0]); } catch {} }\n  }\n  return null;\n}\n\nfunction norm(s) {\n  return (s || '').toString().toLowerCase().replace(/[^a-z0-9\\s]/g, ' ').replace(/\\s+/g, ' ').trim();\n}\n\nfunction buildCharIndex(segments) {\n  const charSeg = []; let concat = '';\n  for (let i = 0; i < segments.length; i++) {\n    const t = norm(segments[i].text);\n    if (!t) continue;\n    if (concat) { concat += ' '; charSeg.push(i); }\n    for (let c = 0; c < t.length; c++) { concat += t[c]; charSeg.push(i); }\n  }\n  return { concat, charSeg };\n}\n\nfunction tokenStream(segments) {\n  const toks = [];\n  for (let i = 0; i < segments.length; i++) {\n    const t = norm(segments[i].text); if (!t) continue;\n    for (const w of t.split(' ')) if (w) toks.push({ w, seg: i });\n  }\n  return toks;\n}\n\nfunction startSec(segments, segIdx) {\n  for (let i = segIdx; i >= 0; i--) if (segments[i] && segments[i].t != null) return segments[i].t;\n  for (let i = segIdx; i < segments.length; i++) if (segments[i] && segments[i].t != null) return segments[i].t;\n  return null;\n}\n\nfunction resolveTimestamp(anchor, segments) {\n  if (!anchor || !Array.isArray(segments) || !segments.length) return null;\n  const a = norm(anchor);\n  const at = a.split(' ').filter(Boolean);\n  if (at.length < 2) return null;\n\n  const { concat, charSeg } = buildCharIndex(segments);\n  const videoDuration = segments.reduce((m, s) => (s.t != null && s.t > m ? s.t : m), 0);\n\n  function occurrences(needle) {\n    const res = []; let from = 0, i;\n    while ((i = concat.indexOf(needle, from)) >= 0) { res.push(startSec(segments, charSeg[i])); from = i + 1; }\n    return res.filter(t => t != null);\n  }\n  function pick(secs) {\n    if (!secs.length) return null;\n    const uniq = Array.from(new Set(secs)).sort((x, y) => x - y);\n    const TEASER = 90, LONG = 600;\n    if (uniq.length >= 2 && uniq[0] < TEASER && videoDuration > LONG) {\n      const later = uniq.find(t => t >= TEASER);\n      return later != null ? later : uniq[uniq.length - 1];\n    }\n    return uniq[0];\n  }\n\n  let secs = occurrences(a);\n  if (secs.length) return pick(secs);\n\n  for (let n = Math.min(at.length, 8); n >= 3; n--) {\n    secs = occurrences(at.slice(0, n).join(' '));\n    if (secs.length) return pick(secs);\n  }\n\n  const toks = tokenStream(segments);\n  const want = new Set(at);\n  const L = at.length;\n  const scored = []; let bestScore = 0;\n  for (let i = 0; i < toks.length; i++) {\n    const end = Math.min(toks.length, i + L);\n    const local = new Set(); let score = 0;\n    for (let k = i; k < end; k++) {\n      if (want.has(toks[k].w) && !local.has(toks[k].w)) { score++; local.add(toks[k].w); }\n    }\n    if (score > bestScore) bestScore = score;\n    if (score / L >= 0.6) scored.push({ score, seg: toks[i].seg });\n  }\n  if (bestScore / L >= 0.6) {\n    const top = scored.filter(s => s.score === bestScore)\n                      .map(s => startSec(segments, s.seg))\n                      .filter(t => t != null);\n    if (top.length) return pick(top);\n  }\n  return null;\n}\n\nfunction addTimestamp(url, sec) {\n  if (sec == null || !url) return url || '';\n  const s = Math.max(0, Math.floor(sec));\n  const sep = url.includes('?') ? '&' : '?';\n  return url + sep + 't=' + s;\n}\n\nconst out = [];\nfor (const it of items) {\n  const row = it.json || {};\n  const segments = Array.isArray(row.segments) ? row.segments : [];\n  const inputTitle = row.title || row.videoTitle || row.meta?.title || '';\n  const inputUrl   = row.url   || row.videoUrl   || row.meta?.url   || '';\n\n  // Claude Messages API reply: `content` is a list of blocks (thinking, fallback,\n  // text); the briefing JSON is in the text block(s). A refusal that the fallback\n  // model declined too, or a reply cut off at max_tokens, counts as a model failure.\n  // (The OpenAI-shaped fields below stay as a fallback for a rollback.)\n  let claudeError = '';\n  if (row.stop_reason === 'refusal') claudeError = 'Claude declined to summarize (' + ((row.stop_details && row.stop_details.category) || 'refusal') + ')';\n  else if (row.stop_reason === 'max_tokens') claudeError = 'Claude reply cut off at max_tokens';\n  const claudeText = Array.isArray(row.content)\n    ? row.content.filter(b => b && b.type === 'text' && typeof b.text === 'string').map(b => b.text).join('')\n    : '';\n  const raw = claudeError ? null : (\n    claudeText ||\n    row?.choices?.[0]?.message?.content ||\n    row?.message?.content ||\n    row?.response ||\n    row?.body ||\n    (typeof row === 'string' ? row : null));\n\n  let parsed = coerceObjectFrom(raw) || {};\n  parsed.videoTitle = (parsed.videoTitle || inputTitle || '').toString().trim();\n  parsed.videoUrl   = (parsed.videoUrl   || inputUrl   || '').toString().trim();\n\n  let summary = '';\n  if (typeof parsed.summary === 'string') summary = parsed.summary.trim();\n  else if (typeof parsed.description === 'string') summary = parsed.description.trim();\n\n  const rawInsights = Array.isArray(parsed.insights) ? parsed.insights : [];\n\n  // Model failure (error, empty or unparseable reply): keep the video queued\n  // and retry at the next digest instead of sending a summary-less card; after\n  // 3 failed digests send it link-only so one bad video cannot jam the queue.\n  if (!rawInsights.length && !summary) {\n    const vid = (row.videoId || row.meta?.videoId || '').toString();\n    const chan = (row.meta?.channelName || row.channelName || '').toString();\n    const errMsg = (claudeError || (typeof row.error === 'string' ? row.error : (row.error && (row.error.message || JSON.stringify(row.error)))) || 'model reply had no usable JSON').toString().slice(0, 200);\n    const ledger = $getWorkflowStaticData('global').videos || {};\n    const rec = ledger[vid];\n    const fails = rec ? (rec.modelFails = (rec.modelFails || 0) + 1) : 3;\n    if (rec) rec.lastModelError = errMsg;\n    if (fails < 3) {\n      out.push({ json: { _omit: true, _pending: true, _modelRetry: true, videoId: vid, title: inputTitle, channelName: chan, modelError: errMsg } });\n      continue;\n    }\n    out.push({ json: { videoId: vid, title: inputTitle, url: inputUrl, channelName: chan, published: row.published || null, _linkOnly: true,\n      insightsObj: { videoTitle: inputTitle, videoUrl: inputUrl, channelName: chan, guests: [], summary: 'Summary failed 3 times (' + errMsg.slice(0, 120) + ') — link only.', insights: [] } } });\n    continue;\n  }\n  const conv = rawInsights.map(item => {\n    if (!item) return null;\n    if (typeof item === 'string') return { headline: item.replace(/\\s+/g,' ').trim(), detail: '', anchorQuote: '' };\n    if (typeof item === 'object') {\n      const headline    = (item.headline || item.claim || item.text || item.insight || '').toString().replace(/\\s+/g,' ').trim();\n      const detail      = (item.detail || item.explanation || item.why || item.body || '').toString().replace(/\\s+/g,' ').trim();\n      const anchorQuote = (item.anchorQuote || item.quote || item.anchor || '').toString().replace(/\\s+/g,' ').trim();\n      if (!headline && !detail) return null;\n      return { headline, detail, anchorQuote };\n    }\n    return null;\n  }).filter(Boolean);\n\n  const seenH = new Set(); const deduped = [];\n  for (const x of conv) {\n    const key = x.headline.toLowerCase();\n    if (key && seenH.has(key)) continue;\n    if (key) seenH.add(key);\n    deduped.push(x);\n    if (deduped.length >= 8) break;\n  }\n\n  for (const x of deduped) {\n    const sec = resolveTimestamp(x.anchorQuote, segments);\n    x.tSeconds = (sec == null ? null : sec);\n    x.link = (sec == null ? '' : addTimestamp(parsed.videoUrl, sec));\n  }\n\n  if (!summary && row.transcriptText && row.transcriptText.length) {\n    const t = row.transcriptText.replace(/\\s+/g,' ').trim();\n    const sentences = t.match(/[^.!?]+[.!?]+|[^.!?]+$/g) || [];\n    summary = sentences.slice(0, 2).join(' ').trim();\n    if (summary.length > 320) summary = summary.slice(0, 317) + '…';\n  }\n\n  const guests = Array.isArray(parsed.guests)\n    ? parsed.guests.filter(g => typeof g === 'string' && g.trim()).map(g => g.trim())\n    : [];\n  const channelName = (row.meta?.channelName || row.channelName || '').toString().trim();\n  const final = {\n    videoTitle: parsed.videoTitle || '',\n    videoUrl: parsed.videoUrl || '',\n    channelName,\n    guests,\n    summary: summary || '',\n    insights: deduped\n  };\n  out.push({ json: { ...row, insightsObj: final } });\n}\n\nreturn out;"
       }
     },
     {
@@ -785,6 +754,71 @@
           "message_thread_id": 5
         }
       }
+    },
+    {
+      "id": "653ed97e-169d-4543-9835-26ac501a7fe4",
+      "name": "Build Claude request",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        2860,
+        0
+      ],
+      "parameters": {
+        "jsCode": "// Builds one Claude Messages API request per transcript; 'Message a model' sends it.\n// The model, effort and the briefing prompt live here. Keep 'Model health' on the same model.\n// Structured outputs (output_config.format) guarantee the reply is JSON in the shape below;\n// fallbacks: 'default' re-runs a request that a safety classifier declines on a fallback model.\nconst MODEL = 'claude-opus-5-5';\nconst EFFORT = 'medium';\n\nconst SYSTEM = `You turn a video transcript into a short briefing for a sharp reader who did NOT\nwatch it and wants to UNDERSTAND the ideas well enough to repeat them — not skim a list.\n\nReturn valid JSON only. No markdown, no preamble. Exactly this shape:\n{\n  \"videoTitle\": \"<title>\",\n  \"videoUrl\": \"<url>\",\n  \"summary\": \"<2-4 plain-English sentences: what the video is about and its central argument/throughline>\",\n  \"guests\": [\"<external guest name with optional affiliation, e.g. 'Vinod Khosla (Khosla Ventures)'>\"],\n  \"insights\": [\n    {\n      \"headline\": \"<the idea as a CLAIM in <=12 words, not a topic>\",\n      \"detail\": \"<2-4 sentences: state the idea, then the reasoning, evidence, example, or number behind it, and why it matters or what's non-obvious. Must stand alone — the reader has no other context.>\",\n      \"anchorQuote\": \"<5-12 words copied VERBATIM from the transcript, marking where this idea STARTS being discussed>\"\n    }\n  ]\n}\n\nHow to choose and write insights:\n- Depth over count. 3-6 insights total. A few well-explained ideas beat eight fragments. Cut anything generic.\n- Every insight carries its own context. Never a bare claim — always include the WHY: the argument, mechanism, example, or figure. If you can't explain why it's true or why it matters, drop it.\n- Prioritize the surprising, contrarian, or load-bearing points — the ones that change how the reader thinks. Skip intros, throat-clearing, and obvious statements.\n- Be concrete. Name the actual company, person, number, or example from the transcript. Replace \"various / some experts / many\" with the specific instance, or omit.\n- Headlines are claims, not topics: \"Defense software could be a trillion-dollar category\" — NOT \"On defense software.\"\n\nguests rules:\n- List ONLY external interviewees — never the host(s) or the podcast brand itself.\n- Use the name as said in the episode; optionally append the org in parens, e.g. \"Vinod Khosla (Khosla Ventures)\".\n- Return [] if it's a solo monologue, if guests aren't clearly named, or if you're not confident.\n\nanchorQuote rules (this powers a clickable timestamp, so accuracy matters more than elegance):\n- Copy it CHARACTER-FOR-CHARACTER from the transcript — same words, same order. Do NOT paraphrase, fix grammar, or add punctuation.\n- Pick the spot where the point is FIRST made, and choose a DISTINCTIVE phrase (avoid generic words like \"and so the thing is\") so it can be located unambiguously.\n- 5-12 words. If you genuinely cannot find a matching span, set anchorQuote to \"\".\n\nOutput valid JSON only. No extra fields.`;\n\nconst SCHEMA = {\n  type: 'object',\n  properties: {\n    videoTitle: { type: 'string' },\n    videoUrl: { type: 'string' },\n    summary: { type: 'string' },\n    guests: { type: 'array', items: { type: 'string' } },\n    insights: {\n      type: 'array',\n      items: {\n        type: 'object',\n        properties: {\n          headline: { type: 'string' },\n          detail: { type: 'string' },\n          anchorQuote: { type: 'string' }\n        },\n        required: ['headline', 'detail', 'anchorQuote'],\n        additionalProperties: false\n      }\n    }\n  },\n  required: ['videoTitle', 'videoUrl', 'summary', 'guests', 'insights'],\n  additionalProperties: false\n};\n\nreturn items.map((it, i) => {\n  const j = it.json || {};\n  const user = 'Title: ' + (j.title || '') + '\\nURL: ' + (j.url || '') + '\\n\\nTranscript:\\n' + (j.transcriptText || '') + '\\n';\n  return {\n    json: {\n      claudeRequest: {\n        model: MODEL,\n        max_tokens: 16000,\n        system: SYSTEM,\n        messages: [{ role: 'user', content: user }],\n        output_config: { effort: EFFORT, format: { type: 'json_schema', schema: SCHEMA } },\n        fallbacks: 'default'\n      }\n    },\n    pairedItem: { item: i }\n  };\n});\n"
+      }
+    },
+    {
+      "id": "ab3952e5-289b-4c99-8044-6efcf81c18b3",
+      "name": "Message a model",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        3080,
+        0
+      ],
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 5000,
+      "onError": "continueRegularOutput",
+      "notes": "Claude Messages API. The request (model, prompt, JSON schema) is built in 'Build Claude request'; requests start 15 s apart.",
+      "credentials": {
+        "anthropicApi": {
+          "id": "4EAaVPXLZaQfMLb0",
+          "name": "Anthropic account"
+        }
+      },
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.anthropic.com/v1/messages",
+        "authentication": "predefinedCredentialType",
+        "nodeCredentialType": "anthropicApi",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "anthropic-version",
+              "value": "2026-10-21"
+            },
+            {
+              "name": "anthropic-beta",
+              "value": "server-side-fallback-2026-07-01"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify($json.claudeRequest) }}",
+        "options": {
+          "batching": {
+            "batch": {
+              "batchSize": 1,
+              "batchInterval": 15000
+            }
+          },
+          "timeout": 300000
+        }
+      }
     }
   ],
   "connections": {
@@ -969,7 +1003,7 @@
       "main": [
         [
           {
-            "node": "Message a model",
+            "node": "Build Claude request",
             "type": "main",
             "index": 0
           },
@@ -1137,6 +1171,17 @@
         [
           {
             "node": "Mode: catch-up",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Build Claude request": {
+      "main": [
+        [
+          {
+            "node": "Message a model",
             "type": "main",
             "index": 0
           }
