@@ -22,7 +22,7 @@ The procedure, the rules and the field reference live in the build kit, one home
 Before building, read `.claude/references/slide-design.md` (rules 27, 33, 41, 43–62) and `.claude/references/client-documents.md`.
 
 Hard limits, whatever the account notes say:
-- Only public facts on slides; facts from the customer's internal documents or SoftServe's CRM may steer the picks and washes, never appear on a slide or in speaker notes.
+- Only public facts on slides; facts from the customer's internal documents or SoftServe's CRM may steer the picks and washes, never appear on a slide or in speaker notes. One exception: the customer's own systems and stack, named where a slide says what agents read or use, cleared by the account owner (`TAILORING.md`, Rules; Alex, 2026-12-03).
 - No project code names, incidents, safety or security findings, deal values or prices; no people's names, and no guessed owner on any label ("Challenge", never "The CTO's challenge").
 - Every reference after "What we hear" uses the six challenges' pictograms and names verbatim, never numbers, and in the challenges' one colour (orange), the customer's starting points included; no second taxonomy; one name per thing across the deck (a fresh reader's terminology pass before delivery; every second name found goes into `base.json` "glossary").
 - One icon per concept: a session type, deliverable or program element that carries an icon takes it from `base.json` "concepts" on every slide that names it; add a concept there, never a one-off icon in a slide's data.
