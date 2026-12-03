@@ -2,7 +2,7 @@
 
 _status: live theme — the discipline of wrapping an AI agent in enforced structure: human-only zones, PR gates, precise workflows, adapters, and local-first context_
 _slug: agent-harness-engineering_
-_updated: 2026-12-02 · 37 insights from 25 episodes · (split from agent-engineering-patterns, 2026-07-11) — ⚠ over budget at 36/30, no clean seam found yet_
+_updated: 2026-12-03 · 38 insights from 26 episodes · (split from agent-engineering-patterns, 2026-07-11) — ⚠ over budget at 36/30, no clean seam found yet_
 
 ## The throughline
 A harness is code wrapped around an agent to make it behave consistently for a specific use case — and every practitioner in this cluster converges on the same core moves. Reserve architecture and UX decisions for humans (Conductor's "slot-free zones," "do not touch if you are an AI" markers — corroborated independently by Tony Fadell on the hardware-product side); force agent output through a review chokepoint before it lands (Conductor's strict PR-first workflow; the Sentry bug-triage harness's investigate-only vs. edit-enabled modes); and be extremely specific — write down the exact workflow, data sources, and allowed tools rather than reaching for a general-purpose assistant. Concrete adapters (Sentry, Linear, GitHub, Vercel) plus a persistent artifact store make investigations reproducible, though this is a choice, not a prerequisite — Gusto's much lighter "memory is just a DB column" stack proves harnesses can be minimal too. Codex-as-local-project-environment extends the same instinct beyond bespoke harnesses: a general-purpose local workspace (files on your machine, computer-use access to real tools) that lets an agent work with richer context, reinforced by a local-first/Obsidian-style memory discipline for privacy and accuracy.
@@ -194,6 +194,10 @@ related: [Mixing models and smart routing controls runaway AI costs](#mixing-mod
 Spawn enforces a high-level constitution describing what the product should be, and couples that with a repository of past decisions and experiment outcomes so agents can reason about 'what to build' and 'how to build it.' Agents save context alongside code and run experiments, measuring user sessions and metrics to decide whether changes improved player experience. This mix of principles-plus-measurement keeps agent-driven changes aligned with long-term goals rather than ad hoc automation.
 — a16z · 2026-12-01 · guest: Jacob · [▶ 9:30](https://www.youtube.com/watch?v=5SLCzk56hb8&t=570) · `pi-5SLCzk56hb8-03`
 
+### Agents create short-term band-aid fixes without long-term context
+Because agents are typically trained to solve discrete evals, they tend to optimize immediate fixes and ignore long-lived architecture consequences, producing code that can break months later. The team combats this with a 'master spec'—a high-level vision and system context that orients agents to the product's longer-term goals—and by keeping humans in the loop as managers who set priorities and review system-level decisions. This highlights that agent orchestration changes engineering work: more systems-level guidance and oversight, less pure low-level coding.
+— Y Combinator · 2026-11-29 · guest: — · [▶ 9:59](https://www.youtube.com/watch?v=2e0fJekCBxk&t=599) · `pi-2e0fJekCBxk-04`
+
 ## Related themes
 - [Agent engineering & production infra](agent-engineering-patterns.md) — parent theme; the broader verification/governance/cost discipline this harness-building cluster sits alongside
 - [Agent delegation, loops & software factories](agent-delegation-and-loops.md) — the sustained-execution patterns that run inside these harnesses
@@ -224,3 +228,4 @@ Spawn enforces a high-level constitution describing what the product should be, 
 - [How I AI — How to build a custom AI harness with Claude SDK (2026-07-08)](../episodes/2026/2026-07-08--howiai--how-to-build-a-custom-ai-harness-with-claude-sdk.md)
 - [Aakash Gupta — Everyone's Using Claude. This PM Tool Does More (2026-07-09)](../episodes/2026/2026-07-09--aakash--everyones-using-claude-this-pm-tool-does-more.md)
 - [a16z — Why AI Could Help Players Build the Next Minecraft? (2026-12-01)](../episodes/2026/2026-12-01--a16z--why-ai-could-help-players-build-the-next-minecraft.md)
+- [Y Combinator — We Built An AI Coworker At YC That You Can Use For Free (2026-11-29)](../episodes/2026/2026-11-29--yc--we-built-an-ai-coworker-at-yc-that-you-can-use-for.md)
