@@ -223,10 +223,17 @@ said 20 lb for the crossfit dumbbells and he used 27.5 lb, a weight the
   in the app harness with a test stack (15-lb plates, +7.5 add-on) and rack,
   ± walked 135 → 142.5 → 150 → … → 127.5, DB fly stepped 35 → 37.5, and
   the page's plan check gave 0 errors on all three days.
+- A pair of dumbbells reads per dumbbell in the app ("2×27.5 lb · 2×12.5
+  kg"), as the engine's render already printed it: on 30.11 the app showed
+  walking lunges as the pair's total, "20 lb", which read like one 20-lb
+  dumbbell (Alex, 2026-12-02). The logged kg of walking lunges stays the
+  pair's total: his 2×27.5 lb that day is 25 kg in the sheet and history.
 
 ## Open questions for Alex
 
 - «Экстензия сидя с гантелью (10 кг)»: which movement exactly (US name)?
-- Walking lunges «15 кг»: total of two dumbbells (assumed) or each?
+- Walking lunges «15 кг» and «10 кг» in Kyiv: total of two dumbbells
+  (assumed) or each? (30.11 in the US was two 27.5-lb dumbbells, logged as
+  the 25 kg total.)
 - Smith weights: plates only (assumed) or with the bar?
 - In the US gym, will he log weights in lb or kg in the notebook?
