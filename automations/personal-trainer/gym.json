@@ -80,7 +80,7 @@
    },
    "equipment": {
     "box": "seen",
-    "med_ball": "seen",
+    "med_ball": "missing",
     "db": "seen",
     "barbell": "seen",
     "plate": "seen",

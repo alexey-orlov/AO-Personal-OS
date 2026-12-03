@@ -135,7 +135,9 @@ Alex trains there from late November 2026 (Alex, 2026-11-23). Researched
   machine is a Hoist (25.11); there is no resistance band (27.11); there is
   a Nautilus Freedom Trainer, two cable stacks on arms that swing up and
   down, its stacks labelled 1.5 kg (~3 lb) per plate, read as the load at
-  the handle [inference], usable for the low-to-high cable fly (27.11). A
+  the handle [inference], usable for the low-to-high cable fly (27.11); there
+  is no wall-ball target (02.12), so `med_ball`, which only wall balls use,
+  is "missing" although the balls exist (a wall ball needs both). A
   plate-loaded 45° incline lever (`incline_press_machine`) is not confirmed:
   on 27.11 Alex swapped to it, used the Matrix chest press, and the lever's
   plate numbers (50/70/70 lb) were far too low for that stack.
@@ -228,6 +230,11 @@ said 20 lb for the crossfit dumbbells and he used 27.5 lb, a weight the
   walking lunges as the pair's total, "20 lb", which read like one 20-lb
   dumbbell (Alex, 2026-12-02). The logged kg of walking lunges stays the
   pair's total: his 2×27.5 lb that day is 25 kg in the sheet and history.
+- Crossfit dumbbell ceilings stay at the Kyiv levels (catalog `max_kg`:
+  walking lunges 15 kg for the pair, step-ups 10 kg per dumbbell), although
+  he did 2×27.5 lb on both on 30.11: free weights stay light for the lower
+  back, and that combo took 11:52 of its 12′ cap (Alex, 2026-12-02). A
+  heavier log is no reason to raise them.
 
 ## Open questions for Alex
 
