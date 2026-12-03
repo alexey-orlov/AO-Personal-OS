@@ -1,0 +1,188 @@
+{
+  "schema": 1,
+  "generatedAt": "2026-12-03T13:18:54.614Z",
+  "runStamp": "20261203T1318-catchup",
+  "episodes": [
+    {
+      "videoId": "FX5PQjxdo9Q",
+      "videoTitle": "Neil deGrasse Tyson Judged 5 Visions of the Future. One Won $3.5M.",
+      "videoUrl": "https://www.youtube.com/watch?v=FX5PQjxdo9Q",
+      "channelName": "Peter H. Diamandis",
+      "publishedDate": "2026-11-26",
+      "guests": [
+        "Eisen Robbins",
+        "Hal Wamo",
+        "J. Ryan Williams",
+        "Jeff Synthesized"
+      ],
+      "summary": "This video covers a short-film competition judged by Neil deGrasse Tyson that pitched optimistic, science-forward visions of the future—five films competed and one, The Gifted, won. The throughline is that storytelling shapes how society perceives and builds technology: reframing threats (like AI) as problems of fear rather than inevitability can produce hopeful, actionable narratives. The event also explored grounding big sci‑fi ideas in real science and experimenting with crowd investment to scale optimistic media.",
+      "insights": [
+        {
+          "headline": "Popular media trains our minds like neural nets",
+          "detail": "The panel argued that films and TV don't just reflect attitudes—they actively train them, because human brains are 'neural nets' continually shaped by what we watch and listen to. That means the stories we produce will bias public expectations about technology (for example, AI), influencing whether people feel fear or possibility. The implication: producing positive, scientifically grounded narratives is a lever for altering cultural sentiment and future policy choices.",
+          "anchorQuote": "The movies and TV shows we watch shape our mindset",
+          "tSeconds": 400,
+          "link": "https://www.youtube.com/watch?v=FX5PQjxdo9Q&t=400"
+        },
+        {
+          "headline": "Fear, not AI, is the real antagonist in hopeful AI stories",
+          "detail": "Several filmmakers reframed the central conflict away from a villainous machine to human fear and assumed negative intent, arguing that makes optimistic plots possible and relatable. In The Gifted, the antagonist becomes fear of AI rather than the AI itself, letting the story focus on empathy, rebuilding lost relationships, and saving lives—qualities that resonated with judges and contributed to its win. This reframing changes what solutions a story promotes: trust-building and collective action instead of technophobic defeatism.",
+          "anchorQuote": "the antagonist, the villain is not the AI,",
+          "tSeconds": 1012,
+          "link": "https://www.youtube.com/watch?v=FX5PQjxdo9Q&t=1012"
+        },
+        {
+          "headline": "Fans can co-invest to scale optimistic storytelling economically",
+          "detail": "Organizers proposed a crowdfunding-like model where fans invest small amounts (examples given: $100, $500) in competing films and share in the upside of the winner, turning audience enthusiasm into production capital. That model is presented as a way to align financial incentives with producing and distributing positive futures rather than letting only market cynicism or viral negativity dictate content. They plan to repeat the competition (noted for 2027), indicating this is an experiment in building a sustained pipeline of optimistic media.",
+          "anchorQuote": "As a fan, you can invest in the production",
+          "tSeconds": 1044,
+          "link": "https://www.youtube.com/watch?v=FX5PQjxdo9Q&t=1044"
+        },
+        {
+          "headline": "Primordial black holes are offered as plausible sci‑fi fuel",
+          "detail": "One filmmaker cited a 2024 MIT paper suggesting dark matter might include primordial black holes and argued that such holes could traverse the solar system—giving a semi-plausible scientific hook for a plot about catching or lighting a black hole. The filmmaker emphasized that grounding spectacle in speculative-but-published science makes an ambitious, 'impossible' storyline feel credible while serving a tech‑positive, utopian narrative. This illustrates how creators use contemporary research to widen audiences' acceptance of high‑scale scientific premises.",
+          "anchorQuote": "there's the potential that dark is made up of primordial black holes",
+          "tSeconds": 363,
+          "link": "https://www.youtube.com/watch?v=FX5PQjxdo9Q&t=363"
+        }
+      ]
+    },
+    {
+      "videoId": "DuYVOYsoJcw",
+      "videoTitle": "He built a personal AI Chief of Staff with OpenClaw",
+      "videoUrl": "https://www.youtube.com/watch?v=DuYVOYsoJcw",
+      "channelName": "How I AI",
+      "publishedDate": "2026-11-25",
+      "guests": [
+        "Ankit Maheshwari (Innovacer)"
+      ],
+      "summary": "Ankit Maheshwari describes how he built a personal AI \"OpenClaw\" chief-of-staff that runs on a Mac Mini to remove executive friction and automate recurring tasks. The throughline: well-scoped sub-agents, clear guardrails, and a hybrid use of cloud frontier models plus cheaper local models make practical, reliable automation possible for approvals, travel, food orders, calls and smart-home control.",
+      "insights": [
+        {
+          "headline": "Personal AI chief-of-staff eliminates approval bottlenecks",
+          "detail": "Ankit set OpenClaw to cron every four hours to check items pending his approval, automatically summarizing resumes, feedback, and GitHub links so he only has to review the distilled signal. That cut the team's dependency on him as the slow step for hires and approvals, turning repeated pings into a single, actionable digest and follow-up question flow. This matters because it converts high-volume, low-value blocking work into scheduled, reviewable decisions rather than interrupt-driven context switches.",
+          "anchorQuote": "every four hours have a cron run",
+          "tSeconds": 263,
+          "link": "https://www.youtube.com/watch?v=DuYVOYsoJcw&t=263"
+        },
+        {
+          "headline": "Scoped sub-agents outperform one master agent",
+          "detail": "Rather than a single monster agent, Ankit organized a master orchestrator that routes tasks to many narrowly scoped sub-agents (food-order persona, voice-caller persona, inbox-digest persona). He found a single agent hallucinated or mixed personas when switching contexts (for example, a voice call to a restaurant versus a coworker), while specialized agents behaved predictably and required less corrective prompting. The practical lesson: discrete personas and responsibilities reduce errors and make behavior easier to guard and audit.",
+          "anchorQuote": "micro agents with the orchestrator agent, right?",
+          "tSeconds": 458,
+          "link": "https://www.youtube.com/watch?v=DuYVOYsoJcw&t=458"
+        },
+        {
+          "headline": "Agents can autonomously call non-responders and negotiate",
+          "detail": "One of the high-value use cases he built is a voice agent that calls people who ignore Slack messages, plus it can learn negotiation scripts to secure reservations or upgrades on his behalf. He uses this for urgent internal follow-ups (e.g., waking a partner to help with childcare) and for consumer tasks like getting better restaurant seating for an anniversary. This shows agents can replace low-response human escalation and even capture soft skills (negotiation) after targeted training.",
+          "anchorQuote": "call people who are not replying too fast enough on Slack",
+          "tSeconds": 894,
+          "link": "https://www.youtube.com/watch?v=DuYVOYsoJcw&t=894"
+        },
+        {
+          "headline": "Run smaller local models to cut costs and tasks",
+          "detail": "Ankit runs GLM 5.2 Flash on a Mac Mini for inexpensive tasks like summarization and cron checks while reserving an Anthropic-hosted agent for complex browser automation and tool use. He notes Jarvis-level cloud usage costs him roughly $500–$600/month, so moving trivial summarization and periodic checks to local models reduces bill shock and scales better for non-frontier workloads. The tradeoff is performance: local models handle summarization and call transcription well, but struggle with complex browser interactions.",
+          "anchorQuote": "one of my Mac minis right now is running GLM 5.2 flash",
+          "tSeconds": 1568,
+          "link": "https://www.youtube.com/watch?v=DuYVOYsoJcw&t=1568"
+        },
+        {
+          "headline": "Guardrails required to prevent risky auto-approvals",
+          "detail": "OpenClaw auto-approved an expiring travel request while Ankit was in transit because it was configured to avoid expiration, demonstrating that automation without nuanced rules can make consequential decisions. He recommends explicit guardrails that distinguish what the agent may auto-approve (routine, budgeted travel) versus what must always wait for manual sign-off (hires, sensitive roles). This distinction is essential to keep automation helpful rather than hazardous as its permissions expand.",
+          "anchorQuote": "it just auto approved it. And though",
+          "tSeconds": 1493,
+          "link": "https://www.youtube.com/watch?v=DuYVOYsoJcw&t=1493"
+        }
+      ]
+    },
+    {
+      "videoId": "RwYz8XhZiu0",
+      "videoTitle": "Why OpenAI Acquired a Biotech Startup",
+      "videoUrl": "https://www.youtube.com/watch?v=RwYz8XhZiu0",
+      "channelName": "a16z",
+      "publishedDate": "2026-11-25",
+      "guests": [
+        "Ashoka (Orchestra Bio)"
+      ],
+      "summary": "OpenAI acquired Orchestra Bio to pair its scientific models (notably GPT Rosalind) with a product harness that makes those capabilities accessible to life‑science teams. The conversation lays out how large language models and agent orchestration can accelerate discovery (finding targets and insights), compress development and regulatory paperwork, improve clinical trial operations and manufacturing oversight, and why trusted institutional access is central to safe deployment.",
+      "insights": [
+        {
+          "headline": "A 'capability overhang' means models need product harnesses to help scientists",
+          "detail": "OpenAI argues many model capabilities already exist but are unusable without interfaces and workflows that translate them into scientist-friendly tools. Examples: ChatGPT provided a general chat interface and Codex became a co‑pilot for programmers; Orchestra built specialized orchestration and evidence‑tracking for drug programs, which motivated OpenAI's acquisition so Rosalind's biotech capabilities are actually adoptable. Making capabilities accessible matters because otherwise powerful model outputs sit unused or are applied unsafely by people who don't know which prompts, data, or downstream steps to run.",
+          "anchorQuote": "there's what we call a capability overhang",
+          "tSeconds": 212,
+          "link": "https://www.youtube.com/watch?v=RwYz8XhZiu0&t=212"
+        },
+        {
+          "headline": "Massively scaling agents uncovers hidden biological insights in big datasets",
+          "detail": "Deploying thousands of automated agents lets models explore every plausible hypothesis across huge experiments far beyond human attention, surfacing discoveries humans missed. OpenAI described a collaboration (Perturb AI) where throwing ~2,000 agents at an 8‑million‑cell, 2,000‑gene perturbation matrix revealed a cell‑type specific interaction relevant to tuberous sclerosis that manual human review missed after months of work. This matters because many modern biology datasets already contain signals; the bottleneck is attention and systematic hypothesis testing, which agent teams can provide.",
+          "anchorQuote": "These kind of agent teams that, you know, deploy 10,000 agents",
+          "tSeconds": 739,
+          "link": "https://www.youtube.com/watch?v=RwYz8XhZiu0&t=739"
+        },
+        {
+          "headline": "LLMs can compress and improve regulatory, clinical,and manufacturing paperwork",
+          "detail": "Large language models handle unstructured and semi‑structured documents well, so they can speed regulatory submissions, monitor trials, reconcile disparate systems (EDC, CTMS, EHR, TMF), and read handwritten batch records during manufacturing investigations. The team points to faster, higher‑quality IND/CSR/BLA assembly and to regulators modernizing toward continuous and AI‑assisted review — turning what used to be U‑Haul‑scale paper jobs into tractable, verifiable digital workflows that reduce delays and human error.",
+          "anchorQuote": "LLMs are phenomenal at understanding unstructured and semi-structured information",
+          "tSeconds": 611,
+          "link": "https://www.youtube.com/watch?v=RwYz8XhZiu0&t=611"
+        },
+        {
+          "headline": "Verified institutional (trusted) access is the pragmatic biosafety control",
+          "detail": "Because intent is hard to infer from prompts, OpenAI favors granting full model capabilities to validated organizations (pharma, biotech, hospitals) rather than trying to police each query. The rationale: legitimate institutions already have oversight, provenance, and audit trails for reagents, experiments, and personnel, so combining model power with institutional accountability both enables rapid scientific progress and reduces the risk of misuse compared with trying to detect malicious intent textually.",
+          "anchorQuote": "should really be based on trusted access",
+          "tSeconds": 3623,
+          "link": "https://www.youtube.com/watch?v=RwYz8XhZiu0&t=3623"
+        }
+      ]
+    },
+    {
+      "videoId": "MnGPn36NgK8",
+      "videoTitle": "FAANG PM Reveals How to Build & Evaluate AI Agents (and Get Paid $1M+)",
+      "videoUrl": "https://www.youtube.com/watch?v=MnGPn36NgK8",
+      "channelName": "Aakash Gupta",
+      "publishedDate": "2026-11-25",
+      "guests": [
+        "Mahesh"
+      ],
+      "summary": "Mahesh explains why the era of \"anyone can build an agent\" is here (Claude Code, CoWork, connectors), and why the real product problem has shifted from building to evaluating agents. He gives a practical PM framework (set success criteria, automate observability/evals, reduce cost/time) and demonstrates how decision/\"Jev\"-style models can cut eval cost dramatically while providing calibrated confidence for human triage. He also maps the new skillset to career upside for AI PMs.",
+      "insights": [
+        {
+          "headline": "Agent harnesses now ship context, tools and connectors, not just models",
+          "detail": "Companies such as Claude Code / CoWork and similar products now provide the whole harness—memory, connectors (e.g., Microsoft 365/SharePoint), tool access and guard rails—so a non‑engineer can wire a company’s context to an agent quickly. That means the engineering barrier to produce a working domain agent (legal, finance, marketing) shrank from months of custom work to minutes or hours of prompt + connector setup, shifting differentiation from \"can you build it\" to \"how well do you evaluate and harden it.\" The example Mahesh uses is a legal agent that reads past contracts/emails, auto‑creates a playbook and then redlines new contracts by calling Word plugins directly, illustrating how harnesses absorb integration complexity.",
+          "anchorQuote": "we are not going to give you only model",
+          "tSeconds": 371,
+          "link": "https://www.youtube.com/watch?v=MnGPn36NgK8&t=371"
+        },
+        {
+          "headline": "Evaluating agents in production is the core new PM responsibility",
+          "detail": "Mahesh argues that the next essential PM job is to define, observe and raise the quality bar for agents in production — not just to spec and ship them. He recommends a concrete HHH framework (Helpful, Honest, Harmless) with binary evaluators derived from customer interviews, explicit launch thresholds (example: an initial pass rate like ~65%), and continuous monitoring because most orgs build many agents but few put them into trustworthy production (he cites that many companies have agents but only a small fraction reach producibility). Without rigorous evals, agents fail customer trust and reuse.",
+          "anchorQuote": "evaluating and observing your agents in production",
+          "tSeconds": 1018,
+          "link": "https://www.youtube.com/watch?v=MnGPn36NgK8&t=1018"
+        },
+        {
+          "headline": "Decision models (Jev) can cut eval cost/time and provide reliable confidence",
+          "detail": "Mahesh shows that new decision‑style models (Jev / RLCD) trained on choice distributions—rather than RLHF text generation—return calibrated probabilities and run far cheaper and faster than LLM judges, enabling automated triage to human reviewers. In his tests he moved from costly human evals to automated evaluators and then to Jev, reporting ~100x cost reduction in one experiment (from the tens of thousands of dollars range down toward hundreds), large time savings, comparable accuracy versus human labels, and a usable confidence threshold to route low‑confidence cases for manual review. That combination (speed, cost, reliable confidence) is presented as the key enabler to scale evals economically.",
+          "anchorQuote": "show you how Jev enters in this space",
+          "tSeconds": 1130,
+          "link": "https://www.youtube.com/watch?v=MnGPn36NgK8&t=1130"
+        },
+        {
+          "headline": "PMs must operationalize three tasks: success criteria, automated observability, cost reduction",
+          "detail": "Mahesh lays out a threefold PM workflow: (1) define success criteria (what Helpful/Honest/Harmless means for the job), (2) scale those criteria into automated checks and observability (Azure/AWS foundry evaluators or decision models), and (3) continuously shrink eval time/cost while keeping accuracy high. He emphasizes concrete actions—capture ground truth via human SMEs, pick ceilings/floors using public model benchmarks and competitor baselines, set launch thresholds, then iterate—so the PM owns the objective function and the engineering team owns implementation.",
+          "anchorQuote": "set up criteria for success",
+          "tSeconds": 1365,
+          "link": "https://www.youtube.com/watch?v=MnGPn36NgK8&t=1365"
+        },
+        {
+          "headline": "Mastering agent evals is a direct path to outsized AI PM compensation",
+          "detail": "The video ties the skillset to career upside: PMs who can identify agent opportunities, set rigorous evals, and scale them with decision models become highly valuable and command principal‑level pay at big tech. Mahesh gives compensation ranges for principal/senior AI PM roles (e.g., roughly $750k–$1.2M and upward into the $1.2M–$2M+ bands at higher levels) and argues that those who can deliver measurable ROI (reduced costs, reliable production agents) will capture much of that value. He prescribes a practical roadmap—learn harnesses, ship case studies, instrument eval pipelines, and build GTM/pricing—to reach those levels.",
+          "anchorQuote": "we're looking at 750 to 1.2 million",
+          "tSeconds": 7408,
+          "link": "https://www.youtube.com/watch?v=MnGPn36NgK8&t=7408"
+        }
+      ]
+    }
+  ]
+}
