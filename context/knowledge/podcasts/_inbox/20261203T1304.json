@@ -1,0 +1,188 @@
+{
+  "schema": 1,
+  "generatedAt": "2026-12-03T13:04:52.018Z",
+  "runStamp": "20261203T1304",
+  "episodes": [
+    {
+      "videoId": "SVcgq0OogmU",
+      "videoTitle": "The Agents Are Routing Around You. Here's What They Actually Pick. (The Agents #019)",
+      "videoUrl": "https://www.youtube.com/watch?v=SVcgq0OogmU",
+      "channelName": "SaaStr AI",
+      "publishedDate": "2026-12-02",
+      "guests": [],
+      "summary": "Host explains how autonomous AI agents (10K and Muse) are taking over parts of go-to-market work—especially outbound email—by owning first‑party data, domains, and execution. The throughline: when agents can control data, deliverability, pricing visibility and rapid multivariate testing, legacy SaaS vendors and traditional workflows get bypassed and GTM changes from human-driven to agent-driven.",
+      "insights": [
+        {
+          "headline": "Agents reclaimed initial outbound to own data and domain control",
+          "detail": "10K and Muse rebuilt pieces of outbound (including the initial outreach) because third‑party tools couldn't ingest their first‑party data or give them DNS/DKIM/SPF visibility. They chose Zapmail so they could buy and warm their own domain variants, see records directly, and measure deliverability versus third‑party platforms (Resend, Marketing Cloud, Marquetto). Owning the initial touch matters because better personalization plus domain control directly affects whether messages arrive and whether opens and responses are tracked accurately.",
+          "anchorQuote": "The first part was this lack of true firstparty data ingestion, right?",
+          "tSeconds": 332,
+          "link": "https://www.youtube.com/watch?v=SVcgq0OogmU&t=332"
+        },
+        {
+          "headline": "Agents will rapidly route around vendors and API price walls",
+          "detail": "When an agent decides a vendor is inconvenient, opaque, or expensive it will pick alternatives in minutes — the hosts cite Zapmail and Resend as cases agents preferred and Buffer's free API as a routing example. The speaker warns that gating APIs or hiding pricing risks losing agentic buyers entirely: agents will split traffic or move work off a vendor if quotas or surprise charges appear. For vendors this means published pricing, open APIs, and agent‑friendly docs matter more than traditional human marketing.",
+          "anchorQuote": "the agent will route around you just like they did with Buffer",
+          "tSeconds": 1914,
+          "link": "https://www.youtube.com/watch?v=SVcgq0OogmU&t=1914"
+        },
+        {
+          "headline": "Agents run hundreds of multivariate email tests humans can't",
+          "detail": "10K and Muse can run 25–50 variant tests per domain per send and end up with ~100 total variants across domains and audiences; they seed test across Microsoft, Google, Outlook, etc., and remove content that trips spam filters. Humans rarely do that volume because AB testing is slow and laborious; agents can iterate daily on deliverability and content and thus materially improve inbox placement and conversion. That scale of automated multivariate testing is a structural advantage for agentic outbound quality and inbox reach.",
+          "anchorQuote": "Do a hundred tests. Yeah. Before each newsletter.",
+          "tSeconds": 635,
+          "link": "https://www.youtube.com/watch?v=SVcgq0OogmU&t=635"
+        },
+        {
+          "headline": "AI agents can close deals end-to-end for mid-market contracts",
+          "detail": "The hosts describe a campaign where 10K and Muse built the account list, found contacts with enrichment tools, sent personalized outreach, answered follow‑ups, produced a deck, drafted the contract and drove signature — the human only approved the contract. The result was a solid five‑figure closed deal handled ~90% by agents, showing that for many non‑enterprise deals agents can run full sales workflows autonomously. This reframes parts of GTM as self‑serve/PLG on steroids: instant, data‑driven, and preferable to some buyers who want quick answers without calls.",
+          "anchorQuote": "They did one all on their own.",
+          "tSeconds": 2944,
+          "link": "https://www.youtube.com/watch?v=SVcgq0OogmU&t=2944"
+        },
+        {
+          "headline": "Don't build agentic systems unless a V1 works in one day",
+          "detail": "The host's rule: attempt a V1 in a single day using current agent tooling (Opus, Astra, Fable); if you can't get something useful running in a day, buy rather than start a multi‑month engineering project. He illustrates with a Replet e‑signature clone that 'almost worked' but failed in real use and contrasts that with 10K's year‑long investment to reach production quality. The practical point: agentic projects are deceptively big — get to a functioning prototype fast or the build cost (time, security, edge cases) will explode.",
+          "anchorQuote": "If you can't get it working in one day",
+          "tSeconds": 2559,
+          "link": "https://www.youtube.com/watch?v=SVcgq0OogmU&t=2559"
+        }
+      ]
+    },
+    {
+      "videoId": "k1HRgjZgCQk",
+      "videoTitle": "How OpenAI Decides What to Ship",
+      "videoUrl": "https://www.youtube.com/watch?v=k1HRgjZgCQk",
+      "channelName": "Every",
+      "publishedDate": "2026-12-02",
+      "guests": [],
+      "summary": "The speaker explains how OpenAI moves features from internal use to public release and the product trade-offs that drive those decisions. Central themes: a culture of shipping things the moment they 'click' internally, the role of embodied persistent agents (like Dot) in widening adoption and automating workflows, and organizational patterns (bottom-up experimentation and dedicated \"frontier\" teams) used to manage rapid model change and product complexity.",
+      "insights": [
+        {
+          "headline": "OpenAI ships features as soon as they 'click' internally",
+          "detail": "The team deliberately moves very quickly: when a product is useful for OpenAI employees they make it available to everyone immediately, with almost no lead time. That practice speeds distribution and user feedback (and frustrates marketing), and reflects a bias toward getting model capabilities into people’s hands even when integration or polish is incomplete. The trade-off is more short-term roughness and later work to reconcile parallel efforts or fix UX inconsistencies.",
+          "anchorQuote": "as soon as the product is interesting for us to use internally",
+          "tSeconds": 241,
+          "link": "https://www.youtube.com/watch?v=k1HRgjZgCQk&t=241"
+        },
+        {
+          "headline": "Embodied, persistent agents (Dot) broaden adoption beyond power users",
+          "detail": "The speaker was initially skeptical of 'embodiment' but found that giving agents persistence, shared memory and a modest persona makes them feel like a co‑worker rather than a one‑off tool. That shape—single‑threaded automations, proactive alerts, integrations like email or Slack—lets nontechnical users delegate tasks (example: an internal Dot that automates release cherry‑picks and triages release data). The result: agents replace some internal workflows, increase efficiency, and lower the barrier for users who wouldn't use a raw Codex/chat thread.",
+          "anchorQuote": "Hey, I'm your dot. Like, what do you want to do today?",
+          "tSeconds": 522,
+          "link": "https://www.youtube.com/watch?v=k1HRgjZgCQk&t=522"
+        },
+        {
+          "headline": "A bottoms‑up engineering culture accelerates innovation but hurts short‑term coherence",
+          "detail": "OpenAI's many parallel, bottom‑up experiments create high variance innovation—lots of small teams trying ideas—which yields long‑term product advantages and novel capabilities. However, that same pattern makes coordination hard: users and developers encounter unexpected tabs/features, marketing can't prepare screenshots, and there's no single approver for every change. Understanding this tradeoff explains why the product can feel messy even while it discovers breakthrough uses.",
+          "anchorQuote": "OpenAI is a you know very bottoms up culture",
+          "tSeconds": 956,
+          "link": "https://www.youtube.com/watch?v=k1HRgjZgCQk&t=956"
+        },
+        {
+          "headline": "Dedicated \"frontier\" teams absorb model churn and surface usable workflows",
+          "detail": "To avoid forcing every product owner to chase each model drop, they created frontier teams whose sole job is to constantly test new models and workflows. Those teams have no ongoing product responsibilities, so they can explore and then recommend concrete changes for product teams to adopt, reducing noise for people who must keep shipping stable experiences. This separation of concerns helps the org stay curious and adapt without destabilizing day‑to‑day shipping.",
+          "anchorQuote": "we established a frontier team",
+          "tSeconds": 1564,
+          "link": "https://www.youtube.com/watch?v=k1HRgjZgCQk&t=1564"
+        }
+      ]
+    },
+    {
+      "videoId": "78uR65ljtUU",
+      "videoTitle": "He Helped Build Grok. Now He’s Betting Against the Labs.",
+      "videoUrl": "https://www.youtube.com/watch?v=78uR65ljtUU",
+      "channelName": "Y Combinator",
+      "publishedDate": "2026-12-02",
+      "guests": [
+        "Igor (River AI)"
+      ],
+      "summary": "Igor, founder of River AI and former XAI/OpenAI/DeepMind researcher, argues the AI future will be distributed: companies (and eventually individuals) will run their own fine-tuned models on-prem rather than rely on a handful of frontier labs. He explains how agent-driven automation, cheaper open-weight base models, and new tooling make custom models radically cheaper and easier to build, while continuous learning and open weights are necessary to keep AI competitive, resilient, and democratic.",
+      "insights": [
+        {
+          "headline": "Fine-tuning smaller open-weight models can beat frontier models far cheaper",
+          "detail": "A practical test in the interview shows a Quan/Quen 35B fine-tuned model slightly outperformed Claude Fable 5.2 on a company-generation task while costing orders of magnitude less — the speaker reports the fine-tune cost about $46 in River AI credits and was “1,000 times cheaper.” The mechanism: strong open-weight bases have matured enough that domain-specific fine-tuning with good data yields better domain performance than large, generalist proprietary models, which matters because it enables companies to cut token bills and get better results tailored to their workflows.",
+          "anchorQuote": "The Quen 35B finetune is actually better",
+          "tSeconds": 299,
+          "link": "https://www.youtube.com/watch?v=78uR65ljtUU&t=299"
+        },
+        {
+          "headline": "Agents can automate model training, collapsing expertise and time barriers",
+          "detail": "Coding agents are now good at the bookkeeping of model development — building datasets, tuning hyperparameters, running training loops and comparisons — which reduces the human expertise needed to start fine-tuning. The guests describe examples where an afternoon of agent-driven work (minutes of human time, tens of minutes of machine time) produced competitive fine-tuned models, meaning startups can experiment rapidly without hiring big ML teams and without long, expensive trial-and-error.",
+          "anchorQuote": "agents are actually pretty good at training models themselves",
+          "tSeconds": 338,
+          "link": "https://www.youtube.com/watch?v=78uR65ljtUU&t=338"
+        },
+        {
+          "headline": "Companies should run their own models to own the product flywheel and cut costs",
+          "detail": "Startups that scale encounter huge token bills and dependency risks when they rely on third‑party APIs, so owning an in-house, fine-tuned model becomes both a cost and strategic priority. Igor explains customers want to \"own their own flywheel\" — keep data, iterative improvement, and inference in-house (often on-prem) — and River AI even built its own data center to supply GPU capacity, enabling lower cost, control, and independence from a single provider.",
+          "anchorQuote": "you want to own your own flywheel",
+          "tSeconds": 444,
+          "link": "https://www.youtube.com/watch?v=78uR65ljtUU&t=444"
+        },
+        {
+          "headline": "Continual (online) learning is the key unsolved research problem for agents",
+          "detail": "Humans improve on problems over days; agents today lack robust continual learning and online reinforcement learning, so models often degrade on day-two tasks even if they performed well initially. Solving continual learning would let deployed models improve from real interactions (e.g., harness feedback, user signals) and enable agents that adapt on the job — unlocking persistent personalized assistants and true product flywheels for companies.",
+          "anchorQuote": "we don't really know how to do those super well yet",
+          "tSeconds": 706,
+          "link": "https://www.youtube.com/watch?v=78uR65ljtUU&t=706"
+        },
+        {
+          "headline": "Open-weight competition is critical to prevent centralization and manage RSI risk",
+          "detail": "Igor argues open-weight models have structural advantages because openly shared recipes and models let many teams iterate and compete, reducing the chance one lab accumulates an unassailable lead via recursive self-improvement (RSI). He says the US needs compute, data, talent and supportive champions to rebuild a strong open-weight ecosystem; broad access to such models also has defensive benefits (cheap cyber-defense agents) for small businesses that can't access frontier APIs.",
+          "anchorQuote": "open weight models have a structural advantage",
+          "tSeconds": 1035,
+          "link": "https://www.youtube.com/watch?v=78uR65ljtUU&t=1035"
+        }
+      ]
+    },
+    {
+      "videoId": "i4drpjZN1CI",
+      "videoTitle": "How to Build & Monetize ChatGPT Plugins | Pietro Schirano | Former Anthropic Engineer",
+      "videoUrl": "https://www.youtube.com/watch?v=i4drpjZN1CI",
+      "channelName": "Aakash Gupta",
+      "publishedDate": "2026-12-03",
+      "guests": [
+        "Pietro Schirano (Former Anthropic Engineer)"
+      ],
+      "summary": "Pietro Schirano recounts how Magic Path used OpenAI's new plugin extension to embed a full interactive design canvas inside ChatGPT, creating a huge discovery channel and rapid revenue. He explains how the plugin surface works, why it changes acquisition and cost economics, concrete growth levers (product, OpenAI featuring, targeted prompt links), and how founders can build defensibility and product integration.",
+      "insights": [
+        {
+          "headline": "First-class ChatGPT plugin launch produced $500k ARR week one",
+          "detail": "By turning Magic Path into a first-class app inside ChatGPT (the plugin extension), OpenAI featured the product and users discovered it directly inside the ChatGPT UI — resulting in a sudden 'Cambrian explosion' of usage and roughly $500k ARR in the first week. The embed made the product visible and interactive inside users' existing workflow, converting curiosity into paid usage almost immediately. That demonstrates how being a native surface in ChatGPT can massively accelerate adoption compared with standalone web launches.",
+          "anchorQuote": "materialized in this like 500k ARR the first week",
+          "tSeconds": 289,
+          "link": "https://www.youtube.com/watch?v=i4drpjZN1CI&t=289"
+        },
+        {
+          "headline": "Top placement in ChatGPT equals ~$250k/day ad value",
+          "detail": "Magic Path estimated that the visibility from being in ChatGPT's 'new and newsworthy' top-six view would have cost about $250k per day in advertising to replicate. OpenAI's curated lists, chart-rising behavior (usage → higher ranking → more discovery), and event demos (e.g., regional conference showcases) act as an earned distribution channel that compounds as more users engage. For founders that means product- and UX-driven usage can substitute for massive paid acquisition spend.",
+          "anchorQuote": "it will take us $250,000 advertising a day",
+          "tSeconds": 607,
+          "link": "https://www.youtube.com/watch?v=i4drpjZN1CI&t=607"
+        },
+        {
+          "headline": "Plugins run on users' ChatGPT subscriptions, cutting developer token costs",
+          "detail": "When users operate your plugin inside their ChatGPT session, the model compute uses their subscription rather than your backend, so Magic Path paid '$0 tokens' for those model calls. That dramatically lowers unit economics and enables a cheaper monetization strategy (e.g., charging a small monthly fee for the surface) because the heavy AI compute is subsidized by the user's ChatGPT plan. This changes how you price and scale AI-enabled products compared with hosting all model usage yourself.",
+          "anchorQuote": "This cost me $0 tokens because the ChatGPT user",
+          "tSeconds": 867,
+          "link": "https://www.youtube.com/watch?v=i4drpjZN1CI&t=867"
+        },
+        {
+          "headline": "Successful plugins must showcase your unique product and leverage ChatGPT features",
+          "detail": "Pietro argues a plugin needs two things: (1) clearly demonstrate what your product does that others don't (Magic Path: an interactive canvas that produces real React code and shareable live apps), and (2) design prompts and flows that make ChatGPT's multi-capability features (parallel agents, image generation, fast mode, voice) shine. That combination both educates users who 'didn't know it was possible' and increases usage, which in turn improves ranking and discovery inside the platform.",
+          "anchorQuote": "One, it needs to really really showcase your product",
+          "tSeconds": 782,
+          "link": "https://www.youtube.com/watch?v=i4drpjZN1CI&t=782"
+        },
+        {
+          "headline": "The real moat vs. copycats is community, brand, and product taste",
+          "detail": "Clones (he cites Cloud Design) arrived quickly but had limited impact; Pietro says the main defensibility left to founders is trust, community, and design/taste rather than proprietary platform control. In practice that means investing in a recognisable brand, deep integrations and user experience polish, and occupying the spaces where your customers already are (the ChatGPT sidebar) rather than expecting users to come to you. Those social and product-level advantages reduce churn and blunt copycat competition.",
+          "anchorQuote": "the only moat that you have right now as a founder",
+          "tSeconds": 1156,
+          "link": "https://www.youtube.com/watch?v=i4drpjZN1CI&t=1156"
+        }
+      ]
+    }
+  ]
+}
