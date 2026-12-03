@@ -261,7 +261,11 @@ counts and the scaffolding, not the essence" and used internal vocabulary
   them. A link names where it goes, never the mechanics of the page it opens (*with
   filters*, *searchable*, *interactive*). Before shipping a heading or a link, ask what the
   reader learns from it that the elements around it don't already say. If nothing, cut it,
-  and where a site has a checker, assert it there.
+  and where a site has a checker, assert it there. The same test holds for every line of copy
+  or narration: a list of categories the picture already shows, or a remark that the work is
+  complex, tells the reader nothing; open on the problem they recognise, in the words our deck
+  already uses for it (Alex, 2026-12-02, on a use-case video that opened by naming product
+  categories "like in a textbook").
 - Name the readers before drafting (for the Oracle site: an Oracle rep opening the page
   live on a call, and an enterprise buyer on Oracle), and write every headline and lead
   from their seat: the job it does and the outcome, in their words. A count, a taxonomy
