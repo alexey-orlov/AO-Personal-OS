@@ -3181,8 +3181,73 @@
     "finish": "11:52"
    },
    "warmup_summary": "Бок. планка с поворотом 2x15 → Dog birds 2x15"
+  },
+  {
+   "date": "2026-12-02",
+   "body_weight": null,
+   "strength": [
+    {
+     "name": "Отведение на ягодицы (Hoist)",
+     "sets": 3,
+     "reps": "15",
+     "w_start": 54.4,
+     "w_end": 54.4,
+     "category": "Glutes"
+    },
+    {
+     "name": "Сгиб. голени",
+     "sets": 3,
+     "reps": "12",
+     "w_start": 43.1,
+     "w_end": 45.4,
+     "category": "Legs"
+    },
+    {
+     "name": "Разгиб. голени",
+     "sets": 3,
+     "reps": "10",
+     "w_start": 74.8,
+     "w_end": 74.8,
+     "category": "Legs"
+    },
+    {
+     "name": "Жим сидя на плечи в Смитт",
+     "sets": 3,
+     "reps": "10-10-8",
+     "w_start": 31.8,
+     "w_end": 31.8,
+     "category": "Shoulders"
+    }
+   ],
+   "warmup": [
+    {
+     "name": "Бок. планка с поворотом",
+     "sets": 2,
+     "reps": "15",
+     "w_start": null,
+     "w_end": null
+    },
+    {
+     "name": "Ягодичный мост на каждую ногу",
+     "sets": 2,
+     "reps": "15",
+     "w_start": null,
+     "w_end": null
+    },
+    {
+     "name": "Dog birds",
+     "sets": 2,
+     "reps": "15",
+     "w_start": null,
+     "w_end": null
+    }
+   ],
+   "crossfit": {
+    "items": []
+   },
+   "warmup_summary": "Бок. планка с поворотом 2x15 → Ягодичный мост на каждую ногу 2x15 → Dog birds 2x15"
   }
  ],
  "source": "My training sheet (connector grid)",
- "synced_at": "2026-12-03T00:00:53"
+ "synced_at": "2026-12-03T05:42:34"
 }

@@ -1,0 +1,252 @@
+{
+ "crossfit": {
+  "cap_min": 12,
+  "format": "rounds",
+  "items": [
+   {
+    "id": "box_jumps",
+    "reps": 10
+   },
+   {
+    "id": "sit_ups",
+    "reps": 15
+   },
+   {
+    "fallback": "walking_lunges",
+    "id": "goblet_squat",
+    "kg": 16,
+    "lb": 35,
+    "reps": 20
+   },
+   {
+    "id": "thrusters",
+    "kg": 6,
+    "lb": 14,
+    "reps": 15,
+    "swapped_from": {
+     "equipment": "wall_target",
+     "fallback": "thrusters",
+     "id": "wall_ball",
+     "kg": 6,
+     "lb": 14,
+     "reps": 15
+    }
+   }
+  ],
+  "rounds": 3
+ },
+ "date": "2026-12-02",
+ "day": "legs",
+ "note": "Wrist hurts, so no burpees or push-ups. Stop any move that tweaks it.",
+ "overrides": {
+  "crossfit": "Wrist pain: dropped row_erg and dips because their fallbacks (burpees, push-ups) load the wrist. Used box jumps as the cardio/plyo piece, plus sit-ups and two leg movements. Pull-ups, plank drag and HSPU skipped to spare the wrist.",
+  "warmup": "Kept the draft: bird dog replaces plank shoulder taps to ease wrist load."
+ },
+ "pre": {
+  "cleared": [],
+  "pain": [
+   "wrist"
+  ],
+  "readiness": "normal",
+  "time_min": null
+ },
+ "strength": [
+  {
+   "action": "hold",
+   "id": "hip_abduction",
+   "kg": [
+    54.4,
+    54.4,
+    54.4
+   ],
+   "lb": [
+    120,
+    120,
+    120
+   ],
+   "reps": "15",
+   "sets": 3,
+   "step_lb": 10,
+   "why": "в прошлый раз было тяжело — держим вес"
+  },
+  {
+   "action": "close_ramp",
+   "id": "leg_curl",
+   "kg": [
+    43.1,
+    45.4,
+    45.4
+   ],
+   "lb": [
+    95,
+    100,
+    100
+   ],
+   "reps": "10-12",
+   "sets": 3,
+   "step_lb": 5,
+   "why": "1-й подход подтягиваем к рабочему весу"
+  },
+  {
+   "action": "close_ramp",
+   "id": "leg_extension",
+   "kg": [
+    43.1,
+    45.4,
+    45.4
+   ],
+   "lb": [
+    95,
+    100,
+    100
+   ],
+   "reps": "10-12",
+   "sets": 3,
+   "step_lb": 5,
+   "why": "1-й подход подтягиваем к рабочему весу"
+  },
+  {
+   "action": "close_ramp",
+   "id": "smith_shoulder_press",
+   "kg": [
+    27.2,
+    27.2,
+    27.2
+   ],
+   "lb": [
+    60,
+    60,
+    60
+   ],
+   "reps": "10",
+   "sets": 3,
+   "step_lb": 10,
+   "why": "1-й подход подтягиваем к рабочему весу"
+  }
+ ],
+ "warmup": [
+  {
+   "id": "side_plank_rotation",
+   "reps": 15,
+   "sets": 2
+  },
+  {
+   "id": "glute_bridge_single",
+   "reps": 15,
+   "sets": 2
+  },
+  {
+   "id": "bird_dog",
+   "reps": 15,
+   "sets": 2
+  }
+ ],
+ "why": [
+  "Legs day is next in rotation; strength weights are copied from the engine brief.",
+  "Crossfit avoids wrist-loaded movements today."
+ ],
+ "source": "app",
+ "built_by": "claude",
+ "feedback": {
+  "done": true,
+  "overall": "",
+  "source": "app",
+  "items": {
+   "hip_abduction": {
+    "note": "",
+    "rating": "ok"
+   },
+   "leg_curl": {
+    "note": "",
+    "rating": "ok"
+   },
+   "leg_extension": {
+    "note": "",
+    "rating": "ok"
+   },
+   "smith_shoulder_press": {
+    "note": "",
+    "rating": "ok"
+   }
+  },
+  "actual": {
+   "hip_abduction": {
+    "kg": [
+     54.4,
+     54.4,
+     54.4
+    ],
+    "lb": [
+     120,
+     120,
+     120
+    ],
+    "reps": "15",
+    "reps_per_set": [
+     15,
+     15,
+     15
+    ],
+    "sets": 3
+   },
+   "leg_curl": {
+    "kg": [
+     43.1,
+     45.4,
+     45.4
+    ],
+    "lb": [
+     95,
+     100,
+     100
+    ],
+    "reps": "12",
+    "reps_per_set": [
+     12,
+     12,
+     12
+    ],
+    "sets": 3
+   },
+   "leg_extension": {
+    "kg": [
+     74.8,
+     74.8,
+     74.8
+    ],
+    "lb": [
+     165,
+     165,
+     165
+    ],
+    "reps": "10",
+    "reps_per_set": [
+     10,
+     10,
+     10
+    ],
+    "sets": 3
+   },
+   "smith_shoulder_press": {
+    "kg": [
+     31.8,
+     31.8,
+     31.8
+    ],
+    "lb": [
+     70,
+     70,
+     70
+    ],
+    "reps": "10-10-8",
+    "reps_per_set": [
+     10,
+     10,
+     8
+    ],
+    "sets": 3
+   }
+  },
+  "recorded_at": "2026-12-03T05:42:24"
+ }
+}

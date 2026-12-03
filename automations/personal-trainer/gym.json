@@ -99,11 +99,85 @@
    },
    "names": {
     "seated_chest_press": "Matrix Aura Chest Press",
-    "hip_abduction": "Hoist Outer Thigh",
+    "hip_abduction": "Hoist Roc-It Outer Thigh",
     "lat_pulldown": "Matrix Aura Lat Pulldown",
     "reverse_pec_deck": "Matrix Aura Rear Delt / Pec Fly",
-    "seated_cable_row": "Hoist Low Row"
-   }
+    "seated_cable_row": "Hoist Low Row",
+    "leg_extension": "Hoist Roc-It Leg Extension",
+    "leg_curl": "Matrix Seated Leg Curl"
+   },
+   "stacks_lb": {
+    "hip_abduction": {
+     "lb": [
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100,
+      110,
+      120,
+      130,
+      140,
+      150,
+      160,
+      170,
+      180,
+      190
+     ],
+     "complete": true,
+     "photo": "06fe9e0150ae5b141382c174c6fe8ef0",
+     "read_at": "2026-12-03"
+    },
+    "leg_curl": {
+     "lb": [
+      25,
+      40,
+      55,
+      70,
+      85,
+      100,
+      115,
+      130,
+      145,
+      160,
+      175,
+      190,
+      205
+     ],
+     "complete": false,
+     "photo": "88bac8671e377b115c19ba44c06e904c",
+     "read_at": "2026-12-03"
+    },
+    "leg_extension": {
+     "lb": [
+      15,
+      30,
+      45,
+      65,
+      85,
+      105,
+      125,
+      145,
+      165,
+      185,
+      205,
+      225,
+      245,
+      265,
+      285,
+      305,
+      325,
+      345
+     ],
+     "complete": true,
+     "photo": "7aad42a50d136329087a977b2e876656",
+     "read_at": "2026-12-03"
+    }
+   },
+   "weights_src": {}
   }
  }
 }
