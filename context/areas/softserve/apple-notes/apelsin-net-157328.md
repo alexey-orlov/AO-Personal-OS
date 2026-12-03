@@ -1,7 +1,7 @@
 ---
 note: apelsin.net 157328
 area: softserve
-snapshot: 2026-12-01 22:01
+snapshot: 2026-12-02 22:00
 chars: 1176
 scope: full note (no relevance marker)
 ---

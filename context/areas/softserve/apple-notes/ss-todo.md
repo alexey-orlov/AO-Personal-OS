@@ -1,8 +1,8 @@
 ---
 note: SS Todo
 area: softserve
-snapshot: 2026-12-01 22:01
-chars: 3168
+snapshot: 2026-12-02 22:00
+chars: 3335
 scope: above relevance marker
 ---
 SS Todo
@@ -26,6 +26,9 @@ Packaged offer - JS program (2 versions; internal team composition; Code and Cod
 Oracle slides (adsditions for all parts)
 Oracle request
 Review Vlad’s inputs
+
+
+[redacted by notes-sync: 164-char OpenAI API key (sk-proj-…) — left in the note itself; flagged to Alex]
 
 
 Oracle
