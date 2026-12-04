@@ -17,7 +17,7 @@ In the tracker's priority order. "Folded" is the `tracking` version the wiki ref
 | blackberry | BlackBerry (QNX) | [blackberry](../areas/softserve/blackberry.md) | 13 | 2026-12-03 |
 | nextera-energy | NextEra Energy | [jumpstart-science](../areas/softserve/jumpstart-science.md#active-threads) | 7 | 2026-11-23 |
 | loreal-north-america | L'Oréal North America | [jumpstart-science](../areas/softserve/jumpstart-science.md#active-threads) | 6 | 2026-12-04 |
-| also | ALSO (listed as Ride Also) | [also](../areas/softserve/also.md) | 19 | 2026-12-03 |
+| also | ALSO (listed as Ride Also) | [also](../areas/softserve/also.md) | 20 | 2026-12-04 |
 | maximo-robotics | Maximo Robotics | [jumpstart-science](../areas/softserve/jumpstart-science.md#active-threads) | 22 | 2026-12-04 |
 | aes | AES (Maximo's parent) | [jumpstart-science](../areas/softserve/jumpstart-science.md#active-threads) | 2 | 2026-11-23 |
 | lumentum | Lumentum | [jumpstart-science](../areas/softserve/jumpstart-science.md#active-threads) | 11 | 2026-12-02 |
@@ -41,4 +41,4 @@ In the tracker's priority order. "Folded" is the `tracking` version the wiki ref
 
 Tracker writes that failed, and new account names heard on calls (`new-account:` lines). Headless runs cannot write the tracker, so they queue here, each line worded so it can be applied as is. The desktop app's scheduled task `outreach-tracker-push` pushes slug lines every 15 minutes and clears them (an interactive session does the same before its own task); `new-account:` lines stay for Alex. A line queued over an hour sets off a Telegram alert from the call pipeline.
 
-- also (from [12-04 call](../areas/softserve/calls/2026-12-04_105416_default_2026120410324652122471.md)): status unchanged (offer with the client; re-judge on push). New `notes`: "12-04 internal prep (Ira, Yuliia, Alex): the Kelly deck is reordered around her: intro recalling earlier talks, her topics (hardware testing, roll-out to Europe), then the wider manufacturing capabilities, ending on the ask for the right people and her introductions. Yuliia reworks it and sends it for Alex's async review; dry run with Alex and Noel before the meeting. Meeting booked 12-07; the call says 'tomorrow at 4 pm', confirm the date." `milestone_date`/`milestone_note`: keep 12-07 "Kelly Veit meeting" unless the 12-05 date is confirmed. Set `updated_at` (next step changed).
+-
