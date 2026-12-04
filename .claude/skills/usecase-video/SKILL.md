@@ -1,6 +1,6 @@
 ---
 name: usecase-video
-description: Make a short narrated presales video (2:10 to 2:40, 1080p MP4 with subtitles) for one AI-agent use case of the Agentic Engineering Jumpstart for Physical Products, as one more episode of the series. Every video shares the same intro, lead-ins and outro from the kit's series template. It opens on a SoftServe title (program as series, use case, a tag for the team whose work it is, robot photo), then a mosaic of physical products with the deck's challenge the case answers, the status quo told for any maker, and a brief animated flow of inputs → agent → outputs. An explicit example follows, with a simulated session in a desktop agent app (drawn after the Claude Code desktop app, no vendor named) where the request is typed, the tools run and each file the agent opens shows in its pane, ending in a report. The estimated before and after leads into the close: the program on the deck's four-colour workflow with the case lit, then "Interested? Learn more". AI voice-over, a quiet music bed, video-native camera motion. Built by the OneDrive video kit: a case is one data file. Use on /usecase-video <use case>, "make a video for the <use case> use case", "animate this use case", "demo video for <row> from the explainer", "same video for another use case", "next video in the series", "видео по юзкейсу", "анимация юзкейса для пресейла".
+description: Make a short narrated presales video (2:10 to 2:40, 1080p MP4 with subtitles) for one AI-agent use case of the Agentic Engineering Jumpstart for Physical Products, as one more episode of the series. Each video opens with the intro of its deck challenge (videos on different challenges never open alike; one challenge's videos, made for different accounts, share it) and shares the lead-ins and outro from the kit's series template. It opens on a SoftServe title (program as series, use case, a tag for the team whose work it is, robot photo), then a mosaic of that challenge's situations with the deck's challenge card, the status quo told for any maker, and a brief animated flow of inputs → agent → outputs. An explicit example follows, with a simulated session in a desktop agent app (drawn after the Claude Code desktop app, no vendor named) where the request is typed, the tools run and each file the agent opens shows in its pane, ending in a report. The estimated before and after leads into the close: the program on the deck's four-colour workflow with the case lit, then "Interested? Learn more". AI voice-over, a quiet music bed, video-native camera motion. Built by the OneDrive video kit: a case is one data file. Use on /usecase-video <use case>, "make a video for the <use case> use case", "animate this use case", "demo video for <row> from the explainer", "same video for another use case", "next video in the series", "видео по юзкейсу", "анимация юзкейса для пресейла".
 disable-model-invocation: false
 user-invocable: true
 ---
@@ -28,9 +28,15 @@ the kit's `setup.sh`), never in OneDrive or this repo. Videos go to the offering
 Hard limits, whatever the use case:
 - Spend as `TAILORING.md` sets it: judgment at high effort, the rest lower, never max, with
   `effort` set in every `Agent` call; the domain review runs on text before any voice.
-- The series template (`series/physical-products/series.json`) is the same for every video: the
-  intro, the lead-ins, the closing and its lines, the voice and the music. Never edit it for one
-  case; only on Alex's word, and then the earlier videos are re-rendered.
+- The domain review is two independent agents in one message, the account's VP of Engineering
+  (relevance, realism) and the tech lead who would run the pilot (feasibility), each judging the
+  whole video before its details (`reviews/domain-review.md`; Alex, 2026-12-03). Every "must" is
+  fixed before the voice.
+- The series template (`series/physical-products/series.json`) holds the intro of each deck
+  challenge (`intros`: title line, mosaic, card; never two challenges alike), the lead-ins, the
+  closing and its lines, the voice and the music. A case on a challenge without an intro writes it
+  there first. Never edit the template for one case; only on Alex's word, and then the earlier
+  videos are re-rendered.
 - `render.mjs` runs `check.mjs` first and stops on its errors. Fix the case file; never pass
   `--no-check` for a delivery.
 - Build the scenario on the use case's own references (step 1). Realism is part of the value
