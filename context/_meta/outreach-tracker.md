@@ -12,7 +12,7 @@ In the tracker's priority order. "Folded" is the `tracking` version the wiki ref
 | Slug | Account | Wiki home | Folded | On |
 |---|---|---|---|---|
 | semtech | Semtech | [jumpstart-science](../areas/softserve/jumpstart-science.md#active-threads) | 15 | 2026-12-04 |
-| horizon-surgical-systems | Horizon Surgical Systems | [horizon-surgical-systems](../areas/softserve/horizon-surgical-systems.md) | 15 | 2026-12-04 |
+| horizon-surgical-systems | Horizon Surgical Systems | [horizon-surgical-systems](../areas/softserve/horizon-surgical-systems.md) | 16 | 2026-12-04 |
 | generac | Generac (with ecobee) | [generac](../areas/softserve/generac.md) | 16 | 2026-12-03 |
 | blackberry | BlackBerry (QNX) | [blackberry](../areas/softserve/blackberry.md) | 13 | 2026-12-03 |
 | nextera-energy | NextEra Energy | [jumpstart-science](../areas/softserve/jumpstart-science.md#active-threads) | 7 | 2026-11-23 |
