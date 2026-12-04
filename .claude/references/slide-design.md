@@ -679,6 +679,10 @@ deck or one-pager work.
       heads), proof figures as the loudest thing after the headline, and the copy cut to about 380 words to make room. A page that follows
       every token yet reads as a form of small boxes is the failure; saved brand notes (`SS26-THEME.md`) set the tokens, never the
       composition. Look at the brand's own bold layouts (its template decks' heroes and collages) before drafting.
+    - A block added to a full page takes its room from a cut elsewhere (a line of copy, a three-line lead set in two), never from
+      shaving every gap around it: trimmed paddings read as clutter even when nothing overflows, and an added heading needs air too
+      (2026-12-04, Alex on ecobee's program band, fitted with a films heading, a sub line and a rule by trimming its paddings: "налеплено";
+      the fix freed one hero line and dropped the sub and the rule).
     - Boldness comes from type and figures, never from slabs: one light page with one temperature arc and soft transitions, one photograph
       whose own colours become the hero's gradient (no cut, no frame), soft brand washes for bands, and at most one dark anchor, SoftServe
       black behind the call to action (the brand's footer colour, lifted by a faint charcoal gradient; Alex, 2026-11-27) (2026-11-27, Alex on a black hero, a saturated blue band with a second photograph and a black
