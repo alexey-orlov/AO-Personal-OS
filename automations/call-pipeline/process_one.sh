@@ -285,13 +285,24 @@ if [ "${CONTEXT_UPDATE:-1}" = "1" ] && [ -f "$SKILLS_DIR/context-update/SKILL.md
     "$HERE/git_sync.sh" "context: fold ${rel_note##*/}" "$REPO_ROOT/context" || true
     echo "[done] context wiki updated"
     # The outreach tracker must never lag a call silently (2026-12-04: three
-    # calls' updates sat under Pending pushes all day with no signal). Anything
-    # queued after the fold waits for a session with approval → Telegram alert.
+    # calls' updates sat under Pending pushes all day with no signal). The fold
+    # queues tracker changes; the desktop app's scheduled task
+    # "outreach-tracker-push" drains the queue every 15 min (a headless run
+    # cannot write the artifact). A queue still non-empty an hour after it was
+    # first seen means the drain is stuck → one Telegram alert per 6 h.
     pending="$(awk '/^## Pending pushes/{f=1;next} /^## /{f=0} f && /^- /' "$REPO_ROOT/context/_meta/outreach-tracker.md" 2>/dev/null | sed -E 's/^- ([a-z0-9-]+).*/\1/' | sort -u | tr '\n' ' ')"
+    since_f="$STATE/tracker_pending_since"; alerted_f="$STATE/tracker_pending_alerted"
     if [ -n "$pending" ]; then
-      printf '⚠️ Outreach tracker NOT updated after the call fold (%s).\nStill queued: %s\nFix: open a Claude session in AO-Personal-OS and say "push the pending tracker updates".\n' \
-        "${rel_note##*/}" "$pending" | "$REPO_ROOT/automations/telegram/telegram_send.sh" || true
-      echo "[context-update] tracker pushes still pending: $pending" >&2
+      [ -f "$since_f" ] || date +%s >"$since_f"
+      now_s="$(date +%s)"; since_s="$(cat "$since_f" 2>/dev/null || echo "$now_s")"
+      last_a="$(cat "$alerted_f" 2>/dev/null || echo 0)"
+      if [ $((now_s - since_s)) -ge 3600 ] && [ $((now_s - last_a)) -ge 21600 ]; then
+        printf '⚠️ Outreach tracker lags the calls: updates queued for over an hour.\nStill queued: %s\nFix: open the Claude app (its scheduled task "Outreach tracker: push queued call updates" drains the queue; check its last run), or say "push the pending tracker updates" in any session.\n' \
+          "$pending" | "$REPO_ROOT/automations/telegram/telegram_send.sh" && echo "$now_s" >"$alerted_f"
+      fi
+      echo "[context-update] tracker pushes queued: $pending" >&2
+    else
+      rm -f "$since_f" "$alerted_f"
     fi
   else
     echo "[context-update] failed (exit $cu_rc, non-fatal) — last 20 lines:" >&2
