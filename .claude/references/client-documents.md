@@ -314,6 +314,14 @@ counts and the scaffolding, not the essence" and used internal vocabulary
   before anyone types, and names the address to write to. Make it work where the user will
   try it: their own browser, the link they were given. A setup that works only in the agent's
   own tab is not working, whatever caveat came with it. Enforce it in the build's checker.
+- **Every link a client sees opens for a stranger** (2026-12-04, Horizon's one-pager: the three
+  video links Alex copied from Teams opened only for SoftServe accounts and sent a customer to
+  SoftServe's Microsoft sign-in). OneDrive and SharePoint links are SoftServe-only unless shared
+  as "Anyone with the link"; links copied from Teams also carry `xsdata`, `sdata` and `ovuser`,
+  which hold the sender's address, so strip them. Check each link signed out (no cookies, every
+  redirect followed) before delivery, and make the build fail on a login page. A link whose
+  destination may move (a film headed from OneDrive to YouTube) goes through a short link whose
+  destination can be edited (Alex's Short.io; free Bitly can't edit and shows an ad page first).
 - The checks above are the Fable part; the counting, the persona read-through and the
   before/after record can be delegated to an Opus critic, as long as the rewrite itself
   stays with the session that owns the messaging.
