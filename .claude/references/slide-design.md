@@ -721,3 +721,10 @@ deck or one-pager work.
       own answers (what its AI policy allows, the measures it agrees) stay as empty boxes, or the slide reads as decided before the
       meeting (VP review, same day). Nothing reads as a request for files (Alex: we may already have them).
     - Ticks that only mean yes are neutral ink; colour stays with its code (orange for the focus areas' rows and ticks).
+66. **A slide that asks the team to decide is framed as problem → question → options, one short line each** (2026-12-03, Alex on
+    the Physical Products team-sync page's "Getting ready for delivery": "overloaded with text … focus on what we want to decide: where
+    the problem is, what the question is, what the alternatives are"). Each decision gets a card: the problem in one plain sentence,
+    the question as the card's largest line, then two or three real alternatives (a short name plus a few words). Inventories of what we
+    already have, topic descriptions, example lists and "to agree" footers come off the slide; a link stays only beside the option it
+    supports. Count the words against the other slides before delivering: a discussion slide is the lightest in the deck, not the
+    heaviest.
