@@ -72,6 +72,7 @@ _tracker: [California Jumpstart Outreach](https://claude.ai/artifact/5spjsfxGjGh
 
 ## Decisions
 
+- 2026-12-03 — **The program measure is "engineer hours per merged change" everywhere (Alex):** "hours per accepted task" read as unclear to three reviewers of the discovery worksheet; renamed in the worksheet and in the deck and one-pager kits' sources (built decks and pages pick it up at their next build), and the deck's discovery slide takes the worksheet's sheet names (Systems and data, Baseline, Pick, Shared). The offering deck's slide title stays as the kit's lookup key. (chat, 2026-12-03)
 - 2026-12-03 — **Agent work runs at the effort its step needs (Alex):** judgment at high effort, mechanical steps at medium or low, never max; the review by the account's VP and our tech lead runs on text before any voice (video kit `TAILORING.md` Spend and `reviews/domain-review.md`; CLAUDE.md Subagents). (chat, 2026-12-03)
 - 2026-12-03 — **The Semtech one-pager links its four use-case videos (Alex):** a row of video cards closes the program's blue band under an eyebrow, not the schedule's row labels; the closing band keeps only the email; the links are OneDrive view links Alex made; the page is in `Customer one-pagers/` (420 words, one page). (chat, 2026-12-03)
 - 2026-12-03 — **One one-pager for Semtech, tailored (Alex):** the Semtech page serves Olha's procurement meeting and her email campaign alike, with no separate generic version. (chat, 2026-12-03)
