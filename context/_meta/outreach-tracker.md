@@ -39,6 +39,6 @@ In the tracker's priority order. "Folded" is the `tracking` version the wiki ref
 
 ## Pending pushes
 
-Wiki changes made by a run that could not write the tracker. The next run with `ArtifactData` pushes them and clears the line.
+Tracker writes that failed, and new account names heard on calls (`new-account:` lines). The next run with `ArtifactData` (the call pipeline's next fold included) pushes them and clears the line; while any line stays, the pipeline alerts on Telegram.
 
 -

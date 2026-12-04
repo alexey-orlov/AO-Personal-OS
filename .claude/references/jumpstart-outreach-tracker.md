@@ -31,7 +31,7 @@ One slug per account. It is the doc id in both tracker collections, the account 
 3. New people or research go to `accounts/<slug>`. An array is replaced whole, so build it with jq from the current doc.
 4. Write the resulting `tracking` version into the ledger.
 
-A run without `ArtifactData` (the headless pipeline, a cloud routine) adds the slug and the change under **Pending pushes** in the registry. It never skips the push silently.
+Every run that folds a call writes the tracker in the same run: the headless call pipeline has `ArtifactData` (allowed in `process_one.sh` since 2026-12-04, after three calls' updates sat queued all day). A write that fails, or a run with no `ArtifactData` (a cloud routine), adds the slug and the change under **Pending pushes** in the registry; the next run with `ArtifactData`, the pipeline's next fold included, pushes them, and the pipeline sends a Telegram alert while any line stays there. A call that names a new account for the offer adds a `new-account:` line there, so a name heard on a call reaches the tracker or Alex, never only the wiki. It never skips the push silently.
 
 ## Tracker → repo: every sweep, and every session that works on the outreach
 
