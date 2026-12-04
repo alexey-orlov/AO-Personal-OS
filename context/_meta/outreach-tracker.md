@@ -39,6 +39,6 @@ In the tracker's priority order. "Folded" is the `tracking` version the wiki ref
 
 ## Pending pushes
 
-Tracker writes that failed, and new account names heard on calls (`new-account:` lines). The next run with `ArtifactData` (the call pipeline's next fold included) pushes them and clears the line; while any line stays, the pipeline alerts on Telegram.
+Tracker writes that failed, and new account names heard on calls (`new-account:` lines). Headless runs cannot write the tracker, so they queue here; the next interactive session pushes them before its own task and clears the line; while any line stays, the call pipeline alerts on Telegram.
 
 -
