@@ -1,7 +1,7 @@
 ---
 note: lyAI Product expertise ToDo
 area: personal-os
-snapshot: 2026-12-02 22:00
+snapshot: 2026-12-03 22:00
 chars: 1736
 scope: above relevance marker
 ---
