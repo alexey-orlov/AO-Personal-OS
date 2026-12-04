@@ -2,7 +2,7 @@
 
 _status: live theme — the concrete craft of building, scoring, and maintaining eval suites for agentic AI: dataset/prompt-set design, automated scoring, benchmark gaming, judge-rubric calibration, "evals as the new PRD"_
 _slug: eval-design-and-practice_
-_updated: 2026-12-02 · 27 insights (27 attributions — two insights double-cited) from 20 episodes_
+_updated: 2026-12-04 · 29 insights (29 attributions — two insights double-cited) from 20 episodes_
 
 ## The throughline
 
@@ -140,6 +140,14 @@ The recommended optimizer→evaluator pattern: label a small dataset, use DSPy t
 Mykel Kochenderfer stresses aircraft-grade safety targets—≈10^-9 catastrophic failures per flight hour—require a mix of falsification, statistical estimation, verification, and targeted sampling to find and quantify rare failures. Direct simulation to observe such low-probability events is infeasible (would need ~10^9 simulated hours), so the lab uses adaptive stress testing, importance sampling, normalizing flows and diffusion-based failure sampling to find likely failure modes and estimate probabilities. The implication: trustworthy deployment requires hybrid tooling that focuses simulation and measurement where it matters, not one technique alone.
 — Y Combinator · 2026-10-18 · guest: Clark Barrett (Stanford University), Mykel Kochenderfer (Stanford University) · [▶ 28:26](https://www.youtube.com/watch?v=X7oI4Umt3DU&t=1706) · `pi-X7oI4Umt3DU-03` (inferred fit)
 
+### Evaluating agents in production is the core new PM responsibility
+Mahesh argues that the next essential PM job is to define, observe and raise the quality bar for agents in production — not just to spec and ship them. He recommends a concrete HHH framework (Helpful, Honest, Harmless) with binary evaluators derived from customer interviews, explicit launch thresholds (example: an initial pass rate like ~65%), and continuous monitoring because most orgs build many agents but few put them into trustworthy production (he cites that many companies have agents but only a small fraction reach producibility). Without rigorous evals, agents fail customer trust and reuse.
+— Aakash Gupta · 2026-11-25 · guest: Mahesh · [▶ 16:58](https://www.youtube.com/watch?v=MnGPn36NgK8&t=1018) · `pi-MnGPn36NgK8-02`
+
+### PMs must operationalize three tasks: success criteria, automated observability, cost reduction
+Mahesh lays out a threefold PM workflow: (1) define success criteria (what Helpful/Honest/Harmless means for the job), (2) scale those criteria into automated checks and observability (Azure/AWS foundry evaluators or decision models), and (3) continuously shrink eval time/cost while keeping accuracy high. He emphasizes concrete actions—capture ground truth via human SMEs, pick ceilings/floors using public model benchmarks and competitor baselines, set launch thresholds, then iterate—so the PM owns the objective function and the engineering team owns implementation.
+— Aakash Gupta · 2026-11-25 · guest: Mahesh · [▶ 22:45](https://www.youtube.com/watch?v=MnGPn36NgK8&t=1365) · `pi-MnGPn36NgK8-04`
+
 ## Related themes
 - [Agent engineering & production infra](agent-engineering-patterns.md) — parent theme; split off 2026-08-25. Production infra, guardrail/governance patterns, and the still-unresolved headless/infra/stair-step, multimodel-orchestration, and agentic-web-protocols clusters stay there.
 
@@ -164,3 +172,4 @@ Mykel Kochenderfer stresses aircraft-grade safety targets—≈10^-9 catastrophi
 - [Aakash Gupta — I Met Hims and Hers CPO to Master AI PM | Dheerja Kaur (Hims & Hers CPO) (2026-12-01)](../episodes/2026/2026-12-01--aakash--i-met-hims-and-hers-cpo-to-master-ai-pm-dheerja-ka.md)
 - [Every — Context Engineering With DSPy (2026-11-01)](../episodes/2026/2026-11-01--every--context-engineering-with-dspy.md)
 - [Y Combinator — AI Safety Fact vs. Fiction | YC Paper Club (2026-10-18)](../episodes/2026/2026-10-18--yc--ai-safety-fact-vs-fiction-yc-paper-club.md)
+- [Aakash Gupta — FAANG PM Reveals How to Build & Evaluate AI Agents (and Get Paid $1M+) (2026-11-25)](../episodes/2026/2026-11-25--aakash--faang-pm-reveals-how-to-build-evaluate-ai-agents-a.md)

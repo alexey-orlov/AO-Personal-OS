@@ -2,7 +2,7 @@
 
 _status: live theme — what stays defensible once AI makes feature-building and model access cheap_
 _slug: moats-and-defensibility_
-_updated: 2026-12-02 · 34 insights from 25 episodes_
+_updated: 2026-12-04 · 36 insights from 25 episodes_
 
 ## The throughline
 Once AI makes feature-building and raw implementation cheap (Verna: AI now writes ~80%+ of code in AI-native orgs; the YC "two levers" framing), the moat has to sit in something a model can't trivially copy — proprietary data and workflow history built up over time (Legora's matter context and firm templates), embedded compliance and money-flow (a16z's enterprise-stickiness thesis, echoed in Supabase's bet on the harder "operate layer"), or network effects and incumbent-held memory (Dust and OpenCode's model-agnostic marketplace framing; Sarah's point that stored memory and personal data lock users to incumbents). A second, sharper thread is about where verticalization beats horizontal abstraction: Evans's "chatbot isn't a product" claim, Every's build-vs-buy argument for a vendor's compiled rule-density, and a16z's warning that middleware layers rarely displace incumbents directly all push toward attacking a vertical or a functional handoff rather than the horizontal layer — while Dust and OpenCode make the countervailing bet that staying model-agnostic and horizontal is itself the moat once models converge and commoditize. Dean's "founders should target domains where general models succeed 0–1%" heuristic supplies the operational test for telling the two situations apart: try the general model first, and build the narrow, opinionated, data-backed product only where it actually fails.
@@ -162,6 +162,14 @@ Town bets on being neutral about underlying model suppliers and on customers tru
 Tim insists 'AI by itself in your strategy is not a value proposition' because frontier models are widely accessible and therefore not differentiating. Successful AI products layer brand, UX, distribution or proprietary data on top of models (examples: solopreneur products that leverage strong personal branding, or tools that combine PM expertise with AI). The takeaway: design how AI amplifies core value rather than treating model access as the product.
 — Aakash Gupta · 2026-10-16 · guest: Tim Herbik · [▶ 13:04](https://www.youtube.com/watch?v=u2NFqrbvAeY&t=784) · `pi-u2NFqrbvAeY-03`
 
+### Companies should run their own models to own the product flywheel and cut costs
+Startups that scale encounter huge token bills and dependency risks when they rely on third‑party APIs, so owning an in-house, fine-tuned model becomes both a cost and strategic priority. Igor explains customers want to "own their own flywheel" — keep data, iterative improvement, and inference in-house (often on-prem) — and River AI even built its own data center to supply GPU capacity, enabling lower cost, control, and independence from a single provider.
+— Y Combinator · 2026-12-02 · guest: Igor (River AI) · [▶ 7:24](https://www.youtube.com/watch?v=78uR65ljtUU&t=444) · `pi-78uR65ljtUU-03`
+
+### The real moat vs. copycats is community, brand, and product taste
+Clones (he cites Cloud Design) arrived quickly but had limited impact; Pietro says the main defensibility left to founders is trust, community, and design/taste rather than proprietary platform control. In practice that means investing in a recognisable brand, deep integrations and user experience polish, and occupying the spaces where your customers already are (the ChatGPT sidebar) rather than expecting users to come to you. Those social and product-level advantages reduce churn and blunt copycat competition.
+— Aakash Gupta · 2026-12-03 · guest: Pietro Schirano (Former Anthropic Engineer) · [▶ 19:16](https://www.youtube.com/watch?v=i4drpjZN1CI&t=1156) · `pi-i4drpjZN1CI-05`
+
 ## Related themes
 - [Product discovery & strategy](product-discovery-and-strategy.md) — parent theme; split off 2026-08-25. Discovery discipline, system-design, and market-timing threads stay there.
 
@@ -191,3 +199,5 @@ Tim insists 'AI by itself in your strategy is not a value proposition' because f
 - [a16z — OpenAI, Anthropic, and the Race to Build a Lasting Advantage (2026-12-01)](../episodes/2026/2026-12-01--a16z--openai-anthropic-and-the-race-to-build-a-lasting-a.md)
 - [a16z — Why a $1M Startup Wasn’t Worth Building in the Age of AI (2026-10-20)](../episodes/2026/2026-10-20--a16z--why-a-1m-startup-wasn-t-worth-building-in-the-age.md)
 - [Aakash Gupta — How You Need to Think About Product Strategy in the Age of AI (2026-10-16)](../episodes/2026/2026-10-16--aakash--how-you-need-to-think-about-product-strategy-in-th.md)
+- [Y Combinator — He Helped Build Grok. Now He’s Betting Against the Labs. (2026-12-02)](../episodes/2026/2026-12-02--yc--he-helped-build-grok-now-he-s-betting-against-the.md)
+- [Aakash Gupta — How to Build & Monetize ChatGPT Plugins | Pietro Schirano | Former Anthropic Engineer (2026-12-03)](../episodes/2026/2026-12-03--aakash--how-to-build-monetize-chatgpt-plugins-pietro-schir.md)

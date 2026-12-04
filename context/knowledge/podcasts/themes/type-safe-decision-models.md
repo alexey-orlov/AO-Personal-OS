@@ -2,7 +2,7 @@
 
 _status: live theme — Jev, a cheap, high-speed model that returns type-safe choices/scores/nulls instead of free text, and the tag-then-hand-off pipeline pattern_
 _slug: type-safe-decision-models_
-_updated: 2026-10-01 · 14 insights from 4 episodes
+_updated: 2026-12-04 · 15 insights from 5 episodes
 
 ## The throughline
 Two same-day episodes (a How I AI hands-on and an a16z conversation with Type Safe's Diogo) describe Jev as a different tool class from chat LLMs: it emits typed values (an option, a score, a null/Boolean probability) rather than prose, so input-token pricing dominates (~$0.04 per million input tokens as reported), and it is positioned as a reliable classifier/router feeding stronger models. Synthesis (inferred): the pitch is reliability and automatable production work rather than benchmark scores.
@@ -65,6 +65,10 @@ Jev can process streaming, unstructured voice input and map it to structured act
 In game demos (chess/Tetris) Jev was reported ~10x faster per move and ~4x cheaper than a conventional LLM pipeline, showing that speed can be the difference between interactive and unusable experiences. That performance opens up multi-step decision architectures where you can quickly narrow options with Jev and call more expensive models only for refinement, enabling hybrid chains that balance cost, latency, and intelligence. Fast decision models thus change product design trade-offs around real-time interactivity.
 — How I AI · 2026-10-01 · guest: John Lindqvist · [▶ video](https://www.youtube.com/watch?v=dAIIaepNhQM) · `pi-dAIIaepNhQM-05`
 
+### Decision models (Jev) can cut eval cost/time and provide reliable confidence
+Mahesh shows that new decision‑style models (Jev / RLCD) trained on choice distributions—rather than RLHF text generation—return calibrated probabilities and run far cheaper and faster than LLM judges, enabling automated triage to human reviewers. In his tests he moved from costly human evals to automated evaluators and then to Jev, reporting ~100x cost reduction in one experiment (from the tens of thousands of dollars range down toward hundreds), large time savings, comparable accuracy versus human labels, and a usable confidence threshold to route low‑confidence cases for manual review. That combination (speed, cost, reliable confidence) is presented as the key enabler to scale evals economically.
+— Aakash Gupta · 2026-11-25 · guest: Mahesh · [▶ 18:50](https://www.youtube.com/watch?v=MnGPn36NgK8&t=1130) · `pi-MnGPn36NgK8-03`
+
 ## Related themes
 - [Agent engineering & production infra](agent-engineering-patterns.md) — reliability and predictable behaviour as production constraints
 - [Model reviews & benchmarks](model-reviews-and-benchmarks.md) — practitioner model comparisons (Jev is reviewed against Opus 5.5 / GPT-6)
@@ -75,3 +79,4 @@ In game demos (chess/Tetris) Jev was reported ~10x faster per move and ~4x cheap
 - [a16z — How Jev Turns AI Into Software That Gets Things Done (2026-09-28)](../episodes/2026/2026-09-28--a16z--how-jev-turns-ai-into-software-that-gets-things-do.md)
 - [How I AI — OpenAI DevDay 2026: Dots, Spaces, and ULTRAFAST (2026-10-01)](../episodes/2026/2026-10-01--howiai--openai-devday-2026-dots-spaces-and-ultrafast.md)
 - [How I AI — Jev: 8 real use cases this fast, cheap model (2026-10-01)](../episodes/2026/2026-10-01--howiai--jev-8-real-use-cases-this-fast-cheap-model.md)
+- [Aakash Gupta — FAANG PM Reveals How to Build & Evaluate AI Agents (and Get Paid $1M+) (2026-11-25)](../episodes/2026/2026-11-25--aakash--faang-pm-reveals-how-to-build-evaluate-ai-agents-a.md)

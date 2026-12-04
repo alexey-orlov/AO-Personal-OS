@@ -2,7 +2,7 @@
 
 _status: live theme — how LLMs are trained and what their internal computations look like, read through interpretability research_
 _slug: llm-internals-and-interpretability_
-_updated: 2026-12-02 · 6 insights from 2 episodes_
+_updated: 2026-12-04 · 7 insights from 2 episodes_
 
 ## The throughline
 (synthesis) Models are grown, not written: staged next-token training produces internal concepts, world models and multi-token plans that nobody coded, which is why interpretability work (recording activations, finding concept directions, switching them on or off) is now the way to explain, and sometimes fix, model behaviour. Progress on the training loss is smooth, but practical usefulness crosses reliability thresholds, so capability looks emergent. Treating a model as an actor that plays characters is offered as the most useful working mental model for predicting its behaviour and alignment risks.
@@ -34,6 +34,10 @@ Rather than treating models purely as tools or as humans, Ameisen says thinking 
 Lambert emphasizes that much frontier progress—especially in non-verifiable domains—comes from purchasing or engineering high-quality datasets and RL environments that let models act and learn in structured worlds. This is capital-intensive, induces a booming market for synthetic and human-labeled environments, and creates problems (reward-hacking, variable data quality) that labs solve by bringing data in-house or iterating heavily. Open labs and nonprofits can help by building and releasing rigorous, inspectable environments to democratize evaluation and accelerate safe progress. _(inferred fit: RL-environment purchasing as a training lever; no dedicated training-data theme)_
 — a16z · 2026-10-15 · guest: Nathan Lambert (Trillium) · [▶ 25:07](https://www.youtube.com/watch?v=BKuK0M6oDTI&t=1507) · `pi-BKuK0M6oDTI-05`
 
+### Continual (online) learning is the key unsolved research problem for agents
+Humans improve on problems over days; agents today lack robust continual learning and online reinforcement learning, so models often degrade on day-two tasks even if they performed well initially. Solving continual learning would let deployed models improve from real interactions (e.g., harness feedback, user signals) and enable agents that adapt on the job — unlocking persistent personalized assistants and true product flywheels for companies.
+— Y Combinator · 2026-12-02 · guest: Igor (River AI) · [▶ 11:46](https://www.youtube.com/watch?v=78uR65ljtUU&t=706) · `pi-78uR65ljtUU-04`
+
 ## Related themes
 - [Tech frontier & abundance](tech-frontier-and-abundance.md) — scaling laws and emergent capabilities at the big-picture level
 - [AI governance, regulation & policy](ai-governance-and-policy.md) — alignment and safety debates that interpretability feeds
@@ -42,3 +46,4 @@ Lambert emphasizes that much frontier progress—especially in non-verifiable do
 ## Source episodes
 - [Lenny's Podcast — A mind-expanding conversation on how models actually work | Emmanuel Ameisen (Anthropic) (2026-10-19)](../episodes/2026/2026-10-19--lenny--a-mind-expanding-conversation-on-how-models-actual.md)
 - [a16z — Can Open Models Keep Up With OpenAI and Anthropic? | Nathan Lambert (2026-12-02)](../episodes/2026/2026-10-15--a16z--can-open-models-keep-up-with-openai-and-anthropic.md)
+- [Y Combinator — He Helped Build Grok. Now He’s Betting Against the Labs. (2026-12-02)](../episodes/2026/2026-12-02--yc--he-helped-build-grok-now-he-s-betting-against-the.md)

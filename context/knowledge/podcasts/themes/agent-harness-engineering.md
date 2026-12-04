@@ -2,7 +2,7 @@
 
 _status: live theme — the discipline of wrapping an AI agent in enforced structure: human-only zones, PR gates, precise workflows, adapters, and local-first context_
 _slug: agent-harness-engineering_
-_updated: 2026-12-03 · 38 insights from 26 episodes · (split from agent-engineering-patterns, 2026-07-11) — ⚠ over budget at 36/30, no clean seam found yet_
+_updated: 2026-12-04 · 40 insights from 28 episodes · (split from agent-engineering-patterns, 2026-07-11) — ⚠ over budget at 36/30, no clean seam found yet_
 
 ## The throughline
 A harness is code wrapped around an agent to make it behave consistently for a specific use case — and every practitioner in this cluster converges on the same core moves. Reserve architecture and UX decisions for humans (Conductor's "slot-free zones," "do not touch if you are an AI" markers — corroborated independently by Tony Fadell on the hardware-product side); force agent output through a review chokepoint before it lands (Conductor's strict PR-first workflow; the Sentry bug-triage harness's investigate-only vs. edit-enabled modes); and be extremely specific — write down the exact workflow, data sources, and allowed tools rather than reaching for a general-purpose assistant. Concrete adapters (Sentry, Linear, GitHub, Vercel) plus a persistent artifact store make investigations reproducible, though this is a choice, not a prerequisite — Gusto's much lighter "memory is just a DB column" stack proves harnesses can be minimal too. Codex-as-local-project-environment extends the same instinct beyond bespoke harnesses: a general-purpose local workspace (files on your machine, computer-use access to real tools) that lets an agent work with richer context, reinforced by a local-first/Obsidian-style memory discipline for privacy and accuracy.
@@ -198,6 +198,14 @@ Spawn enforces a high-level constitution describing what the product should be, 
 Because agents are typically trained to solve discrete evals, they tend to optimize immediate fixes and ignore long-lived architecture consequences, producing code that can break months later. The team combats this with a 'master spec'—a high-level vision and system context that orients agents to the product's longer-term goals—and by keeping humans in the loop as managers who set priorities and review system-level decisions. This highlights that agent orchestration changes engineering work: more systems-level guidance and oversight, less pure low-level coding.
 — Y Combinator · 2026-11-29 · guest: — · [▶ 9:59](https://www.youtube.com/watch?v=2e0fJekCBxk&t=599) · `pi-2e0fJekCBxk-04`
 
+### Guardrails required to prevent risky auto-approvals
+OpenClaw auto-approved an expiring travel request while Ankit was in transit because it was configured to avoid expiration, demonstrating that automation without nuanced rules can make consequential decisions. He recommends explicit guardrails that distinguish what the agent may auto-approve (routine, budgeted travel) versus what must always wait for manual sign-off (hires, sensitive roles). This distinction is essential to keep automation helpful rather than hazardous as its permissions expand.
+— How I AI · 2026-11-25 · guest: Ankit Maheshwari (Innovacer) · [▶ 24:53](https://www.youtube.com/watch?v=DuYVOYsoJcw&t=1493) · `pi-DuYVOYsoJcw-05`
+
+### Agent harnesses now ship context, tools and connectors, not just models
+Companies such as Claude Code / CoWork and similar products now provide the whole harness—memory, connectors (e.g., Microsoft 365/SharePoint), tool access and guard rails—so a non‑engineer can wire a company’s context to an agent quickly. That means the engineering barrier to produce a working domain agent (legal, finance, marketing) shrank from months of custom work to minutes or hours of prompt + connector setup, shifting differentiation from "can you build it" to "how well do you evaluate and harden it." The example Mahesh uses is a legal agent that reads past contracts/emails, auto‑creates a playbook and then redlines new contracts by calling Word plugins directly, illustrating how harnesses absorb integration complexity.
+— Aakash Gupta · 2026-11-25 · guest: Mahesh · [▶ 6:11](https://www.youtube.com/watch?v=MnGPn36NgK8&t=371) · `pi-MnGPn36NgK8-01`
+
 ## Related themes
 - [Agent engineering & production infra](agent-engineering-patterns.md) — parent theme; the broader verification/governance/cost discipline this harness-building cluster sits alongside
 - [Agent delegation, loops & software factories](agent-delegation-and-loops.md) — the sustained-execution patterns that run inside these harnesses
@@ -229,3 +237,5 @@ Because agents are typically trained to solve discrete evals, they tend to optim
 - [Aakash Gupta — Everyone's Using Claude. This PM Tool Does More (2026-07-09)](../episodes/2026/2026-07-09--aakash--everyones-using-claude-this-pm-tool-does-more.md)
 - [a16z — Why AI Could Help Players Build the Next Minecraft? (2026-12-01)](../episodes/2026/2026-12-01--a16z--why-ai-could-help-players-build-the-next-minecraft.md)
 - [Y Combinator — We Built An AI Coworker At YC That You Can Use For Free (2026-11-29)](../episodes/2026/2026-11-29--yc--we-built-an-ai-coworker-at-yc-that-you-can-use-for.md)
+- [How I AI — He built a personal AI Chief of Staff with OpenClaw (2026-11-25)](../episodes/2026/2026-11-25--howiai--he-built-a-personal-ai-chief-of-staff-with-opencla.md)
+- [Aakash Gupta — FAANG PM Reveals How to Build & Evaluate AI Agents (and Get Paid $1M+) (2026-11-25)](../episodes/2026/2026-11-25--aakash--faang-pm-reveals-how-to-build-evaluate-ai-agents-a.md)
