@@ -11,7 +11,7 @@
 - Oracle (`oracle`, `oracle_short`, `oracle_use`, `sum_oracle`): confirmed use only (the page fold's rule), what runs instead, what is not counted.
 - Edge AI (`edge_ai`): a verdict with dated evidence (shipped, planned or hiring) and the kit's layers.
 - Size (`size_*.methods.first_principles`, `.public`): spend or headcount × share (low, likely, high), plus any public figure.
-- Angle, yours (`angle`, `angle_note`, `sum_angle`): the team, picked from the `deck-inputs.md` team map by fit, not reach; then the module changing its work (exact name, ready first), use case, sponsor. Our past work there is the route in, never the pitch.
+- Angle, yours (`angle`, `angle_note`, `sum_angle`): the team from the `deck-inputs.md` team map, by fit, not reach; then the module changing its work (exact name, ready first), use case, sponsor. Past work there is the route in, never the pitch.
 - Gaps, yours (`gaps`, `sum_gaps`): every search a limit or block left undone, finished before stage 4.
 
 **Modules** (the tracker page's MODULES list)
@@ -22,4 +22,4 @@
 **Summary fields (`sum_*`):** one or two dated facts in plain words; never a truncated list, a count or an S/M/W code.
 
 **Publish early**
-- Write the company and the signals as soon as they're in, with `research_status: "partial"`.
+- Write company and signals as they land, with `research_status: "partial"`.

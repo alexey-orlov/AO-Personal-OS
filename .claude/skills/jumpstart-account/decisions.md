@@ -66,3 +66,7 @@ Rationale lives here; the runtime cards hold only the rules. Never load this fil
 ## The forward note's arc (2026-12-01)
 - **Why:** the message Denay Wilking sends Wiz Yoo at Horizon took five rounds. Named AI projects in place of the Jumpstart's challenges were "very general"; an opener on the market's pains read as cold outreach. Alex then wrote his own: our tech customers' result first (Payworks), then device makers and the three challenges the Horizon deck leads with, then ideas for Horizon, his view and a 45-minute ask. My drafts had also swapped one of the deck's challenges for a generic one (escalations).
 - **Card 08:** Run B's `msgs[1]` lists that arc in place of "what we see across similar customers", the line that produced the cold opener.
+
+## The angle starts from the team map (2026-12-04)
+- **Why:** Koh Young America's angle was "Software optimization for target hardware" for the San Diego AI vision lab: picked because that lab is the only US R&D the AE can reach and our three performance-remediation SOWs were likely with it (inferred), although the lab is not a hardware team and the team map put firmware (unknown) and machine software (Korea, Hanoi) elsewhere. Alex: speeding up code we wrote for them "does not sound like a good offering", and asked which firmware, hardware and embedded teams we actually understand.
+- **Card 02:** the angle picks the team from `deck-inputs.md` by fit, not reach, then the module; past work there is the route in, never the pitch.
