@@ -243,7 +243,11 @@ counts and the scaffolding, not the essence" and used internal vocabulary
   slips (a doubled word, the house hyphenation) and cuts only a heading that merely lists what the
   elements under it already name. An eyebrow is micro-type and does not carry the message. Where
   the repetition then breaks a count rule (a claim in more than two places, a word three times on a
-  screen), keep the heading and flag the rule, with the lightest fix elsewhere.
+  screen), keep the heading and flag the rule, with the lightest fix elsewhere. A heading names
+  its subject in its own words: never a pronoun or pointer ("it", "this", "these") whose
+  referent sits elsewhere, above all when the heading moves from a deck, where the slides before
+  it gave the referent, to a page read cold (2026-12-04, Alex on the tailored one-pagers' *"What
+  it may mean for Horizon"*: "it's unclear what 'it' is"; now *"Likely challenges at Horizon"*).
 - **A picture carries its item's own idea, one picture per idea** (2026-09-25, Alex on the Oracle
   mini-site's category tiles, which set a product screenshot as a window on a chrome photograph:
   *"I don't like current mix of screenshots with backgrounds; purely SoftServe's abstract
