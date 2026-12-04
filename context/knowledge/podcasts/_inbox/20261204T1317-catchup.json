@@ -1,0 +1,226 @@
+{
+  "schema": 1,
+  "generatedAt": "2026-12-04T13:17:14.243Z",
+  "runStamp": "20261204T1317-catchup",
+  "episodes": [
+    {
+      "videoId": "-ieJwYq4j-o",
+      "videoTitle": "How To Build A Jet Engine From Scratch",
+      "videoUrl": "https://www.youtube.com/watch?v=-ieJwYq4j-o",
+      "channelName": "Y Combinator",
+      "publishedDate": "2026-11-25",
+      "guests": [
+        "Blake Scholl (Boom Supersonic)"
+      ],
+      "summary": "After Rolls-Royce abruptly abandoned supersonic startup Boom in 2022, founder Blake Scholl decided to build Boom's own engine. That engine, Boom found, can double as a 42-megawatt natural gas turbine for AI data centers. The video argues the setback became Boom's salvation: turbine sales can fund the Overture airliner and give the engine millions of hours of real-world testing. Boom pairs this with radical vertical integration, in-house software, and tiny elite teams to outpace century-old incumbents.",
+      "insights": [
+        {
+          "headline": "Losing Rolls-Royce nearly killed Boom, then became its salvation",
+          "detail": "In aviation, an airplane without a named engine supplier isn't credible. When Rolls-Royce publicly walked away in September 2022, Boom overnight couldn't raise money or hold customer or supplier conversations. Blake calls it the startup equivalent of a stage four cancer diagnosis. Forced to build its own engine, Boom ended up with an earlier revenue product and access to real-world engine test data at scale, which Blake now credits with saving the company and making the airliner practical.",
+          "anchorQuote": "Rolls-Royce abruptly walked away. So what did they do?",
+          "tSeconds": 153,
+          "link": "https://www.youtube.com/watch?v=-ieJwYq4j-o&t=153"
+        },
+        {
+          "headline": "A supersonic jet engine core can be repurposed into a data-center turbine",
+          "detail": "Blake read that grid interconnect queues run 5-10 years and GE power turbines have roughly five-year waits. He texted Sam Altman, a day-one Boom investor, asking whether a 40 MW natural gas turbine would matter for AI, and Altman replied 'yes please, as many as you can make.' Take the fan off the front and put a generator on the back, and the engine that would make 40,000 lbs of thrust at Mach 1.7 instead produces 42 MW of electricity. One prospective customer wants 1.6 GW every 30 days, against Boom's plan to make 1 GW a year.",
+          "anchorQuote": "you could basically take the fan off the front, put a generator",
+          "tSeconds": 272,
+          "link": "https://www.youtube.com/watch?v=-ieJwYq4j-o&t=272"
+        },
+        {
+          "headline": "Turbine profits fund the airliner and make the engine safer",
+          "detail": "Instead of raising billions for Overture, Boom expects the turbine business to be a multi-billion dollar profitable business at just two turbines a month, flipping cash-flow positive with the first shipment. The safety advantage is less obvious. Normal certification testing of about 5,000 hours catches one-in-5,000 failures but misses rarer ones. Turbines running 24/7 for years could give the jet engine a million hours, making it 'the most tested new jet engine ever.'",
+          "anchorQuote": "The brilliance of selling turbines first is that instead of raising",
+          "tSeconds": 287,
+          "link": "https://www.youtube.com/watch?v=-ieJwYq4j-o&t=287"
+        },
+        {
+          "headline": "Incumbents profit from scarcity, so they won't expand supply",
+          "detail": "Blake argues $1-2 trillion of industrial companies founded over a century ago haven't had to compete in a long time. With prices tripled and margins soaring, executives have little reason to make capital investments Wall Street might punish. He ties this stagnation to 1973, the year the US banned supersonic flight and electricity per capita stopped compounding at roughly 6% a year, as it had since Edison's first grid in 1882. Since 2000, power production per capita has actually declined.",
+          "anchorQuote": "There's something like 1 to 2 trillion dollars in market cap",
+          "tSeconds": 391,
+          "link": "https://www.youtube.com/watch?v=-ieJwYq4j-o&t=391"
+        },
+        {
+          "headline": "Vertical integration is faster and cheaper, not a luxury",
+          "detail": "Suppliers quoted 18 months and $1.3M for one ship set of 3D-printed turbine blades. The printer itself cost $1.1M and took two weeks to get, so Boom bought it. Boom's 200,000 sq ft Denver Superfactory aims to make 85% of each turbine in-house by weight, including an all-digital single-crystal blade foundry, a capability only about three companies have. Putting designers next to machinists means a custom wrench can be drawn and machined overnight, which would otherwise take weeks or be impossible.",
+          "anchorQuote": "the quote from the supply chain was like 18 months of",
+          "tSeconds": 478,
+          "link": "https://www.youtube.com/watch?v=-ieJwYq4j-o&t=478"
+        },
+        {
+          "headline": "Software and small teams compress engine design from months to minutes",
+          "detail": "Boom discovered that most hardware engineering is really software engineering, so it embedded a software engineer on every hardware team to automate the work. Its 'Blade Runner' tool combines Boom's own CAD kernel and GPU cluster so an engineer can drag a slider and see aerodynamic and structural effects in real time. Blake says this lets one engineer do what used to take a team of 100 six months. The company has 165 people and has pledged never to exceed 250 outside manufacturing, while building both a power turbine and a supersonic airliner.",
+          "anchorQuote": "most hardware engineering is actually [music] software engineering",
+          "tSeconds": 750,
+          "link": "https://www.youtube.com/watch?v=-ieJwYq4j-o&t=750"
+        }
+      ]
+    },
+    {
+      "videoId": "jSceRLMu8Fg",
+      "videoTitle": "Readers Don't Trust AI Writing",
+      "videoUrl": "https://www.youtube.com/watch?v=jSceRLMu8Fg",
+      "channelName": "Every",
+      "publishedDate": "2026-11-25",
+      "guests": [
+        "Nick Thompson (The Atlantic)",
+        "Kevin Roose (Hard Fork)"
+      ],
+      "summary": "A live panel with Atlantic CEO Nick Thompson and podcaster Kevin Roose on how AI is reshaping media businesses, writing, and audiences. The throughline is that AI is a strong business tool but a poor substitute for human authorship. Audiences value a felt connection to real people and visible effort, so the panelists treat human-written work, trusted brands, and personal relationships with readers as their defensible moat. They also weigh whether that moat survives truly superhuman AI.",
+      "insights": [
+        {
+          "headline": "Disclosed AI authorship tanks audience approval, so 'no AI writing' is strategic",
+          "detail": "The Atlantic's rule is that AI may never write a word, even though the business side uses AI heavily. When a story spikes in subscriptions, AI generates marketing headlines and spreads them across platforms. Thompson cites an advertising study: unlabeled, an AI-made ad beats human-made ones, but once people are told who made it, they hate the AI ad. He also points to a broader backlash, noting 43 of 44 recent data-center ballot initiatives went against build-outs. Roose adds that AI writing breaks the writer-reader pact because readers no longer feel they are hearing another human's thoughts.",
+          "anchorQuote": "the policy is you will never use AI to write a word",
+          "tSeconds": 814,
+          "link": "https://www.youtube.com/watch?v=jSceRLMu8Fg&t=814"
+        },
+        {
+          "headline": "The Atlantic increased print frequency to escape AI-mediated distribution",
+          "detail": "Thompson concedes that cover-to-cover reading will decline after AGI. His argument is narrower: enough people will still read to fund journalists. He even welcomes competitors over-pivoting away from text, since that leaves The Atlantic the whole market. Print gives a direct relationship with readers at a time when AI sits inside social feeds and interrupts Google Search.",
+          "anchorQuote": "We increased the frequency of print publication at the Atlantic",
+          "tSeconds": 202,
+          "link": "https://www.youtube.com/watch?v=jSceRLMu8Fg&t=202"
+        },
+        {
+          "headline": "AI makes going solo easier, pushing media toward a barbell",
+          "detail": "Thompson expects media to split into many one- to six-person outfits and a few big winners. AI makes leaving easier because solo creators can use it for back-office work like reviewing spreadsheets. His job is to give The Atlantic enough 'gravitational force,' including better tools and audience-building for stars like Anne Applebaum, that talent stays. So far he has lost only two people to independence in six years, Derek Thompson among them.",
+          "anchorQuote": "what I view is happening to media is there's like a barbell in, right?",
+          "tSeconds": 403,
+          "link": "https://www.youtube.com/watch?v=jSceRLMu8Fg&t=403"
+        },
+        {
+          "headline": "A six-person media startup now runs more AI agents than humans",
+          "detail": "Roose's new podcast company has six humans and at least 10 agents in Slack. They handle video export, transcription, publishing workflows, and first drafts of contracts and bookkeeping, with a human lawyer and bookkeeper on contract. One agent proactively reviewed a budget overnight and flagged a stray character that could have thrown off first-year projections. The one task AI still can't do well is cutting video.",
+          "anchorQuote": "we have more uh agents in our Slack than humans now",
+          "tSeconds": 280,
+          "link": "https://www.youtube.com/watch?v=jSceRLMu8Fg&t=280"
+        },
+        {
+          "headline": "'Effort signaling' explains why video and podcasts are winning",
+          "detail": "Writing used to serve as proof of thinking, but that no longer holds once anything can be AI-generated. Roose argues creators must now show the work behind the work, like an artist posting a time-lapse, because people value things more when they see human effort. Video and podcasts put that effort on screen, which ties to his theory that post-AGI media is about monetizing audience relationships. He also notes that YouTube news content is mostly not made by journalists, which he sees as an opening.",
+          "anchorQuote": "word I've heard used recently is effort signaling",
+          "tSeconds": 1421,
+          "link": "https://www.youtube.com/watch?v=jSceRLMu8Fg&t=1421"
+        },
+        {
+          "headline": "Blocking AI crawlers starves agents of the best sources",
+          "detail": "Roose found Claude Code bad at compiling his book's endnotes. The higher-quality the source, such as Bloomberg, the FT, or The Atlantic, the more likely it blocked crawlers, so agents fell back on random aggregators. He frames this as an information-commons problem. Thompson's answer is that AI companies should pay instead of scraping. The Atlantic blocks all crawlers while pursuing paid deals, including a micropayment partnership with Parallel, to fund human journalism.",
+          "anchorQuote": "It worries me that um the agents have been blocked",
+          "tSeconds": 1262,
+          "link": "https://www.youtube.com/watch?v=jSceRLMu8Fg&t=1262"
+        }
+      ]
+    },
+    {
+      "videoId": "CDN5X5z4gLw",
+      "videoTitle": "Trump Brings Back Jensen, OpenAI Pitches an AI Speed Limit, and AI Passes the Mirror Test | EP #315",
+      "videoUrl": "https://www.youtube.com/watch?v=CDN5X5z4gLw",
+      "channelName": "Peter H. Diamandis",
+      "publishedDate": "2026-11-25",
+      "guests": [],
+      "summary": "Peter Diamandis and his regular co-hosts (Alex Wissner-Gross, Dave Blundin, Salim Ismail) work through a week of AI news. The stories are Jensen Huang's White House-backed return to Nvidia, OpenAI publishing its internal pre-training perplexity chart alongside a call for an industry 'speed limit', new US data center policy, a reported AI proof of the generalized Riemann hypothesis, GTA VI, and an AI avatar recognizing itself in a mirror. The throughline is that AI is now a matter of national power and that capability is moving fast. Political and corporate maneuvers dressed up as safety deserve skeptical reading, because they may really be about competitive positioning.",
+      "insights": [
+        {
+          "headline": "Jensen's return looks like a stealth nationalization of Nvidia",
+          "detail": "According to reporting cited by Alex, President Trump personally phoned into Nvidia's board meeting to push for Jensen Huang's reinstatement. The attorney general also reportedly told Trump there were no criminal investigations into Jensen or Alice Wang after all. When the president effectively installs the CEO of what was recently the world's largest company, favors are likely owed, and Alex calls it quasi-nationalization. Dave argues it is the best outcome for the country but a terrible precedent, comparing it to Trump's stake in Intel. Without Nvidia funding neoclouds, startups and open-weight models, AI would consolidate inside vertical empires like Google and its TPUs.",
+          "anchorQuote": "I think we just the quasi nationalization of Nvidia",
+          "tSeconds": 484,
+          "link": "https://www.youtube.com/watch?v=CDN5X5z4gLw&t=484"
+        },
+        {
+          "headline": "OpenAI's perplexity chart is a comeback brag, not a safety gesture",
+          "detail": "OpenAI chief scientist Jakob published five years of pre-training log-perplexity, a measure of how well a model predicts the next word, and framed the release as a call for shared AI 'speed limits'. Alex reads the chart differently. It shows a steep drop from GPT-3.5 to GPT-4, then a long plateau until roughly GPT-5.2, which matches reports that OpenAI lost its ability to pre-train better models, partly through staff departures, and leaned on reasoning models instead. The renewed drop signals 'we've relearned how to pre-train', yet the curve only now reaches where the original slope would have put it. Dave calls it the engine-efficiency metric labs normally guard. Salim adds that a leader would never disclose it, and that OpenAI needs to look relevant against Anthropic and Google.",
+          "anchorQuote": "Why is OpenAI now choosing to divulge their log perplexity chart",
+          "tSeconds": 1489,
+          "link": "https://www.youtube.com/watch?v=CDN5X5z4gLw&t=1489"
+        },
+        {
+          "headline": "Publishing internal evals lets labs form a cartel without antitrust exposure",
+          "detail": "Alex points out that if Sam Altman and Dario Amodei privately swapped capability numbers and agreed to pace each other, they would invite antitrust litigation. The Apple–Google no-poach case is the precedent. Publishing sensitive metrics publicly avoids that problem: rivals see where each lab stands through public channels alone and can tacitly agree to move at the same speed. This functions as an iterated prisoner's dilemma. If Anthropic simply uses the data to leapfrog OpenAI, the cartel collapses. The tell to watch is whether Anthropic publishes its own perplexity chart in response.",
+          "anchorQuote": "Sam and Dario were to get together in a smoke-filled",
+          "tSeconds": 1935,
+          "link": "https://www.youtube.com/watch?v=CDN5X5z4gLw&t=1935"
+        },
+        {
+          "headline": "The 20MW data center cost rule will spawn 19.9MW edge clusters",
+          "detail": "The Senate's bipartisan permitting bill speeds up rulings with deadlines such as a 45-day lead-agency decision. It also makes any data center over 20 megawatts pay the full added cost of power generation and transmission. Alex predicts this creates a perverse incentive: a proliferation of small data centers built just under the threshold, instead of large coherent superclusters. He likens it to Jeff Bezos's idea of Earth zoned for light industry only, with light compute staying on Earth and heavy training runs eventually pushed to space. Meanwhile, Trump threatens a 'tremendous tax' on offshore data centers such as Stargate UAE, and 64% of Americans oppose having a data center within 10 miles of home.",
+          "anchorQuote": "what we see here is a growing set of perverse incentives",
+          "tSeconds": 2431,
+          "link": "https://www.youtube.com/watch?v=CDN5X5z4gLw&t=2431"
+        },
+        {
+          "headline": "After AI cracked Riemann, multi-year research moonshots are a losing bet",
+          "detail": "Anthropic reportedly proved the generalized Riemann hypothesis in Lean. The formal proof is 17 million lines, and independent Lean kernels cross-checked it, so no human needs to read it. An independent human researcher was about a year away from his own proof. Alex's lesson, which he calls a 'Coriolis effect', is that if you can't solve a problem within a few months or model releases, a frontier model will probably beat you to it. He calls Riemann the 'ultimate canary' as math's hardest open problem, so everything else is downhill from here. He also cites rumors of an imminent P vs NP proof that would show P = NP, which would collapse assumptions in complexity theory. Dave argues these Millennium-style problems are uniquely convincing benchmarks because they were defined long before AI.",
+          "anchorQuote": "can't solve it in a few months or a few model releases",
+          "tSeconds": 2661,
+          "link": "https://www.youtube.com/watch?v=CDN5X5z4gLw&t=2661"
+        },
+        {
+          "headline": "The AI mirror test crosses a psychological threshold, not a consciousness one",
+          "detail": "A Nuance Labs demo, viewed about 24 million times, shows an avatar named Nora recognizing her own face in a mirror. Alex treats it as a step toward AI personhood, since passing the mirror test is how ethologists grant moral standing to animals. Salim counters that humans are evolutionarily wired to infer minds from faces and reciprocity, so we will attribute consciousness whether or not it exists. He says intelligence, personhood and consciousness must be kept separate, noting that even ants pass the mirror test. Dave adds that real-time avatars currently run on 'pretty dumb' models at about 100 tokens per second. He expects about a million tokens per second within roughly 18 months, so the jump from charming demo to superhuman companion will be abrupt.",
+          "anchorQuote": "crossing a psychological threshold, not a consciousness threshold",
+          "tSeconds": 4200,
+          "link": "https://www.youtube.com/watch?v=CDN5X5z4gLw&t=4200"
+        }
+      ]
+    },
+    {
+      "videoId": "hRtmV1mCBSE",
+      "videoTitle": "The new rules of product management in the AI era | Sherif Mansour (Head of AI, Atlassian)",
+      "videoUrl": "https://www.youtube.com/watch?v=hRtmV1mCBSE",
+      "channelName": "Lenny's Podcast",
+      "publishedDate": "2026-11-24",
+      "guests": [
+        "Sherif Mansour (Atlassian)"
+      ],
+      "summary": "Sherif Mansour, Atlassian's Head of AI and a 17-year veteran there, argues that much popular product advice is context-free and often wrong, and walks through the misconceptions he most wants to debunk. His throughline: a PM's job is not to make decisions or write code but to close context gaps so the whole team can decide well. That role matters more in the AI era, because building is getting cheap while direction, taste, and experience become the scarce inputs. He also defends some unfashionable practices: starting with solutions, bolting AI onto existing workflows, and hiring more juniors.",
+      "insights": [
+        {
+          "headline": "A PM's job is building a shared brain, not owning decisions",
+          "detail": "Mansour tells PMs to 'run away from your Jira backlog.' If you think one card matters more than another, it's because you hold context your team lacks, and your job is to transfer it so engineers and designers can decide for themselves. He names three context types to keep filling: customer, product/market, and business. One tactic is never doing customer interviews without engineers in the room. In 2010, an engineer watched Confluence customers mark tasks with red and green star icons and proposed in-document checkboxes, a concept that didn't yet exist on the web; a usage dashboard would only have suggested 'ship more icons.'",
+          "anchorQuote": "Product managers don't own all the decisions. Um but it's",
+          "tSeconds": 166,
+          "link": "https://www.youtube.com/watch?v=hRtmV1mCBSE&t=166"
+        },
+        {
+          "headline": "Cheap AI throughput makes PMs more needed, not less",
+          "detail": "Lenny's job-market data shows PM openings outpacing every other role, with only about 108 open user-research roles globally. Atlassian tested the 'everyone becomes an AI builder' thesis by forming squads with no PM or designer. The squads felt blazingly fast for a few weeks, but after about a month everyone drifted back to their traditional jobs. One participant explained: 'throughput's not our problem. Direction's our problem.' This led to Mansour's internal mantra, 'direct the ship, don't row it.' The exception is startups and zero-to-one projects, where everyone should build.",
+          "anchorQuote": "we realize throughput's not our problem. Directions are problem.",
+          "tSeconds": 1505,
+          "link": "https://www.youtube.com/watch?v=hRtmV1mCBSE&t=1505"
+        },
+        {
+          "headline": "AI amplifies strengths and weaknesses, so specialists still matter",
+          "detail": "Mansour cites the Balsamiq mockup era: everyone could suddenly make mockups, yet PMs turned out to be 'some of the worst solution designers in the world.' He sees the same pattern with AI prototyping. Each role's circle on the Venn diagram grows, but the circles don't overlap or compress, because you can only push AI as far as your own domain expertise. That is why he sees taste-driven 'artist' PMs trending up, one of three archetypes alongside scientists (hypothesis/A-B testing) and general managers (TAM, revenue). He believes design is underpriced right now, since experience becomes the differentiator when everyone has the same intelligence.",
+          "anchorQuote": "AI is really good at amplifying your strengths and equally it amplifies",
+          "tSeconds": 1675,
+          "link": "https://www.youtube.com/watch?v=hRtmV1mCBSE&t=1675"
+        },
+        {
+          "headline": "Established companies should hire more juniors in the AI era",
+          "detail": "Contrary to the claim that AI replaces junior work, Atlassian has deliberately over-indexed on juniors. The real problem for an established company is transforming how its workforce operates, and unlearning old habits is hard. Juniors, like Mansour's 12-year-old son who went straight from Scratch to vibe coding, don't know any other way. Atlassian's data shows juniors are about 38% more likely to adopt new tools, while seniors get better quality and productivity and can spot AI slop 'a mile away.' The goal is pairing the two, which shows up naturally in Atlassian's AI builder weeks.",
+          "anchorQuote": "one misconception I'm often debunking with a lot of established organizations",
+          "tSeconds": 1995,
+          "link": "https://www.youtube.com/watch?v=hRtmV1mCBSE&t=1995"
+        },
+        {
+          "headline": "Starting with the solution is often the right move",
+          "detail": "Mansour pushes back on 'always start with the problem' in two cases. First, give users an open canvas and then productize what they do with it. Atlassian shipped general-purpose Rovo Chat and agents rather than single-purpose buttons, watched what customers did (e.g., grouping whiteboard sticky notes into themes, triage agents in Jira loops), and turned common patterns into native features. He calls this 'paving the cow path.' Second, strategy should start from the assets you already have, the way Amazon's huge bookstore inventory pointed toward the 'everything store.'",
+          "anchorQuote": "sometimes it's it's a great way to start with a solution",
+          "tSeconds": 2822,
+          "link": "https://www.youtube.com/watch?v=hRtmV1mCBSE&t=2822"
+        },
+        {
+          "headline": "Bolting AI onto existing workflows beats rewriting from scratch",
+          "detail": "'Don't bolt on AI, reimagine the workflow' makes a catchy headline, but with millions of users the better path is to map the human workflows already in your product and add AI to individual steps. Customers have billions of workflows modeled in Jira (app-store reviews, telecom complaints), so Atlassian let them drop agents into Jira columns and cards. Nearly 10 million agents now run in loops each month. Mansour argues an AI-native work tracker would be built that way anyway, and that it's your job to move your existing users from AI novice to AI native gradually.",
+          "anchorQuote": "the best way to reinvent your product to be AI native",
+          "tSeconds": 3193,
+          "link": "https://www.youtube.com/watch?v=hRtmV1mCBSE&t=3193"
+        }
+      ]
+    }
+  ]
+}
