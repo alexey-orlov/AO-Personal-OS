@@ -2,7 +2,7 @@
 
 _status: live theme — AI agents doing go-to-market work: lead qualification, inbound chat, outbound, renewals, marketing ops, and headless CRM_
 _slug: agents-in-gtm-and-revenue-ops_
-_updated: 2026-12-02 · 43 insights from 21 episodes_
+_updated: 2026-12-04 · 46 insights from 21 episodes_
 
 ## The throughline
 _Synthesis, not evidence._ Across these cases (chiefly SaaStr's own agent stack), agents win on narrow, recurring GTM tasks — inbound qualification, outbound follow-up, renewals, newsletters, ad ops — at a fraction of human cost, and they work best when the CRM is exposed headlessly so one central agent can orchestrate; the limiting factor is the sales organisation's process quality, not demand.
@@ -203,6 +203,18 @@ Each agent can both read and write Salesforce, but defaults and guardrails diffe
 The hosts demonstrate agent-to-agent workflows: they built a shared 'agent inbox' so a personal assistant agent (Muse/Friday) and the GTM agent (10K) exchange daily digests; Muse even detected a failing sync that 10K had not surfaced. They also recount an incident where an integrated vendor agent deleted Salesforce opportunities, and 10K restored from a snapshot—illustrating both the automation upside and the operational risk of write-capable agents. The takeaway: cross-agent automations enable new productivity but require explicit guardrails, snapshots, and monitoring.
 — SaaStr AI · 2026-10-17 · guest: — · [▶ 1:04:10](https://www.youtube.com/watch?v=CDyiW-N0LOk&t=3850) · `pi-CDyiW-N0LOk-06`
 
+### Agents reclaimed initial outbound to own data and domain control
+10K and Muse rebuilt pieces of outbound (including the initial outreach) because third‑party tools couldn't ingest their first‑party data or give them DNS/DKIM/SPF visibility. They chose Zapmail so they could buy and warm their own domain variants, see records directly, and measure deliverability versus third‑party platforms (Resend, Marketing Cloud, Marquetto). Owning the initial touch matters because better personalization plus domain control directly affects whether messages arrive and whether opens and responses are tracked accurately.
+— SaaStr AI · 2026-12-02 · guest: — · [▶ 5:32](https://www.youtube.com/watch?v=SVcgq0OogmU&t=332) · `pi-SVcgq0OogmU-01`
+
+### Agents run hundreds of multivariate email tests humans can't
+10K and Muse can run 25–50 variant tests per domain per send and end up with ~100 total variants across domains and audiences; they seed test across Microsoft, Google, Outlook, etc., and remove content that trips spam filters. Humans rarely do that volume because AB testing is slow and laborious; agents can iterate daily on deliverability and content and thus materially improve inbox placement and conversion. That scale of automated multivariate testing is a structural advantage for agentic outbound quality and inbox reach.
+— SaaStr AI · 2026-12-02 · guest: — · [▶ 10:35](https://www.youtube.com/watch?v=SVcgq0OogmU&t=635) · `pi-SVcgq0OogmU-03`
+
+### AI agents can close deals end-to-end for mid-market contracts
+The hosts describe a campaign where 10K and Muse built the account list, found contacts with enrichment tools, sent personalized outreach, answered follow‑ups, produced a deck, drafted the contract and drove signature — the human only approved the contract. The result was a solid five‑figure closed deal handled ~90% by agents, showing that for many non‑enterprise deals agents can run full sales workflows autonomously. This reframes parts of GTM as self‑serve/PLG on steroids: instant, data‑driven, and preferable to some buyers who want quick answers without calls.
+— SaaStr AI · 2026-12-02 · guest: — · [▶ 49:04](https://www.youtube.com/watch?v=SVcgq0OogmU&t=2944) · `pi-SVcgq0OogmU-04`
+
 ## Related themes
 - [Growth, GTM & pricing](growth-gtm-and-pricing.md) — parent; split off 2026-10-25. Distribution, pricing, early-customer acquisition, open-weights economics
 - [Enterprise Sales Strategy & Playbook](enterprise-sales-playbook.md) — human-led enterprise sales execution
@@ -230,3 +242,4 @@ The hosts demonstrate agent-to-agent workflows: they built a shared 'agent inbox
 - [Aakash Gupta — Build a Growth Operating System in Claude Code, Step by Step (2026-10-23)](../episodes/2026/2026-10-23--aakash--build-a-growth-operating-system-in-claude-code-ste.md)
 - [SaaStr AI — The Agents Live: The Agent-Led Growth Playbook (2026-10-23)](../episodes/2026/2026-10-23--saastr--the-agents-live-the-agent-led-growth-playbook.md)
 - [SaaStr AI — Claudeforce vs. Replit vs. Lovable. Who wins? (2026-10-17)](../episodes/2026/2026-10-17--saastr--claudeforce-vs-replit-vs-lovable-who-wins.md)
+- [SaaStr AI — The Agents Are Routing Around You. Here's What They Actually Pick. (The Agents #019) (2026-12-02)](../episodes/2026/2026-12-02--saastr--the-agents-are-routing-around-you-here-s-what-they.md)

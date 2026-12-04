@@ -2,7 +2,7 @@
 
 _status: live theme — the hands-on engineering layer beneath AI capability gains: decoding algorithms, GPU kernels, heterogeneous inference hardware, hardware/software co-design for speed and energy efficiency_
 _slug: ml-systems-and-inference-engineering_
-_updated: 2026-12-02 · 35 insights from 16 episodes_
+_updated: 2026-12-04 · 37 insights from 16 episodes_
 
 ## The throughline
 Two YC Paper Club sessions and a Jeff Dean interview lay out the stack from algorithm down to silicon. At the algorithm layer, speculative decoding variants (SSD) and diffusion-based planners (Diffusion MPC) trade extra compute for lower latency and fewer compounding errors, while regularizers (Sigg) and ensembling/distillation recipes buy outsized data and parameter efficiency when data or model size is constrained — the throughline being that inference speed is itself a capability, not just a cost line. At the systems layer, multi-GPU kernel design comes down to a handful of concrete trade-offs (transfer mechanism, comms/compute scheduling, buffer overhead), inference splits into heterogeneous phases (compute-bound prefill vs. bandwidth-bound decode) that want different accelerators, and whole RL simulators can be moved onto the GPU for 10–100× throughput gains. At the hardware layer, Jeff Dean's TPU history makes the underlying economics explicit: purpose-built low-precision chips beat general-purpose ones by 30–80× on energy and 20–30× on latency, and the deeper reason is that moving data costs roughly 1,000× more energy than operating on it — so most "model" problems that look intractable are actually I/O or power problems in disguise.
@@ -153,6 +153,14 @@ Their formalism treats humans, engineer workflows, prompts, harnesses, weights a
 OpenAI staff reportedly said roughly "80 to 90% of the company's research" is aimed at GPT‑7/8, reflecting a strategic choice: spend compute on recursive self‑improvement (RSI) to build stronger general models rather than broad commercial verticals. The panel explains this is because the discounted future value of a stronger frontier model (used to accelerate further gains) outcompetes near‑term product bets, which means many labs will hold back cutting‑edge capabilities for internal use. The consequence: compute and talent concentrate on a narrow path, making it hard for outsiders and incumbent industries to catch up without a similar compute commitment.
 — Peter H. Diamandis · 2026-10-09 · guest: — · [▶ video](https://www.youtube.com/watch?v=LRdb8UmPnh0) · `pi-LRdb8UmPnh0-02`
 
+### Fine-tuning smaller open-weight models can beat frontier models far cheaper
+A practical test in the interview shows a Quan/Quen 35B fine-tuned model slightly outperformed Claude Fable 5.2 on a company-generation task while costing orders of magnitude less — the speaker reports the fine-tune cost about $46 in River AI credits and was “1,000 times cheaper.” The mechanism: strong open-weight bases have matured enough that domain-specific fine-tuning with good data yields better domain performance than large, generalist proprietary models, which matters because it enables companies to cut token bills and get better results tailored to their workflows.
+— Y Combinator · 2026-12-02 · guest: Igor (River AI) · [▶ 4:59](https://www.youtube.com/watch?v=78uR65ljtUU&t=299) · `pi-78uR65ljtUU-01`
+
+### Agents can automate model training, collapsing expertise and time barriers
+Coding agents are now good at the bookkeeping of model development — building datasets, tuning hyperparameters, running training loops and comparisons — which reduces the human expertise needed to start fine-tuning. The guests describe examples where an afternoon of agent-driven work (minutes of human time, tens of minutes of machine time) produced competitive fine-tuned models, meaning startups can experiment rapidly without hiring big ML teams and without long, expensive trial-and-error.
+— Y Combinator · 2026-12-02 · guest: Igor (River AI) · [▶ 5:38](https://www.youtube.com/watch?v=78uR65ljtUU&t=338) · `pi-78uR65ljtUU-02`
+
 ## Related themes
 - [Tech frontier & abundance](tech-frontier-and-abundance.md) — parent theme; split off 2026-08-25. The macro capability/compute/energy narrative (labs, benchmarks, AGI timelines, grid buildout, longevity, space) stays there; this page holds the hands-on decoding-algorithm/kernel/hardware-co-design layer beneath it.
 
@@ -173,3 +181,4 @@ OpenAI staff reportedly said roughly "80 to 90% of the company's research" is ai
 - [Y Combinator — Why Inference Matters 12x More Than Training | YC Paper Club (2026-10-31)](../episodes/2026/2026-10-31--yc--why-inference-matters-12x-more-than-training-yc-pa.md)
 - [a16z — Recursive Self-Improvement and the Future of AI (2026-12-02)](../episodes/2026/2026-10-13--a16z--recursive-self-improvement-and-the-future-of-ai.md)
 - [Peter H. Diamandis — The Fight Over Claude's Consciousness, AI's 1942 Moment, & Why Altman Says "Accept Some Bad Things" (2026-12-02)](../episodes/2026/2026-10-09--diamandis--the-fight-over-claude-s-consciousness-ai-s-1942-mo.md)
+- [Y Combinator — He Helped Build Grok. Now He’s Betting Against the Labs. (2026-12-02)](../episodes/2026/2026-12-02--yc--he-helped-build-grok-now-he-s-betting-against-the.md)
