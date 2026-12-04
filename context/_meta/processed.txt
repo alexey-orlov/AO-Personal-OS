@@ -124,6 +124,7 @@ context/areas/softserve/calls/2026-11-26_070440_default_20261126060822873B7770.m
 context/areas/softserve/calls/2026-11-30_094816_default_2026113009020461AC161B-part2.md
 context/areas/softserve/calls/2026-12-01_110549_default_202612010947200017271C.md
 context/areas/softserve/calls/2026-12-02_084649_default_202612020833550CDD7E83.md
+context/areas/softserve/calls/2026-12-04_105416_default_2026120410324652122471.md
 context/areas/softserve/calls/generac/2026-11-22_sales-call_pasted-ecobee-iot-platform-kickoff.md
 context/areas/softserve/calls/jumpstart-pm/2026-07-14_194924_sales-call_2026071417472224FB611D.md
 context/areas/softserve/calls/jumpstart-pm/2026-07-30_132405_sales-call_2026072717330524296792.md
