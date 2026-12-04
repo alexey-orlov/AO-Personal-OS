@@ -712,3 +712,12 @@ deck or one-pager work.
       how value is measured, named proof, one call to action with a contact.
     - Take facts, icons, photos and helpers from other builds; never their layout. The kit, its art direction and its tailoring steps:
       OneDrive `Current offerings/one-pager-build/brief/DESIGN.md`.
+65. **A slide about a session the customer joins shows what gets filled in there, as previews of the real sheets** (2026-12-03, Alex on
+    the Maximo discovery workshop slide: four questions in prose became "visualize the artifacts we fill in together"). A workshop,
+    discovery or review slide shows its sheets as small documents (a checklist, a datasheet, a measures sheet) with the customer's own
+    rows, then what follows the session; the questions live in the sheets' titles and columns, not in prose. Define the sheets first
+    (kit file: `discovery-worksheets.md`), then draw them.
+    - A tick in a preview shows only what we already hold or propose: samples we already have, our assumed focus areas. The customer's
+      own answers (what its AI policy allows, the measures it agrees) stay as empty boxes, or the slide reads as decided before the
+      meeting (VP review, same day). Nothing reads as a request for files (Alex: we may already have them).
+    - Ticks that only mean yes are neutral ink; colour stays with its code (orange for the focus areas' rows and ticks).
