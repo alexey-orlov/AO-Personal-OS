@@ -10,8 +10,8 @@
 - Signals (`*_signals`, `sum_signals_*`): adoption `+` and pain `!`, dated and linked, graded by `research-standards.md`, strongest first.
 - Oracle (`oracle`, `oracle_short`, `oracle_use`, `sum_oracle`): confirmed use only (the page fold's rule), what runs instead, what is not counted.
 - Edge AI (`edge_ai`): a verdict with dated evidence (shipped, planned or hiring) and the kit's layers.
-- Size (`size_*.methods.first_principles`, `.public`): spend or headcount × share, as low, likely and high, plus any public figure.
-- Angle, yours (`angle`, `angle_note`, `sum_angle`): the lead module by its exact name, with its use case here and the sponsor; a ready module leads where it fits.
+- Size (`size_*.methods.first_principles`, `.public`): spend or headcount × share (low, likely, high), plus any public figure.
+- Angle, yours (`angle`, `angle_note`, `sum_angle`): the team, picked from the `deck-inputs.md` team map by fit, not reach; then the module changing its work (exact name, ready first), use case, sponsor. Our past work there is the route in, never the pitch.
 - Gaps, yours (`gaps`, `sum_gaps`): every search a limit or block left undone, finished before stage 4.
 
 **Modules** (the tracker page's MODULES list)
