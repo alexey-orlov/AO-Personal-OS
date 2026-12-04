@@ -20,7 +20,8 @@ The worked example to copy is `usecases/prototype-car-fault/` (its `spec.json` i
 Use cases come from the R&D explainer's Agent use cases tab (`AI Jumpstart for Hardware &
 Embedded R&D/Explainer/`). The runtime lives in `~/.local/share/usecase-video/` (installed by
 the kit's `setup.sh`), never in OneDrive or this repo. Videos go to the offering's
-`Use-case videos/` folder.
+`Use-case videos/<folder>/`: the account whose deck a video is made for (`Maximo/`, `Semtech/`), or
+`Universal/`, set by the case's `folder` field (Alex, 2026-12-03).
 
 Hard limits, whatever the use case:
 - The series template (`series/physical-products/series.json`) is the same for every video: the
