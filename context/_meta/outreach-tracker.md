@@ -41,4 +41,4 @@ In the tracker's priority order. "Folded" is the `tracking` version the wiki ref
 
 Tracker writes that failed, and new account names heard on calls (`new-account:` lines). Headless runs cannot write the tracker, so they queue here; the next interactive session pushes them before its own task and clears the line; while any line stays, the call pipeline alerts on Telegram.
 
--
+- also (from [12-04 call](../areas/softserve/calls/2026-12-04_105416_default_2026120410324652122471.md)): status unchanged (offer with the client; re-judge on push). New `notes`: "12-04 internal prep (Ira, Yuliia, Alex): the Kelly deck is reordered around her: intro recalling earlier talks, her topics (hardware testing, roll-out to Europe), then the wider manufacturing capabilities, ending on the ask for the right people and her introductions. Yuliia reworks it and sends it for Alex's async review; dry run with Alex and Noel before the meeting. Meeting booked 12-07; the call says 'tomorrow at 4 pm', confirm the date." `milestone_date`/`milestone_note`: keep 12-07 "Kelly Veit meeting" unless the 12-05 date is confirmed. Set `updated_at` (next step changed).
