@@ -341,6 +341,10 @@ deck or one-pager work.
     - A filled peer next to an outlined one, a coloured one next to a white one, or a bright one next to a pale one reads as
       done vs not done, or important vs minor.
     - Reserve colour coding for the one dimension the audience must read at a glance (here: status).
+    - The converse: what is not a peer of a set never takes the set's label style or column. A block added under a table or
+      schedule (a strip of video cards under the program's rows) gets the page's eyebrow style and its own grid, or it reads as
+      one more row (2026-12-03, Alex on the Semtech one-pager's videos row: "does not look same as row headings for the program
+      description. Otherwise, we have the unwanted symmetry").
 36. **Status and roadmap are different slide types and must look it, not only be labelled** (2026-11-10, same deck: «явне
     відокремлення статусу і роадмапу… зараз це підписано, але візуально і структурно не зчитується»).
     - Give each kind its own colour (done = green, next = blue) and its own structure:
