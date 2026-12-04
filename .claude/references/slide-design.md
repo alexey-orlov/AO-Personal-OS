@@ -53,7 +53,11 @@ deck or one-pager work.
    its tint (neutral grey, or the exact tint that already means the same thing), never
    remove the panel: dropping a light-blue panel to cure "two types of blue" brought the
    merged rows straight back (same day: "back to the problem between 2 columns, they're
-   kind of merging and matching"). Answer both complaints at once.
+   kind of merging and matching"). Answer both complaints at once. The blocks' headings are
+   outer edges too: they share one line even when one sits inside a panel, so the panel
+   rises by its own top padding rather than pushing its heading below the other
+   (2026-12-04, Alex on the one-pager's two headings at different heights: "looks very
+   bad"; the one-pager build now fails a page where they part).
 10. **Structure by hierarchy, not by tinting every group** (2026-09-02, Toyota/Oracle
     practice slide): a slide where every content group sits in its own coloured panel
     (three grey cards + blue panel + orange panel + chip row + two stat bands) gives the
@@ -403,7 +407,8 @@ deck or one-pager work.
 41. **Every slide element carries its message in the fewest words** (2026-11-13, Alex on the Jumpstart offering decks: "they are
     overloaded with text; deliver concisely exactly the same messages and ideas, same narrative and accents, just with less words").
     - Draft lean from the start: a card body is one short sentence, a cost or result line is a clause, a band is one line, and a caption
-      that restates the visual above it goes.
+      that restates the visual above it goes, as does a label naming what its pictograms already show (2026-12-04, Alex on
+      "Teams hit →" over the team columns of a challenge table: "it's obvious they're teams").
     - A cut keeps every claim, number and accent. It drops restatements, qualifiers and secondary examples (those move to the speaker
       notes), never the point.
     - When a slide feels full, cut words before shrinking type, adding a slide or widening a box.
