@@ -14,7 +14,9 @@ The kit holds the procedure, the rules and the builder, one home each. Kit: OneD
 Load as you go, not up front:
 1. `TAILORING.md`, the entry card: what the series fixes, what a case gives, the loop.
 2. Then one step card at a time, `steps/1-brief.md` to `steps/5-build.md`, each when you reach its step.
-3. `README.md` only for builder questions; `DECISIONS.md` only when a rule's reason matters.
+3. A review brief in `reviews/` when a step sends one (`domain-review.md` at step 3,
+   `cold-read.md` at step 5).
+4. `README.md` only for builder questions; `DECISIONS.md` only when a rule's reason matters.
 
 The worked example to copy is `usecases/prototype-car-fault/` (its `spec.json` is the case file).
 Use cases come from the R&D explainer's Agent use cases tab (`AI Jumpstart for Hardware &
@@ -24,6 +26,8 @@ the kit's `setup.sh`), never in OneDrive or this repo. Videos go to the offering
 `Universal/`, set by the case's `folder` field (Alex, 2026-12-03).
 
 Hard limits, whatever the use case:
+- Spend as `TAILORING.md` sets it: judgment at high effort, the rest lower, never max, with
+  `effort` set in every `Agent` call; the domain review runs on text before any voice.
 - The series template (`series/physical-products/series.json`) is the same for every video: the
   intro, the lead-ins, the closing and its lines, the voice and the music. Never edit it for one
   case; only on Alex's word, and then the earlier videos are re-rendered.
