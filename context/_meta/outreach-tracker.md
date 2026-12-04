@@ -41,4 +41,4 @@ In the tracker's priority order. "Folded" is the `tracking` version the wiki ref
 
 Wiki changes made by a run that could not write the tracker. The next run with `ArtifactData` pushes them and clears the line.
 
--
+- maximo-robotics (2026-12-04, from the [12-04 follow-up call](../areas/softserve/calls/jumpstart-pm/2026-12-04_063145_sales-call_20261204060243703917F1.md)): status stays `client` (no client request for a workshop yet). `notes` → the engineers (Lukasz Czyz, Tomasz Pietkun) find the offer realistic; gaps: new-feature work and the Blender ↔ Isaac Sim asset prep; robot-side data reachable only while a robot is online; Alex reworks the proposal with Mykola and Roksolana 12-04; next, a deeper-dive with the client to pick the use cases, hoped for the week of 12-07 (not booked). `milestone_date` / `milestone_note`: that deeper-dive, week of 12-07, approximate.
