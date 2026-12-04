@@ -261,7 +261,8 @@ fi
 # Context-wiki update — fold the new call note into context/ (project pages +
 # index) via the context-update skill, so the wiki tracks every call with no
 # manual step. The ONE tool-enabled headless call in this pipeline: it edits
-# files under context/, so it gets Read/Glob/Grep/Edit/Write — but NOT Bash;
+# files under context/, so it gets Read/Glob/Grep/Edit/Write, plus ArtifactData
+# to write the Jumpstart outreach tracker in the same run — but NOT Bash;
 # the commit happens here via git_sync.sh. Non-fatal: anything missed is
 # caught by the next interactive `/context-update` sweep (the ledger knows).
 if [ "${CONTEXT_UPDATE:-1}" = "1" ] && [ -f "$SKILLS_DIR/context-update/SKILL.md" ]; then
@@ -271,16 +272,25 @@ if [ "${CONTEXT_UPDATE:-1}" = "1" ] && [ -f "$SKILLS_DIR/context-update/SKILL.md
   cu_rc=0
   (
     cd "$REPO_ROOT"
-    "$CLAUDE_BIN" -p "Single-artifact mode: fold the new call note at '$rel_note' into the context wiki, following the context-update skill instructions exactly. You have no Bash tool — do not attempt git; update the ledger by Read + Write of context/_meta/processed.txt." \
+    "$CLAUDE_BIN" -p "Single-artifact mode: fold the new call note at '$rel_note' into the context wiki, following the context-update skill instructions exactly. You have no Bash tool — do not attempt git; update the ledger by Read + Write of context/_meta/processed.txt. You DO have ArtifactData (load it with ToolSearch 'select:ArtifactData'): when the call touches a Jumpstart outreach account, write its tracker doc directly as .claude/references/jumpstart-outreach-tracker.md says, and also push every line already under Pending pushes in context/_meta/outreach-tracker.md, then clear the lines you pushed. Queue under Pending pushes only what a write failed on." \
       --append-system-prompt "$(cat "$SKILLS_DIR/context-update/SKILL.md")" \
       ${CONTEXT_MODEL:+--model "$CONTEXT_MODEL"} \
-      --allowedTools "Read,Glob,Grep,Edit,Write" \
-      --max-turns 40 \
+      --allowedTools "Read,Glob,Grep,Edit,Write,ToolSearch,ArtifactData" \
+      --max-turns 60 \
       --output-format text
   ) >"$cu_out" 2>&1 || cu_rc=$?
   if [ "$cu_rc" -eq 0 ]; then
     "$HERE/git_sync.sh" "context: fold ${rel_note##*/}" "$REPO_ROOT/context" || true
     echo "[done] context wiki updated"
+    # The outreach tracker must never lag a call silently (2026-12-04: three
+    # calls' updates sat under Pending pushes all day with no signal). Anything
+    # still queued after the fold is a failed push → one Telegram alert.
+    pending="$(awk '/^## Pending pushes/{f=1;next} /^## /{f=0} f && /^- /' "$REPO_ROOT/context/_meta/outreach-tracker.md" 2>/dev/null | sed -E 's/^- ([a-z0-9-]+).*/\1/' | sort -u | tr '\n' ' ')"
+    if [ -n "$pending" ]; then
+      printf '⚠️ Outreach tracker NOT updated after the call fold (%s).\nStill queued: %s\nFix: open a Claude session in AO-Personal-OS and say "push the pending tracker updates".\n' \
+        "${rel_note##*/}" "$pending" | "$REPO_ROOT/automations/telegram/telegram_send.sh" || true
+      echo "[context-update] tracker pushes still pending: $pending" >&2
+    fi
   else
     echo "[context-update] failed (exit $cu_rc, non-fatal) — last 20 lines:" >&2
     tail -n 20 "$cu_out" >&2
