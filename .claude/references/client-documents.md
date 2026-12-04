@@ -247,7 +247,10 @@ counts and the scaffolding, not the essence" and used internal vocabulary
   its subject in its own words: never a pronoun or pointer ("it", "this", "these") whose
   referent sits elsewhere, above all when the heading moves from a deck, where the slides before
   it gave the referent, to a page read cold (2026-12-04, Alex on the tailored one-pagers' *"What
-  it may mean for Horizon"*: "it's unclear what 'it' is"; now *"Likely challenges at Horizon"*).
+  it may mean for Horizon"*: "it's unclear what 'it' is"). On a page tailored to one company, tailor
+  the content and keep the section headings general: the co-brand already says whom the page is
+  for, and a heading bent around the name reads badly (same day: *"Likely challenges at Horizon"*
+  went back to the general page's *"Where engineering weeks go"*).
 - **A picture carries its item's own idea, one picture per idea** (2026-09-25, Alex on the Oracle
   mini-site's category tiles, which set a product screenshot as a window on a chrome photograph:
   *"I don't like current mix of screenshots with backgrounds; purely SoftServe's abstract
