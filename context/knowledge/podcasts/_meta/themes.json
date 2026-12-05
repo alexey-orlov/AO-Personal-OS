@@ -392,6 +392,13 @@
       "created": "2026-12-02",
       "aliases": [],
       "hint": "cyber offense/defense in the agentic era — AI agent attack patterns (swarm-like lateral movement), defenders running offensive AI and continuous automated red teaming (hyperattacks), attacker-view metadata twins, autonomous blue-team response, AI red teaming replacing pentests; distinct from securing one's own agents (agent-engineering-patterns)"
+    },
+    "ai-writing-detection-and-trust": {
+      "title": "AI writing: detection, trust & slop",
+      "status": "active",
+      "created": "2026-12-05",
+      "aliases": [],
+      "hint": "AI-written text: detection (false-positive rates, training data, model fingerprints), reader trust and disclosure penalties, effort signaling, and what counts as slop; distinct from generative video/image production (generative-media-and-multimodal) and media-business strategy (narrative-and-media-strategy)"
     }
   }
 }
