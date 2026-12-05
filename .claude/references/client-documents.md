@@ -179,7 +179,11 @@ counts and the scaffolding, not the essence" and used internal vocabulary
   kind and form (client or industry, what we did, one result). Big type goes only to the one to three
   numbers this reader cares about; company scale stays a quiet line. A logo sits only beside the
   result it belongs to, labelled with what it was (a Jumpstart, for software teams); a row of client
-  logos is only for truly top-tier clients, never a few cleared names set apart from their results.
+  logos is only for truly top-tier clients, under a label that says what SoftServe did for them,
+  never a few names set apart from their results, and top clients show as logos, never as a text
+  list, with the partners' logos in their own labelled group (Alex, same day: "I only agree with
+  customers if those are logos … don't forget partnerships logos"). Every logo needs public proof of
+  the relationship; the Jumpstart deck kit's `deck-build/clearance.md` holds the cleared set.
   The same root as asking for a job, not a layout: a brief that prescribes "four columns of big
   numbers" gets unlike things set as equals.
 - **An illustrative product moment explains itself without words** (2026-12-04, Alex on the same
