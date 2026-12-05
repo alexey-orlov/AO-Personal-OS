@@ -34,7 +34,8 @@ _reference: [QNX vs Linux Development](https://claude.ai/artifact/JmTTX8fNCqdKU1
 ## Open loops
 
 Mine:
-- **Send Oksana the draft QNX email** she will use to take the account beyond IoT (no date set; agreed at the 2026-12-02 deck review, [call](calls/jumpstart-pm/2026-12-02_102739_default_20261202102402298B13DE.md)), **then the tailored deck to Andy Gryc** to carry to the right people inside QNX (OneDrive `Current offerings/AI Jumpstart for Hardware & Embedded R&D/Accounts/BlackBerry (QNX)/`). (chat, 2026-11-26)
+- **Send Oksana the draft QNX email** she will use to take the account beyond IoT (no date set; agreed at the 2026-12-02 deck review, [call](calls/jumpstart-pm/2026-12-02_102739_default_20261202102402298B13DE.md)), **then the tailored deck and its one-pager to Andy Gryc** to carry to the right people inside QNX, with the second one-pager, the proposal that QNX offer the Jumpstart to its customers (OneDrive `Current offerings/AI Jumpstart for Hardware & Embedded R&D/Accounts/BlackBerry (QNX)/`). (chat, 2026-11-26; one-pagers 2026-12-04)
+- **Settle the customers proposal's open points before it goes out** (chat, 2026-12-04): which flagship client logos are cleared, whether "Supporting BlackBerry software for 10+ years" may go on it, whether QNX introduces customer teams or only points to them, the next step's ask, and the offer to contribute reusable agent skills back to QNX's public agent skills (list in the page's `_working files/qnx-customers-one-pager/DECISIONS.md`).
 
 Theirs:
 -
@@ -47,6 +48,7 @@ Gaps:
 
 ## Activity
 
+- 2026-12-04 — Two QNX one-pagers (chat, 2026-12-04) — the standard customer one-pager for QNX's own teams, restructured on Alex's call (no team columns; four challenges: the 7.1-to-8.0 port, safety-release evidence, new-chip BSPs, escalations; "Prepared for QNX"; only QNX engineers commit), and a from-scratch proposal for QNX to offer the Jumpstart to its customers ("QNX's customers ship sooner, with AI agents that know QNX"), each checked by fresh reviewers (QNX's buyer and Andy Gryc personas, designers, a product marketer, a cold reader); both PDFs in the account's OneDrive folder.
 - 2026-12-04 — QNX explainer and agentic concept (chat, 2026-12-04) — [QNX vs Linux Development](https://claude.ai/artifact/JmTTX8fNCqdKU1DDxqPsTr) for Alex's own understanding, then [Agentic Engineering with QNX](https://claude.ai/artifact/4uivTC2gonxyacQhNMwShX), the Jumpstart concept for teams building apps on QNX; research found QNX's own agent-skills repo (2026-09); no status change.
 - 2026-12-02 — [Deck review with Oksana](calls/jumpstart-pm/2026-12-02_102739_default_20261202102402298B13DE.md) — only the close recorded: the material helps her go beyond IoT; Alex sends her draft emails for QNX and ecobee.
 - 2026-11-30 — re:Invent meeting dropped (chat, 2026-11-30) — Alex: the meeting with Jason Whissell will not happen; tracker milestone cleared, open loops closed.
@@ -56,4 +58,3 @@ Gaps:
 - 2026-11-22 — Oksana's read of QNX (chat, 2026-11-22) — two businesses; QNX evangelizes its platform and treats subcontractors as competitors; the main contact is its enablement lead, and a sharp AI enablement offer comes first. Web research the same day: the lead is Andy Gryc (Alex confirmed), Jason Whissell is a BlackBerry IT person, and the free programme is QNX Everywhere, not open source.
 - 2026-11-20 — Two-pager corrected (chat, 2026-11-20) — three QNX opportunities (~$800K) instead of a "~$700K legacy deal", the Sep 2025 QBR ask as the lead need signal; rebuilt on two pages, the tracker record synced.
 - 2026-11-19 — Account history (chat, 2026-11-19) — the base account, both pursuits and the re:Invent opening; page created, with the fit to the hardware Jumpstart.
-- 2026-11-18 — Hardware two-pager (chat, 2026-11-18) — BlackBerry researched and two-pagered for the hardware Jumpstart; a note to Alex Bekh drafted.
