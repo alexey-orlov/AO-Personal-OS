@@ -29,14 +29,13 @@ _reference: [QNX vs Linux Development](https://claude.ai/artifact/JmTTX8fNCqdKU1
 
 ## Decisions
 
+- 2026-12-04 — The QNX one-pagers (Alex): the page for QNX's own teams follows its deck, "Level up engineering for embedded software", with no team columns and only QNX's four relevant challenges; the proposal for QNX's customers carries "Supporting BlackBerry software for 10+ years" and the Haemonetics, Daxko and Payworks logos, and gives QNX this role: QNX engages SoftServe whenever a customer needs onboarding or retention, and champions agent-accelerated app development on QNX, with reusable agent skills returned to QNX's agent skills after its review. (chat, 2026-12-04)
 - 2026-11-30 — The re:Invent meeting with Jason Whissell is dropped: it will not happen. Oksana had reported on 2026-11-04 that he registered for AWS re:Invent, and RJ Bibby proposed meeting him on Tue 2026-12-01 in the TAO meeting space. (chat, 2026-11-19 and 2026-11-30)
 
 ## Open loops
 
 Mine:
 - **Send Oksana the draft QNX email** she will use to take the account beyond IoT (no date set; agreed at the 2026-12-02 deck review, [call](calls/jumpstart-pm/2026-12-02_102739_default_20261202102402298B13DE.md)), **then the tailored deck and its one-pager to Andy Gryc** to carry to the right people inside QNX, with the second one-pager, the proposal that QNX offer the Jumpstart to its customers (OneDrive `Current offerings/AI Jumpstart for Hardware & Embedded R&D/Accounts/BlackBerry (QNX)/`). (chat, 2026-11-26; one-pagers 2026-12-04)
-- **Settle the customers proposal's open points before it goes out** (chat, 2026-12-04): which flagship client logos are cleared, whether "Supporting BlackBerry software for 10+ years" may go on it, whether QNX introduces customer teams or only points to them, the next step's ask, and the offer to contribute reusable agent skills back to QNX's public agent skills (list in the page's `_working files/qnx-customers-one-pager/DECISIONS.md`).
-
 Theirs:
 -
 
