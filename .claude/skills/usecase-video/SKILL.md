@@ -21,9 +21,10 @@ Load as you go, not up front:
 The worked example to copy is `usecases/prototype-car-fault/` (its `spec.json` is the case file).
 Use cases come from the R&D explainer's Agent use cases tab (`AI Jumpstart for Hardware &
 Embedded R&D/Explainer/`). The runtime lives in `~/.local/share/usecase-video/` (installed by
-the kit's `setup.sh`), never in OneDrive or this repo. Videos go to the offering's
-`Use-case videos/<folder>/`: the account whose deck a video is made for (`Maximo/`, `Semtech/`), or
-`Universal/`, set by the case's `folder` field (Alex, 2026-12-03).
+the kit's `setup.sh`), never in OneDrive or this repo. Videos go to the case's `folder`
+in the offering: `Accounts/<Account>/` whose deck a video is made for, or `General/` (Alex,
+2026-12-03). The small copy is the one file per video in its `Videos/`; the full MP4 and SRT sit in
+`_working files/Videos/` (Alex, 2026-12-04).
 
 Hard limits, whatever the use case:
 - Spend as `TAILORING.md` sets it: judgment at high effort, the rest lower, never max, with
