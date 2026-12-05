@@ -1,0 +1,223 @@
+{
+  "schema": 1,
+  "generatedAt": "2026-12-05T13:17:28.462Z",
+  "runStamp": "20261205T1317-catchup",
+  "episodes": [
+    {
+      "videoId": "-xQPRlk7VRE",
+      "videoTitle": "The Claude Code Setup That Fixes Production While Engineers Sleep",
+      "videoUrl": "https://www.youtube.com/watch?v=-xQPRlk7VRE",
+      "channelName": "Aakash Gupta",
+      "publishedDate": "2026-11-23",
+      "guests": [],
+      "summary": "An engineer at TinyFish, a web-infrastructure company for AI agents, walks through his Claude Code workflow: design and planning, AI code review, CI/CD, and an experimental 'ops agent' that monitors production and ships fixes on its own. His argument is that agent-assisted coding is becoming a commodity. The real differentiator over the next six months is building the machinery that lets agents safely review, deploy, operate and improve software in production. He adds that companies that wait for this to arrive off the shelf will fall badly behind.",
+      "insights": [
+        {
+          "headline": "AI reviewers can auto-merge low-risk PRs, removing the human bottleneck",
+          "detail": "Once agents produce tens of thousands of lines of code, human code review becomes the constraint. This is true even at TinyFish, whose ex-Meta engineers take review seriously. They let CodeRabbit act as a full reviewer: it requests changes, the coding agent responds, and the two iterate until both are satisfied. Low-risk PRs are then auto-approved and merged, while anything high-risk gets a tagged human engineer. The non-obvious part is the 'constitution', an org-wide knowledge base of coding conventions and review strictness. It keeps the reviewer from spiraling into endless nitpicks that burn tokens, and a senior engineer owns and iterates on it.",
+          "anchorQuote": "the human the human reviewer becomes the bottleneck",
+          "tSeconds": 621,
+          "link": "https://www.youtube.com/watch?v=-xQPRlk7VRE&t=621"
+        },
+        {
+          "headline": "Frontload heavy design docs so agents can build for 20+ hours",
+          "detail": "Instead of babysitting agents that ask questions every half hour, which causes 'AI fatigue' as you cycle through a dozen sessions, he spends human time up front. He brainstorms by voice, asks the agent to challenge his ideas and research competitors, then layers a PRD, an engineering plan and an implementation plan. He has the agent list the 10–15 decisions that need his attention and decide the low-risk ones itself. His reasoning is that agents drift when they make assumptions about things that weren't discussed or documented. Thorough docs let one agent run for hours or days while he designs the next feature in parallel.",
+          "anchorQuote": "tend to frontload a lot of the designs and considerations",
+          "tSeconds": 1307,
+          "link": "https://www.youtube.com/watch?v=-xQPRlk7VRE&t=1307"
+        },
+        {
+          "headline": "An ops agent should watch production telemetry and fix long-tail bugs",
+          "detail": "TinyFish built its own observability stack of logs (a verbose replay of what happened), metrics (numbers like CPU, latency and request counts) and traces (how a request flows across microservices). An agent continuously reads all three. Traditionally, rare, hard-to-reproduce errors sit in a Sentry backlog and never get fixed, so systems quietly degrade. In one live example, the agent noticed that hitting an LLM's max-token limit returned a server error when it should have been a client error. It opened a Linear ticket like an engineer would, wrote the fix, got CodeRabbit approval and auto-deployed to staging, all without a human.",
+          "anchorQuote": "we really believe AI agents are better ones to consume this huge amount of data",
+          "tSeconds": 1775,
+          "link": "https://www.youtube.com/watch?v=-xQPRlk7VRE&t=1775"
+        },
+        {
+          "headline": "Agents make 1% partial rollouts affordable for every change",
+          "detail": "He argues every change, even a critical fix, should go out as a partial rollout or A/B test. For example, ship to 1% of users and watch for an hour for regressions, as the last defense against catastrophe. Historically this was unrealistic for teams of hundreds of engineers, because a human had to watch the rollout stats and make the call. Now an agent can do that judgment, which is why he claims agent-run operations can be safer and more efficient than human ones.",
+          "anchorQuote": "you should always do this uh partial roll out always",
+          "tSeconds": 2282,
+          "link": "https://www.youtube.com/watch?v=-xQPRlk7VRE&t=2282"
+        },
+        {
+          "headline": "Speed now beats deliberation because the real cost is not building",
+          "detail": "He pushes back on the Marty Cagan-style emphasis on 'build the right thing'. That approach existed because building was expensive: about six months to lock a PRD with every director's sign-off, then three to six more for engineering design. With building nearly free, the best feedback comes from real users rather than a room of PMs. Fast doesn't mean slop, because the hard part is production-grade quality. He frames the real risk of waiting not as one missed product but as failing to build an organizational 'muscle' that will be very hard to catch up on within six to twelve months. His own scar tissue: TinyFish spent too long debating risks and should have started earlier.",
+          "anchorQuote": "building fast uh does not mean shipping slop",
+          "tSeconds": 2620,
+          "link": "https://www.youtube.com/watch?v=-xQPRlk7VRE&t=2620"
+        },
+        {
+          "headline": "AI agents are picky users, so continuous production hill-climbing wins",
+          "detail": "TinyFish sells search, fetch and web-agent services mostly consumed by other AI agents. He expects there to be trillions of these agents, which benchmark, compare prices and choose vendors without listening to marketing. Their diverse calls surfaced endless edge cases that were impossible to fix the traditional way. Continuously 'hill climbing in production' with the ops-agent loop let TinyFish build a reputation among agents as best-in-class. He credits this for hockey-stick growth, with each revenue jump from $100K to $200K to $300K coming faster than the last.",
+          "anchorQuote": "we really should consider agents as the new type of users",
+          "tSeconds": 3525,
+          "link": "https://www.youtube.com/watch?v=-xQPRlk7VRE&t=3525"
+        }
+      ]
+    },
+    {
+      "videoId": "_7FICfOHTV8",
+      "videoTitle": "Steve Jurvetson: IPO-ing the Singularity, SpaceX Bet VCs Rejected, & Voyager’s 1 Light Day | EP #314",
+      "videoUrl": "https://www.youtube.com/watch?v=_7FICfOHTV8",
+      "channelName": "Peter H. Diamandis",
+      "publishedDate": "2026-11-23",
+      "guests": [
+        "Steve Jurvetson (Future Ventures)"
+      ],
+      "summary": "Peter Diamandis and the Moonshots panel host deep-tech investor Steve Jurvetson, an early SpaceX backer and SpaceX board member. He recounts how his partnership nearly blocked that investment and how he picks one-of-a-kind companies. The group also discusses the mega-IPOs of Anthropic and SpaceX and the cyber 'soft underbelly' exposed by AI. They examine why Elon Musk's companies build hardware faster and cheaper than incumbents. The throughline is that the singularity is now being financed through public markets at a scale that markets, institutions, and conventional VC pattern-matching aren't built to handle.",
+      "insights": [
+        {
+          "headline": "SpaceX's VC deal survived only because of deal terms nobody thought mattered",
+          "detail": "In 2008 SpaceX was weeks from running out of cash, and Elon refused to lower the valuation. Jurvetson's DFJ partnership formally voted the deal down, the only time his partners ever rejected one of his deals. It took two weeks, and a stack of protective terms, to flip two partners to yes. The terms were an anti-dilution clause, a 2x minimum return at IPO, a 2x liquidation preference on acquisition, and a 2x redemption right after 5 years. Those partners, benchmarking against United Launch Alliance, Boeing and Lockheed, couldn't imagine SpaceX ever being worth more than 2-3x its roughly $450M entry price. Elon accepted the terms without blinking because every one of those outcomes was under his control. The episode shows how badly comparable-based thinking misjudges step-function companies.",
+          "anchorQuote": "the only time in my recollection that my partnership turned me down",
+          "tSeconds": 306,
+          "link": "https://www.youtube.com/watch?v=_7FICfOHTV8&t=306"
+        },
+        {
+          "headline": "Invest in what's unlike anything seen before, yet adjacent to experience",
+          "detail": "Jurvetson left internet investing at the dot-com peak after watching VCs fund gazelle.com, the fourth online pantyhose company he'd seen, alongside a store that sold only balls. That copycat pattern-matching led him to his lifelong rule. He backs only one-of-a-kind companies that still connect to domains he already knows, and so his expertise expands outward step by step. The panel argues the same copycat dynamic is happening today with 'AI for legal, AI for accounting' verticals: not necessarily bad bets, but not where step-function returns come from. It also explains why a colleague's warning not to let 'personal passions cloud our investment judgment' was, in hindsight, wrong about rockets.",
+          "anchorQuote": "I try to invest in things that are unlike anything I've seen before",
+          "tSeconds": 623,
+          "link": "https://www.youtube.com/watch?v=_7FICfOHTV8&t=623"
+        },
+        {
+          "headline": "AI spending has no natural ceiling, so Wall Street now steers history",
+          "detail": "Unlike the Apollo program, which had a bounded budget set by Congress, there's no upper limit on how much you can usefully spend on the next, bigger neural net. In practice, how large the next frontier model gets now depends on IPO outcomes. Whether Anthropic raises $50B or $100B determines its GPU purchases, which determine the next model's size: a 'Wall Street meets Dario' decision rather than a deliberate societal one. An added irony is that the resulting model will likely reveal a 10x cheaper way to have built it, but you only get that lesson by making the expensive investment first.",
+          "anchorQuote": "AI has infinite scalability in terms of the amount you could invest",
+          "tSeconds": 1793,
+          "link": "https://www.youtube.com/watch?v=_7FICfOHTV8&t=1793"
+        },
+        {
+          "headline": "Markets can't digest singularity-scale IPOs or price breakthroughs quickly",
+          "detail": "Anthropic's and SpaceX's IPOs were each roughly 3x larger than Saudi Aramco's, previously the biggest. Jurvetson compares the moment to Facebook's IPO, where underwriters overwhelmed their own clients and the stock sank below its offering price. Even a genuine breakthrough, like a lab solving a Millennium Prize math problem, won't move such a giant stock overnight. Retail buying is too small to matter at this scale. Mega-funds like Fidelity need weeks of committee review and then months to build positions. So early price action says little about these companies' real value; the machinery simply wasn't built for this scale.",
+          "anchorQuote": "Wall Street wasn't really geared up to digest that much stock",
+          "tSeconds": 791,
+          "link": "https://www.youtube.com/watch?v=_7FICfOHTV8&t=791"
+        },
+        {
+          "headline": "Musk's speed and cost edge comes from attacking atrophied, stagnant industries",
+          "detail": "SpaceX claims it builds AI compute at about 60% of industry cost while adding 500 MW a month. Jurvetson attributes this to entering sectors that hadn't innovated in decades: the four largest tunnel-boring machine makers all date to the 1800s, and automotive and launch were similarly stagnant. Software and systems-engineering skills had withered in those industries. Musk hires from outside the traditional domain and refuses to tolerate mediocrity. He also vertically integrates because he can't force suppliers to his standard, so SpaceX even runs America's largest printed-circuit-board facility. The same logic drives Terafab: like Tesla's batteries, if demand is going to exceed what the whole world produces, you have to build the bottleneck yourself.",
+          "anchorQuote": "the four largest tunnel boring machine companies all started in the 1800s",
+          "tSeconds": 4134,
+          "link": "https://www.youtube.com/watch?v=_7FICfOHTV8&t=4134"
+        },
+        {
+          "headline": "Mission-driven companies avoid the time-horizon fights profit maximizers can't escape",
+          "detail": "Jurvetson has known Musk for 30 years and insists money doesn't drive him. He recalls Musk telling an earnings call 'as long as I'm CEO profits are not the priority.' He also points to Tesla open-sourcing its patents to push the whole industry toward electric vehicles. His argument is structural. A goal like 'maximize shareholder value' forces endless internal fights over whether you mean this quarter or this decade, because you can always mortgage the future for money now. A mission removes that conflict and keeps a growing organization pulling in one direction. Profit becomes the byproduct of achieving it, as with pay targets like a million people on Mars.",
+          "anchorQuote": "as long as I'm CEO profits are not the priority",
+          "tSeconds": 6294,
+          "link": "https://www.youtube.com/watch?v=_7FICfOHTV8&t=6294"
+        }
+      ]
+    },
+    {
+      "videoId": "TtOoLanFzGw",
+      "videoTitle": "Why AI Has DHH Working 16-Hour Days",
+      "videoUrl": "https://www.youtube.com/watch?v=TtOoLanFzGw",
+      "channelName": "a16z",
+      "publishedDate": "2026-11-22",
+      "guests": [
+        "DHH (David Heinemeier Hansson, 37signals)"
+      ],
+      "summary": "DHH, creator of Ruby on Rails and co-founder of 37signals, argues that AI coding agents have reopened the operating-system market for the first time since OS X in 2001. He thinks Linux, through his agent-built distro Omachi, can beat macOS and Windows because agents make the OS easy to change and make app lock-in worthless. He also explains why taste, not code, is now the scarce input. That shift has him working 16-hour days. And he says open-weight models are essential to keep a few frontier labs from extracting all the value, the way past duopolies did.",
+      "insights": [
+        {
+          "headline": "Linux's historic weaknesses are exactly what AI agents want",
+          "detail": "Linux was long called hard to use for three reasons: it relies heavily on the terminal, it runs on config files, and its error messages are cryptic. DHH points out that agents want precisely these things: a command line for everything, predictable config files they can edit, and detailed errors. Mac OS, by contrast, is built around clicking. To remap workspace hotkeys there, you must click through a settings app one field at a time, which an agent can't do except through clumsy screen control. He also notes Apple is adding more scary pop-ups warning against giving Claude file access, which risks making Apple 'the AOL of the agent era,' a walled garden in an open-internet world.",
+          "anchorQuote": "These are the three things agents love.",
+          "tSeconds": 435,
+          "link": "https://www.youtube.com/watch?v=TtOoLanFzGw&t=435"
+        },
+        {
+          "headline": "Agents erase app lock-in, opening desktop and then mobile",
+          "detail": "Platforms stay locked in because of the apps available on them. Microsoft spent billions on Windows Phone and failed because it had no Instagram. DHH kept a Mac only for Adobe Lightroom. Then an Omachi community member replicated Lightroom in about two weeks and, in his view, made it better than a product Adobe spent 15 years and tens of millions of dollars building. Meanwhile agents remove the need for whole categories of apps. He drafted every contract for his $23M nonprofit in markdown with an agent, with no word processor involved, and photo edits that once required years of Photoshop skill now take a single prompt. If any missing app can be vibe-coded, the Apple–Google mobile duopoly becomes vulnerable too: 'first we take Manhattan desktop, then we take Berlin mobile.'",
+          "anchorQuote": "rewrote the only application I still kept a Mac around",
+          "tSeconds": 565,
+          "link": "https://www.youtube.com/watch?v=TtOoLanFzGw&t=565"
+        },
+        {
+          "headline": "Taste, not code, is now the scarce input and the moat",
+          "detail": "DHH hasn't written a line of Omachi by hand in roughly six months, yet has produced hundreds of thousands of lines through agents. He argues source code is no longer a moat: anyone who thinks 'millions of lines' protect their ecosystem is 'delusional.' What remains scarce is a human eye that spots a few pixels out of place and the persistence to push through the final 20% where most vibe-coding projects stall. He says he gets his dopamine from 'the last 2%,' which is why the author of 'It Doesn't Have to Be Crazy at Work' is now working 16-hour days. He describes having the output of 60,000 people with none of the HR, meetings, or coordination cost, while admitting this human edge may last only 'a blink of an eye' before superintelligence arrives.",
+          "anchorQuote": "I feel like I can get more of my taste, more of my vision",
+          "tSeconds": 1038,
+          "link": "https://www.youtube.com/watch?v=TtOoLanFzGw&t=1038"
+        },
+        {
+          "headline": "Frontier-level AI building costs about $200 a month",
+          "detail": "DHH is rich enough to buy unlimited tokens, yet he holds just three Claude subscriptions. In the last three months he came close to maxing them out only twice. Most weeks a single $200 plan covers everything he does, using top frontier models rather than cheaper open-weight ones. His point is that this productivity leap is not reserved for people with unlimited money. A tiny team, him and partner Ryan Hughes working part-time for about 2.5 months, built a competitive OS against companies with thousands of engineers, which compresses the years-long, developer-heavy runways that venture capital used to fund.",
+          "anchorQuote": "I got three claw subscriptions. That's it.",
+          "tSeconds": 1290,
+          "link": "https://www.youtube.com/watch?v=TtOoLanFzGw&t=1290"
+        },
+        {
+          "headline": "Open-weight models are needed to stop an AI duopoly",
+          "detail": "DHH points to the brief open-internet era of roughly 2000–2009 as a period when anyone could build without permission. Mobile app stores ended it with a 30% tax, and Google and Meta went on to capture about 99% of online-advertising value. He warns that frontier labs would do the same, raising prices to something like $500 per million tokens, if left unchecked. He compares calls for government control of AI to the 1990s encryption wars, when nearly banning public-key encryption would have crippled online commerce. He is not an open-source purist and cheers on the US frontier labs. But he values open-weight models, such as GLM and DeepSeek, which he sees as roughly 6–7 months behind, and models like Qwen that run on a desk-sized DGX Spark, because they keep the frontier honest.",
+          "anchorQuote": "I think it's absolutely essential that we have open source",
+          "tSeconds": 1562,
+          "link": "https://www.youtube.com/watch?v=TtOoLanFzGw&t=1562"
+        },
+        {
+          "headline": "Linux could surpass macOS within about three years",
+          "detail": "DHH started Omachi last year as hand-written bash scripts meant to give himself a computer Apple didn't control. Once agents arrived, his goal grew to 'the perfect computer,' and his latest release has been adopted by hundreds of thousands of people. He argues macOS is smaller than it looks from Silicon Valley, with only about 180 million users worldwide, which he calls tiny next to internet services with billions of users. He predicts Linux overtakes it in about three years and won't rule out 12 months. Still, he deliberately avoids imagining several model generations ahead, because that is the 'shortest way to develop a severe case of AI psychosis.'",
+          "anchorQuote": "There is only 180 million Mac OS users in the world.",
+          "tSeconds": 2055,
+          "link": "https://www.youtube.com/watch?v=TtOoLanFzGw&t=2055"
+        }
+      ]
+    },
+    {
+      "videoId": "6-Aic69mz2c",
+      "videoTitle": "Retesting GPT-6.2 Astra & Sol",
+      "videoUrl": "https://www.youtube.com/watch?v=6-Aic69mz2c",
+      "channelName": "Every",
+      "publishedDate": "2026-11-21",
+      "guests": [],
+      "summary": "After their negative vibe check of OpenAI's GPT-6.2 Astra and Sol went viral and drew pushback, the Every team (Dan Shipper, Kieran, Mike Taylor, Katie Parrott, Jack, Tyler) reran their real-work tests to see whether the released models had changed. Their verdict: small improvements in places, but essentially the same models, still behind Fable, Opus, Argon and Carbon. The throughline is that OpenAI's signature strengths (speed, concision, actionability) have been dialed up so far that they now cost creativity, breadth of reasoning, and understanding of intent. The stream closes with first impressions of Google's newly released Gemini 4 Neon.",
+      "insights": [
+        {
+          "headline": "Astra 6.2 over-optimizes for concision, even when depth was requested",
+          "detail": "Asked for editorial feedback and a rewrite of an article, Astra put suggested copy at the top and squeezed the editorial thinking to the bottom, while Argon produced substantial, usable feedback. Its prose also gets compressed to the point of confusion, e.g. 'triple the runner-up's token count on every's openi leaderboard.' The point isn't that concision is bad. It's that the model applies it even where the task calls for thinking alongside the user.",
+          "anchorQuote": "Astra 6.2 feels like it was trained for like concision and actionability",
+          "tSeconds": 270,
+          "link": "https://www.youtube.com/watch?v=6-Aic69mz2c&t=270"
+        },
+        {
+          "headline": "Astra fixates on narrow wins and misses the architectural big picture",
+          "detail": "In an auto-research 'hill climb' task to speed up an app for user clicks, Astra won on 1 of 12 metrics by finding a single slow spot and going very hard on it. The Google model improved everything and won overall, and Astra itself admitted the other agent's approach was better because it had started too narrow. Kieran's broader point: OpenAI models usually do the right thing, but they don't reason about why. So when they go wrong, they can't reflect their way out, which matters most for architecture-heavy software work.",
+          "anchorQuote": "Astra did win on one of them, but it missed all the others",
+          "tSeconds": 551,
+          "link": "https://www.youtube.com/watch?v=6-Aic69mz2c&t=551"
+        },
+        {
+          "headline": "Model makers routinely overshoot good traits into annoying ones",
+          "detail": "Dan frames this as a common cycle. Labs tune a model to argue less, users complain it agrees too much, labs tune it to push back, and users find it unbearable. Tyler-style examples followed: training a model to ask clarifying questions produced Sol asking 'questions for question's sake.' This explains why many at Every had switched from Anthropic to OpenAI a year ago for its just-do-it attitude. Now that same trait, turned 'up to 12,' trades away creativity and breadth.",
+          "anchorQuote": "As models get better, model companies pick dimensions of performance",
+          "tSeconds": 654,
+          "link": "https://www.youtube.com/watch?v=6-Aic69mz2c&t=654"
+        },
+        {
+          "headline": "Reruns barely moved scores; Fable sets an incumbent bar new models must clear",
+          "detail": "Mike Taylor's pre- vs post-release reruns ranked essentially the same, with single-run variability in both directions. On his 'junior engineer' benchmark, where the model picks tasks from hundreds of backlog tickets it can do without asking and then ships PRs, Astra improved a lot, up to 29 points on some tickets. It still trailed Fable 5.2. His takeaway is that with so much competition, a new model has to be significantly better on at least a couple of dimensions to replace a daily driver.",
+          "anchorQuote": "one of the things that I did see that was different is on my junior engineer benchmark",
+          "tSeconds": 1036,
+          "link": "https://www.youtube.com/watch?v=6-Aic69mz2c&t=1036"
+        },
+        {
+          "headline": "Sol defaults to a rigid house style even when told otherwise",
+          "detail": "Across Tyler's creative-coding tests, 94% of Astra's pieces reused the same random-number grain code even after he said 'don't use grain.' Half used the Georgia font, and Sol kept reaching for a chartreuse green-yellow palette. Opus and Fable showed far more variance. Jack described the same feeling elsewhere: GPT-built games play 'on rails.' The pattern suggests the models steer users toward their own defaults instead of following creative direction.",
+          "anchorQuote": "94% of Astra's pieces had the same random number code",
+          "tSeconds": 2975,
+          "link": "https://www.youtube.com/watch?v=6-Aic69mz2c&t=2975"
+        },
+        {
+          "headline": "Saturated everyday tasks shifted the battleground to creativity and autonomy",
+          "detail": "Jack argues OpenAI won months ago because its models reliably handled daily knowledge work. After Sol 5.6, though, his real-world tasks were solved, so he now judges new models on creative capability, where Anthropic and Google have pushed ahead. Dan adds that saturation is a signal to move up a level, from drafting emails to having an agent answer most of them. In those less-supervised, futuristic workflows, the 6.2 models struggle. Dan also cautions that labs rebound fast: Google went from 'out of the race' to Argon, Carbon, Hydrogen and Neon, and Anthropic followed the hated Opus 5 with 5.5.",
+          "anchorQuote": "my my real world benchmarks got saturated, right?",
+          "tSeconds": 4338,
+          "link": "https://www.youtube.com/watch?v=6-Aic69mz2c&t=4338"
+        }
+      ]
+    }
+  ]
+}
