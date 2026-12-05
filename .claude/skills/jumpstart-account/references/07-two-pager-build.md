@@ -30,7 +30,7 @@
 - Nothing is cut off.
 
 **File**
-- Copy the PDF to `Current offerings/AI Jumpstart for <offer>/Account two-pagers/AI Jumpstart for <offer> - Sales two-pager - internal - <Account>.pdf`.
+- Copy the PDF to `Current offerings/AI Jumpstart for <offer>/Accounts/<Account>/AI Jumpstart for <offer> - Sales two-pager - internal - <Account>.pdf`.
 
 **Provenance**
 - Add a kit `PROVENANCE.md` row only for page-2 wording from outside the tracker: an account history, a call, Alex's message (e.g. BlackBerry's row, 19 Nov).

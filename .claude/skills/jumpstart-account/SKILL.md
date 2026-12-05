@@ -25,7 +25,7 @@ The row passes the same gate the reviewed rows passed before it is marked `done`
 | Research rules: signal rubric, second pass, sizing, Sales Navigator, the new-row gate | `.claude/references/research-standards.md` |
 | Teams note: structure, hook rule, Alex's EN and UA forms | the `message-writing` skill, playbook "Chat first contact" |
 | Two-pager build kit, its rules and sources | OneDrive `Projects/Jumpstart for scientists/Current offerings/one-pager-build/` (`README.md`, `PROVENANCE.md`) |
-| Finished two-pagers | OneDrive `Current offerings/AI Jumpstart for <offer>/Account two-pagers/` |
+| Finished two-pagers | OneDrive `Current offerings/AI Jumpstart for <offer>/Accounts/<Account>/` |
 | Research worth reusing, `deck-inputs.md` included | `one-pager-build/research/<slug>/`, since the scratchpad is temporary |
 | Tailored customer deck: procedure, builder, reviewer briefs | OneDrive `Current offerings/deck-build/customer-decks/` (`TAILORING.md`), run by the `jumpstart-customer-deck` skill |
 
