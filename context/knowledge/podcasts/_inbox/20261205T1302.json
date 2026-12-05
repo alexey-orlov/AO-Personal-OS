@@ -1,0 +1,174 @@
+{
+  "schema": 1,
+  "generatedAt": "2026-12-05T13:02:32.977Z",
+  "runStamp": "20261205T1302",
+  "episodes": [
+    {
+      "videoId": "O2NZbIlHUB4",
+      "videoTitle": "Inside The Startup Connecting Bluetooth To Space",
+      "videoUrl": "https://www.youtube.com/watch?v=O2NZbIlHUB4",
+      "channelName": "Y Combinator",
+      "publishedDate": "2026-12-04",
+      "guests": [
+        "Alex Haro (Hubble Network)",
+        "Ben Wild (Hubble Network)",
+        "Patrick Patel (LevelCon)"
+      ],
+      "summary": "A profile of Hubble Network, founded by Alex Haro (Life360 co-founder) and Ben Wild (ioTera, which became part of Amazon Sidewalk), which lets ordinary off-the-shelf Bluetooth chips talk directly to satellites. The throughline is that the main barrier was psychological: everyone assumed Bluetooth is short-range, but by changing the protocol, not the hardware, and building powerful phased-array receivers in orbit, they made it work. That cuts connected-device costs roughly tenfold and opens up tracking and sensing for billions of cheap objects. The company went from weather-balloon experiments to a $1.6B valuation.",
+      "insights": [
+        {
+          "headline": "Hubble whispers slowly and repeats itself instead of yelling louder",
+          "detail": "Cellular and satellite networks overcome distance by transmitting at high power. Alex compares this to yelling across a crowded dinner party: it drains energy and makes everyone else yell too. Hubble instead transmits at normal Bluetooth power but talks slower and repeats itself, so more energy goes into each bit. In orbit, thousands of antenna elements doing digital beamforming act like a 'magnifying glass' on the whisper. That is why the founders claim it is about 10x less power-hungry and 10x cheaper than LTE, its closest competitor.",
+          "anchorQuote": "the way that they solve the harder physics problems is by yelling",
+          "tSeconds": 396,
+          "link": "https://www.youtube.com/watch?v=O2NZbIlHUB4&t=396"
+        },
+        {
+          "headline": "Same Bluetooth hardware, different protocol: trading throughput for range",
+          "detail": "Bluetooth is both a chip and a protocol, and Hubble only changes the protocol. Cutting the data rate from 1 megabit per second to a few hundred bits per second puts more than 1,000x more energy into each bit. That is just enough to reach a satellite, where a phased-array antenna concentrates the signal like a telescope. The trade-off is a standard payload of about 13 bytes, enough for temperature, pressure, sensor readings or location. The bet is that billions of devices need nothing more.",
+          "anchorQuote": "Bluetooth has two different meanings. It's [music] both the hardware itself",
+          "tSeconds": 459,
+          "link": "https://www.youtube.com/watch?v=O2NZbIlHUB4&t=459"
+        },
+        {
+          "headline": "The biggest obstacle was a psychological belief, not physics",
+          "detail": "Customers and investors kept saying, 'my headphones barely work when I leave my room,' because they equated Bluetooth with short range. Alex's own first reaction to Ben's pitch was 'there's no freaking way.' To prove the physics, they needed a 500 km line-of-sight test, and no two points on Earth's surface are that far apart in line of sight. So they launched a weather balloon from Sacramento to 100,000 ft and picked up the signal in Bakersfield, about 400 km away. Even after that, Microsoft passed on the Series A and they collected far more noes than yeses.",
+          "anchorQuote": "People just always associated the Bluetooth radio with short range connectivity.",
+          "tSeconds": 159,
+          "link": "https://www.youtube.com/watch?v=O2NZbIlHUB4&t=159"
+        },
+        {
+          "headline": "Satellites alone can't win; a phone-based terrestrial layer is essential",
+          "detail": "No satellite signal reaches deep basements, tunnels or dense structures. Hubble covers those gaps through a deal with Life360, Alex's previous company and its anchor customer, which scans for Hubble devices across 100 million+ smartphones acting as gateways. Combining both layers gives global coverage the founders say no one else can match. The phone network is also where most current revenue comes from, about $10M a year, while only 4 commercial satellites are in orbit.",
+          "anchorQuote": "Life316 now is scanning for Hubble through its 100 million plus",
+          "tSeconds": 1010,
+          "link": "https://www.youtube.com/watch?v=O2NZbIlHUB4&t=1010"
+        },
+        {
+          "headline": "Knocking a zero off device cost explodes the addressable market",
+          "detail": "LevelCon CTO Patrick Patel explains that incumbent satellite solutions for tank monitoring need big batteries and antennas and are expensive and power-hungry. With Hubble, a device can run on a coin cell. A $200 monitoring or tracking product can become about $20 at scale, so assets that were never worth tracking suddenly become addressable. Examples range from oil, gas and agriculture tanks in areas without cellular coverage to grain-of-rice-sized trackers on monarch butterflies.",
+          "anchorQuote": "you can literally knock a zero off the upfront cost",
+          "tSeconds": 1186,
+          "link": "https://www.youtube.com/watch?v=O2NZbIlHUB4&t=1186"
+        },
+        {
+          "headline": "Own only the phased array; outsource the satellite bus",
+          "detail": "Neither founder had a satellite background, so they treated the constellation as a capital-efficiency engineering problem. They decided their real intellectual property is the phased array, which they design, build and test in Seattle. Vendors build the satellite buses. Early testing was scrappy, with industrial freezers fitted with heaters standing in for thermal chambers. The first two satellites launched in March 2024 on a SpaceX mission, about a year and a half after starting. The plan is 64 satellites by 2029, including 500 kg satellites with 2,000 antennas meant to support 10 billion devices at roughly 100 m location accuracy.",
+          "anchorQuote": "our true kind of secret and IP and trade secrets",
+          "tSeconds": 783,
+          "link": "https://www.youtube.com/watch?v=O2NZbIlHUB4&t=783"
+        }
+      ]
+    },
+    {
+      "videoId": "vbLFDuAKZE0",
+      "videoTitle": "How Covenant Plans to Mass-Produce Long-Range Missiles",
+      "videoUrl": "https://www.youtube.com/watch?v=vbLFDuAKZE0",
+      "channelName": "a16z",
+      "publishedDate": "2026-12-04",
+      "guests": [
+        "Abby (Covenant)"
+      ],
+      "summary": "Abby, Covenant's head of business development and a former Boeing VP, explains why the company is building Anthem, a long-range, heavy-payload strike missile designed to be produced by the thousands at a low price. Her central argument is that credible deterrence now depends on magazine depth: having enough capable munitions actually on the shelf to make a long war look unwinnable to an adversary. That requires designing for producibility from day one, using venture capital to take production risk ahead of contracts, and building a geographically diversified supply chain.",
+      "insights": [
+        {
+          "headline": "Anthem brings 'affordable mass' to strategic, not tactical, weapons",
+          "detail": "Ukraine showed the value of cheap drones in volume, and the Pentagon's Replicator program pursued affordable mass, but only at the low end of capability. Abby argues that hardened targets need both long range and a heavy payload, because a 50–100 kg warhead can't destroy them. Legacy systems that have this capability are too expensive and too slow to build in the thousands. Anthem is meant to fill that 'deep precision strike' gap: strategic capability at a price and volume suited to saturation attacks.",
+          "anchorQuote": "I would argue that Anthem is the next phase of Replicator",
+          "tSeconds": 318,
+          "link": "https://www.youtube.com/watch?v=vbLFDuAKZE0&t=318"
+        },
+        {
+          "headline": "Deterrence means munitions on the shelf, not missiles ordered",
+          "detail": "Credible deterrence comes from an adversary calculating that it would face 'days and weeks and months' of strikes it cannot endure. That requires a stockpile measured in thousands. Abby stresses that deterrence 'is not have you paid for a missile. It's is the missile in the hands of your soldiers.' This is why time to field was the deciding factor for Denmark, which bought Anthem in part because Covenant could deliver months after the contract award. She also notes that the best cruise missile is 'one that is never used,' so Anthem is designed to sit on a shelf for 10 years and then fire immediately.",
+          "anchorQuote": "Credible deterrence is not have you paid for a missile.",
+          "tSeconds": 688,
+          "link": "https://www.youtube.com/watch?v=vbLFDuAKZE0&t=688"
+        },
+        {
+          "headline": "Mass production has to be designed in from day one",
+          "detail": "Legacy missiles were designed to be built in the dozens, and a supply chain can't simply be switched over to thousands. Covenant designed Anthem for tens of thousands a year worldwide, which works out to hundreds a month and dozens a day. Every engineering choice was weighed against production rate, including shrinking the bill of materials and even limiting how many types of screws are used. The modular design also lets Covenant bring in new suppliers quickly in each country where it builds.",
+          "anchorQuote": "First you have to design the system with thousands in mind.",
+          "tSeconds": 545,
+          "link": "https://www.youtube.com/watch?v=vbLFDuAKZE0&t=545"
+        },
+        {
+          "headline": "Venture capital lets startups take production risk taxpayers used to carry",
+          "detail": "Suppliers want orders before they add capacity, and buyers want capacity before they place orders. Covenant breaks this deadlock by building and buying ahead of contracts ('if you build it, they will buy it'), funded by investors such as Andreessen Horowitz. For example, it buys close to 2,000 engines to produce 1,000 missiles, which gives suppliers room to learn and fail. Abby argues that industry, not taxpayers, should absorb early R&D and scale-up risk and then offer the government ready-to-go systems. The new Series C is meant to fund the ramp from about 1,000 a year at each of three plants in 2027 to 5,000 each in Texas and Leipzig in 2028.",
+          "anchorQuote": "I firmly believe that if you build it, they will buy it.",
+          "tSeconds": 1598,
+          "link": "https://www.youtube.com/watch?v=vbLFDuAKZE0&t=1598"
+        },
+        {
+          "headline": "Startup speed won a missile shot five companies were offered",
+          "detail": "After a test in California that the team had a year to prepare for, the Secretary of the Army asked whether Covenant could fly a test in Morocco in 14 days. Five companies were asked, only Covenant went, and it succeeded. The team chartered a cargo plane to Tan Tan and had just two days on the ground before the shot. Abby's point is that succeeding on that little notice demonstrates repeatability and maturity in a way a well-rehearsed test cannot. She doubts a large defense prime could have made that decision within 14 days.",
+          "anchorQuote": "go to Morocco in 14 days for a missile test",
+          "tSeconds": 752,
+          "link": "https://www.youtube.com/watch?v=vbLFDuAKZE0&t=752"
+        },
+        {
+          "headline": "Anthem is a 'mid' system, not the low end of the mix",
+          "detail": "Abby objects to the usual 'high-low mix' framing, in which exquisite weapons are paired with cheap ones. Anthem is high capability at a low price, which she says puts it somewhere in the middle, and that is exactly what a sustained conflict needs. Exquisite first-strike technology can't be afforded over months of launches. The other risk she names is over-rotating on 'quantity has a quality all its own' and losing sight of quality. Customers also tend to 'gold plate' requirements, so Covenant brings frontline end users into negotiations to resist scope creep.",
+          "anchorQuote": "I actually take umbrage with the low piece of that",
+          "tSeconds": 1329,
+          "link": "https://www.youtube.com/watch?v=vbLFDuAKZE0&t=1329"
+        }
+      ]
+    },
+    {
+      "videoId": "8EVMh017XPk",
+      "videoTitle": "Is the SaaSpocalypse Real? With Basecamp CEO Jason Fried",
+      "videoUrl": "https://www.youtube.com/watch?v=8EVMh017XPk",
+      "channelName": "Every",
+      "publishedDate": "2026-12-04",
+      "guests": [
+        "Jason Fried (37signals / Basecamp)"
+      ],
+      "summary": "Dan Shipper interviews 37signals/Basecamp CEO Jason Fried a year after their last conversation, now that Fried builds software himself with AI and his company has woven agents into how it works. Fried describes how cheap exploration is reshaping the Shape Up product process, including demos instead of pitches and much bigger ambitions, while also making discernment and ruthless editing more important than ever. He argues the 'SaaSpocalypse' is overblown for affordable, group-oriented software with existing customers, but that launching a new general-purpose paid SaaS product from scratch has become nearly impossible.",
+      "insights": [
+        {
+          "headline": "Cheap exploration turns pitches into demos and 'what if' into 'let's find out'",
+          "detail": "Shape Up used to be about carefully shaping a bet before committing six weeks to it. Now, when an employee has an idea, Fried tells them to spend two days building it so the team can review something real rather than an abstract pitch. He ties this back to 37signals' first book, Getting Real, which warned that pitches and sketches create 'illusions of agreement.' The ambition level has jumped too. 37signals is rebuilding its Hey email app as six native apps at once in about 10 weeks, which would previously have been done one platform at a time over a year or more.",
+          "anchorQuote": "the cost of exploration is so low now that all the what ifs",
+          "tSeconds": 948,
+          "link": "https://www.youtube.com/watch?v=8EVMh017XPk&t=948"
+        },
+        {
+          "headline": "When anyone can add features, products risk 'suburban sprawl'",
+          "detail": "Support staff at Basecamp now submit their own PRs with Claude, fixing bugs customers report. Fried sees a downside: if everyone can throw things into the product, it loses its edges and coherence. He wants products to feel like tight city neighborhoods where everything is a minute away, not sprawling suburbs. That makes discernment, deciding what gets in and in what shape, the skill to sharpen most now that almost anything can be built.",
+          "anchorQuote": "you almost get suburban sprawl in your product and you got",
+          "tSeconds": 793,
+          "link": "https://www.youtube.com/watch?v=8EVMh017XPk&t=793"
+        },
+        {
+          "headline": "Agents and humans work at two speeds, and that breaks existing UI",
+          "detail": "Basecamp's activity view used to let Fried see across dozens of projects who was working on what. Now agents dominate it because they are fast and prolific, so humans are drowned out even though they work just as much. A 'hide agent activity' toggle feels like sweeping the problem under the rug, though he accepts it as a temporary fix. More broadly, he rejects the idea of 'timeless interfaces': affordances may change every 3-6 months, so teams should build solutions for now and stay fluid.",
+          "anchorQuote": "It's almost like where there's two species working together now",
+          "tSeconds": 1249,
+          "link": "https://www.youtube.com/watch?v=8EVMh017XPk&t=1249"
+        },
+        {
+          "headline": "Agents lack discernment, so humans become the final 'tailors'",
+          "detail": "Fried has agents searching US dealers for a 2009-2012 manual Porsche 997.2 Turbo. They keep returning cars with accident histories or nine owners, which any human agent would have inferred he didn't want. His workaround is to work in tiny 2-3 minute iterations rather than multi-day agent runs, and to use models for big-picture 'give me five wacky ideas' brainstorming instead of detail work. Humans handle the last 10% of polish, like a tailor taking in a millimeter of fabric.",
+          "anchorQuote": "these agents are kind of like eager beavers like they just",
+          "tSeconds": 2077,
+          "link": "https://www.youtube.com/watch?v=8EVMh017XPk&t=2077"
+        },
+        {
+          "headline": "SaaS isn't dead, but launching new general-purpose SaaS nearly is",
+          "detail": "Price matters. A company paying Salesforce $12,000 a month has a reason to build its own tool, but nobody wants to own and maintain an internal replacement for an $80-a-month Basecamp. Group software is also far harder to vibe-code than personal tools, because many people must use it consistently. Shipper compares it to a constitution or standardized spelling. Fried still thinks his own career 'couldn't have happened today.' He even decided against spinning a new Basecamp feature out as its own product, because people would no longer pay for it. The openings he sees are niche, regulated markets like back-office software for dentists.",
+          "anchorQuote": "I think it's going to be incredibly hard to launch new",
+          "tSeconds": 2577,
+          "link": "https://www.youtube.com/watch?v=8EVMh017XPk&t=2577"
+        },
+        {
+          "headline": "Human service and delight become the moat as tickets shrink",
+          "detail": "If software is easy to copy, what keeps customers paying is liking who they do business with: trust, reliability, uptime, and someone being there when they have a question. Fried says humans should answer fewer support tickets but 'delight' customers 10x more, through thank-you notes and surprise gifts. He also points out that a company that drops its vendor for a homemade tool takes on the full blame when that tool breaks.",
+          "anchorQuote": "humans should be answering fewer tickets, but we should be delighting",
+          "tSeconds": 2775,
+          "link": "https://www.youtube.com/watch?v=8EVMh017XPk&t=2775"
+        }
+      ]
+    }
+  ]
+}
