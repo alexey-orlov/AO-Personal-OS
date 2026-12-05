@@ -1,7 +1,7 @@
 ---
 note: Metadata
 area: gigacloud
-snapshot: 2026-12-03 22:00
+snapshot: 2026-12-04 22:00
 chars: 463175
 scope: full note (no relevance marker)
 ---
@@ -208,6 +208,33 @@ Metadata
           "GT1": {
             "GS1": 1,
             "GS2": "0"
+          }
+        },
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaMapping",
+          "UId": "a206371e-8caa-4eb4-9536-fde45ae5c5fa",
+          "A2": "ReadDataUserTask1",
+          "A3": "1815a2d2-9870-4cee-a878-cb1e07e844a9",
+          "A4": "1815a2d2-9870-4cee-a878-cb1e07e844a9",
+          "GT2": "[Element:{492758ba-4e93-4829-961c-6e8b3e1b80f4}].[Parameter:{afaa880f-7638-4186-bb62-c0776181ee60}]",
+          "GT3": "afaa880f-7638-4186-bb62-c0776181ee60",
+          "GT5": "cb5d6d26-7e81-4cbe-8730-8b7169000d14",
+          "GT4": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+          "GT1": {}
+        },
+        {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaMapping",
+          "UId": "d81feb1a-e30f-433d-a6e4-ecb43d6c4fee",
+          "A2": "ReadDataUserTask1",
+          "A3": "1815a2d2-9870-4cee-a878-cb1e07e844a9",
+          "A4": "1815a2d2-9870-4cee-a878-cb1e07e844a9",
+          "GT2": "[Element:{492758ba-4e93-4829-961c-6e8b3e1b80f4}].[Parameter:{86f0f665-dc58-42e7-9783-b60af1225923}]",
+          "GT3": "86f0f665-dc58-42e7-9783-b60af1225923",
+          "GT5": "473e79e2-727e-40a7-8829-7eefc576b403",
+          "GT4": "cb455b6f-78ff-4b1e-b241-c2bbc0b37e9f",
+          "GT1": {
+            "GS1": 1,
+            "GS2": "UsrName:1:1"
           }
         },
 … [truncated]
