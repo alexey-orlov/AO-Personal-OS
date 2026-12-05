@@ -169,6 +169,26 @@ counts and the scaffolding, not the essence" and used internal vocabulary
   provenance. The AI model or agent tool behind a demo goes unnamed as well, in copy, voice and the
   UI chrome (model chips, logos, product names), since the client may run another. A platform the
   offering is built on and sells, like Oracle or NVIDIA in the packs, stays named on its tech chips.
+- **A "Why us" block is built from the claims it must prove, never from a format** (2026-12-04, Alex
+  on the QNX customers proposal, whose Why SoftServe set 11,000 people, a 400 ms latency and a
+  <24-hour fault replay as four equal hero figures over an orphan row of three logos: "unclear what
+  the logos refer to … the BlackBerry reference is a secondary item … '<24 hours' on a par with
+  '400 ms' and '11,000 people'"). It leads with the credential that matters most to this reader (for
+  a BlackBerry business, SoftServe's own BlackBerry work), groups the evidence under the claim each
+  piece proves (we build this kind of system; the program works), and keeps parallel items the same
+  kind and form (client or industry, what we did, one result). Big type goes only to the one to three
+  numbers this reader cares about; company scale stays a quiet line. A logo sits only beside the
+  result it belongs to, labelled with what it was (a Jumpstart, for software teams); a row of client
+  logos is only for truly top-tier clients, never a few cleared names set apart from their results.
+  The same root as asking for a job, not a layout: a brief that prescribes "four columns of big
+  numbers" gets unlike things set as equals.
+- **An illustrative product moment explains itself without words** (2026-12-04, Alex on the same
+  page's "agent session" card, which showed a compiler command and terse status lines: "you can see
+  the agent does something, that's all; the rest is a set of letters"). Like the use-case videos: a
+  person's request in plain words, the agent's steps as plain-language outcomes with a visible status,
+  and the finish where a person approves, so the value reads in three seconds. Never a terminal
+  transcript, code or flags the reader has to decode; a technical term stays only where the reader
+  needs it, and the moment is labelled as an illustration.
 - **A one-liner sells the business value, never the implementation** (2026-09-29, Alex on the
   Oracle mini-site, whose product and category one-liners described the machinery: *"from one
   governed gold layer"*, *"with NVIDIA cuOpt"*, *"a confidence score and a citation"*: "focus not
