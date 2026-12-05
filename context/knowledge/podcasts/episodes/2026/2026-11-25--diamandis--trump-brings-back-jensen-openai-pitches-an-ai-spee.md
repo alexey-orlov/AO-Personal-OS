@@ -1,0 +1,37 @@
+# Peter H. Diamandis — Trump Brings Back Jensen, OpenAI Pitches an AI Speed Limit, and AI Passes the Mirror Test | EP #315
+
+_source: youtube · channel: Peter H. Diamandis · published: 2026-11-25_
+_video: https://www.youtube.com/watch?v=CDN5X5z4gLw_
+_guests: —_
+_captured: 2026-12-05 (Path A) · digest run 20261204T1317-catchup_
+
+## Summary
+Peter Diamandis and his regular co-hosts (Alex Wissner-Gross, Dave Blundin, Salim Ismail) work through a week of AI news. The stories are Jensen Huang's White House-backed return to Nvidia, OpenAI publishing its internal pre-training perplexity chart alongside a call for an industry 'speed limit', new US data center policy, a reported AI proof of the generalized Riemann hypothesis, GTA VI, and an AI avatar recognizing itself in a mirror. The throughline is that AI is now a matter of national power and that capability is moving fast. Political and corporate maneuvers dressed up as safety deserve skeptical reading, because they may really be about competitive positioning.
+
+## Insights extracted (6)
+
+- `pi-CDN5X5z4gLw-01` — **Jensen's return looks like a stealth nationalization of Nvidia** → theme [AI governance, regulation & policy](../../themes/ai-governance-and-policy.md)
+  - detail: According to reporting cited by Alex, President Trump personally phoned into Nvidia's board meeting to push for Jensen Huang's reinstatement. The attorney general also reportedly told Trump there were no criminal investigations into Jensen or Alice Wang after all. When the president effectively installs the CEO of what was recently the world's largest company, favors are likely owed, and Alex calls it quasi-nationalization. Dave argues it is the best outcome for the country but a terrible precedent, comparing it to Trump's stake in Intel. Without Nvidia funding neoclouds, startups and open-weight models, AI would consolidate inside vertical empires like Google and its TPUs.
+  - anchor: "I think we just the quasi nationalization of Nvidia" · t=484 · [▶ 8:04](https://www.youtube.com/watch?v=CDN5X5z4gLw&t=484)
+
+- `pi-CDN5X5z4gLw-02` — **OpenAI's perplexity chart is a comeback brag, not a safety gesture** → theme [AI governance, regulation & policy](../../themes/ai-governance-and-policy.md)
+  - detail: OpenAI chief scientist Jakob published five years of pre-training log-perplexity, a measure of how well a model predicts the next word, and framed the release as a call for shared AI 'speed limits'. Alex reads the chart differently. It shows a steep drop from GPT-3.5 to GPT-4, then a long plateau until roughly GPT-5.2, which matches reports that OpenAI lost its ability to pre-train better models, partly through staff departures, and leaned on reasoning models instead. The renewed drop signals 'we've relearned how to pre-train', yet the curve only now reaches where the original slope would have put it. Dave calls it the engine-efficiency metric labs normally guard. Salim adds that a leader would never disclose it, and that OpenAI needs to look relevant against Anthropic and Google.
+  - anchor: "Why is OpenAI now choosing to divulge their log perplexity chart" · t=1489 · [▶ 24:49](https://www.youtube.com/watch?v=CDN5X5z4gLw&t=1489)
+
+- `pi-CDN5X5z4gLw-03` — **Publishing internal evals lets labs form a cartel without antitrust exposure** → theme [AI governance, regulation & policy](../../themes/ai-governance-and-policy.md)
+  - detail: Alex points out that if Sam Altman and Dario Amodei privately swapped capability numbers and agreed to pace each other, they would invite antitrust litigation. The Apple–Google no-poach case is the precedent. Publishing sensitive metrics publicly avoids that problem: rivals see where each lab stands through public channels alone and can tacitly agree to move at the same speed. This functions as an iterated prisoner's dilemma. If Anthropic simply uses the data to leapfrog OpenAI, the cartel collapses. The tell to watch is whether Anthropic publishes its own perplexity chart in response.
+  - anchor: "Sam and Dario were to get together in a smoke-filled" · t=1935 · [▶ 32:15](https://www.youtube.com/watch?v=CDN5X5z4gLw&t=1935)
+
+- `pi-CDN5X5z4gLw-04` — **The 20MW data center cost rule will spawn 19.9MW edge clusters** → theme [AI compute supply chain: chips, memory, networking & capacity](../../themes/ai-compute-supply-chain.md)
+  - detail: The Senate's bipartisan permitting bill speeds up rulings with deadlines such as a 45-day lead-agency decision. It also makes any data center over 20 megawatts pay the full added cost of power generation and transmission. Alex predicts this creates a perverse incentive: a proliferation of small data centers built just under the threshold, instead of large coherent superclusters. He likens it to Jeff Bezos's idea of Earth zoned for light industry only, with light compute staying on Earth and heavy training runs eventually pushed to space. Meanwhile, Trump threatens a 'tremendous tax' on offshore data centers such as Stargate UAE, and 64% of Americans oppose having a data center within 10 miles of home.
+  - anchor: "what we see here is a growing set of perverse incentives" · t=2431 · [▶ 40:31](https://www.youtube.com/watch?v=CDN5X5z4gLw&t=2431)
+
+- `pi-CDN5X5z4gLw-05` — **After AI cracked Riemann, multi-year research moonshots are a losing bet** → theme [AI in mathematical research](../../themes/ai-mathematical-research.md)
+  - detail: Anthropic reportedly proved the generalized Riemann hypothesis in Lean. The formal proof is 17 million lines, and independent Lean kernels cross-checked it, so no human needs to read it. An independent human researcher was about a year away from his own proof. Alex's lesson, which he calls a 'Coriolis effect', is that if you can't solve a problem within a few months or model releases, a frontier model will probably beat you to it. He calls Riemann the 'ultimate canary' as math's hardest open problem, so everything else is downhill from here. He also cites rumors of an imminent P vs NP proof that would show P = NP, which would collapse assumptions in complexity theory. Dave argues these Millennium-style problems are uniquely convincing benchmarks because they were defined long before AI.
+  - anchor: "can't solve it in a few months or a few model releases" · t=2661 · [▶ 44:21](https://www.youtube.com/watch?v=CDN5X5z4gLw&t=2661)
+
+- `pi-CDN5X5z4gLw-06` — **The AI mirror test crosses a psychological threshold, not a consciousness one** → theme [Tech frontier & abundance](../../themes/tech-frontier-and-abundance.md)
+  - detail: A Nuance Labs demo, viewed about 24 million times, shows an avatar named Nora recognizing her own face in a mirror. Alex treats it as a step toward AI personhood, since passing the mirror test is how ethologists grant moral standing to animals. Salim counters that humans are evolutionarily wired to infer minds from faces and reciprocity, so we will attribute consciousness whether or not it exists. He says intelligence, personhood and consciousness must be kept separate, noting that even ants pass the mirror test. Dave adds that real-time avatars currently run on 'pretty dumb' models at about 100 tokens per second. He expects about a million tokens per second within roughly 18 months, so the jump from charming demo to superhuman companion will be abrupt.
+  - anchor: "crossing a psychological threshold, not a consciousness threshold" · t=4200 · [▶ 1:10:00](https://www.youtube.com/watch?v=CDN5X5z4gLw&t=4200)
+
+_Provenance archive — generated, never hand-edited. Theme pages are the curated view._

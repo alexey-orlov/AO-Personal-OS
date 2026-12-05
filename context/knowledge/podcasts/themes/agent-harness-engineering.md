@@ -2,7 +2,7 @@
 
 _status: live theme — the discipline of wrapping an AI agent in enforced structure: human-only zones, PR gates, precise workflows, adapters, and local-first context_
 _slug: agent-harness-engineering_
-_updated: 2026-12-04 · 40 insights from 28 episodes · (split from agent-engineering-patterns, 2026-07-11) — ⚠ over budget at 36/30, no clean seam found yet_
+_updated: 2026-12-05 · 46 insights from 30 episodes · (split from agent-engineering-patterns, 2026-07-11) — ⚠ over budget at 36/30, no clean seam found yet_
 
 ## The throughline
 A harness is code wrapped around an agent to make it behave consistently for a specific use case — and every practitioner in this cluster converges on the same core moves. Reserve architecture and UX decisions for humans (Conductor's "slot-free zones," "do not touch if you are an AI" markers — corroborated independently by Tony Fadell on the hardware-product side); force agent output through a review chokepoint before it lands (Conductor's strict PR-first workflow; the Sentry bug-triage harness's investigate-only vs. edit-enabled modes); and be extremely specific — write down the exact workflow, data sources, and allowed tools rather than reaching for a general-purpose assistant. Concrete adapters (Sentry, Linear, GitHub, Vercel) plus a persistent artifact store make investigations reproducible, though this is a choice, not a prerequisite — Gusto's much lighter "memory is just a DB column" stack proves harnesses can be minimal too. Codex-as-local-project-environment extends the same instinct beyond bespoke harnesses: a general-purpose local workspace (files on your machine, computer-use access to real tools) that lets an agent work with richer context, reinforced by a local-first/Obsidian-style memory discipline for privacy and accuracy.
@@ -206,6 +206,30 @@ OpenClaw auto-approved an expiring travel request while Ankit was in transit bec
 Companies such as Claude Code / CoWork and similar products now provide the whole harness—memory, connectors (e.g., Microsoft 365/SharePoint), tool access and guard rails—so a non‑engineer can wire a company’s context to an agent quickly. That means the engineering barrier to produce a working domain agent (legal, finance, marketing) shrank from months of custom work to minutes or hours of prompt + connector setup, shifting differentiation from "can you build it" to "how well do you evaluate and harden it." The example Mahesh uses is a legal agent that reads past contracts/emails, auto‑creates a playbook and then redlines new contracts by calling Word plugins directly, illustrating how harnesses absorb integration complexity.
 — Aakash Gupta · 2026-11-25 · guest: Mahesh · [▶ 6:11](https://www.youtube.com/watch?v=MnGPn36NgK8&t=371) · `pi-MnGPn36NgK8-01`
 
+### Build skills by doing the job slowly, then distilling it
+Rather than designing a skill upfront, which tends to produce over-engineered workflows, Brandon does the task once with the agent, slowly, correcting its many mistakes. Then he says: 'look back through this chat and tell me all the lessons learned.' The agent writes the mistake-free version of the process, he reviews it, and has the agent turn it into a skill. That is how 'sign them' and 'new speaker alert' became one-line triggers any teammate could run. He trusted the agent with high-stakes actions like emailing speakers because current models reliably obey explicit rules, such as an all-caps 'do not send this email without my approval.'
+— Every · 2026-12-03 · guest: Brandon (Every) · [▶ 11:46](https://www.youtube.com/watch?v=wqV0M6IGVds&t=706) · `pi-wqV0M6IGVds-03`
+
+### Keeping context in one local tool was the biggest mistake
+Brandon ran his own workflows in Codex threads, and that context was out of reach for his teammates. It also locked him in: when Anthropic released strong new models mid-project, he couldn't easily switch. The skills built inside the every agent were similarly unavailable to teammates working in Codex or Claude Code. The fix he wishes he had used is saving skills, lessons learned and memories in Notion as a shared markdown layer that any agent can read. Notion's 'Notion-pilling your agents' prompt aims to make that a one-time instruction, though Brandon expects you'll have to keep reinforcing it for now.
+— Every · 2026-12-03 · guest: Brandon (Every) · [▶ 23:11](https://www.youtube.com/watch?v=wqV0M6IGVds&t=1391) · `pi-wqV0M6IGVds-06`
+
+### Skills should hold workflows; packs should inject swappable knowledge
+In Mike's consulting project to automate PowerPoint, the work ballooned to 30-plus skills, but only four steps ever ran: plan, research, implement, review. Those steps never changed. What went wrong was missing client knowledge, or knowledge the agent had but didn't apply. If Kieran needs a different brand style guide and edits Mike's skill, Mike's next update wipes out his changes. The fix is for the skill to say 'look in the packs folder,' so each user's own pack gets loaded. That means fewer skill updates, safe personalization, and a hook for self-improving knowledge. Packs are versioned and checked into Git.
+— Every · 2026-12-04 · guest: — · [▶ 15:18](https://www.youtube.com/watch?v=D7pWsEhsaFk&t=918) · `pi-D7pWsEhsaFk-02`
+
+### Packs should carry hunches, labeled by confidence, not only proven truths
+Kieran first proposed pushing hard on whether a lesson is true. Mike pushed back with Rory Sutherland of Ogilvy, who asks behavioral scientists for unproven hypotheses because those spark good ideas. They landed on a split. Each pack entry is an atomic 'hot take' whose front matter records status or signal strength (weak, medium, strong), plus author and last updated. The consuming orchestrator decides how strictly to follow it, since one team may want rigorous proof and another may happily take Mike's ideas as a second opinion. In practice, trust maps mostly to the author's reputation, much as people trust compound engineering because they trust Kieran.
+— Every · 2026-12-04 · guest: — · [▶ 36:18](https://www.youtube.com/watch?v=D7pWsEhsaFk&t=2178) · `pi-D7pWsEhsaFk-04`
+
+### Knowledge capture must be frictionless and never blocking
+Mike wants to 'sell his sawdust': share byproducts of his daily work by telling his agent 'save this idea as a pack' at the end of a session, through an MCP rather than Git. He has hundreds of half-dead repos and works session by session. He said the agent should never ask questions before saving. Validation gates feel sensible but drastically reduce how often people contribute. His example was Every's benchmarking product, Checks, which rejected his Gemini run for not using its runner, so he force-merged. An optional, non-performative question after saving is acceptable. He also wants circles of trust, so insights from private model testing don't leak company-wide.
+— Every · 2026-12-04 · guest: — · [▶ 44:40](https://www.youtube.com/watch?v=D7pWsEhsaFk&t=2680) · `pi-D7pWsEhsaFk-05`
+
+### The biggest risk for packs is lessons that silently never fire
+Mike has the O'Reilly MCP installed and likes the idea of book lessons surfacing while he codes, but he can't tell whether it has ever loaded in a conversation. So both of them want a usage dashboard showing which sessions each pack appeared in and how often. It should serve the author, to see impact, and the user, to see provenance. Mike also wants every borrowed idea attributed, such as 'this came from Kieran's pack,' so he can decide whether to ignore it.
+— Every · 2026-12-04 · guest: — · [▶ 53:19](https://www.youtube.com/watch?v=D7pWsEhsaFk&t=3199) · `pi-D7pWsEhsaFk-06`
+
 ## Related themes
 - [Agent engineering & production infra](agent-engineering-patterns.md) — parent theme; the broader verification/governance/cost discipline this harness-building cluster sits alongside
 - [Agent delegation, loops & software factories](agent-delegation-and-loops.md) — the sustained-execution patterns that run inside these harnesses
@@ -239,3 +263,5 @@ Companies such as Claude Code / CoWork and similar products now provide the whol
 - [Y Combinator — We Built An AI Coworker At YC That You Can Use For Free (2026-11-29)](../episodes/2026/2026-11-29--yc--we-built-an-ai-coworker-at-yc-that-you-can-use-for.md)
 - [How I AI — He built a personal AI Chief of Staff with OpenClaw (2026-11-25)](../episodes/2026/2026-11-25--howiai--he-built-a-personal-ai-chief-of-staff-with-opencla.md)
 - [Aakash Gupta — FAANG PM Reveals How to Build & Evaluate AI Agents (and Get Paid $1M+) (2026-11-25)](../episodes/2026/2026-11-25--aakash--faang-pm-reveals-how-to-build-evaluate-ai-agents-a.md)
+- [Every — How to Run a Conference With Notion and Agents (2026-12-03)](../episodes/2026/2026-12-03--every--how-to-run-a-conference-with-notion-and-agents.md)
+- [Every — Exploring compound packs for evals (2026-12-04)](../episodes/2026/2026-12-04--every--exploring-compound-packs-for-evals.md)

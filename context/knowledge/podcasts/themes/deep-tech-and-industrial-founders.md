@@ -2,7 +2,7 @@
 
 _status: live theme — founder playbooks for building in atoms rather than bits: hard-tech durability, deep-tech operating cadence, industrial-scale/regulatory transformation_
 _slug: deep-tech-and-industrial-founders_
-_updated: 2026-12-02 · 21 insights from 11 episodes_
+_updated: 2026-12-05 · 26 insights from 12 episodes_
 
 ## The throughline
 Deep-tech and industrial founders face a different operating physics than software founders: durability requires a genuinely hard core — regulatory licenses, hardware physics, brutal B2B sales (Hodak) — that pure software can't fake, and that hard core demands its own operating cadence: fast iteration loops (Hodak's weekly-learning-rate rule) paired with purpose-built purchasing and budgeting infrastructure, because deep-tech teams buy thousands of physical things and naive expense controls either waste time or quietly blow through runway. Kalanick's arc across CloudKitchens/Adams shows the playbook this cadence enables: build in stealth to preserve internal focus while iterating on hard problems, pick an industry beachhead and dominate it before expanding horizontally and vertically, then expect and out-execute the social and political resistance — the 'final boss' — that industrial-scale transformation always provokes. Huang's Nvidia story and Boom's near-death persistence add the founder-character layer underneath all of this: technological leadership can be learned fast from fundamentals rather than credentialed in advance, and vertical integration (Boom's Superpower turbine spin-out, StarCloud's earliest-launch forcing function) can fund or de-risk the multi-year R&D runway hard tech requires — provided the mission is worth outlasting the worst days for.
@@ -102,6 +102,26 @@ Building first-of-kind physical systems takes long timelines, brutal on-the-grou
 They argue the math/hardware/software advances mean a 30-person team today can credibly build a full-stack device or product that a thousand-person org would have needed a decade ago, drastically lowering capital and coordination barriers. The evidence: rapid model improvements, open-source tooling, and examples like reverse-engineering tools (REA) that make hardware/software integration and iteration far cheaper and faster—so small teams can ship complex products and capture markets quickly. That shifts where defensibility and competitive advantage come from and makes audacious, multi-layered product plans viable.
 — a16z · 2026-10-31 · guest: Marc Andreessen (a16z), Ben Horowitz (a16z), Chris Dixon (a16z) · [▶ 17:30](https://www.youtube.com/watch?v=-9XQMHhpypc&t=1050) · `pi--9XQMHhpypc-02`
 
+### Losing Rolls-Royce nearly killed Boom, then became its salvation
+In aviation, an airplane without a named engine supplier isn't credible. When Rolls-Royce publicly walked away in September 2022, Boom overnight couldn't raise money or hold customer or supplier conversations. Blake calls it the startup equivalent of a stage four cancer diagnosis. Forced to build its own engine, Boom ended up with an earlier revenue product and access to real-world engine test data at scale, which Blake now credits with saving the company and making the airliner practical.
+— Y Combinator · 2026-11-25 · guest: Blake Scholl (Boom Supersonic) · [▶ 2:33](https://www.youtube.com/watch?v=-ieJwYq4j-o&t=153) · `pi--ieJwYq4j-o-01`
+
+### Turbine profits fund the airliner and make the engine safer
+Instead of raising billions for Overture, Boom expects the turbine business to be a multi-billion dollar profitable business at just two turbines a month, flipping cash-flow positive with the first shipment. The safety advantage is less obvious. Normal certification testing of about 5,000 hours catches one-in-5,000 failures but misses rarer ones. Turbines running 24/7 for years could give the jet engine a million hours, making it 'the most tested new jet engine ever.'
+— Y Combinator · 2026-11-25 · guest: Blake Scholl (Boom Supersonic) · [▶ 4:47](https://www.youtube.com/watch?v=-ieJwYq4j-o&t=287) · `pi--ieJwYq4j-o-03`
+
+### Incumbents profit from scarcity, so they won't expand supply
+Blake argues $1-2 trillion of industrial companies founded over a century ago haven't had to compete in a long time. With prices tripled and margins soaring, executives have little reason to make capital investments Wall Street might punish. He ties this stagnation to 1973, the year the US banned supersonic flight and electricity per capita stopped compounding at roughly 6% a year, as it had since Edison's first grid in 1882. Since 2000, power production per capita has actually declined.
+— Y Combinator · 2026-11-25 · guest: Blake Scholl (Boom Supersonic) · [▶ 6:31](https://www.youtube.com/watch?v=-ieJwYq4j-o&t=391) · `pi--ieJwYq4j-o-04`
+
+### Vertical integration is faster and cheaper, not a luxury
+Suppliers quoted 18 months and $1.3M for one ship set of 3D-printed turbine blades. The printer itself cost $1.1M and took two weeks to get, so Boom bought it. Boom's 200,000 sq ft Denver Superfactory aims to make 85% of each turbine in-house by weight, including an all-digital single-crystal blade foundry, a capability only about three companies have. Putting designers next to machinists means a custom wrench can be drawn and machined overnight, which would otherwise take weeks or be impossible.
+— Y Combinator · 2026-11-25 · guest: Blake Scholl (Boom Supersonic) · [▶ 7:58](https://www.youtube.com/watch?v=-ieJwYq4j-o&t=478) · `pi--ieJwYq4j-o-05`
+
+### Software and small teams compress engine design from months to minutes
+Boom discovered that most hardware engineering is really software engineering, so it embedded a software engineer on every hardware team to automate the work. Its 'Blade Runner' tool combines Boom's own CAD kernel and GPU cluster so an engineer can drag a slider and see aerodynamic and structural effects in real time. Blake says this lets one engineer do what used to take a team of 100 six months. The company has 165 people and has pledged never to exceed 250 outside manufacturing, while building both a power turbine and a supersonic airliner.
+— Y Combinator · 2026-11-25 · guest: Blake Scholl (Boom Supersonic) · [▶ 12:30](https://www.youtube.com/watch?v=-ieJwYq4j-o&t=750) · `pi--ieJwYq4j-o-06`
+
 ## Related themes
 - [Founders & fundraising](founders-and-fundraising.md) — parent theme; split off 2026-08-25. General founding, YC-style playbooks, and capital-raising threads stay there; this page holds only the hard-tech/industrial-transformation founder playbook.
 
@@ -117,3 +137,4 @@ They argue the math/hardware/software advances mean a 30-person team today can c
 - [Y Combinator — The State of Startups in 2026 (2026-09-17)](../episodes/2026/2026-09-17--yc--state-of-startups-in-2026.md)
 - [a16z — How to Build the Next SpaceX or Tesla (2026-11-01)](../episodes/2026/2026-11-01--a16z--how-to-build-the-next-spacex-or-tesla.md)
 - [a16z — The Frontier Ideas a16z Wants to Fund Now | Marc Andreessen, Ben Horowitz & Chris Dixon (2026-10-31)](../episodes/2026/2026-10-31--a16z--the-frontier-ideas-a16z-wants-to-fund-now-marc-and.md)
+- [Y Combinator — How To Build A Jet Engine From Scratch (2026-11-25)](../episodes/2026/2026-11-25--yc--how-to-build-a-jet-engine-from-scratch.md)

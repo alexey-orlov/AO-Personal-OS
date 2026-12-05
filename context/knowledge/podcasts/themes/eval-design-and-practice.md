@@ -2,7 +2,7 @@
 
 _status: live theme — the concrete craft of building, scoring, and maintaining eval suites for agentic AI: dataset/prompt-set design, automated scoring, benchmark gaming, judge-rubric calibration, "evals as the new PRD"_
 _slug: eval-design-and-practice_
-_updated: 2026-12-04 · 29 insights (29 attributions — two insights double-cited) from 20 episodes_
+_updated: 2026-12-05 · 31 insights (29 attributions — two insights double-cited) from 22 episodes_
 
 ## The throughline
 
@@ -148,6 +148,14 @@ Mahesh argues that the next essential PM job is to define, observe and raise the
 Mahesh lays out a threefold PM workflow: (1) define success criteria (what Helpful/Honest/Harmless means for the job), (2) scale those criteria into automated checks and observability (Azure/AWS foundry evaluators or decision models), and (3) continuously shrink eval time/cost while keeping accuracy high. He emphasizes concrete actions—capture ground truth via human SMEs, pick ceilings/floors using public model benchmarks and competitor baselines, set launch thresholds, then iterate—so the PM owns the objective function and the engineering team owns implementation.
 — Aakash Gupta · 2026-11-25 · guest: Mahesh · [▶ 22:45](https://www.youtube.com/watch?v=MnGPn36NgK8&t=1365) · `pi-MnGPn36NgK8-04`
 
+### Agent failures are either specification problems or generalization problems
+Drawing on Hamel Husain's new book on evals, Mike splits agent failures into two kinds. Specification failures happen because the agent lacked context, such as not being told you hate em-dashes or avoid useEffect in React; that is an honest briefing mistake. Generalization failures happen when the agent had everything it needed and still failed, because it is fighting its training. Compound engineering mostly fixes specification by saving lessons centrally, while evals target generalization. That is why a good eval must never be an impossible task: the context is frozen and complete, so any failure is purely the model's.
+— Every · 2026-12-04 · guest: — · [▶ 5:55](https://www.youtube.com/watch?v=D7pWsEhsaFk&t=355) · `pi-D7pWsEhsaFk-01`
+
+### High eval accuracy can hide failure; audit the model's most confident predictions
+Mike built a personal eval to decide which of the roughly 4,000 accounts he follows on Twitter to unfollow. After he had rated 459 and kept 97, the predictive model reported very high accuracy. Yet when he asked who it would cut, everyone it named was someone he'd keep. The fix was a 'confidence audit' that surfaces adversarial examples at the tails, where the model thinks a decision is a no-brainer. Overruling a confident prediction teaches the model far more about your preferences than labeling a 50/50 case. Mike flagged this as the first lesson to put in his pack.
+— Every · 2026-12-04 · guest: — · [▶ 32:52](https://www.youtube.com/watch?v=D7pWsEhsaFk&t=1972) · `pi-D7pWsEhsaFk-03`
+
 ## Related themes
 - [Agent engineering & production infra](agent-engineering-patterns.md) — parent theme; split off 2026-08-25. Production infra, guardrail/governance patterns, and the still-unresolved headless/infra/stair-step, multimodel-orchestration, and agentic-web-protocols clusters stay there.
 
@@ -173,3 +181,4 @@ Mahesh lays out a threefold PM workflow: (1) define success criteria (what Helpf
 - [Every — Context Engineering With DSPy (2026-11-01)](../episodes/2026/2026-11-01--every--context-engineering-with-dspy.md)
 - [Y Combinator — AI Safety Fact vs. Fiction | YC Paper Club (2026-10-18)](../episodes/2026/2026-10-18--yc--ai-safety-fact-vs-fiction-yc-paper-club.md)
 - [Aakash Gupta — FAANG PM Reveals How to Build & Evaluate AI Agents (and Get Paid $1M+) (2026-11-25)](../episodes/2026/2026-11-25--aakash--faang-pm-reveals-how-to-build-evaluate-ai-agents-a.md)
+- [Every — Exploring compound packs for evals (2026-12-04)](../episodes/2026/2026-12-04--every--exploring-compound-packs-for-evals.md)

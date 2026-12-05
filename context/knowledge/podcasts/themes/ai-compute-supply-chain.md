@@ -2,7 +2,7 @@
 
 _status: live theme — the industry structure under AI compute — chip design and consolidation, memory, packaging, optics/networking, custom silicon and who gets accelerator capacity_
 _slug: ai-compute-supply-chain_
-_updated: 2026-12-02 · 10 insights from 4 episodes_
+_updated: 2026-12-05 · 12 insights from 6 episodes_
 
 ## The throughline
 (synthesis) AI has made chip design fast and cheap, so the bottleneck has moved downstream: fabs, high-bandwidth memory, packaging, power and the networking that ties racks together. Gelsinger expects hundreds of AI-chip startups to consolidate and memory and optical IO to finally change after decades, while the Diamandis panel names RAM as today's chokepoint. The winners so far are the stack owners: AWS cuts cost with its own Graviton/Trainium silicon and rations GPU capacity between labs and startups, and Cisco built a ~$9.3B AI-networking business in two years on demand that agents multiply.
@@ -51,6 +51,14 @@ Patel points out we are starting from 'sub 2%' agent usage today and imagines sc
 Leveraging silicon, switch trays, and photonics for scale‑out and 'scale‑across' networking, Cisco unexpectedly captured massive hyperscaler demand and grew orders from near zero to roughly $9.3B in two years — repeatedly doubling optimistic projections. Patel uses that rapid revenue‑order growth to illustrate both the pace of the market and the materiality of a new line within a $63B company, underscoring why Cisco is aggressively investing across stack layers and compressing planning cycles.
 — Y Combinator · 2026-10-09 · guest: Jeetu Patel (Cisco) · [▶ 20:06](https://www.youtube.com/watch?v=ofxAtQhV-xA&t=1206) · `pi-ofxAtQhV-xA-05`
 
+### A supersonic jet engine core can be repurposed into a data-center turbine
+Blake read that grid interconnect queues run 5-10 years and GE power turbines have roughly five-year waits. He texted Sam Altman, a day-one Boom investor, asking whether a 40 MW natural gas turbine would matter for AI, and Altman replied 'yes please, as many as you can make.' Take the fan off the front and put a generator on the back, and the engine that would make 40,000 lbs of thrust at Mach 1.7 instead produces 42 MW of electricity. One prospective customer wants 1.6 GW every 30 days, against Boom's plan to make 1 GW a year.
+— Y Combinator · 2026-11-25 · guest: Blake Scholl (Boom Supersonic) · [▶ 4:32](https://www.youtube.com/watch?v=-ieJwYq4j-o&t=272) · `pi--ieJwYq4j-o-02`
+
+### The 20MW data center cost rule will spawn 19.9MW edge clusters
+The Senate's bipartisan permitting bill speeds up rulings with deadlines such as a 45-day lead-agency decision. It also makes any data center over 20 megawatts pay the full added cost of power generation and transmission. Alex predicts this creates a perverse incentive: a proliferation of small data centers built just under the threshold, instead of large coherent superclusters. He likens it to Jeff Bezos's idea of Earth zoned for light industry only, with light compute staying on Earth and heavy training runs eventually pushed to space. Meanwhile, Trump threatens a 'tremendous tax' on offshore data centers such as Stargate UAE, and 64% of Americans oppose having a data center within 10 miles of home.
+— Peter H. Diamandis · 2026-11-25 · guest: — · [▶ 40:31](https://www.youtube.com/watch?v=CDN5X5z4gLw&t=2431) · `pi-CDN5X5z4gLw-04`
+
 ## Related themes
 - [ML Systems & Inference Engineering](ml-systems-and-inference-engineering.md) — the engineering layer (kernels, decoding, co-design) on top of this hardware
 - [Tech frontier & abundance](tech-frontier-and-abundance.md) — big-picture compute and energy economics
@@ -60,3 +68,5 @@ Leveraging silicon, switch trays, and photonics for scale‑out and 'scale‑acr
 - [Peter H. Diamandis — The Fight Over Claude's Consciousness, AI's 1942 Moment, & Why Altman Says "Accept Some Bad Things" (2026-12-02)](../episodes/2026/2026-10-09--diamandis--the-fight-over-claude-s-consciousness-ai-s-1942-mo.md)
 - [a16z — Building the Cloud for AI Agents | AWS CEO Matt Garman (2026-12-02)](../episodes/2026/2026-10-09--a16z--building-the-cloud-for-ai-agents-aws-ceo-matt-garm.md)
 - [Y Combinator — How Jeetu Patel Runs Cisco Like the World’s Largest Startup (2026-12-02)](../episodes/2026/2026-10-09--yc--how-jeetu-patel-runs-cisco-like-the-world-s-larges.md)
+- [Y Combinator — How To Build A Jet Engine From Scratch (2026-11-25)](../episodes/2026/2026-11-25--yc--how-to-build-a-jet-engine-from-scratch.md)
+- [Peter H. Diamandis — Trump Brings Back Jensen, OpenAI Pitches an AI Speed Limit, and AI Passes the Mirror Test | EP #315 (2026-11-25)](../episodes/2026/2026-11-25--diamandis--trump-brings-back-jensen-openai-pitches-an-ai-spee.md)
