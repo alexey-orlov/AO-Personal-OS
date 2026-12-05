@@ -17,7 +17,7 @@
 **Modules** (the tracker page's MODULES list)
 - Hardware, ready: Peripheral driver development, Legacy code modernization, Software optimization for target hardware.
 - Hardware, in build: Fault diagnosis, Bench and HIL test automation, Edge AI model adaptation.
-- Bio (science workflows page `Current offerings/index_v2_9179_6781.html`): Evidence → hypothesis, Hypothesis → reproducible computation; Resource allocation across pipelines is gated.
+- Bio (science workflows page `Current offerings/_source materials/index_v2_9179_6781.html`): Evidence → hypothesis, Hypothesis → reproducible computation; Resource allocation across pipelines is gated.
 
 **Summary fields (`sum_*`):** one or two dated facts in plain words; never a truncated list, a count or an S/M/W code.
 
