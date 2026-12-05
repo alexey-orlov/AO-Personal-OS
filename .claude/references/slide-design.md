@@ -16,6 +16,10 @@ deck or one-pager work.
    *Document / processing*) and size the type so each line holds; never rename to fit,
    and never leave the count to the box width, which mixes one- and two-line titles in
    some row at almost any width (Alex, 2026-09-29, on the mini-site's group tiles).
+   Where a hand break can't even the count (a header of pictograms over one- and two-line
+   names), the parts align instead: pictograms on one line, names on the rule; and an icon
+   leading a row's item puts its ink on the text line of the items above (2026-12-04,
+   spacing review of the one-pager: bottom-aligned heads had stepped the icons 2.4 mm).
 3. **Show absence as an empty instance of the same container** (e.g. a "not filled in
    yet" panel next to a filled one), never as missing/shrunken structure or a bare gap.
    A yes/no mark follows the same rule: filled vs empty (a dot vs a ring under labelled
