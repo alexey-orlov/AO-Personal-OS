@@ -2,7 +2,7 @@
 
 _status: live theme — founder playbooks for building in atoms rather than bits: hard-tech durability, deep-tech operating cadence, industrial-scale/regulatory transformation_
 _slug: deep-tech-and-industrial-founders_
-_updated: 2026-12-05 · 26 insights from 12 episodes_
+_updated: 2026-12-06 · 35 insights from 15 episodes_
 
 ## The throughline
 Deep-tech and industrial founders face a different operating physics than software founders: durability requires a genuinely hard core — regulatory licenses, hardware physics, brutal B2B sales (Hodak) — that pure software can't fake, and that hard core demands its own operating cadence: fast iteration loops (Hodak's weekly-learning-rate rule) paired with purpose-built purchasing and budgeting infrastructure, because deep-tech teams buy thousands of physical things and naive expense controls either waste time or quietly blow through runway. Kalanick's arc across CloudKitchens/Adams shows the playbook this cadence enables: build in stealth to preserve internal focus while iterating on hard problems, pick an industry beachhead and dominate it before expanding horizontally and vertically, then expect and out-execute the social and political resistance — the 'final boss' — that industrial-scale transformation always provokes. Huang's Nvidia story and Boom's near-death persistence add the founder-character layer underneath all of this: technological leadership can be learned fast from fundamentals rather than credentialed in advance, and vertical integration (Boom's Superpower turbine spin-out, StarCloud's earliest-launch forcing function) can fund or de-risk the multi-year R&D runway hard tech requires — provided the mission is worth outlasting the worst days for.
@@ -122,6 +122,42 @@ Suppliers quoted 18 months and $1.3M for one ship set of 3D-printed turbine blad
 Boom discovered that most hardware engineering is really software engineering, so it embedded a software engineer on every hardware team to automate the work. Its 'Blade Runner' tool combines Boom's own CAD kernel and GPU cluster so an engineer can drag a slider and see aerodynamic and structural effects in real time. Blake says this lets one engineer do what used to take a team of 100 six months. The company has 165 people and has pledged never to exceed 250 outside manufacturing, while building both a power turbine and a supersonic airliner.
 — Y Combinator · 2026-11-25 · guest: Blake Scholl (Boom Supersonic) · [▶ 12:30](https://www.youtube.com/watch?v=-ieJwYq4j-o&t=750) · `pi--ieJwYq4j-o-06`
 
+### The biggest obstacle was a psychological belief, not physics
+Customers and investors kept saying, 'my headphones barely work when I leave my room,' because they equated Bluetooth with short range. Alex's own first reaction to Ben's pitch was 'there's no freaking way.' To prove the physics, they needed a 500 km line-of-sight test, and no two points on Earth's surface are that far apart in line of sight. So they launched a weather balloon from Sacramento to 100,000 ft and picked up the signal in Bakersfield, about 400 km away. Even after that, Microsoft passed on the Series A and they collected far more noes than yeses.
+— Y Combinator · 2026-12-04 · guest: Alex Haro (Hubble Network), Ben Wild (Hubble Network), Patrick Patel (LevelCon) · [▶ 2:39](https://www.youtube.com/watch?v=O2NZbIlHUB4&t=159) · `pi-O2NZbIlHUB4-03`
+
+### Own only the phased array; outsource the satellite bus
+Neither founder had a satellite background, so they treated the constellation as a capital-efficiency engineering problem. They decided their real intellectual property is the phased array, which they design, build and test in Seattle. Vendors build the satellite buses. Early testing was scrappy, with industrial freezers fitted with heaters standing in for thermal chambers. The first two satellites launched in March 2024 on a SpaceX mission, about a year and a half after starting. The plan is 64 satellites by 2029, including 500 kg satellites with 2,000 antennas meant to support 10 billion devices at roughly 100 m location accuracy.
+— Y Combinator · 2026-12-04 · guest: Alex Haro (Hubble Network), Ben Wild (Hubble Network), Patrick Patel (LevelCon) · [▶ 13:03](https://www.youtube.com/watch?v=O2NZbIlHUB4&t=783) · `pi-O2NZbIlHUB4-06`
+
+### Anthem brings 'affordable mass' to strategic, not tactical, weapons
+Ukraine showed the value of cheap drones in volume, and the Pentagon's Replicator program pursued affordable mass, but only at the low end of capability. Abby argues that hardened targets need both long range and a heavy payload, because a 50–100 kg warhead can't destroy them. Legacy systems that have this capability are too expensive and too slow to build in the thousands. Anthem is meant to fill that 'deep precision strike' gap: strategic capability at a price and volume suited to saturation attacks.
+— a16z · 2026-12-04 · guest: Abby (Covenant) · [▶ 5:18](https://www.youtube.com/watch?v=vbLFDuAKZE0&t=318) · `pi-vbLFDuAKZE0-01`
+
+### Deterrence means munitions on the shelf, not missiles ordered
+Credible deterrence comes from an adversary calculating that it would face 'days and weeks and months' of strikes it cannot endure. That requires a stockpile measured in thousands. Abby stresses that deterrence 'is not have you paid for a missile. It's is the missile in the hands of your soldiers.' This is why time to field was the deciding factor for Denmark, which bought Anthem in part because Covenant could deliver months after the contract award. She also notes that the best cruise missile is 'one that is never used,' so Anthem is designed to sit on a shelf for 10 years and then fire immediately.
+— a16z · 2026-12-04 · guest: Abby (Covenant) · [▶ 11:28](https://www.youtube.com/watch?v=vbLFDuAKZE0&t=688) · `pi-vbLFDuAKZE0-02`
+
+### Mass production has to be designed in from day one
+Legacy missiles were designed to be built in the dozens, and a supply chain can't simply be switched over to thousands. Covenant designed Anthem for tens of thousands a year worldwide, which works out to hundreds a month and dozens a day. Every engineering choice was weighed against production rate, including shrinking the bill of materials and even limiting how many types of screws are used. The modular design also lets Covenant bring in new suppliers quickly in each country where it builds.
+— a16z · 2026-12-04 · guest: Abby (Covenant) · [▶ 9:05](https://www.youtube.com/watch?v=vbLFDuAKZE0&t=545) · `pi-vbLFDuAKZE0-03`
+
+### Venture capital lets startups take production risk taxpayers used to carry
+Suppliers want orders before they add capacity, and buyers want capacity before they place orders. Covenant breaks this deadlock by building and buying ahead of contracts ('if you build it, they will buy it'), funded by investors such as Andreessen Horowitz. For example, it buys close to 2,000 engines to produce 1,000 missiles, which gives suppliers room to learn and fail. Abby argues that industry, not taxpayers, should absorb early R&D and scale-up risk and then offer the government ready-to-go systems. The new Series C is meant to fund the ramp from about 1,000 a year at each of three plants in 2027 to 5,000 each in Texas and Leipzig in 2028.
+— a16z · 2026-12-04 · guest: Abby (Covenant) · [▶ 26:38](https://www.youtube.com/watch?v=vbLFDuAKZE0&t=1598) · `pi-vbLFDuAKZE0-04`
+
+### Startup speed won a missile shot five companies were offered
+After a test in California that the team had a year to prepare for, the Secretary of the Army asked whether Covenant could fly a test in Morocco in 14 days. Five companies were asked, only Covenant went, and it succeeded. The team chartered a cargo plane to Tan Tan and had just two days on the ground before the shot. Abby's point is that succeeding on that little notice demonstrates repeatability and maturity in a way a well-rehearsed test cannot. She doubts a large defense prime could have made that decision within 14 days.
+— a16z · 2026-12-04 · guest: Abby (Covenant) · [▶ 12:32](https://www.youtube.com/watch?v=vbLFDuAKZE0&t=752) · `pi-vbLFDuAKZE0-05`
+
+### Anthem is a 'mid' system, not the low end of the mix
+Abby objects to the usual 'high-low mix' framing, in which exquisite weapons are paired with cheap ones. Anthem is high capability at a low price, which she says puts it somewhere in the middle, and that is exactly what a sustained conflict needs. Exquisite first-strike technology can't be afforded over months of launches. The other risk she names is over-rotating on 'quantity has a quality all its own' and losing sight of quality. Customers also tend to 'gold plate' requirements, so Covenant brings frontline end users into negotiations to resist scope creep.
+— a16z · 2026-12-04 · guest: Abby (Covenant) · [▶ 22:09](https://www.youtube.com/watch?v=vbLFDuAKZE0&t=1329) · `pi-vbLFDuAKZE0-06`
+
+### Musk's speed and cost edge comes from attacking atrophied, stagnant industries
+SpaceX claims it builds AI compute at about 60% of industry cost while adding 500 MW a month. Jurvetson attributes this to entering sectors that hadn't innovated in decades: the four largest tunnel-boring machine makers all date to the 1800s, and automotive and launch were similarly stagnant. Software and systems-engineering skills had withered in those industries. Musk hires from outside the traditional domain and refuses to tolerate mediocrity. He also vertically integrates because he can't force suppliers to his standard, so SpaceX even runs America's largest printed-circuit-board facility. The same logic drives Terafab: like Tesla's batteries, if demand is going to exceed what the whole world produces, you have to build the bottleneck yourself.
+— Peter H. Diamandis · 2026-11-23 · guest: Steve Jurvetson (Future Ventures) · [▶ 1:08:54](https://www.youtube.com/watch?v=_7FICfOHTV8&t=4134) · `pi-_7FICfOHTV8-05`
+
 ## Related themes
 - [Founders & fundraising](founders-and-fundraising.md) — parent theme; split off 2026-08-25. General founding, YC-style playbooks, and capital-raising threads stay there; this page holds only the hard-tech/industrial-transformation founder playbook.
 
@@ -138,3 +174,6 @@ Boom discovered that most hardware engineering is really software engineering, s
 - [a16z — How to Build the Next SpaceX or Tesla (2026-11-01)](../episodes/2026/2026-11-01--a16z--how-to-build-the-next-spacex-or-tesla.md)
 - [a16z — The Frontier Ideas a16z Wants to Fund Now | Marc Andreessen, Ben Horowitz & Chris Dixon (2026-10-31)](../episodes/2026/2026-10-31--a16z--the-frontier-ideas-a16z-wants-to-fund-now-marc-and.md)
 - [Y Combinator — How To Build A Jet Engine From Scratch (2026-11-25)](../episodes/2026/2026-11-25--yc--how-to-build-a-jet-engine-from-scratch.md)
+- [Y Combinator — Inside The Startup Connecting Bluetooth To Space (2026-12-04)](../episodes/2026/2026-12-04--yc--inside-the-startup-connecting-bluetooth-to-space.md)
+- [a16z — How Covenant Plans to Mass-Produce Long-Range Missiles (2026-12-04)](../episodes/2026/2026-12-04--a16z--how-covenant-plans-to-mass-produce-long-range-miss.md)
+- [Peter H. Diamandis — Steve Jurvetson: IPO-ing the Singularity, SpaceX Bet VCs Rejected, & Voyager’s 1 Light Day | EP #314 (2026-11-23)](../episodes/2026/2026-11-23--diamandis--steve-jurvetson-ipo-ing-the-singularity-spacex-bet.md)
