@@ -2,7 +2,7 @@
 
 _status: live theme — the discipline of wrapping an AI agent in enforced structure: human-only zones, PR gates, precise workflows, adapters, and local-first context_
 _slug: agent-harness-engineering_
-_updated: 2026-12-05 · 46 insights from 30 episodes · (split from agent-engineering-patterns, 2026-07-11) — ⚠ over budget at 36/30, no clean seam found yet_
+_updated: 2026-12-06 · 47 insights from 31 episodes · (split from agent-engineering-patterns, 2026-07-11) — ⚠ over budget at 36/30, no clean seam found yet_
 
 ## The throughline
 A harness is code wrapped around an agent to make it behave consistently for a specific use case — and every practitioner in this cluster converges on the same core moves. Reserve architecture and UX decisions for humans (Conductor's "slot-free zones," "do not touch if you are an AI" markers — corroborated independently by Tony Fadell on the hardware-product side); force agent output through a review chokepoint before it lands (Conductor's strict PR-first workflow; the Sentry bug-triage harness's investigate-only vs. edit-enabled modes); and be extremely specific — write down the exact workflow, data sources, and allowed tools rather than reaching for a general-purpose assistant. Concrete adapters (Sentry, Linear, GitHub, Vercel) plus a persistent artifact store make investigations reproducible, though this is a choice, not a prerequisite — Gusto's much lighter "memory is just a DB column" stack proves harnesses can be minimal too. Codex-as-local-project-environment extends the same instinct beyond bespoke harnesses: a general-purpose local workspace (files on your machine, computer-use access to real tools) that lets an agent work with richer context, reinforced by a local-first/Obsidian-style memory discipline for privacy and accuracy.
@@ -230,6 +230,10 @@ Mike wants to 'sell his sawdust': share byproducts of his daily work by telling 
 Mike has the O'Reilly MCP installed and likes the idea of book lessons surfacing while he codes, but he can't tell whether it has ever loaded in a conversation. So both of them want a usage dashboard showing which sessions each pack appeared in and how often. It should serve the author, to see impact, and the user, to see provenance. Mike also wants every borrowed idea attributed, such as 'this came from Kieran's pack,' so he can decide whether to ignore it.
 — Every · 2026-12-04 · guest: — · [▶ 53:19](https://www.youtube.com/watch?v=D7pWsEhsaFk&t=3199) · `pi-D7pWsEhsaFk-06`
 
+### AI reviewers can auto-merge low-risk PRs, removing the human bottleneck
+Once agents produce tens of thousands of lines of code, human code review becomes the constraint. This is true even at TinyFish, whose ex-Meta engineers take review seriously. They let CodeRabbit act as a full reviewer: it requests changes, the coding agent responds, and the two iterate until both are satisfied. Low-risk PRs are then auto-approved and merged, while anything high-risk gets a tagged human engineer. The non-obvious part is the 'constitution', an org-wide knowledge base of coding conventions and review strictness. It keeps the reviewer from spiraling into endless nitpicks that burn tokens, and a senior engineer owns and iterates on it.
+— Aakash Gupta · 2026-11-23 · guest: — · [▶ 10:21](https://www.youtube.com/watch?v=-xQPRlk7VRE&t=621) · `pi--xQPRlk7VRE-01`
+
 ## Related themes
 - [Agent engineering & production infra](agent-engineering-patterns.md) — parent theme; the broader verification/governance/cost discipline this harness-building cluster sits alongside
 - [Agent delegation, loops & software factories](agent-delegation-and-loops.md) — the sustained-execution patterns that run inside these harnesses
@@ -265,3 +269,4 @@ Mike has the O'Reilly MCP installed and likes the idea of book lessons surfacing
 - [Aakash Gupta — FAANG PM Reveals How to Build & Evaluate AI Agents (and Get Paid $1M+) (2026-11-25)](../episodes/2026/2026-11-25--aakash--faang-pm-reveals-how-to-build-evaluate-ai-agents-a.md)
 - [Every — How to Run a Conference With Notion and Agents (2026-12-03)](../episodes/2026/2026-12-03--every--how-to-run-a-conference-with-notion-and-agents.md)
 - [Every — Exploring compound packs for evals (2026-12-04)](../episodes/2026/2026-12-04--every--exploring-compound-packs-for-evals.md)
+- [Aakash Gupta — The Claude Code Setup That Fixes Production While Engineers Sleep (2026-11-23)](../episodes/2026/2026-11-23--aakash--the-claude-code-setup-that-fixes-production-while.md)

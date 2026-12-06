@@ -2,7 +2,7 @@
 
 _status: live theme — what stays defensible once AI makes feature-building and model access cheap_
 _slug: moats-and-defensibility_
-_updated: 2026-12-05 · 37 insights from 28 episodes_
+_updated: 2026-12-06 · 41 insights from 30 episodes_
 
 ## The throughline
 Once AI makes feature-building and raw implementation cheap (Verna: AI now writes ~80%+ of code in AI-native orgs; the YC "two levers" framing), the moat has to sit in something a model can't trivially copy — proprietary data and workflow history built up over time (Legora's matter context and firm templates), embedded compliance and money-flow (a16z's enterprise-stickiness thesis, echoed in Supabase's bet on the harder "operate layer"), or network effects and incumbent-held memory (Dust and OpenCode's model-agnostic marketplace framing; Sarah's point that stored memory and personal data lock users to incumbents). A second, sharper thread is about where verticalization beats horizontal abstraction: Evans's "chatbot isn't a product" claim, Every's build-vs-buy argument for a vendor's compiled rule-density, and a16z's warning that middleware layers rarely displace incumbents directly all push toward attacking a vertical or a functional handoff rather than the horizontal layer — while Dust and OpenCode make the countervailing bet that staying model-agnostic and horizontal is itself the moat once models converge and commoditize. Dean's "founders should target domains where general models succeed 0–1%" heuristic supplies the operational test for telling the two situations apart: try the general model first, and build the narrow, opinionated, data-backed product only where it actually fails.
@@ -174,6 +174,25 @@ Clones (he cites Cloud Design) arrived quickly but had limited impact; Pietro sa
 Every built its own ticketing and payment processing, synced attendee profiles from its CMS into Notion on automation, and skipped an event platform entirely. Brandon, who is not an engineer, shipped fixes by forwarding bug-report emails to the agent and telling it to 'ship a PR.' A Figma integration copied one title slide into every session slide and produced social assets. He estimates the work would have taken about 15 people and says he burned two billion tokens in a week. AI still struggled with brand and vibe, and physical production was handled by the events firm Lightbox.
 — Every · 2026-12-03 · guest: Brandon (Every) · [▶ 20:15](https://www.youtube.com/watch?v=wqV0M6IGVds&t=1215) · `pi-wqV0M6IGVds-05`
 
+### SaaS isn't dead, but launching new general-purpose SaaS nearly is
+Price matters. A company paying Salesforce $12,000 a month has a reason to build its own tool, but nobody wants to own and maintain an internal replacement for an $80-a-month Basecamp. Group software is also far harder to vibe-code than personal tools, because many people must use it consistently. Shipper compares it to a constitution or standardized spelling. Fried still thinks his own career 'couldn't have happened today.' He even decided against spinning a new Basecamp feature out as its own product, because people would no longer pay for it. The openings he sees are niche, regulated markets like back-office software for dentists.
+— Every · 2026-12-04 · guest: Jason Fried (37signals / Basecamp) · [▶ 42:57](https://www.youtube.com/watch?v=8EVMh017XPk&t=2577) · `pi-8EVMh017XPk-05`
+related: [Agents erase app lock-in, opening desktop and then mobile](#agents-erase-app-lock-in-opening-desktop-and-then-mobile)
+
+### Human service and delight become the moat as tickets shrink
+If software is easy to copy, what keeps customers paying is liking who they do business with: trust, reliability, uptime, and someone being there when they have a question. Fried says humans should answer fewer support tickets but 'delight' customers 10x more, through thank-you notes and surprise gifts. He also points out that a company that drops its vendor for a homemade tool takes on the full blame when that tool breaks.
+— Every · 2026-12-04 · guest: Jason Fried (37signals / Basecamp) · [▶ 46:15](https://www.youtube.com/watch?v=8EVMh017XPk&t=2775) · `pi-8EVMh017XPk-06`
+
+### Agents erase app lock-in, opening desktop and then mobile
+Platforms stay locked in because of the apps available on them. Microsoft spent billions on Windows Phone and failed because it had no Instagram. DHH kept a Mac only for Adobe Lightroom. Then an Omachi community member replicated Lightroom in about two weeks and, in his view, made it better than a product Adobe spent 15 years and tens of millions of dollars building. Meanwhile agents remove the need for whole categories of apps. He drafted every contract for his $23M nonprofit in markdown with an agent, with no word processor involved, and photo edits that once required years of Photoshop skill now take a single prompt. If any missing app can be vibe-coded, the Apple–Google mobile duopoly becomes vulnerable too: 'first we take Manhattan desktop, then we take Berlin mobile.'
+— a16z · 2026-11-22 · guest: DHH (David Heinemeier Hansson, 37signals) · [▶ 9:25](https://www.youtube.com/watch?v=TtOoLanFzGw&t=565) · `pi-TtOoLanFzGw-02`
+related: [SaaS isn't dead, but launching new general-purpose SaaS nearly is](#saas-isnt-dead-but-launching-new-general-purpose-saas-nearly-is)
+
+### Taste, not code, is now the scarce input and the moat
+DHH hasn't written a line of Omachi by hand in roughly six months, yet has produced hundreds of thousands of lines through agents. He argues source code is no longer a moat: anyone who thinks 'millions of lines' protect their ecosystem is 'delusional.' What remains scarce is a human eye that spots a few pixels out of place and the persistence to push through the final 20% where most vibe-coding projects stall. He says he gets his dopamine from 'the last 2%,' which is why the author of 'It Doesn't Have to Be Crazy at Work' is now working 16-hour days. He describes having the output of 60,000 people with none of the HR, meetings, or coordination cost, while admitting this human edge may last only 'a blink of an eye' before superintelligence arrives.
+— a16z · 2026-11-22 · guest: DHH (David Heinemeier Hansson, 37signals) · [▶ 17:18](https://www.youtube.com/watch?v=TtOoLanFzGw&t=1038) · `pi-TtOoLanFzGw-03`
+related: [When anyone can add features, products risk 'suburban sprawl'](ai-and-the-pm-craft.md#when-anyone-can-add-features-products-risk-suburban-sprawl) (AI & the PM craft) · [AI amplifies strengths and weaknesses, so specialists still matter](ai-and-the-pm-craft.md#ai-amplifies-strengths-and-weaknesses-so-specialists-still-matter) (AI & the PM craft)
+
 ## Related themes
 - [Product discovery & strategy](product-discovery-and-strategy.md) — parent theme; split off 2026-08-25. Discovery discipline, system-design, and market-timing threads stay there.
 
@@ -206,3 +225,5 @@ Every built its own ticketing and payment processing, synced attendee profiles f
 - [Y Combinator — He Helped Build Grok. Now He’s Betting Against the Labs. (2026-12-02)](../episodes/2026/2026-12-02--yc--he-helped-build-grok-now-he-s-betting-against-the.md)
 - [Aakash Gupta — How to Build & Monetize ChatGPT Plugins | Pietro Schirano | Former Anthropic Engineer (2026-12-03)](../episodes/2026/2026-12-03--aakash--how-to-build-monetize-chatgpt-plugins-pietro-schir.md)
 - [Every — How to Run a Conference With Notion and Agents (2026-12-03)](../episodes/2026/2026-12-03--every--how-to-run-a-conference-with-notion-and-agents.md)
+- [Every — Is the SaaSpocalypse Real? With Basecamp CEO Jason Fried (2026-12-04)](../episodes/2026/2026-12-04--every--is-the-saaspocalypse-real-with-basecamp-ceo-jason.md)
+- [a16z — Why AI Has DHH Working 16-Hour Days (2026-11-22)](../episodes/2026/2026-11-22--a16z--why-ai-has-dhh-working-16-hour-days.md)
