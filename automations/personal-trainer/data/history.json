@@ -3246,8 +3246,66 @@
     "items": []
    },
    "warmup_summary": "Бок. планка с поворотом 2x15 → Ягодичный мост на каждую ногу 2x15 → Dog birds 2x15"
+  },
+  {
+   "date": "2026-12-05",
+   "body_weight": null,
+   "strength": [
+    {
+     "name": "Жим сидя (Matrix)",
+     "sets": 3,
+     "reps": "12",
+     "w_start": 40.8,
+     "w_end": 45.4,
+     "category": "Chest"
+    },
+    {
+     "name": "Сведение рук",
+     "sets": 3,
+     "reps": "10",
+     "w_start": 47.6,
+     "w_end": 74.8,
+     "category": "Chest"
+    },
+    {
+     "name": "Сведение рук лёжа",
+     "sets": 3,
+     "reps": "10",
+     "w_start": 13.6,
+     "w_end": 15.9,
+     "category": "Chest"
+    },
+    {
+     "name": "Реверс",
+     "sets": 3,
+     "reps": "10",
+     "w_start": 68,
+     "w_end": 70.3,
+     "category": "Shoulders"
+    }
+   ],
+   "warmup": [
+    {
+     "name": "Dog birds",
+     "sets": 2,
+     "reps": "15",
+     "w_start": null,
+     "w_end": null
+    },
+    {
+     "name": "Бок. планка с поворотом",
+     "sets": 2,
+     "reps": "15",
+     "w_start": null,
+     "w_end": null
+    }
+   ],
+   "crossfit": {
+    "items": []
+   },
+   "warmup_summary": "Dog birds 2x15 → Бок. планка с поворотом 2x15"
   }
  ],
  "source": "My training sheet (connector grid)",
- "synced_at": "2026-12-03T05:42:34"
+ "synced_at": "2026-12-06T05:41:51"
 }

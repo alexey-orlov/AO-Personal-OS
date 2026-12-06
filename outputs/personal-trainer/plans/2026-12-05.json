@@ -1,0 +1,215 @@
+{
+ "crossfit": {
+  "format": "skip",
+  "items": []
+ },
+ "date": "2026-12-05",
+ "day": "push",
+ "note": "Low readiness and lower back pain: machines only, weights held, no crossfit.",
+ "overrides": {
+  "crossfit": "Low readiness and lower back pain, so crossfit is skipped.",
+  "warmup": "Back hurts, so only stabilizers (bird dog, side plank rotation); the seated back extension is dropped."
+ },
+ "pre": {
+  "cleared": [],
+  "pain": [
+   "lower_back"
+  ],
+  "readiness": "low",
+  "time_min": null
+ },
+ "strength": [
+  {
+   "action": "hold",
+   "id": "seated_chest_press",
+   "kg": [
+    36.3,
+    45.4,
+    45.4
+   ],
+   "lb": [
+    80,
+    100,
+    100
+   ],
+   "reps": "8-10",
+   "sets": 3,
+   "step_lb": 10,
+   "why": "возврат к весу до перерыва (70 кг в Киеве): +2 шаг; самочувствие слабое — без прибавки"
+  },
+  {
+   "action": "hold",
+   "id": "pec_deck",
+   "kg": [
+    47.6,
+    74.8,
+    74.8
+   ],
+   "lb": [
+    105,
+    165,
+    165
+   ],
+   "reps": "10",
+   "sets": 3,
+   "step_lb": 10,
+   "why": "1-й подход подтягиваем к рабочему весу; самочувствие слабое — без прибавки"
+  },
+  {
+   "action": "hold",
+   "id": "db_fly",
+   "kg": [
+    11.3,
+    15.9,
+    15.9
+   ],
+   "lb": [
+    25,
+    35,
+    35
+   ],
+   "reps": "10",
+   "sets": 3,
+   "step_lb": 5,
+   "why": "возврат к весу до перерыва (18 кг в Киеве): +1 шаг; самочувствие слабое — без прибавки"
+  },
+  {
+   "action": "hold",
+   "id": "reverse_pec_deck",
+   "kg": [
+    68,
+    70.3,
+    70.3
+   ],
+   "lb": [
+    150,
+    155,
+    155
+   ],
+   "reps": "8-10",
+   "sets": 3,
+   "step_lb": 5,
+   "why": "1-й подход подтягиваем к рабочему весу; самочувствие слабое — без прибавки"
+  }
+ ],
+ "warmup": [
+  {
+   "id": "bird_dog",
+   "reps": 15,
+   "sets": 2
+  },
+  {
+   "id": "side_plank_rotation",
+   "reps": 15,
+   "sets": 2
+  }
+ ],
+ "why": [
+  "Lower back pain: warm-up is stabilizers only and strength stays on machines.",
+  "Low readiness: all weights held and crossfit skipped."
+ ],
+ "source": "app",
+ "built_by": "claude",
+ "feedback": {
+  "done": true,
+  "overall": "",
+  "source": "app",
+  "items": {
+   "db_fly": {
+    "note": "",
+    "rating": "ok"
+   },
+   "pec_deck": {
+    "note": "",
+    "rating": "ok"
+   },
+   "reverse_pec_deck": {
+    "note": "",
+    "rating": "ok"
+   },
+   "seated_chest_press": {
+    "note": "",
+    "rating": "easy"
+   }
+  },
+  "actual": {
+   "db_fly": {
+    "kg": [
+     13.6,
+     15.9,
+     15.9
+    ],
+    "lb": [
+     30,
+     35,
+     35
+    ],
+    "reps": "10",
+    "reps_per_set": [
+     10,
+     10,
+     10
+    ],
+    "sets": 3
+   },
+   "pec_deck": {
+    "kg": [
+     47.6,
+     74.8,
+     74.8
+    ],
+    "lb": [
+     105,
+     165,
+     165
+    ],
+    "reps": "10",
+    "reps_per_set": [
+     10,
+     10,
+     10
+    ],
+    "sets": 3
+   },
+   "reverse_pec_deck": {
+    "kg": [
+     68,
+     70.3,
+     70.3
+    ],
+    "lb": [
+     150,
+     155,
+     155
+    ],
+    "reps": "10",
+    "reps_per_set": [
+     10,
+     10,
+     10
+    ],
+    "sets": 3
+   },
+   "seated_chest_press": {
+    "kg": [
+     40.8,
+     45.4,
+     45.4
+    ],
+    "lb": [
+     90,
+     100,
+     100
+    ],
+    "reps": "12",
+    "reps_per_set": [
+     12,
+     12,
+     12
+    ],
+    "sets": 3
+   }
+  },
+  "recorded_at": "2026-12-06T05:41:43"
+ }
+}
