@@ -1,7 +1,7 @@
 ---
 note: Visa todo
 area: other
-snapshot: 2026-12-04 22:00
+snapshot: 2026-12-05 22:00
 chars: 15099
 scope: above relevance marker
 ---
