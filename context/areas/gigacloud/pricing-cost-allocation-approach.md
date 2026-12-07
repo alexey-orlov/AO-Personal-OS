@@ -1,7 +1,7 @@
 # Component pricing — cost → price model
 
-_status: v5 recommendation (2026-08-27) — the reasoning reference. ⚠ The framework Alex implemented (Юніт.xlsx, 2026-09) differs on the spreading base: bucket costs go to components **by Direct COGS, never by price** — current truth on [pricing-unit-economics](pricing-unit-economics.md). Floor/target governance below still applies._
-_updated: 2026-09-26_
+_status: v5 recommendation (2026-08-27) — the reasoning reference. ⚠ The framework Alex implemented (Юніт.xlsx, 2026-09) differs on the spreading base: bucket costs go to components **by Direct COGS, never by price** — current truth on [pricing-unit-economics](pricing-unit-economics.md). Floor/target governance below still applies, but the floor's formula is being redesigned: since 2026-12-07 the minimum price under discussion is direct costs × four indirect-cost coefficients × a minimum-profitability %, a break-even floor replacing «min margin» (not final; [call](calls/other/2026-12-07_083352_default_20261207082702D5E610BF.md))._
+_updated: 2026-12-07_
 _source: working session (chat, 2026-08-27); inputs = catalog exports (components, products, mapping), the cost-center sheet, and the P&L + org-structure + attribution workbook_
 
 ## The idea
