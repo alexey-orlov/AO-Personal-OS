@@ -11,12 +11,12 @@ In the tracker's priority order. "Folded" is the `tracking` version the wiki ref
 
 | Slug | Account | Wiki home | Folded | On |
 |---|---|---|---|---|
-| semtech | Semtech | [jumpstart-science](../areas/softserve/jumpstart-science.md#active-threads) | 15 | 2026-12-04 |
+| semtech | Semtech | [jumpstart-science](../areas/softserve/jumpstart-science.md#active-threads) | 16 | 2026-12-07 |
 | horizon-surgical-systems | Horizon Surgical Systems | [horizon-surgical-systems](../areas/softserve/horizon-surgical-systems.md) | 17 | 2026-12-07 |
 | generac | Generac (with ecobee) | [generac](../areas/softserve/generac.md) | 20 | 2026-12-07 |
 | blackberry | BlackBerry (QNX) | [blackberry](../areas/softserve/blackberry.md) | 15 | 2026-12-04 |
 | nextera-energy | NextEra Energy | [jumpstart-science](../areas/softserve/jumpstart-science.md#active-threads) | 7 | 2026-11-23 |
-| loreal-north-america | L'Oréal North America | [jumpstart-science](../areas/softserve/jumpstart-science.md#active-threads) | 12 | 2026-12-05 |
+| loreal-north-america | L'Oréal North America | [jumpstart-science](../areas/softserve/jumpstart-science.md#active-threads) | 13 | 2026-12-07 |
 | also | ALSO (listed as Ride Also) | [also](../areas/softserve/also.md) | 20 | 2026-12-04 |
 | maximo-robotics | Maximo Robotics | [jumpstart-science](../areas/softserve/jumpstart-science.md#active-threads) | 23 | 2026-12-04 |
 | aes | AES (Maximo's parent) | [jumpstart-science](../areas/softserve/jumpstart-science.md#active-threads) | 2 | 2026-11-23 |
@@ -27,7 +27,7 @@ In the tracker's priority order. "Folded" is the `tracking` version the wiki ref
 | oncor-electric | Oncor Electric | [jumpstart-science](../areas/softserve/jumpstart-science.md#active-threads) | 4 | 2026-11-26 |
 | matternet | Matternet | [matternet](../areas/softserve/matternet.md) | 4 | 2026-12-07 |
 | terra-firma | Terra Firma (likely Zohardi) | [jumpstart-science](../areas/softserve/jumpstart-science.md#active-threads) | 2 | 2026-11-30 |
-| allied-universal | Allied Universal | [jumpstart-science](../areas/softserve/jumpstart-science.md#active-threads) | 6 | 2026-12-04 |
+| allied-universal | Allied Universal | [jumpstart-science](../areas/softserve/jumpstart-science.md#active-threads) | 7 | 2026-12-07 |
 | koh-young-america | Koh Young America | [jumpstart-science](../areas/softserve/jumpstart-science.md#active-threads) | 3 | 2026-12-01 |
 | brain-corp | Brain Corp | [jumpstart-science](../areas/softserve/jumpstart-science.md#active-threads) | 6 | 2026-12-04 |
 | benchling | Benchling | [jumpstart-science](../areas/softserve/jumpstart-science.md#active-threads) | 4 | 2026-12-04 |
