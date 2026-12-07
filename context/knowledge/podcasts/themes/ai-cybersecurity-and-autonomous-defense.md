@@ -2,7 +2,7 @@
 
 _status: live theme — how agentic attackers change cyber defense — offensive AI run by defenders, continuous AI red teaming, machine-speed automated response_
 _slug: ai-cybersecurity-and-autonomous-defense_
-_updated: 2026-12-05 · 6 insights from 2 episodes_
+_updated: 2026-12-07 · 10 insights from 4 episodes_
 
 ## The throughline
 (synthesis) Agentic attackers move like coordinated swarms, many parallel actions at machine speed, so periodic human pentests and alert triage no longer describe real exposure. Armadin's answer (a16z) is to run offensive AI continuously against your own network, keep the resulting attacker-view metadata as a live twin for monitoring, and close each proven exploit path automatically with compensating controls, because humans in the response loop are too slow.
@@ -33,9 +33,27 @@ Traditional pentesting is largely a hygiene scan that lists known issues and pro
 Citing Dylan Patel's essay, the panel says we're in cybersecurity's 'January 2020': AI agents can probe many vulnerabilities in parallel at scale, while defenders still patch one at a time with humans in the loop. As a data point, Anthropic says it found and fixed 18,000 security issues in its own code using its own AI, and Dario called that typical across the industry. Emad's advice is to plan for critical digital systems going offline, and to treat cybersecurity as possibly the biggest business opportunity of the moment. Alex cautioned that the industry sells by scaring customers.
 — Peter H. Diamandis · 2026-12-02 · guest: — · [▶ 4:32](https://www.youtube.com/watch?v=UtD5n3J_ZNU&t=272) · `pi-UtD5n3J_ZNU-01`
 
+### AI may be breaking all cryptography, not just pre-quantum schemes
+The official story is that the NSA told everyone to move to post-quantum cryptography after Anthropic disclosed new attack vectors. Alex Wissner-Gross reads more into the sequence of events. Anthropic announced a post-quantum vulnerability, then NIST and the hyperscalers pushed migration, then rumors spread that RSA and elliptic-curve exploits exist but the NSA told labs to sit on them. His conclusion is that cryptography in general is 'cooked,' because any system premised on a math problem being hard is a bad bet when AI is rapidly solving math. He cites Claude reverse-engineering how a favored elliptic-curve magic number was chosen; it turned out to be essentially a timestamp.
+— Peter H. Diamandis · 2026-12-05 · guest: David Friedberg (Ohalo) · [▶ 44:55](https://www.youtube.com/watch?v=dI43PgZ-e2g&t=2695) · `pi-dI43PgZ-e2g-01`
+
+### A rumored P=BQP proof would make quantum computers nearly useless
+Friedberg relays a claim that what OpenAI disclosed to the NSA was a proof that P = BQP. That would mean classical computers can solve whatever quantum computers can in polynomial time, including running Shor's factoring algorithm. Anything that relies on factoring large numbers as a security gate would then become crackable once the compute cost comes down. Alex adds that quantum computing has been 'one disappointment after another.' Its original killer app, simulating biochemistry, was instead won by purely classical AI with AlphaFold. The irony is that 'post-quantum' cryptography could really just be pre-quantum.
+— Peter H. Diamandis · 2026-12-05 · guest: David Friedberg (Ohalo) · [▶ 1:03:56](https://www.youtube.com/watch?v=dI43PgZ-e2g&t=3836) · `pi-dI43PgZ-e2g-02`
+
+### Codebreaking power has shifted from governments to private AI labs
+For 80 years, from Britain's effort against the Enigma cipher onward, building and cracking codes was a government domain. The NSA absorbed thousands of math PhDs to do it. Now private frontier labs using private resources are making breakthroughs that leapfrog state capacity. Alex argues this is something the US and Chinese governments now share: technological surprise is no longer coming from a rival like the Soviets after Sputnik, but 'from inside the house.' That helps explain why governments are so activated and why the panel expects states to try to treat data centers as controllable utilities.
+— Peter H. Diamandis · 2026-12-05 · guest: David Friedberg (Ohalo) · [▶ 58:44](https://www.youtube.com/watch?v=dI43PgZ-e2g&t=3524) · `pi-dI43PgZ-e2g-03`
+
+### AI made exploits cheap; defense is still human-speed
+Several things went wrong within six days: an Outlook outage, a record 4-hour FAA nationwide ground stop, bank disruptions, and an Optimizely flaw that injected malicious JavaScript into 178 sites including CNN, Zoom and HSBC. The hosts say these weren't a coordinated campaign. Alex's framing is that aging infrastructure now faces AI that makes finding vulnerabilities 'too cheap to meter.' Salim sharpens the point: offense now uses autonomous agents hitting many holes in parallel, while defenders still patch 'one port at a time.' Dave flags a second risk: vibe-coded 'vaporware' that looks competent to buyers like the FAA. The upside is a big opportunity for anyone who walks into mid-sized companies offering AI-driven security and modernization.
+— Peter H. Diamandis · 2026-11-21 · guest: — · [▶ 41:47](https://www.youtube.com/watch?v=iA2gdwTWJ_E&t=2507) · `pi-iA2gdwTWJ_E-03`
+
 ## Related themes
 - [Agent engineering & production infra](agent-engineering-patterns.md) — securing one's own agents (permissions, sandboxes, trusted delegation)
 
 ## Source episodes
 - [a16z — Building Cyber Defense for the Agentic Era (2026-12-02)](../episodes/2026/2026-10-07--a16z--building-cyber-defense-for-the-agentic-era.md)
 - [Peter H. Diamandis — Cybersecurity’s COVID Moment, Dario’s 90-Day Pause, & Models Too Powerful to Release | #318 (2026-12-02)](../episodes/2026/2026-12-02--diamandis--cybersecurity-s-covid-moment-dario-s-90-day-pause.md)
+- [Peter H. Diamandis — The Post-Encryption Era, Bitcoin Falls to $50K, Bernie's Superintelligence Ban ft David Friedberg (2026-12-05)](../episodes/2026/2026-12-05--diamandis--the-post-encryption-era-bitcoin-falls-to-50k-berni.md)
+- [Peter H. Diamandis — Anthropic’s $72M Average Employee, SpaceX Catches Starship, and One Hack Hits 178 Sites | LIVE (2026-11-21)](../episodes/2026/2026-11-21--diamandis--anthropic-s-72m-average-employee-spacex-catches-st.md)

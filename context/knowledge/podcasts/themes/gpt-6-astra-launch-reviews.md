@@ -2,7 +2,7 @@
 
 _status: live theme — practitioner reviews and benchmark roundups from GPT-6 Astra's 2026-09-03/05 launch week: computer-use, creative pipelines, 3D generation, writing quality, and its over-decoration failure mode_
 _slug: gpt-6-astra-launch-reviews_
-_updated: 2026-09-11 · 12 insights from 4 episodes · split from Model reviews & benchmarks, 2026-09-11_
+_updated: 2026-12-07 · 18 insights from 5 episodes · split from Model reviews & benchmarks, 2026-09-11_
 
 ## The throughline
 Four sources over three days (2026-09-03 to 2026-09-05) converge on the same verdict: Astra is the first model reviewers trust to actually operate a computer end-to-end, not just suggest edits. Concretely, it drives Chrome to configure a node-based CRM/image-editor workflow, runs a five-hour Adobe Premiere edit that shipped to ~25,000 views (corroborated by a second reviewer's 20-minute Premiere edit the next day), assembles a Flora→Figma creative pipeline, one-shots a multi-source product-intelligence ingestion and wiki task that "months of failing with earlier models" couldn't crack, hacks a locked-down Bluetooth device via a generated CLI, and generates usable Blender 3D scenes for novices. Writing quality is repeatedly praised as clear and low-fluff, and the model produces a 4,000-word draft review from a single prompt. Two consistent weaknesses temper the praise: Astra over-decorates interfaces with extra labels and controls that need pruning (the reviewers' consistent contrast point is Fable 5.1's more minimal defaults), and while it's the daily-driver choice for most reviewers, Fable is still preferred for the longest, most complex workflows. A same-week benchmark roundup grounds the hands-on impressions in numbers: Frontier Math Tier 4 (98%), ARC-AGI-3 (99.9%), Exploit Bench (100%), and a hallucination-rate drop from 92% to 51%, alongside a token-efficiency and native computer-use design that explains why reviewers found it usable for real interactive desktop work rather than just longer chain-of-thought output.
@@ -69,6 +69,30 @@ OpenAI's GPT‑6 'Astra' achieves near‑top or saturated scores on multiple har
 — Peter H. Diamandis · 2026-09-05 · guest: Sam Altman (OpenAI), Jared Isaacman (NASA) · [▶ 7:37](https://www.youtube.com/watch?v=1DB_QDiviH4&t=457) · `pi-1DB_QDiviH4-01`
 related: [Astra one-shot the hardest product-intelligence ingestion and wiki task](#astra-one-shot-the-hardest-product-intelligence-ingestion-and-wiki-task) (same GPT-6 Astra release, benchmark numbers behind the hands-on reliability wins this reviewer found) · [Astra is a top-tier writer: clear, concise, low AI‑fluff](#astra-is-a-top-tier-writer-clear-concise-low-aifluff) (same release, a roundup-level benchmark summary vs. two hands-on Every reviews) · theme → [AI governance, regulation & policy](ai-governance-and-policy.md#astra-flagged-as-a-critical-cyber-risk--kill-switches-are-limited-theater) (the same episode's critical-cyber-risk classification of Astra)
 
+### Astra 6.2 over-optimizes for concision, even when depth was requested
+Asked for editorial feedback and a rewrite of an article, Astra put suggested copy at the top and squeezed the editorial thinking to the bottom, while Argon produced substantial, usable feedback. Its prose also gets compressed to the point of confusion, e.g. 'triple the runner-up's token count on every's openi leaderboard.' The point isn't that concision is bad. It's that the model applies it even where the task calls for thinking alongside the user.
+— Every · 2026-11-21 · guest: — · [▶ 4:30](https://www.youtube.com/watch?v=6-Aic69mz2c&t=270) · `pi-6-Aic69mz2c-01`
+
+### Astra fixates on narrow wins and misses the architectural big picture
+In an auto-research 'hill climb' task to speed up an app for user clicks, Astra won on 1 of 12 metrics by finding a single slow spot and going very hard on it. The Google model improved everything and won overall, and Astra itself admitted the other agent's approach was better because it had started too narrow. Kieran's broader point: OpenAI models usually do the right thing, but they don't reason about why. So when they go wrong, they can't reflect their way out, which matters most for architecture-heavy software work.
+— Every · 2026-11-21 · guest: — · [▶ 9:11](https://www.youtube.com/watch?v=6-Aic69mz2c&t=551) · `pi-6-Aic69mz2c-02`
+
+### Model makers routinely overshoot good traits into annoying ones
+Dan frames this as a common cycle. Labs tune a model to argue less, users complain it agrees too much, labs tune it to push back, and users find it unbearable. Tyler-style examples followed: training a model to ask clarifying questions produced Sol asking 'questions for question's sake.' This explains why many at Every had switched from Anthropic to OpenAI a year ago for its just-do-it attitude. Now that same trait, turned 'up to 12,' trades away creativity and breadth.
+— Every · 2026-11-21 · guest: — · [▶ 10:54](https://www.youtube.com/watch?v=6-Aic69mz2c&t=654) · `pi-6-Aic69mz2c-03`
+
+### Reruns barely moved scores; Fable sets an incumbent bar new models must clear
+Mike Taylor's pre- vs post-release reruns ranked essentially the same, with single-run variability in both directions. On his 'junior engineer' benchmark, where the model picks tasks from hundreds of backlog tickets it can do without asking and then ships PRs, Astra improved a lot, up to 29 points on some tickets. It still trailed Fable 5.2. His takeaway is that with so much competition, a new model has to be significantly better on at least a couple of dimensions to replace a daily driver.
+— Every · 2026-11-21 · guest: — · [▶ 17:16](https://www.youtube.com/watch?v=6-Aic69mz2c&t=1036) · `pi-6-Aic69mz2c-04`
+
+### Sol defaults to a rigid house style even when told otherwise
+Across Tyler's creative-coding tests, 94% of Astra's pieces reused the same random-number grain code even after he said 'don't use grain.' Half used the Georgia font, and Sol kept reaching for a chartreuse green-yellow palette. Opus and Fable showed far more variance. Jack described the same feeling elsewhere: GPT-built games play 'on rails.' The pattern suggests the models steer users toward their own defaults instead of following creative direction.
+— Every · 2026-11-21 · guest: — · [▶ 49:35](https://www.youtube.com/watch?v=6-Aic69mz2c&t=2975) · `pi-6-Aic69mz2c-05`
+
+### Saturated everyday tasks shifted the battleground to creativity and autonomy
+Jack argues OpenAI won months ago because its models reliably handled daily knowledge work. After Sol 5.6, though, his real-world tasks were solved, so he now judges new models on creative capability, where Anthropic and Google have pushed ahead. Dan adds that saturation is a signal to move up a level, from drafting emails to having an agent answer most of them. In those less-supervised, futuristic workflows, the 6.2 models struggle. Dan also cautions that labs rebound fast: Google went from 'out of the race' to Argon, Carbon, Hydrogen and Neon, and Anthropic followed the hated Opus 5 with 5.5.
+— Every · 2026-11-21 · guest: — · [▶ 1:12:18](https://www.youtube.com/watch?v=6-Aic69mz2c&t=4338) · `pi-6-Aic69mz2c-06`
+
 ## Related themes
 - [Model reviews & benchmarks](model-reviews-and-benchmarks.md) — parent theme this split from, 2026-09-11
 - [GPT-5.6 (Soul) vs Fable — task-fit model choice](gpt-5-6-soul-vs-fable-model-choice.md) — Astra now slots into the same task-fit ranking that theme tracks
@@ -80,3 +104,4 @@ related: [Astra one-shot the hardest product-intelligence ingestion and wiki tas
 - [Every — We tested OpenAI's Astra! 5 things to know (2026-09-03)](../episodes/2026/2026-09-03--every--we-tested-openais-astra-5-things-to-know.md)
 - [Every — VIBE CHECK: GPT-6 ASTRA (2026-09-04)](../episodes/2026/2026-09-04--every--vibe-check-gpt-6-astra.md)
 - [Peter H. Diamandis — GPT-6 Astra Saturates ARC-AGI-3, Tesla Cybercab Hits Austin, Anthropic Proves Fermat's Last Theorem (2026-09-05)](../episodes/2026/2026-09-05--diamandis--gpt-6-astra-saturates-arc-agi-3-tesla-cybercab-fermat.md)
+- [Every — Retesting GPT-6.2 Astra & Sol (2026-11-21)](../episodes/2026/2026-11-21--every--retesting-gpt-6-2-astra-sol.md)

@@ -2,7 +2,7 @@
 
 _status: live theme — satellite imagery archives paired with LLMs, and the emerging economics of running compute in orbit_
 _slug: orbital-compute-and-earth-observation_
-_updated: 2026-12-06 · 13 insights from 6 episodes · (split from tech-frontier-and-abundance, 2026-07-11)_
+_updated: 2026-12-07 · 14 insights from 7 episodes · (split from tech-frontier-and-abundance, 2026-07-11)_
 
 ## The throughline
 Two companies are independently proving the same thesis from opposite ends. Planet's "large earth models" pair a unique, ~150 PB daily-refreshed global imagery archive (~200 satellites, ~25 TB/day) with LLMs so users can ask concrete physical questions about any point on Earth — and Planet's own economics study argues that once launch costs fall to ~$200–300/kg, running energy-heavy compute in orbit (abundant solar, no terrestrial power/water constraints) becomes cheaper than ground data centers. StarCloud has already moved this from thesis to demonstrated production: StarCloud-1 flew an NVIDIA H100, trained a tiny GPT model in orbit, and ran inference on SAR imagery, with StarCloud-3 sized to pack ~50 units per Starship launch (~10 MW per launch). Together they show orbital compute is no longer speculative — it's a working, if early, deployment path for data-center capacity that terrestrial grids and land can't supply fast enough.
@@ -67,6 +67,10 @@ No satellite signal reaches deep basements, tunnels or dense structures. Hubble 
 LevelCon CTO Patrick Patel explains that incumbent satellite solutions for tank monitoring need big batteries and antennas and are expensive and power-hungry. With Hubble, a device can run on a coin cell. A $200 monitoring or tracking product can become about $20 at scale, so assets that were never worth tracking suddenly become addressable. Examples range from oil, gas and agriculture tanks in areas without cellular coverage to grain-of-rice-sized trackers on monarch butterflies.
 — Y Combinator · 2026-12-04 · guest: Alex Haro (Hubble Network), Ben Wild (Hubble Network), Patrick Patel (LevelCon) · [▶ 19:46](https://www.youtube.com/watch?v=O2NZbIlHUB4&t=1186) · `pi-O2NZbIlHUB4-05` · (inferred fit)
 
+### Reusable Starship turns space into a 'packet-switched' system
+Ship 42 reached orbit, deployed 26 Starlink V3 satellites, and was caught by the tower arms after 22.5 hours. Peter's math: fuel is about 25% of operating cost for mature reusable transport, so $1–2M propellant per flight implies roughly $27–53/kg, versus about $54,000/kg for the Shuttle. That is about a 1,000x drop, making orbit for a 150-lb person cost about the same as a first-class ticket. Alex likens it to the shift from circuit-switched to packet-switched networks. Space missions will stop being named, monolithic projects and become hundreds of interchangeable flights that refuel and assemble in orbit, much like shipping containers.
+— Peter H. Diamandis · 2026-11-21 · guest: — · [▶ 57:53](https://www.youtube.com/watch?v=iA2gdwTWJ_E&t=3473) · `pi-iA2gdwTWJ_E-04` · (inferred fit)
+
 ## Related themes
 - [Tech frontier & abundance](tech-frontier-and-abundance.md) — parent theme; the compute-supply-constraint backdrop this cluster responds to
 
@@ -77,3 +81,4 @@ LevelCon CTO Patrick Patel explains that incumbent satellite solutions for tank 
 - [Peter H. Diamandis — Anthropic Hits the Brakes, SpaceX Gets 1 Million Satellites, and AI’s Encryption Scare | EP #318 (2026-12-01)](../episodes/2026/2026-12-01--diamandis--anthropic-hits-the-brakes-spacex-gets-1-million-sa.md)
 - [Peter H. Diamandis — Cybersecurity’s COVID Moment, Dario’s 90-Day Pause, & Models Too Powerful to Release | #318 (2026-12-02)](../episodes/2026/2026-12-02--diamandis--cybersecurity-s-covid-moment-dario-s-90-day-pause.md)
 - [Y Combinator — Inside The Startup Connecting Bluetooth To Space (2026-12-04)](../episodes/2026/2026-12-04--yc--inside-the-startup-connecting-bluetooth-to-space.md)
+- [Peter H. Diamandis — Anthropic’s $72M Average Employee, SpaceX Catches Starship, and One Hack Hits 178 Sites | LIVE (2026-11-21)](../episodes/2026/2026-11-21--diamandis--anthropic-s-72m-average-employee-spacex-catches-st.md)
