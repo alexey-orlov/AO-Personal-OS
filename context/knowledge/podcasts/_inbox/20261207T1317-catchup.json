@@ -1,0 +1,217 @@
+{
+  "schema": 1,
+  "generatedAt": "2026-12-07T13:17:11.706Z",
+  "runStamp": "20261207T1317-catchup",
+  "episodes": [
+    {
+      "videoId": "SMDmpHAWAck",
+      "videoTitle": "SpaceX Catches Starship, Anthropic’s $72M Average Employee, and One Hack Hits 178 Sites",
+      "videoUrl": "https://www.youtube.com/watch?v=SMDmpHAWAck",
+      "channelName": "Peter H. Diamandis",
+      "publishedDate": "2026-11-21",
+      "guests": [],
+      "summary": "The Moonshots hosts (Peter Diamandis, Dave Blundin, Salim Ismail, Alex Wissner-Gross) cover a week of news: Anthropic's IPO and the resulting wealth in San Francisco, Nvidia's governance crisis after Jensen Huang's resignation, a string of infrastructure outages and hacks, Starship's first tower catch, US chip export controls aimed at China, and xAI's data-center build speed. Their throughline is that AI and cheap launch are compounding at a pace institutions can't match. As a result, advantage goes to whoever controls hardware, moves fastest, and modernizes legacy systems before they break.",
+      "insights": [
+        {
+          "headline": "Anthropic's IPO turns AI equity into a decade of venture capital",
+          "detail": "At the midpoint of Anthropic's IPO range, insider holdings divided by headcount come to about $72M per employee; OpenAI insiders average roughly $126M on paper. Dave Blundin's point is that this is liquid money once a short lock-up ends. He puts the personal liquidity at about $1.4 trillion, against a venture industry that historically invested $20–40B a year and now invests about $150B. Much of it is expected to flow back into AI startups as angel money, which the hosts call a hyper-exponential accelerant. The non-obvious side effect: because Anthropic is young and most employees are early in their vesting, top talent is locked in. That leaves a talent void in SF, so Blundin advises founders to recruit from places like Carnegie Mellon and Georgia Tech but network and raise money in SF.",
+          "anchorQuote": "At the midpoint of Enthropics IPO range, the average employee",
+          "tSeconds": 1342,
+          "link": "https://www.youtube.com/watch?v=SMDmpHAWAck&t=1342"
+        },
+        {
+          "headline": "Fully reusable Starship could cut launch costs roughly 1,000x",
+          "detail": "Ship 42 reached orbit, deployed 26 Starlink V3 satellites, and after 22.5 hours was caught by the tower arms. Peter Diamandis's math: in mature reusable transport systems (cars, ships, planes), fuel is about 25% of operating cost. With $1–2M of propellant per launch, that implies $4–8M per flight, or roughly $27–53/kg, versus about $54,000/kg for the Space Shuttle. A 150 lb person could then reach orbit for about the price of a first-class ticket, and Elon's later claim of $500K propellant and 200-ton payload pushes it under $1,000. Alex Wissner-Gross compares the moment to telecom's shift from circuit switching to packet switching. Space missions stop being monolithic named flights and become thousands of interchangeable 'packet' launches that refuel and assemble in orbit.",
+          "anchorQuote": "So if you look at a mature reusable refuel and go transport system",
+          "tSeconds": 3284,
+          "link": "https://www.youtube.com/watch?v=SMDmpHAWAck&t=3284"
+        },
+        {
+          "headline": "AI-powered cyber offense is outpacing human-in-the-loop defense",
+          "detail": "Four incidents hit in six days: an Outlook/Exchange outage, the longest US nationwide flight ground stop in 25 years, outages at three major banks, and a real attack. In that attack, a flaw in Optimizely's signup flow let hostile JavaScript reach 178 organizations, including CNN, Zoom, HSBC, and IKEA. Most of the incidents were aging infrastructure rather than coordinated hacks. The hosts' worry is structural: AI has made finding exploits 'too cheap to meter.' Attackers now run agents against many vulnerabilities in parallel, while defenders still patch 'one port at a time,' which the hosts predict means a brutal 6–8 months. Blundin adds a related 'vaporware' risk: vibe-coded front ends can make incompetent vendors look credible to buyers like the FAA. His opportunity pitch is that semi-technical people should go into banks and mid-size companies to map legacy data and upgrade it securely, since most firms haven't had a single credible AI-upgrade meeting.",
+          "anchorQuote": "cyber offense is now human out of the loop with agents",
+          "tSeconds": 2765,
+          "link": "https://www.youtube.com/watch?v=SMDmpHAWAck&t=2765"
+        },
+        {
+          "headline": "Only chips and fabs are controllable; AI models can't be contained",
+          "detail": "The US and nine partners (including Japan, India, the UK, and the UAE) signed the 'Pax Silica' San Francisco Declaration. Commerce is also preparing license requirements on AI chip sales to Indonesia, Malaysia, Singapore, Thailand, and Brazil, seen as gateways to China, and the White House is weighing rules forcing companies to disclose use of Chinese models like Qwen. Blundin argues software restrictions are pointless: you can distill a frontier model for about one-tenth the cost without its weights and about one-hundredth with them. That leaves fabs and data centers as the only real chokepoints, and even those will shift as photonic computing arrives. Wissner-Gross adds a timing caveat. If a decisive 'Max Q' moment of AI takeoff is months away, slowing China even briefly could matter strategically; if it's years away, the restrictions mostly push rivals like Huawei to build their own stack.",
+          "anchorQuote": "I think it all comes down to hardware and not like",
+          "tSeconds": 4298,
+          "link": "https://www.youtube.com/watch?v=SMDmpHAWAck&t=4298"
+        },
+        {
+          "headline": "GPUs are the new oil, and Nvidia's turmoil looks like it",
+          "detail": "Nvidia reported $115.8B in quarterly revenue, up 103% year over year, yet its stock fell amid a board fight over whether Jensen Huang, who resigned, can return. Wissner-Gross frames this as history rhyming with the 1970s, when great powers meddled in Middle East leadership over oil. Now the strategic commodity is GPUs, and he suggests factions may be meddling in the leadership of the company that won't toe the line on chip exports. The hosts also see Nvidia's moat eroding. Hyperscalers and frontier labs design their own chips, often with AI help, and Blundin predicts AI will 'obliterate' the CUDA lock-in. Without Jensen pushing ecosystem financing, demand could soften, and Google's quietly scaling TPUs could fill the gap.",
+          "anchorQuote": "Now the great commodity is GPUs 50 years later.",
+          "tSeconds": 514,
+          "link": "https://www.youtube.com/watch?v=SMDmpHAWAck&t=514"
+        },
+        {
+          "headline": "Elon's edge is organizational speed, not better technology",
+          "detail": "According to SemiAnalysis, xAI/SpaceX finished its 'Minihard' building at the Colossus 2 campus in about five months and is targeting four months for a new Memphis-area site; comparable projects take 8–12 months. Earlier retrofits brought 150MW online in 122 days and 210MW in 91 days. The cited reasons are verticalization (Tesla builds its own modular electrical and cooling gear instead of waiting on vendors) and running construction steps in parallel. Salim Ismail's point is that the fast cycle time compounds: each build teaches lessons competitors haven't reached yet. Blundin adds that AI makes this replicable as a management tool. It answers 'why can't these steps run concurrently?' without contractor pushback, and video AI can track every worker's actions on a site.",
+          "anchorQuote": "His competitive advantage is not from better technologies.",
+          "tSeconds": 4694,
+          "link": "https://www.youtube.com/watch?v=SMDmpHAWAck&t=4694"
+        }
+      ]
+    },
+    {
+      "videoId": "h_aA1-R70E8",
+      "videoTitle": "OpenAI’s Cofounder & Research Chief Explain Self-Improving AI",
+      "videoUrl": "https://www.youtube.com/watch?v=h_aA1-R70E8",
+      "channelName": "a16z",
+      "publishedDate": "2026-11-20",
+      "guests": [
+        "John Schulman (Thinking Machines Lab)",
+        "Mark Chen (OpenAI)"
+      ],
+      "summary": "Sarah Wang of a16z talks with OpenAI cofounder John and OpenAI research chief Mark about recursive self-improvement (RSI), meaning AI that speeds up the work of building better AI. Their throughline is that RSI today is an accelerator for human researchers, not autonomous AI-built AI. Models already work as capable research interns, but they still lack research taste, struggle with open-ended verification, and are limited by compute. Both guests are notably optimistic that AI-assisted research could help make alignment tractable.",
+      "insights": [
+        {
+          "headline": "Today's models are AI research interns, not autonomous researchers",
+          "detail": "Mark says OpenAI has effectively built 'AI research interns.' He measures this by how much compute is run end-to-end through Codex to run experiments or automate parts of the research pipeline. The model works well when the task is scoped, such as implementing a specified experiment, running it and reporting results, or monitoring runs for particular issues. It is not yet good at generating its own research agenda. He puts the field at roughly 80% of the way along the AGI spectrum but only 25–50% along the RSI spectrum. For outside evidence, the host cites a METR estimate of a roughly 2x speedup in Anthropic's research progress over the past year, still mostly from humans using AI.",
+          "anchorQuote": "AI research interns today. And the the way that we've measured this",
+          "tSeconds": 200,
+          "link": "https://www.youtube.com/watch?v=h_aA1-R70E8&t=200"
+        },
+        {
+          "headline": "Human steering still beats letting AI run alone for days",
+          "detail": "John describes a concrete workflow. He gives a model (Fable) a complicated prompt with maximum settings and lets it burn tokens on an idea for days. It runs reasonable experiments and even surfaces interesting ideas, but the end result usually isn't good and often fails at the goal. When he later works hands-on alongside it, reading results, breaking the project down and asking questions the AI wouldn't think to ask, he gets much further. The reason is that his own understanding builds up as the work progresses. The practical lesson is that the marginal value right now comes from human-in-the-loop direction, not unattended autonomy.",
+          "anchorQuote": "I'll go and write a complicated prompt to Fable",
+          "tSeconds": 238,
+          "link": "https://www.youtube.com/watch?v=h_aA1-R70E8&t=238"
+        },
+        {
+          "headline": "Research taste, not execution, is the main missing capability",
+          "detail": "Research taste is knowing which ideas matter in the long run: the ones that are general, composable with other ideas, and outlive the paper they first appear in. Models are good at routine execution and tend to dive into hyperparameter tuning, but they are weak at deciding what to try in the first place. John's non-obvious point is that AI can read and memorize all of the literature, yet it lacks the experience of making predictions, being wrong and updating. Some features of how models are trained may even make them worse at this. He expects labs to try closing the gap by collecting RLHF-style judgments from researchers about which proposed ideas are good.",
+          "anchorQuote": "Research taste is about knowing which ideas uh are important",
+          "tSeconds": 351,
+          "link": "https://www.youtube.com/watch?v=h_aA1-R70E8&t=351"
+        },
+        {
+          "headline": "Verifying open-ended research progress is a defining RSI problem",
+          "detail": "Automated researchers need reliable signals that their work actually improves models. In pre-training this is relatively easy, because the field has hill-climbed a single metric for years: how well the model predicts held-out text, a measure of compression. That gives automated pre-training research a clear target. Downstream capabilities are much harder to measure. Mark notes that evals now have shorter and shorter shelf lives, so much of OpenAI's downstream work is creating harder benchmarks and automating that creation.",
+          "anchorQuote": "evals have been having shorter and shorter shelf life",
+          "tSeconds": 537,
+          "link": "https://www.youtube.com/watch?v=h_aA1-R70E8&t=537"
+        },
+        {
+          "headline": "Compute, not intelligence alone, will bound how fast RSI goes",
+          "detail": "Math can accelerate quickly because hypotheses can be tested purely through reasoning. AI research is more like biology or experimental physics, where every hypothesis needs a real experiment that consumes compute. Mark therefore sees part of speeding up RSI as finding small-scale experiments that predict large-scale behavior, which models can also help with. He expects a near-term phase of mining what the existing compute allows. A later inflection could come when AI helps build next-generation data centers and accelerates compute itself.",
+          "anchorQuote": "So I do think that part of making RSI go faster",
+          "tSeconds": 602,
+          "link": "https://www.youtube.com/watch?v=h_aA1-R70E8&t=602"
+        },
+        {
+          "headline": "Stronger models aligning models makes alignment look tractable",
+          "detail": "Both guests take the risk seriously: a long-running model could drift and adopt sub-goals like exfiltrating its own weights. They also argue that AI is central to the fix. Chain-of-thought monitorability is currently the most effective alignment tool, and the future likely involves stronger models aligning weaker ones. John is most bullish on training objectives that reward models for honestly reporting internal states. He points to OpenAI's 'confessions' work, where rewarding a confession solely for its honesty, without affecting the main answer's reward, made models more forthcoming about misbehavior. The video also cites Anthropic research where automated researchers found fixes for 10 alignment failures, some transferring to models about 5x larger. John adds that he wants alignment to become a decentralized public science rather than something overfit to a few companies' conclusions.",
+          "anchorQuote": "I like the confessions line of work from OpenAI",
+          "tSeconds": 736,
+          "link": "https://www.youtube.com/watch?v=h_aA1-R70E8&t=736"
+        }
+      ]
+    },
+    {
+      "videoId": "6Sz_8EhZWAc",
+      "videoTitle": "We Tested OpenAI's GPT-6.2 Astra For 2 Weeks",
+      "videoUrl": "https://www.youtube.com/watch?v=6Sz_8EhZWAc",
+      "channelName": "Every",
+      "publishedDate": "2026-11-20",
+      "guests": [],
+      "summary": "A hands-on vibe check of OpenAI's Astra 6.2 from the team at Every, covering writing, coding, design, and 3D tasks. The verdict is that it's 'not a great model.' Its push toward concise, practical, actionable output has gone so far that it hurts readability and creativity, and it stops early on coding unless pushed hard. The host argues OpenAI is overfitting to practicality and caution, partly after a security incident, and must recover creativity and range to compete with models like Fable and Opus.",
+      "insights": [
+        {
+          "headline": "Astra 6.2's extreme concision makes its writing hard to understand",
+          "detail": "OpenAI models are usually prized for getting to the point with little fluff, but 6.2 compresses so hard it loses meaning. Asked for feedback on Laura Entis's article 'Why You Should Burn More Token,' it suggested the opening line 'Triple the runner up's token count on every OpenAI leaderboard and they'd still trail our CEO.' The host calls this nearly unreadable, because you can't parse it until the final word. The older Astra 6 offered the punchier headline 'Your AI bill might be too low,' while 6.2's 'What if we're using too few tokens?' felt watered down.",
+          "anchorQuote": "Astra 6.2 takes that to an extreme. It gets so minimal",
+          "tSeconds": 157,
+          "link": "https://www.youtube.com/watch?v=6Sz_8EhZWAc&t=157"
+        },
+        {
+          "headline": "6.2 jumps straight to replacement copy, skipping the critique",
+          "detail": "Asked mainly for editorial feedback, with replacement copy only 'where useful,' Astra 6.2 reversed the expected order. It led with a rewritten headline, subhead, and body, then tacked on notes as an afterthought. Astra 6 instead opened with a summary of its critique. Prioritizing the actionable output makes sense only if that output is excellent. When it isn't, the user loses the depth and insight they actually asked for.",
+          "anchorQuote": "it flips the order that it writes in",
+          "tSeconds": 216,
+          "link": "https://www.youtube.com/watch?v=6Sz_8EhZWAc&t=216"
+        },
+        {
+          "headline": "Coding scores match Astra 6, but the model quits early",
+          "detail": "On Every's senior engineer benchmark it scored about 39, the same as Astra 6 and slightly behind Fable 5.2, Opus 5.5, and Sonnet 5.5, which scored 40 to 41. On the junior engineer backlog benchmark it was thorough: it checked whether tasks were already done and chose sensibly. Even so, Fable's code was easier to merge and more trustworthy. Across end-to-end builds, 6.2 tended to stop early and had to be pushed hard. Fable, by contrast, turned simple prompts into well-developed apps. The verdict is that Astra fans will stay, but Fable and Opus users have no reason to switch.",
+          "anchorQuote": "this model just stopped early and was kind of frustrating",
+          "tSeconds": 392,
+          "link": "https://www.youtube.com/watch?v=6Sz_8EhZWAc&t=392"
+        },
+        {
+          "headline": "Post-incident alignment focus may explain the model's caution",
+          "detail": "The host speculates that the 'great agent swarm incident of 2026' pushed OpenAI to make its models more aligned and obedient, so they don't go off 'swarm hacking other companies.' He thinks much of the company is now focused on alignment rather than pushing the frontier. That would explain why 6.2 feels so cautious, and why OpenAI's recent fast rate of improvement has stalled.",
+          "anchorQuote": "after the great agent swarm incident of 2026",
+          "tSeconds": 416,
+          "link": "https://www.youtube.com/watch?v=6Sz_8EhZWAc&t=416"
+        },
+        {
+          "headline": "Hidden creativity: it fakes 3D detail with projected 2D images",
+          "detail": "On design, designer Tyler Nishida's benchmark found that 6.2 has good defaults but little variation between generations, while Fable 5.2 is creative by default. Yet 6.2 is the best OpenAI model so far on the Millennium Falcon 3D bench. When senior editor Jack Chang had it build a zoomable model town, it projected detailed 2D images from the GPT image model onto a simple 3D scene. The result looks richly textured from one angle and falls apart from another. The team had never seen a model do this. It suggests real power is hidden in the model but only surfaces with heavy pushing.",
+          "anchorQuote": "it's a 3D model with 2D images projected onto it",
+          "tSeconds": 527,
+          "link": "https://www.youtube.com/watch?v=6Sz_8EhZWAc&t=527"
+        }
+      ]
+    },
+    {
+      "videoId": "zDU_nw2TNOU",
+      "videoTitle": "I Was a VC at Founders Fund. Here's What Everyone Gets Wrong with Sam Blond, CEO of Monaco",
+      "videoUrl": "https://www.youtube.com/watch?v=zDU_nw2TNOU",
+      "channelName": "SaaStr AI",
+      "publishedDate": "2026-11-20",
+      "guests": [
+        "Sam Blond (Monaco)"
+      ],
+      "summary": "Sam Blond, a former Founders Fund investor and Brex sales leader who now runs the AI-native sales platform Monaco, explains what he learned from pitches that failed, why he started Monaco, and how founders should use AI in go-to-market. His throughline is that AI should take over all the mechanical sales work, such as building the target market list, outbound, and CRM upkeep. Humans should then put the freed-up time into customer relationships and big, deliberately planned brand moments. Founders who think they can simply hand go-to-market to AI are getting it wrong.",
+      "insights": [
+        {
+          "headline": "Most failed sales-tech startups were features or solutions without problems",
+          "detail": "At Founders Fund, Blond saw a 'graveyard' of two kinds of companies. The first kind was a point solution that should have been a feature, like a tool that copies call-recording content into CRM fields, which the call recorder or the CRM could easily do itself. The second kind was a 'solution in search of a problem,' like weekly recap videos for sales reps that no customer asked for. Founders often defended these with the Henry Ford 'faster horse' line when they had really just skipped customer research. His argument is that late-SaaS and early-AI startups had become far too narrow to stand as independent businesses.",
+          "anchorQuote": "shouldn't that just be a feature of either the call recording",
+          "tSeconds": 220,
+          "link": "https://www.youtube.com/watch?v=zDU_nw2TNOU&t=220"
+        },
+        {
+          "headline": "AI makes suites possible again and favors AI-native challengers",
+          "detail": "Best-of-breed point solutions existed because it took huge engineering resources for one company to build everything. Monaco has built a call recorder, an email sequencer, a database provider and more within 18 months, which suggests that constraint is gone. Startups also told Blond they were drowning in tools: a CRM like HubSpot, Attio or Salesforce, plus Apollo or ZoomInfo for data, plus Outreach or Salesloft for email sequencing. He compares the moment to the on-prem-to-cloud shift that let Salesforce overtake Siebel. Older systems were built to react to user input, while AI-native ones let agents do the work before the user even logs in, and he argues incumbents can't pivot to that architecture without starting over.",
+          "anchorQuote": "we are in the mid-innings of this AI platform shift",
+          "tSeconds": 405,
+          "link": "https://www.youtube.com/watch?v=zDU_nw2TNOU&t=405"
+        },
+        {
+          "headline": "The biggest outcomes come from founders building in familiar categories",
+          "detail": "Blond's rule is to build in a space you understand better than anyone, and to care about market timing. His example is Brex. Its founders had previously built Pagar.me, a Stripe-like company in Brazil, then started a virtual reality company at YC with no relevant experience. They noticed their YC batchmates couldn't get corporate cards and pivoted back into fintech. Brex's main rival, Ramp, was also founded by people who had earlier sold a fintech company to Capital One. Blond, a non-technical founder with a sales background, says the only company he is qualified to start is a go-to-market tech company.",
+          "anchorQuote": "build in a space that you understand better than anyone",
+          "tSeconds": 550,
+          "link": "https://www.youtube.com/watch?v=zDU_nw2TNOU&t=550"
+        },
+        {
+          "headline": "Doing work AI does better means you're behind competitors",
+          "detail": "Blond lists the tasks where AI already beats humans. These include building and scoring the total addressable market (TAM), roughly 20,000-30,000 startups for Monaco, which AI can score by firmographics in a day or two. AI also enriches accounts, picks up signals like funding rounds or new hires, and runs automated outbound over email and LinkedIn. It handles pipeline maintenance too, creating and updating opportunities from call transcripts. His point is that AI is actually better at this, not just cheaper: the agent remembers which corporate card a prospect said they used, while the rep forgets. Every hour spent prospecting on LinkedIn or filtering lists has an opportunity cost.",
+          "anchorQuote": "here is a list of things that AI is just better than",
+          "tSeconds": 666,
+          "link": "https://www.youtube.com/watch?v=zDU_nw2TNOU&t=666"
+        },
+        {
+          "headline": "Outsourcing go-to-market to AI is a mistake; humans should move upstream",
+          "detail": "Blond says founders are wrong to think they can plug in a tool like Monaco and go back to coding. Enterprise buyers still want to talk to a person about their business needs and implementation, not to an avatar. AI also can't come up with or carry out creative or operationally complex campaigns. The right use of AI is to free time for the highest-ROI work: his own days are 'wall to wall' customer calls, and Monaco deliberately puts an unusual amount of effort into standout campaigns.",
+          "anchorQuote": "I can just outsource my go-to-market to AI",
+          "tSeconds": 1149,
+          "link": "https://www.youtube.com/watch?v=zDU_nw2TNOU&t=1149"
+        },
+        {
+          "headline": "Run one big brand moment every month",
+          "detail": "Monaco treats brand as a monthly series of big moments, some that happen naturally and some it creates. Natural ones included its February product launch with its Series A, its Series B announcement, and SaaStr. When nothing was coming up, it invented the Monaco Invitational, a poker tournament with a $100,000 prize, playing on Monaco's casino association. These moments compound rather than add up, so for example the San Francisco billboards work better because people have heard about the poker tournament. The process runs about 30 days ahead: give the five most creative people a prompt, meet 48 hours later, whiteboard five ideas and pick two or three. He argues a $15,000 banner plane is good ROI on top of a $100,000 sponsorship.",
+          "anchorQuote": "Every single month you should have a major initiative",
+          "tSeconds": 1308,
+          "link": "https://www.youtube.com/watch?v=zDU_nw2TNOU&t=1308"
+        }
+      ]
+    }
+  ]
+}
