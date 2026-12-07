@@ -1,7 +1,7 @@
 # Matternet: the hardware Jumpstart pursuit
 
-_status: Denay Wilking's lost drone-delivery account (SoftServe's earlier work there ended when testing took too long with an offshore third party). On 2026-12-04 the tailored deck was reworked around three focus areas from a case review on the 12-01 process map, each followed by a generic use-case video, and a customer one-pager was built. The deck, the one-pager and the forward note for the COO wait on Alex sending them to Denay for her OK, and the page's video links on the films going public._
-_updated: 2026-12-04_
+_status: Denay Wilking's lost drone-delivery account (SoftServe's earlier work there ended when testing took too long with an offshore third party). On 2026-12-04 the tailored deck was reworked around three focus areas from a case review on the 12-01 process map, each followed by a generic use-case video, and a customer one-pager was built. The deck, the one-pager and the forward note for the COO wait on Alex sending them to Denay for her OK; since 2026-12-07 the page's video links open the films on YouTube (unlisted)._
+_updated: 2026-12-07_
 _tracker: [California Jumpstart Outreach](https://claude.ai/artifact/5spjsfxGjGhj9ynmkh67qe), doc `matternet`: the live status, next step, contacts and account summary · registry and sync ledger: [outreach-tracker](../../_meta/outreach-tracker.md)_
 
 ## Snapshot
@@ -37,7 +37,7 @@ _tracker: [California Jumpstart Outreach](https://claude.ai/artifact/5spjsfxGjGh
 ## Open loops
 
 Mine:
-- Make the one-pager's video links public: re-point the three Short.io links from the SoftServe-only OneDrive links to public copies of the films (YouTube unlisted; SoftServe's tenant offers no "Anyone" link), then rerun `--check-links` until LINKS OK.
+- Once marketing posts the three films on SoftServe's corporate YouTube channel, re-point the one-pager's short links there in Short.io (autopilot-carryover, sim-tests-per-change, field-fault-sim-test; today unlisted copies on Alex's channel); the PDF stays as is (chat, 2026-12-07).
 - Send Denay the deck, the one-pager and the forward note for her OK.
 - Ask Denay what SoftServe delivered before and why it ended.
 
@@ -46,6 +46,7 @@ Theirs:
 
 ## Activity
 
+- 2026-12-07 — Films on YouTube (chat, 2026-12-07) — the three films uploaded unlisted to Alex's channel and the one-pager's short links re-pointed there from OneDrive; the link check passes signed out, so the page can go to Matternet; the PDF unchanged.
 - 2026-12-04 — One-pager revised (chat, 2026-12-04) — "Where engineering weeks go" with all six challenges as full rows; a cold reader and the M3 engineering-leader persona set bring-up's gate ("before rig time") and made the platform read back its challenge's name; re-delivered, the earlier version in `Customer one-pagers/_previous/`.
 - 2026-12-04 — Deck, videos and one-pager (chat, 2026-12-04) — context evaluated and refreshed; focus areas re-picked in a three-lens case review; three generic videos made and reviewed; deck rebuilt (34 slides) and one-pager built, both reviewed by six lenses; tracker v3.
 - 2026-12-01 — [Matternet R&D Loop](https://claude.ai/artifact/GHU1bcfwebuywuLJL6HSHU) — how Matternet builds, tests and certifies, team by team, with the deck's challenges as they show there.
