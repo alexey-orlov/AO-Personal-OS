@@ -1,7 +1,7 @@
 # SoftServe — R&D advisory & product lead (part-time)
 
 _status: engaged part-time (~50–80 h/mo, agreed while Alex was in Ukraine; he is in the US since the November move → [relocation](../relocation/README.md)): product lead for the R&D Delivery Unit + agentic-AI SME; **focus since a 2026-11-24 1:1: US accounts, hardware and AI devices first, starting with a generalized offering portfolio for hardware and simulation companies; Alex sees Oracle's relevance for R&D decreasing, and how much to keep betting on it is open** (→ Active threads); carrying Q3 OKRs (3 Oracle packages ready by 31 Aug · 3 contracts / $300k booked by 30 Sep · >$1M qualified pipeline attributable to packages); October relocation terms (location, cost, base-vs-quarterly-bonus split) to be settled in a dedicated session; Alex told a colleague he expects to go full-time once the contract is settled ([2026-11-25 call](calls/2026-11-25_091841_default_20261125063320BAC4658D.md))_
-_updated: 2026-12-03_
+_updated: 2026-12-07_
 _source files: SoftServe OneDrive `~/Library/CloudStorage/OneDrive-SoftServe,Inc` (synced on this Mac; also via ms365 MCP) → [registry](../../_meta/external-sources.md)_
 
 ## Snapshot
@@ -98,7 +98,7 @@ Mine:
 - Write up the asset-investment action items in chat with deadlines; set up the discussed material in a reviewable/commentable (video) format. [asset-investment 1:1](calls/oracle/2026-06-25_124657_one-on-one_202606251220277BB56A15.md)
 
 Theirs (engagement lead — Bohdan, all from the [2026-08-18 1:1](calls/2026-08-18_141300_one-on-one_20260818132936005C1280.md) unless noted):
-- **From the 2026-11-24 1:1 (Speaker A, likely Bohdan, inferred):** share Logitech's new opportunities (not in the shared chat yet) and join them; possibly mark Sanofi out of scope on the list; settle the structure: the Physical AI / Simulations split, product managers per sub-direction, Jumpstart roles by industry (Alex questioned splitting one Jumpstart across leads by industry). [1:1](calls/2026-11-25_092814_one-on-one_20261124144031AE96DFF0.md)
+- **From the 2026-11-24 1:1 (Speaker A, likely Bohdan, inferred):** share Logitech's new opportunities (not in the shared chat yet; Logitech is Alex's on the outreach since 12-07, follow-up with its owner Chris Chandler on 12-08, chat, 2026-12-07); possibly mark Sanofi out of scope on the list; settle the structure: the Physical AI / Simulations split, product managers per sub-direction, Jumpstart roles by industry (Alex questioned splitting one Jumpstart across leads by industry). [1:1](calls/2026-11-25_092814_one-on-one_20261124144031AE96DFF0.md)
 - Intro Alex to the new Delivery Director **Dominik Kubacki** (starts 25 Aug); push from **1 September** for the AIDP ("IDP") **Product Command / ILCO** intro (transcript terms kept verbatim; = the still-unmade AIDP product-team intro, inferred → [oracle](oracle.md)).
 - Send Alex the **managed-services** doc for approval/sign-off; add the clarifying comment to the Q3 OKR (visibility into revenue and pipeline per package).
 - Prepare the argumentation/justification for the **October relocation costs** ahead of the Friday meeting.
