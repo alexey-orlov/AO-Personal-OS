@@ -399,6 +399,13 @@
       "created": "2026-12-05",
       "aliases": [],
       "hint": "AI-written text: detection (false-positive rates, training data, model fingerprints), reader trust and disclosure penalties, effort signaling, and what counts as slop; distinct from generative video/image production (generative-media-and-multimodal) and media-business strategy (narrative-and-media-strategy)"
+    },
+    "superintelligence-risk-and-pause-debate": {
+      "title": "Superintelligence risk & the pause debate",
+      "status": "active",
+      "created": "2026-12-07",
+      "aliases": [],
+      "hint": "whether and how to slow frontier AI — automated-AI-researcher timelines, reward hacking as early warning, pause/compute-cap/liability-insurance proposals, superintelligence bans, Bostrom's delay-has-a-body-count and pause-timing models; split off from ai-governance-and-policy (over budget) as a fresh cluster, no blocks moved"
     }
   }
 }

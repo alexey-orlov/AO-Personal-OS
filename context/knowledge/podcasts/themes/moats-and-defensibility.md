@@ -2,7 +2,7 @@
 
 _status: live theme — what stays defensible once AI makes feature-building and model access cheap_
 _slug: moats-and-defensibility_
-_updated: 2026-12-06 · 41 insights from 30 episodes_
+_updated: 2026-12-07 · 42 insights from 31 episodes_
 
 ## The throughline
 Once AI makes feature-building and raw implementation cheap (Verna: AI now writes ~80%+ of code in AI-native orgs; the YC "two levers" framing), the moat has to sit in something a model can't trivially copy — proprietary data and workflow history built up over time (Legora's matter context and firm templates), embedded compliance and money-flow (a16z's enterprise-stickiness thesis, echoed in Supabase's bet on the harder "operate layer"), or network effects and incumbent-held memory (Dust and OpenCode's model-agnostic marketplace framing; Sarah's point that stored memory and personal data lock users to incumbents). A second, sharper thread is about where verticalization beats horizontal abstraction: Evans's "chatbot isn't a product" claim, Every's build-vs-buy argument for a vendor's compiled rule-density, and a16z's warning that middleware layers rarely displace incumbents directly all push toward attacking a vertical or a functional handoff rather than the horizontal layer — while Dust and OpenCode make the countervailing bet that staying model-agnostic and horizontal is itself the moat once models converge and commoditize. Dean's "founders should target domains where general models succeed 0–1%" heuristic supplies the operational test for telling the two situations apart: try the general model first, and build the narrow, opinionated, data-backed product only where it actually fails.
@@ -193,6 +193,10 @@ DHH hasn't written a line of Omachi by hand in roughly six months, yet has produ
 — a16z · 2026-11-22 · guest: DHH (David Heinemeier Hansson, 37signals) · [▶ 17:18](https://www.youtube.com/watch?v=TtOoLanFzGw&t=1038) · `pi-TtOoLanFzGw-03`
 related: [When anyone can add features, products risk 'suburban sprawl'](ai-and-the-pm-craft.md#when-anyone-can-add-features-products-risk-suburban-sprawl) (AI & the PM craft) · [AI amplifies strengths and weaknesses, so specialists still matter](ai-and-the-pm-craft.md#ai-amplifies-strengths-and-weaknesses-so-specialists-still-matter) (AI & the PM craft)
 
+### Data and context outlast UI and code, which agents commoditize
+For 15 years, software's value came from a company defining the best workflow and building UI for it. AI agents can now write that procedural logic and generate any UI, so neither is defensible. What endures is how a business holds its data, semantics, and know-how, and that context sits outside any particular model. Notion learned this the hard way. It launched an AI writing product weeks before ChatGPT after early GPT-4-class access, then ground for two years on agents because the models 'just wasn't there.' Once agents finally worked, everyone was building them, which pushed Notion to differentiate as the context layer that agents and human teams share, with guardrails.
+— Every · 2026-11-21 · guest: Ivan Zhao (Notion) · [▶ 10:13](https://www.youtube.com/watch?v=PGWvMrF4XIA&t=613) · `pi-PGWvMrF4XIA-03`
+
 ## Related themes
 - [Product discovery & strategy](product-discovery-and-strategy.md) — parent theme; split off 2026-08-25. Discovery discipline, system-design, and market-timing threads stay there.
 
@@ -227,3 +231,4 @@ related: [When anyone can add features, products risk 'suburban sprawl'](ai-and-
 - [Every — How to Run a Conference With Notion and Agents (2026-12-03)](../episodes/2026/2026-12-03--every--how-to-run-a-conference-with-notion-and-agents.md)
 - [Every — Is the SaaSpocalypse Real? With Basecamp CEO Jason Fried (2026-12-04)](../episodes/2026/2026-12-04--every--is-the-saaspocalypse-real-with-basecamp-ceo-jason.md)
 - [a16z — Why AI Has DHH Working 16-Hour Days (2026-11-22)](../episodes/2026/2026-11-22--a16z--why-ai-has-dhh-working-16-hour-days.md)
+- [Every — Notion’s Founder on the One Thing Your AI Is Missing (2026-11-21)](../episodes/2026/2026-11-21--every--notion-s-founder-on-the-one-thing-your-ai-is-missi.md)
