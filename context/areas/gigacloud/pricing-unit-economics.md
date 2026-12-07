@@ -1,7 +1,7 @@
 # Pricing & unit economics — component cost allocation
 
-_status: the first part is done — allocation framework implemented in Юніт.xlsx, steps 1–5 computed for all five buckets, results deck v23 (43 slides, 10-09: OpenStack and Licenses cost more than their current average check, +32 % and +15 %, professional services 111× the check); next steps run in 8 directions by owner (Юніт (5) «Next steps»): 1, 2, 4, 5 in progress, 3 yearly from 01.04.2027, 6–8 not started (2026-11-25)_
-_updated: 2026-11-30_
+_status: the first part is done — allocation framework implemented in Юніт.xlsx, steps 1–5 computed for all five buckets, results deck v23 (43 slides, 10-09: OpenStack and Licenses cost more than their current average check, +32 % and +15 %, professional services 111× the check); next steps run in 8 directions by owner (Юніт (5) «Next steps»): 1, 2, 4, 5 in progress, 3 yearly from 01.04.2027, 6–8 not started (2026-11-25); a new minimum-price formula (direct costs × four indirect-cost coefficients × a minimum-profitability %, replacing «min margin») is being worked out, not final, recalculation and Finance figures due by Wed 12-09 (2026-12-07)_
+_updated: 2026-12-07_
 
 ## Snapshot
 
@@ -14,10 +14,16 @@ _updated: 2026-11-30_
 - **Two decks** (UA, GigaCloud template; live files on Alex's MacBook Air in `~/Desktop/GigaCloud/`, hand-edited — living-documents rule; handoff: [docs/margin-deck/HANDOFF.md](docs/margin-deck/HANDOFF.md)):
   - **Plan deck v5** (13 slides, 08-27 → 09-26): goal, output-table schema, price stack, 6 principles, 4 attribution models **A1/A2/B/C/D** — ⚠ this lettering is canonical when Alex says «модель B/C/D» and matches neither the Margin.xlsx block labels nor the A–G classes of [pricing-cost-allocation-approach.md](pricing-cost-allocation-approach.md). (chat, 2026-08-27/-28)
   - **Results deck v23** (43 slides, 10-09, with a «Next steps» block: per-bucket decisions, discount policy unchanged for now, allocation-quality plan by department, action plan; Alex's hand-edited file is the live copy; results first, then «Методологія»): intro incl. «margin per component, not per deal» (seller hours, support incidents, partner commissions vs one component price); results — budget by type and by bucket (CAC incl. Sales ФОТ), cost per 1 UAH of Direct COGS + FTE per bucket (COGS 57,4 / CAC 59,0 FTE = 201 positions − 84,6 FTE in General; CAC for licenses 4,5, services 8,7), product margins on three slides with key-insight panels: infrastructure (OpenStack costs 130 % of its 3 369 ₴ check, VMware 57 % of 20 991 ₴, Private Cloud on VMware 79 % of 805 127 ₴), licenses (118 % of 6 586 ₴) and professional services (costs 10,85 M ₴ = 111× the 97 808 ₴ check, CAC 194 ₴ per 1 ₴ of Direct COGS — shown on an absolute scale), action plan; methodology — steps 1–5 with worked examples from tab (k) (Public Cloud (low): HDD 200 IOPS, vRAM Linux, Additional IP — rows 58/61/59). Not committed (employee names, mobilisation status). (chat, 2026-09-26 → 10-08)
-- Reasoning reference: [pricing-cost-allocation-approach.md](pricing-cost-allocation-approach.md) (v5 recommendation, 2026-08-27) — floor = economic minimum at quote time, target price = loaded cost ÷ (1 − shares − profit %); мінімальна прибутковість = % від фактичної ціни продажу, approvers CFO + CEO + CBDO.
+- Reasoning reference: [pricing-cost-allocation-approach.md](pricing-cost-allocation-approach.md) (v5 recommendation, 2026-08-27) — floor = economic minimum at quote time, target price = loaded cost ÷ (1 − shares − profit %); мінімальна прибутковість = % від фактичної ціни продажу, approvers CFO + CEO + CBDO. ⚠ Its floor (COGS + per-event charges) is being superseded by the multiplicative minimum price under discussion since 2026-12-07 (Active threads).
 
 ## Active threads
 
+- **Minimum price and sales margin — formula redesign** (two-person call, 2026-12-07; speakers unnamed in the note; the recording was filed under a SoftServe stand-up it doesn't contain). [call](calls/other/2026-12-07_083352_default_20261207082702D5E610BF.md)
+  - Min price = direct costs × the bucket's four indirect-cost coefficients (its system settings: indirect, costs without photo, costs with photo, general) × a minimum-profitability %. The minimum is a break-even floor, not target profitability, and the minimum-profitability % replaces today's «min margin»; it sits at 1 for now as a placeholder, a further +5 % is open.
+  - Sales margin stays expected price − min price; only the minimum's calculation changes. The ~36 % historical margin is what happened, not a target, so it is not the basis.
+  - Speaker B's proposal: a policy constant for expected profitability (20 % as an example) beside the minimum one, so the recommended price = minimum + 20 %, with per-component overrides where the market bears less (e.g. +7 %). Pricing below the minimum needs an explicit flag, which recalculates the bucket's other components and their margins.
+  - Open: expected margin per component or per bucket (Speaker B leans bucket), and which applies to a new component. Ties to target profitability (direction 5) below.
+  - Next: Speaker A redoes the numbers and gets Finance's figures by Wed 12-09, then writes a spec (ТЗ) for a "fresh-head" review with Speaker B. Owner: Speaker A (who is unclear).
 - **Allocation → margins.** Steps 1–5 are computed for all five buckets (Юніт 08.10); the results refresh waits for Eduard's corrected workbook (open loop). Owner: Mine. (chat, 2026-10-09)
 - **Next steps by owner** (Юніт (5), sheet «Next steps», which replaces the 10-16 Miro roadmap; statuses from Alex, 2026-11-25). The model and initial data are done; the CPO now mostly coordinates the COO, CFO and Country Director. On the product-committee deck as «Маржинальність: хто за що відповідає».
   0. Base margin calculation, the project's first part — CPO + Product Lead (Alex, Eduard): the full-cost model and the real margin of every component; results 26.09. Done; row 0 on the committee deck (Alex, 2026-11-25).
@@ -53,6 +59,7 @@ _updated: 2026-11-30_
 
 ## Open loops
 
+- Speaker A (unnamed) — minimum-price redesign: recalculate on the new formula and get Finance's figures by Wed 2026-12-09; draft the spec (ТЗ); then a joint review to finalise. Open: the markup over the minimum, the expected-profitability constant, per-component vs per-bucket expected margin, how a below-minimum override recalculates the bucket. [call](calls/other/2026-12-07_083352_default_20261207082702D5E610BF.md)
 - Mine — **Eduard's fixes are not in the 09.10 workbook** (partner payouts still split to Licenses / Our services; Our services sales = existing + new and CAC base × lifetime/12 with lifetime 1 → +10 994 %; his stated result is +764 %, my replication of the described fixes gives +873 %). Refresh the results slides (10–14, and the CAC / components examples) once his file arrives. (chat, 2026-10-09)
 - Theirs (Alex) — «0. Source data (Budget - ФОТ)» column D holds one average (1 592 022) for all 39 SALES UA positions, so the 20 positions outside the four sales teams enter CAC (w/o Sales ФОТ) at 31,8 M instead of their 28,9 M (column H); SALES UA in the model = 64,5 M vs 61,5 M by H. (chat, 2026-10-08)
 - Theirs (Alex) — method-4 deals differ from the 2026 plan in two cells: Outbound low 12 (plan 4), Enterprise low 0 (plan 1). (chat, 2026-10-08)
@@ -74,6 +81,7 @@ _updated: 2026-11-30_
 - Mine — the August data fixes (593 vs 463 component reconciliation, Cubbit MRR anomaly, 187 zero-price rows, "new MRR" semantics) and the 8 required inputs from the [approach doc](pricing-cost-allocation-approach.md#required-inputs-to-compute-the-rate-card) — status not re-checked since 08-27.
 
 ## Activity
+- 2026-12-07 — [min-price formula call](calls/other/2026-12-07_083352_default_20261207082702D5E610BF.md) — minimum price = direct costs × four indirect-cost coefficients × minimum profitability, replacing min margin; expected-profitability constant proposed; not final.
 - 2026-11-25 — next steps by owner (8 directions, Юніт (5) «Next steps») with Alex's statuses, and the FY-planning sequence from his e-mail to the CFO, both shown on the product-committee deck. (chat)
 - 2026-10-09 — v23 (43 slides): «Next steps» block; results refresh on hold until Eduard's corrected workbook.
 - 2026-10-08 — v22: direct margins corrected in «1-3» (low 78 %, high 63 %, Private 52 %, Licenses 13 %, Services 44 %) → General redistributed (high −17 M, Private +17 M); 8 slides refreshed.
@@ -88,4 +96,3 @@ _updated: 2026-11-30_
   - The allocation-to-customer pair is dropped.
   - The CAC slides and the step-5 table are back to his own single-CAC versions.
   - The step-4 overview is trimmed to four rows. (chat)
-- 2026-09-27 — results deck v11 (36 slides), built inside Alex's hand-edited copy: step-4 overview, a CAC split (reverted 09-28), and data slides with % of budget. His per-slide layout offsets were re-applied to every replaced slide. (chat)
