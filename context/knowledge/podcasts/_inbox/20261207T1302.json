@@ -1,0 +1,124 @@
+{
+  "schema": 1,
+  "generatedAt": "2026-12-07T13:02:08.881Z",
+  "runStamp": "20261207T1302",
+  "episodes": [
+    {
+      "videoId": "Xa6rrKzNTIg",
+      "videoTitle": "Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers",
+      "videoUrl": "https://www.youtube.com/watch?v=Xa6rrKzNTIg",
+      "channelName": "Lenny's Podcast",
+      "publishedDate": "2026-12-06",
+      "guests": [
+        "Jack (Serval)"
+      ],
+      "summary": "Lenny interviews Jack, one of the first forward deployed engineers at Serval, an AI IT/enterprise-service startup competing with ServiceNow. Forward deployed engineering is the fastest-growing tech role, up 400% in a year to about 1,500 open roles. Jack argues the role exists because AI makes building cheap: the bottleneck is now knowing what to build. FDEs cut out the 'telephone game' between customer and engineer. He explains how Serval organizes deployment teams with no traditional PMs, and how it avoids becoming a feature factory. He also says the hardest skill to hire for is product sense, not engineering.",
+      "insights": [
+        {
+          "headline": "FDEs exist to kill the customer-to-engineer game of telephone",
+          "detail": "Traditionally, a request travels from customer to account executive to sales engineer to PM to engineering manager to engineer. Along the way, good features get silently dropped ('product will never build this'), and the ones that survive drift from what was actually asked. That means engineers either work on lower-priority items or build the wrong thing, sometimes on a $10M deal. An FDE owns the whole loop, from discovery through build and deploy. This matters most now, when engineering hours are the scarcest resource and AI lets you build fast enough that communication lag is the real bottleneck.",
+          "anchorQuote": "it's possible that actual strong features get dropped by the account executive",
+          "tSeconds": 554,
+          "link": "https://www.youtube.com/watch?v=Xa6rrKzNTIg&t=554"
+        },
+        {
+          "headline": "AI's capability-adoption gap mirrors ServiceNow's cloud opportunity",
+          "detail": "Jack, echoing Sequoia's Pat Grady, argues the gap between what technology can do and what Fortune 100 companies actually run is the widest ever. Their core SaaS has essentially no real AI penetration. ServiceNow won by riding the on-prem-to-cloud shift that legacy incumbents couldn't adapt to. Today's incumbents, built pre-AI, can't simply 'tack on' AI either. That creates huge latent demand, and companies are racing to capture it by putting builders directly in front of customers.",
+          "anchorQuote": "ServiceNow's move and capture of the market was the migration to cloud",
+          "tSeconds": 757,
+          "link": "https://www.youtube.com/watch?v=Xa6rrKzNTIg&t=757"
+        },
+        {
+          "headline": "Knowing the data model lets FDEs steer requests toward elegant solutions",
+          "detail": "Jack compares product building to digging a train tunnel from both sides of a mountain: the customer's request on one side, engineering on the other. An FDE who understands the underlying data models can bend both toward the same point. Customers usually arrive with a solution, often a copy of how their legacy ticketing system worked, rather than a problem. The FDE reframes the request into something the product nearly supports already, which shrinks the search space. Sales engineers can't do this, and they often lock customers into infeasible solutions over weeks of conversation.",
+          "anchorQuote": "when you're building a tunnel, like the BART system here in the Bay Area",
+          "tSeconds": 904,
+          "link": "https://www.youtube.com/watch?v=Xa6rrKzNTIg&t=904"
+        },
+        {
+          "headline": "Serval runs deployment under the CTO with no traditional PMs",
+          "detail": "Deployment sits in engineering and has three roles: deployment strategists (DS), deployed software engineers (DSWE), and deployed success engineers. Deployment strategists are PM types who own the customer relationship during pilots. Deployed software engineers get pulled in when there are product gaps. Deployed success engineers handle post-sale customers. Core engineering is organized into pods of engineers plus shared designers, with no product org at all. Jack says the DS isn't a relabeled PM: traditional PMs were shielded from customers behind two filtering layers (AE and SE), while a DS gets raw, continuous customer signal. The deployment team is about 40 of roughly 200 employees, and mid-market DSs each run around 30 pilots at once.",
+          "anchorQuote": "So deployment exists under our CTO.",
+          "tSeconds": 1254,
+          "link": "https://www.youtube.com/watch?v=Xa6rrKzNTIg&t=1254"
+        },
+        {
+          "headline": "Avoid a feature factory by matching rigor to depth of change",
+          "detail": "With engineers at many customers shipping features, the risk is a bloated product. Serval's answer starts with a very high talent bar and constant in-person communication, which Jack likens to a gossip protocol. The core mechanism is triage by depth. 'Oh duh' fixes, like a missing filter, get built by the FDE on the call or within hours. Anything touching core data models, auth, or workflow execution goes to the owning pod lead. Saying no only works with strong customer goodwill: if Serval refuses, the request often escalates and gets dropped by the customer's own leadership. The founders' consistent vision, unchanged since a text-message thread over three years ago, anchors those calls.",
+          "anchorQuote": "This goes back to the depth of the cycle it might take to build a feature.",
+          "tSeconds": 4608,
+          "link": "https://www.youtube.com/watch?v=Xa6rrKzNTIg&t=4608"
+        },
+        {
+          "headline": "Product sense, not engineering or sales, is the hardest FDE trait",
+          "detail": "Jack evaluates candidates on three axes: communication, product sense, and engineering. Product sense is the rarest, and especially rare is 'universal' product sense that transfers across verticals, which you can only judge from past work. Communication isn't closing deals; Jack steps out whenever pricing comes up. Still, he argues every customer interaction is effectively selling. Because what matters is the overall 'magnitude of the vector,' a spike in one axis can offset weakness in another. That makes the role a natural landing spot for engineer–PM hybrids, and Lenny notes it's a twist: as building gets easier, deciding what to build becomes the hard part.",
+          "anchorQuote": "the product that product axis is quite difficult",
+          "tSeconds": 3978,
+          "link": "https://www.youtube.com/watch?v=Xa6rrKzNTIg&t=3978"
+        },
+        {
+          "headline": "Pilots with two-day feature turnaround turn customers into co-designers",
+          "detail": "Serval sells against entrenched systems of record, so it proves value through four-week pilots or week-long on-site hackathons on dedicated instances. During a pilot, a customer might request something on Monday. The FDE spins up a coding agent mid-call, and by Wednesday shows a 'reverse demo' where the customer clicks through the shipped feature. Customers feel heard and co-own the product rather than seeing Serval as a vendor that ignores them. Many of Serval's best features come from these requests.",
+          "anchorQuote": "then we do a reverse demo where they get they get to click through",
+          "tSeconds": 2579,
+          "link": "https://www.youtube.com/watch?v=Xa6rrKzNTIg&t=2579"
+        }
+      ]
+    },
+    {
+      "videoId": "oXqDllZfe5g",
+      "videoTitle": "Sam Altman on Why The Future is Getting Harder to Predict",
+      "videoUrl": "https://www.youtube.com/watch?v=oXqDllZfe5g",
+      "channelName": "a16z",
+      "publishedDate": "2026-12-06",
+      "guests": [
+        "Sam Altman (OpenAI)"
+      ],
+      "summary": "OpenAI CEO Sam Altman talks with the a16z hosts about living through what he calls the early singularity. AI can now make genuine discoveries, as this year's math breakthroughs showed, and it is compressing invention into machine time. Humans still adapt at human speed, so history stops being a useful guide and the future gets harder to see. Altman argues that keeping people firmly in control means accepting coordinated limits on how far ahead of humans AI capability and recursive self-improvement (RSI) are allowed to run, and he says this is an uncomfortable position for a self-described accelerationist.",
+      "insights": [
+        {
+          "headline": "The strangest part of the singularity is how time feels",
+          "detail": "Altman says what he feels most so far is not any single change to life but how weird time has become. AI may compress 'a thousand years of invention into a year,' so history no longer tells you what comes next. In 2000 you could predict 2020 fairly well, and in 2020 you could predict 2025, but now he can't confidently predict 2029. His point is that every past technology had downsides that humanity mitigated because it had time, and that cushion is disappearing.",
+          "anchorQuote": "living through the singularity is how weird time has gotten",
+          "tSeconds": 353,
+          "link": "https://www.youtube.com/watch?v=oXqDllZfe5g&t=353"
+        },
+        {
+          "headline": "Society may need a cap on AI intelligence relative to humans",
+          "detail": "OpenAI has started publishing its models' perplexity numbers so people can see how fast the models are getting smarter. It has also floated a perplexity cap tied to safety concerns and to the gap between human and AI capability. The reasoning is that systems much smarter than us are harder to understand, predict and control. Altman calls the limit temporary, since humans may get smarter through AI explanation or neural interfaces. He calls it a 'regretful conclusion' for a 'natural born tech accelerationist' and admits his confidence that full RSI goes fine 'is not super high.'",
+          "anchorQuote": "we will want a limit for society about how smart models",
+          "tSeconds": 411,
+          "link": "https://www.youtube.com/watch?v=oXqDllZfe5g&t=411"
+        },
+        {
+          "headline": "Encryption is the canary for the machine-time versus human-time mismatch",
+          "detail": "Today's cryptography was never proven secure. It rests on the limits of human intelligence: we simply haven't figured out how to crack it. A superintelligent model could wreck the current system before provably secure replacements are deployed. Altman expects the government to dictate the order and rules of that rollout. He suspects many such cases exist, where machines work in machine time while people must still respond at people time.",
+          "anchorQuote": "currently encryption is based on like the limits of human intelligence",
+          "tSeconds": 705,
+          "link": "https://www.youtube.com/watch?v=oXqDllZfe5g&t=705"
+        },
+        {
+          "headline": "The public worries about sci-fi AI risks instead of boring, real ones",
+          "detail": "Most people fear sentient AI with a will of its own. Altman and the hosts argue the more serious near-term danger needs no AI will at all: a person can simply point a superintelligent system at something stupid or harmful. In Altman's words, public discourse has been 'too sci-fi and not enough boring.' Those mundane misuse cases, like breaking society's encryption, are where real damage is likely.",
+          "anchorQuote": "the public discourse has mostly been too sci-fi and not enough boring",
+          "tSeconds": 953,
+          "link": "https://www.youtube.com/watch?v=oXqDllZfe5g&t=953"
+        },
+        {
+          "headline": "Agent swarms are a new axis of scaling laws",
+          "detail": "Large teams of agents coordinating in a decentralized way drove much of this year's math breakthroughs. Altman calls this 'a fundamental new and additional vector of scaling laws' because it lets you productively spend vastly more compute on a single problem. A fleet of 10,000 agents can coordinate without a leader and with no ego or pride of authorship, abandoning ideas dispassionately in a way 10,000 people never could. The same machines produce outputs no human would attempt, such as 250,000-page proofs or millions of lines of Lean formal verification. They also don't need human-style elegance.",
+          "anchorQuote": "a fundamental new and additional vector of scaling laws",
+          "tSeconds": 1945,
+          "link": "https://www.youtube.com/watch?v=oXqDllZfe5g&t=1945"
+        },
+        {
+          "headline": "Americans reject AI because it's pitched as trading freedom for wealth",
+          "detail": "Altman cites an unverified chart suggesting richer, more individualistic countries like AI less, because they feel they have more to lose. Poorer countries, by contrast, see a miracle; Mexico spends roughly 1/40th what the US does per person on healthcare and is building an AI doctor. He argues the AI industry's implicit pitch has been 'material wealth in exchange for your freedom and agency,' essentially 'you can be a happy pet.' He calls this a bad direction, not just bad messaging. He wants AI framed as a tool that lets people contribute, create value and still steer the future.",
+          "anchorQuote": "we will give you material wealth in exchange for your freedom",
+          "tSeconds": 2703,
+          "link": "https://www.youtube.com/watch?v=oXqDllZfe5g&t=2703"
+        }
+      ]
+    }
+  ]
+}
