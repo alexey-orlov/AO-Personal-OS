@@ -2,7 +2,7 @@
 
 _status: live theme — export-control enforcement mechanics (model suspensions, customer-by-customer gating, China-pegged release caps) colliding with open-weight catch-up, distillation, and runtime-harness countercurrents, framed through the US–China AI race_
 _slug: export-controls-and-us-china-ai-race_
-_updated: 2026-12-07 · 27 insights from 16 episodes_
+_updated: 2026-12-08 · 27 insights from 17 episodes_
 
 ## The throughline
 Export controls turned from policy debate into operating mechanism in three linked moves: the US suspended Fable 5/Mythos 5 access for non-US persons (June), then gated commercial previews customer-by-customer (Mythos to 100 firms, GPT-5.6 to ~20), then let the voluntary review framework quietly exempt open-weight models altogether — each step tightening control over who gets frontier access while narrowing what the controls actually reach. That narrowing matters because every enforcement lever meets a live countercurrent: GLM 5.2 and Qwen close the open-weight gap, Alibaba's alleged 28.8M-interaction distillation campaign extracts capability wholesale, and harnesses (Fugu, Blitzy) let older models match frontier previews without touching the regulated weights at all — while Moonshot's Kimi K3 shows a chip-embargoed team engineering around scarcity to hit the cost-performance frontier anyway, prompting White House proposals to cap US open releases at whatever China has already published. Graylin's stag-hunt reframing (2026-08-18) supplies the interpretive payoff: denial and embargoes measurably accelerated China's own open-model ecosystem and chip self-sufficiency — evidence that the zero-sum "win AGI first" framing may be actively undercutting the enforcement goals it's meant to serve.
@@ -127,10 +127,12 @@ DHH points to the brief open-internet era of roughly 2000–2009 as a period whe
 ### GPUs are the new oil, and Nvidia's leadership drama is geopolitical
 Alex compares today's fight over GPUs to great-power maneuvering over Middle East oil in the 1970s. Back then, powers would back a 'decapitation strike' against an unfriendly leader. Now the leverage point is the CEO of the largest US company, amid chip-export and China-leakage pressures. Dave adds a twist: Jensen should cash out his ~3.5% stake and wait, because AI will 'obliterate' the CUDA moat within a year. Inference-chip rivals like Positron and Exascale, plus hyperscalers' in-house chips, would let Nvidia slide until he can return Steve Jobs-style.
 — Peter H. Diamandis · 2026-11-21 · guest: — · [▶ 8:33](https://www.youtube.com/watch?v=iA2gdwTWJ_E&t=513) · `pi-iA2gdwTWJ_E-01`
+— also: Peter H. Diamandis · 2026-11-21 · guest: — · [▶ 8:34](https://www.youtube.com/watch?v=SMDmpHAWAck&t=514) · `pi-SMDmpHAWAck-05` (corroboration; re-cut of the same live episode; adds Nvidia's $115.8B quarter (+103% YoY) and Google TPUs filling the gap)
 
 ### Only hardware is controllable; banning Chinese models is pointless
 This responds to the Pax Silica declaration, new license requirements for chip sales to gateway countries like Malaysia and Thailand, and a proposed rule requiring disclosure of Chinese-model use. Dave argues software restrictions are futile: you can distill a frontier model for about 1/10 the cost without its weights, or about 1/100 with them. Only chip fabs and data centers can be measured and contained, and even that window is closing as photonic computing and new substrates arrive. Alex offers the steelman: if a decisive 'max-Q' singularity moment is only months away, throwing sand in China's gears could matter. If it's years away, it's just bad policy that spurs Huawei.
 — Peter H. Diamandis · 2026-11-21 · guest: — · [▶ 1:11:42](https://www.youtube.com/watch?v=iA2gdwTWJ_E&t=4302) · `pi-iA2gdwTWJ_E-05`
+— also: Peter H. Diamandis · 2026-11-21 · guest: — · [▶ 1:11:38](https://www.youtube.com/watch?v=SMDmpHAWAck&t=4298) · `pi-SMDmpHAWAck-04` (corroboration; re-cut of the same live episode; adds the Indonesia/Singapore/Brazil license list and the Qwen-disclosure rule)
 
 ## Related themes
 - [AI governance, regulation & policy](ai-governance-and-policy.md) — parent theme; split off 2026-08-25. Voluntary-review architecture, golden-share proposals, RSI-driven pause requests, biosafety and cybersecurity incident response, and general regulatory philosophy stay there.
@@ -138,6 +140,7 @@ This responds to the Pax Silica declaration, new license requirements for chip s
 - [Agent engineering & production infra](agent-engineering-patterns.md) — the runtime-harness pattern (Fugu, Blitzy) exploited to match frontier previews
 
 ## Source episodes
+- [Peter H. Diamandis — SpaceX Catches Starship, Anthropic’s $72M Average Employee, and One Hack Hits 178 Sites (2026-11-21)](../episodes/2026/2026-11-21--diamandis--spacex-catches-starship-anthropic-s-72m-average-em.md)
 - [Peter H. Diamandis — Sam Altman: Singularity Slow-Down, Emad Runs 18 Grokbots, Waymo Slashes Hardware 83% | EP #283 (2026-08-27)](../episodes/2026/2026-08-27--diamandis--sam-altman-singularity-slowdown-waymo-283.md)
 - [Peter H. Diamandis — China's Endgame: ASI Timelines, US-China Relations, and the $1.7T AI Bubble With Alvin Graylin | 281 (2026-08-18)](../episodes/2026/2026-08-18--diamandis--chinas-endgame-asi-timelines-ai-bubble.md)
 - [Y Combinator — Michael Kratsios: Inside the White House's AI Strategy (2026-08-18)](../episodes/2026/2026-08-18--yc--kratsios-inside-the-white-houses-ai-strategy.md)

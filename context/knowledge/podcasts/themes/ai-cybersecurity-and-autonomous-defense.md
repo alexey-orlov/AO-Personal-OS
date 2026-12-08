@@ -2,7 +2,7 @@
 
 _status: live theme — how agentic attackers change cyber defense — offensive AI run by defenders, continuous AI red teaming, machine-speed automated response_
 _slug: ai-cybersecurity-and-autonomous-defense_
-_updated: 2026-12-07 · 10 insights from 4 episodes_
+_updated: 2026-12-08 · 11 insights from 6 episodes_
 
 ## The throughline
 (synthesis) Agentic attackers move like coordinated swarms, many parallel actions at machine speed, so periodic human pentests and alert triage no longer describe real exposure. Armadin's answer (a16z) is to run offensive AI continuously against your own network, keep the resulting attacker-view metadata as a live twin for monitoring, and close each proven exploit path automatically with compensating controls, because humans in the response loop are too slow.
@@ -48,11 +48,18 @@ For 80 years, from Britain's effort against the Enigma cipher onward, building a
 ### AI made exploits cheap; defense is still human-speed
 Several things went wrong within six days: an Outlook outage, a record 4-hour FAA nationwide ground stop, bank disruptions, and an Optimizely flaw that injected malicious JavaScript into 178 sites including CNN, Zoom and HSBC. The hosts say these weren't a coordinated campaign. Alex's framing is that aging infrastructure now faces AI that makes finding vulnerabilities 'too cheap to meter.' Salim sharpens the point: offense now uses autonomous agents hitting many holes in parallel, while defenders still patch 'one port at a time.' Dave flags a second risk: vibe-coded 'vaporware' that looks competent to buyers like the FAA. The upside is a big opportunity for anyone who walks into mid-sized companies offering AI-driven security and modernization.
 — Peter H. Diamandis · 2026-11-21 · guest: — · [▶ 41:47](https://www.youtube.com/watch?v=iA2gdwTWJ_E&t=2507) · `pi-iA2gdwTWJ_E-03`
+— also: Peter H. Diamandis · 2026-11-21 · guest: — · [▶ 46:05](https://www.youtube.com/watch?v=SMDmpHAWAck&t=2765) · `pi-SMDmpHAWAck-03` (corroboration; re-cut of the same live episode; names the 178 hit orgs incl. IKEA and the bank/legacy-data modernization pitch)
+
+### Encryption is the canary for the machine-time versus human-time mismatch
+Today's cryptography was never proven secure. It rests on the limits of human intelligence: we simply haven't figured out how to crack it. A superintelligent model could wreck the current system before provably secure replacements are deployed. Altman expects the government to dictate the order and rules of that rollout. He suspects many such cases exist, where machines work in machine time while people must still respond at people time.
+— a16z · 2026-12-06 · guest: Sam Altman (OpenAI) · [▶ 11:45](https://www.youtube.com/watch?v=oXqDllZfe5g&t=705) · `pi-oXqDllZfe5g-03`
 
 ## Related themes
 - [Agent engineering & production infra](agent-engineering-patterns.md) — securing one's own agents (permissions, sandboxes, trusted delegation)
 
 ## Source episodes
+- [a16z — Sam Altman on Why The Future is Getting Harder to Predict (2026-12-06)](../episodes/2026/2026-12-06--a16z--sam-altman-on-why-the-future-is-getting-harder-to.md)
+- [Peter H. Diamandis — SpaceX Catches Starship, Anthropic’s $72M Average Employee, and One Hack Hits 178 Sites (2026-11-21)](../episodes/2026/2026-11-21--diamandis--spacex-catches-starship-anthropic-s-72m-average-em.md)
 - [a16z — Building Cyber Defense for the Agentic Era (2026-12-02)](../episodes/2026/2026-10-07--a16z--building-cyber-defense-for-the-agentic-era.md)
 - [Peter H. Diamandis — Cybersecurity’s COVID Moment, Dario’s 90-Day Pause, & Models Too Powerful to Release | #318 (2026-12-02)](../episodes/2026/2026-12-02--diamandis--cybersecurity-s-covid-moment-dario-s-90-day-pause.md)
 - [Peter H. Diamandis — The Post-Encryption Era, Bitcoin Falls to $50K, Bernie's Superintelligence Ban ft David Friedberg (2026-12-05)](../episodes/2026/2026-12-05--diamandis--the-post-encryption-era-bitcoin-falls-to-50k-berni.md)
