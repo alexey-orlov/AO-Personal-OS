@@ -17,7 +17,7 @@ In the tracker's priority order. "Folded" is the `tracking` version the wiki ref
 | blackberry | BlackBerry (QNX) | [blackberry](../areas/softserve/blackberry.md) | 18 | 2026-12-07 |
 | nextera-energy | NextEra Energy | [jumpstart-science](../areas/softserve/jumpstart-science.md#active-threads) | 7 | 2026-11-23 |
 | loreal-north-america | L'Oréal North America | [jumpstart-science](../areas/softserve/jumpstart-science.md#active-threads) | 15 | 2026-12-07 |
-| also | ALSO (listed as Ride Also) | [also](../areas/softserve/also.md) | 21 | 2026-12-07 |
+| also | ALSO (listed as Ride Also) | [also](../areas/softserve/also.md) | 22 | 2026-12-07 |
 | maximo-robotics | Maximo Robotics | [jumpstart-science](../areas/softserve/jumpstart-science.md#active-threads) | 23 | 2026-12-04 |
 | aes | AES (Maximo's parent) | [jumpstart-science](../areas/softserve/jumpstart-science.md#active-threads) | 2 | 2026-11-23 |
 | lumentum | Lumentum | [jumpstart-science](../areas/softserve/jumpstart-science.md#active-threads) | 18 | 2026-12-07 |
@@ -42,4 +42,3 @@ In the tracker's priority order. "Folded" is the `tracking` version the wiki ref
 
 Tracker writes that failed, and new account names heard on calls (`new-account:` lines). Headless runs cannot write the tracker, so they queue here, each line worded so it can be applied as is. The desktop app's scheduled task `outreach-tracker-push` pushes slug lines every 15 minutes and clears them (an interactive session does the same before its own task); `new-account:` lines stay for Alex. A line queued over an hour sets off a Telegram alert from the call pipeline.
 
-- `also` (from the 12-07 Kelly meeting call, `context/areas/softserve/calls/jumpstart-pm/2026-12-07_183257_sales-call_20261207160205B42135CA.md`): status stays `next` (Kelly asked for an estimate; `won` needs a signed contract). Rewrite `notes`, keeping any point Alex wrote that still holds, to: "12-07: Kelly picked the AI Jumpstart on test automation for one pilot team of 6–7 engineers on one project and asked for pricing and scope before any scoping workshop; budget decides (she'd rather train her own team than pay for more engineers). Next: Alex sends more detailed Jumpstart slides and the price; confirm whether 'Hill testing' means HIL rigs or human-in-the-loop test writing; the ~1.5 h use-case workshop only if she approves. Account team sends the deck and the NASDAQ training case. Manufacturing: Kelly takes it to ALSO's factory team." Set `updated_at` (the next step changed). Milestone: none set; clear `milestone_date` / `milestone_note` if they still hold the 12-07 meeting.
