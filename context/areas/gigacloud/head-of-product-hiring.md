@@ -1,11 +1,12 @@
 # Head of Product hiring
 
 _status: interviewing — first recorded candidate interview 2026-12-01 (Dmytro, an outstaffing company's lead PM who built a DevSecOps line); the recruiter, Olena, comes back by the end of the week; the test assignment v3 is ready, its timing undecided_
-_updated: 2026-12-01_
+_updated: 2026-12-08_
 
 ## Snapshot
 
 - **The vacancy** ([JD](https://gigacloud.peopleforce.io/careers/v/245522-head-of-product), seen 2026-11-22): Kyiv, full-time, hybrid; reports to the CPO and the CEO; owns the whole product function, product operations included; opened for the team's growth and the move into European markets. One of three hires in the CPO part-time transition → [product-team-structure](product-team-structure.md).
+- **Budget:** the FY2027 department budget (January – December 2027, drafted 2026-12-08) carries the role from January 2027, with a bonus only after a four-month probation. (chat, 2026-12-08)
 - **How the remit is pitched in interviews** (2026-12-01): GigaCloud recently joined the Kyivstar group; the role covers improving existing products on customer feedback and making them cheaper to run, new products (cloud-native, professional and managed services around DevOps, AIOps and security, a DevSecOps line launched this year) and expansion into other countries. [call](calls/other/2026-12-01_111039_interview_202612010715210BDFC824.md)
 - **Interview panel:** the hiring manager leads (Alex, inferred: the recording is his, made at 07:15 CA, inside his Kyiv overlap window) with Olena, likely the recruiter or talent partner. [call](calls/other/2026-12-01_111039_interview_202612010715210BDFC824.md)
 - **Test assignment v3** (UA Google Doc, 547 words, view-by-link; [Тестове завдання - Head of Product, GigaCloud](https://docs.google.com/document/d/1MwSpxP4Bdso6gFrzcugSGdetOhzdbEExxNUpLZg7m4Q/edit)): GTM for a managed cloud-native service, the process for reselling partners' cybersecurity trainings, a standing purchase process with a spreadsheet-style model for GPU / high-end storage; 6-8 h, 3 pages per task, 7 days. Key, meeting questions and what it doesn't test (people management, international GTM): [evaluation key](docs/hop-test-assignment/evaluation-key.md). (chat, 2026-11-22)
@@ -35,5 +36,6 @@ _updated: 2026-12-01_
 
 ## Activity
 
+- 2026-12-08 — FY2027 department budget carries the role from January 2027 (bonus after a four-month probation). (chat)
 - 2026-12-01 — [Interview: Dmytro](calls/other/2026-12-01_111039_interview_202612010715210BDFC824.md) — first recorded candidate interview; strong business sense and a DevSecOps line built in-house, a repeated growth grievance and an evasive people-management answer; page created.
 - 2026-11-22 — [Test assignment v3](docs/hop-test-assignment/evaluation-key.md) — cut to the PM test's wording (939 → 547 words), same link; v2 and the evaluation key earlier the same day.
