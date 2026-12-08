@@ -1,0 +1,228 @@
+{
+  "schema": 1,
+  "generatedAt": "2026-12-08T13:17:16.057Z",
+  "runStamp": "20261208T1317-catchup",
+  "episodes": [
+    {
+      "videoId": "0Hvs6-XODgU",
+      "videoTitle": "How To Build The Future: Eric Glyman, Co-CEO of Ramp",
+      "videoUrl": "https://www.youtube.com/watch?v=0Hvs6-XODgU",
+      "channelName": "Y Combinator",
+      "publishedDate": "2026-11-20",
+      "guests": [
+        "Eric Glyman (Ramp)"
+      ],
+      "summary": "YC's Garry Tan interviews Ramp co-CEO Eric Glyman on how a $1,000 airfare refund led to his first startup, Paribus, and later to Ramp, a company built on being aligned with customers by helping them spend less. The core of the conversation is AI and the organization: Glyman argues most companies haven't redesigned themselves for cheap intelligence, explains how Ramp's internal tools (Inspect, Glass) reshaped its workflow and growth, and makes the case that AI will favor many specialized firms over one dominant lab.",
+      "insights": [
+        {
+          "headline": "Ramp's edge started as a business-model insight, not a technology one",
+          "detail": "At Capital One, Glyman saw that card issuers' incentives pushed them to get customers spending more, then to devalue points so they went unused. In user research, customers said they 'just want more in my bank account.' Canceling a forgotten $100 subscription beats 1% cashback by close to 100x. Ramp put card profit pools into software that cuts customer spend, and the median customer now saves 7.5% a year. That is several times what interchange alone could deliver, and it frees more R&D dollars than competitors who only sell software.",
+          "anchorQuote": "They would say something along the lines of I actually just want more in my bank account",
+          "tSeconds": 649,
+          "link": "https://www.youtube.com/watch?v=0Hvs6-XODgU&t=649"
+        },
+        {
+          "headline": "Uneven AI adoption breaks org charts, so Ramp froze hiring",
+          "detail": "Inside Ramp, 1% of people used 80% of AI tokens, which mirrors the market as a whole. Some engineers became 10–100x more productive while designers gained only about 2x. That broke traditional engineer-to-PM-to-designer ratios. Headcount requests also ran backward: heavy AI users needed fewer people, and non-users asked for more. Although the company was growing more than 100% a year, Ramp stopped hiring for a whole quarter so that learning AI would become everyone's core competency rather than a side project.",
+          "anchorQuote": "1% of the people were using 80% of the tokens",
+          "tSeconds": 1328,
+          "link": "https://www.youtube.com/watch?v=0Hvs6-XODgU&t=1328"
+        },
+        {
+          "headline": "AI only pays off once it is integrated into company systems",
+          "detail": "For most people, AI is an alien intelligence behind a wall: you pass it a note and it passes one back. A salesperson told to use Claude Code gets stuck on the terminal and can't connect it to Snowflake or Slack. Ramp's coding agent Inspect has its own VMs, a browser, code access and data access. It now produces 85%+ of Ramp's pull requests, and PRs per engineer grow about 40% a month. Glass, the 'company brain,' connects all internal systems, respects permissions and shares skill files, so what one person figures out becomes the default for everyone. That knowledge stays even when people leave.",
+          "anchorQuote": "there is a wall and like a little slip and you can write a note",
+          "tSeconds": 1476,
+          "link": "https://www.youtube.com/watch?v=0Hvs6-XODgU&t=1476"
+        },
+        {
+          "headline": "Non-engineers now ship code, similar to Toyota's kaizen",
+          "detail": "In Q2, non-engineers created 7,000 pull requests at Ramp, mostly from the customer experience team. Two years earlier the number was essentially zero. A bug that used to travel through ticket, PM, designer and engineer over months, or die marked 'P3 won't fix,' can now be fixed the same day by the person who heard the complaint. Ramp went from one or two major releases a year to one every month. Growth is now more than 25% faster than a year ago at over $2B in revenue.",
+          "anchorQuote": "there were 7,000 poll requests um that were created by non-engineers",
+          "tSeconds": 2692,
+          "link": "https://www.youtube.com/watch?v=0Hvs6-XODgU&t=2692"
+        },
+        {
+          "headline": "Ramp's data suggests Jevons paradox broke for AI recently",
+          "detail": "Historically, each price cut in intelligence increased usage by more than enough to offset it, as happened with railroads and telecom. Glyman says that over the last two months this stopped happening in Ramp's spend data. His explanation is that many tasks, accounting for example, need roughly 120-IQ capability, and going to 150 adds little. In his view this supports a future of many specialized firms rather than one lab capturing all value. Very cheap intelligence will make new kinds of businesses possible.",
+          "anchorQuote": "over the last two months Jeban's paradox broke",
+          "tSeconds": 2531,
+          "link": "https://www.youtube.com/watch?v=0Hvs6-XODgU&t=2531"
+        },
+        {
+          "headline": "Judge AI spending by ROI, not by flat budgets",
+          "detail": "Flat per-person token budgets are 'silly,' Glyman says. Spending $1,000 to make $10,000 should be encouraged, while $1,000 spent on low-value weekly prep should not. Ramp's stance is 'we don't sell tokens, we buy them': it measures AI spend across tools and ties it to outcomes. One example is a $5 landing page that converts 3% better and brings in $5,000 more per month.",
+          "anchorQuote": "I'm there are some people where I'm thrilled that they're spending $1,000",
+          "tSeconds": 1690,
+          "link": "https://www.youtube.com/watch?v=0Hvs6-XODgU&t=1690"
+        }
+      ]
+    },
+    {
+      "videoId": "kBJe4H_WobA",
+      "videoTitle": "What It Takes to Build an AI That Actually Knows You",
+      "videoUrl": "https://www.youtube.com/watch?v=kBJe4H_WobA",
+      "channelName": "a16z",
+      "publishedDate": "2026-11-20",
+      "guests": [
+        "Ken (First Person Labs)"
+      ],
+      "summary": "Ken, founder of First Person Labs, explains 'Second': a single trusted agent that continuously watches your computer's raw activity stream, builds a model of who you are, and serves that context to your other AI agents. His central argument is that the next form of personal AI is ambient and proactive rather than prompt-driven. To get there, three problems have to be solved: extracting meaning from the data your computer already generates, making that data provably private, and bringing the cost of 24/7 inference down.",
+      "insights": [
+        {
+          "headline": "Your computer already holds a rich, untapped record of your life",
+          "detail": "Apple, Microsoft and Linux already expose a continuous stream of OS events: app switches, pauses on websites, typing patterns, Wi-Fi state. Second runs agents over this raw stream around the clock and builds understanding in layers. Typing in one app becomes 'sending a message', and switching between a browser and a code editor becomes 'doing research'. Ken argues people badly underestimate how much context already sits there unused. Connectors to Slack or WhatsApp mainly speed up learning; they are not the core data source.",
+          "anchorQuote": "there's like an end infinite end infinite stream of events",
+          "tSeconds": 296,
+          "link": "https://www.youtube.com/watch?v=kBJe4H_WobA&t=296"
+        },
+        {
+          "headline": "The real value is reflective, unprompted help, not reactive notifications",
+          "detail": "Ken separates 'reactive' productivity (an email arrived, so ping the user), which is easy, from 'reflective' productivity, which connects dots across many events over months: your stated goals, current priorities, to-do items and preferences. A host described the payoff. While he was planning an event, Second, without being asked, kept tracking a 20% chance of rain and updated him on whether to rent a tent. Ken's view is that having to ask is the biggest bottleneck today, and that you shouldn't have to ask a superintelligence.",
+          "anchorQuote": "But what's harder is what I call reflective ones",
+          "tSeconds": 443,
+          "link": "https://www.youtube.com/watch?v=kBJe4H_WobA&t=443"
+        },
+        {
+          "headline": "You'll have many specialized agents but only one trusted 'second'",
+          "detail": "Ken thinks today's pile of overlapping personal agents is transitional, because agents will specialize the way people do. A shopping agent, for example, will be good at Amazon because it has that data. One agent, though, should exist specifically to guard your data and act in your interest: a single consistent vault of your life's context that other agents query. He compares it to Alfred buying Batman's cheeseburger, stating the preference without revealing who it's for. Temporary sub-agents can spin up and disappear, but the value comes from that one persistent store.",
+          "anchorQuote": "the fact that we have many personal agents is probably transitory",
+          "tSeconds": 563,
+          "link": "https://www.youtube.com/watch?v=kBJe4H_WobA&t=563"
+        },
+        {
+          "headline": "Confidential inference offers proof of privacy, unlike zero-data-retention promises",
+          "detail": "Ken notes that AI comes down to data plus inference, so privacy means controlling what inference touches your data. Zero data retention is a policy promise, legally backed but still 'I give you my word.' Confidential computing on Nvidia GPUs lets you cryptographically attest that only the model runs inside and nobody can see in, so you trust the hardware rather than the operator. Second's storage follows the same idea. Data is either kept local, or encrypted locally like iCloud and password managers and decrypted only inside an attested confidential container. He says OpenAI has recently begun offering confidential inference too.",
+          "anchorQuote": "this kind of idea called confidential inference is getting like traction",
+          "tSeconds": 764,
+          "link": "https://www.youtube.com/watch?v=kBJe4H_WobA&t=764"
+        },
+        {
+          "headline": "Always-on personal AI is expensive now but getting cheaper fast",
+          "detail": "Ken's rough math: 10 agents running 24/7 at 60 tokens per second costs about $1,000 per day at Opus pricing, versus about $60 per day on a DeepSeek flash model. That's why the early market is busy professionals. Token prices have already fallen more than 50% since the company started. Costs can also be cut by using a mix of models. Cheap ones label moment-to-moment events, and expensive ones infer things like 'what's Joel's goal this week' only occasionally. Users can trade some understanding for cost by doing less pre-analysis up front, but answering from raw logs takes roughly 10 times longer at query time.",
+          "anchorQuote": "let's say at 60 tokens per second and let's say you run 10",
+          "tSeconds": 1113,
+          "link": "https://www.youtube.com/watch?v=kBJe4H_WobA&t=1113"
+        },
+        {
+          "headline": "Second is personal infrastructure: APIs of you for others to build on",
+          "detail": "Instead of building a polished interface, First Person Labs deliberately cut its product surfaces back to texting and an API after its interface work proved hard. Second exposes APIs for what you did 10 minutes ago, your priorities for next week, your reminders, and a wiki of people in your life. Ken likens this to the Altair 8800, which did nothing useful until someone invented the spreadsheet. In one early example, a designer friend's personal app already knew his preferred button placement and colors, so it took far fewer iterations to build.",
+          "anchorQuote": "you start producing these like APIs out of out of you",
+          "tSeconds": 1472,
+          "link": "https://www.youtube.com/watch?v=kBJe4H_WobA&t=1472"
+        }
+      ]
+    },
+    {
+      "videoId": "E864U582FVY",
+      "videoTitle": "Robotic Deep-Dive: Beating China, the Race Against Tesla, & New Robotics Timeline With Brett Adcock",
+      "videoUrl": "https://www.youtube.com/watch?v=E864U582FVY",
+      "channelName": "Peter H. Diamandis",
+      "publishedDate": "2026-11-19",
+      "guests": [
+        "Brett Adcock (Figure AI, Hark)"
+      ],
+      "summary": "Figure AI founder Brett Adcock explains where humanoid robotics stands and why he thinks general-purpose robots are close. His central argument is that the hard problems are no longer hardware or architecture. Figure believes it has a working end-to-end neural-net 'brain' (Helix), and the remaining bottleneck is scaling data and compute. He also covers Figure 4, why Chinese humanoid demos are misleading, a global compute and memory crunch, and why he thinks humanoids are needed to avoid a future where AI directs human labor.",
+      "insights": [
+        {
+          "headline": "Home robots ship only when fully autonomous, possibly within six months",
+          "detail": "Figure's launch bar for the home is an 'Apple-quality' product. It must walk into a never-seen home, take spoken commands, and work reliably for a dozen-plus hours a day with no teleoperation and no stalling. Adcock compares rivals who launch early to failed AI gadgets like Humane and Rabbit. The binding constraint is intelligence, not hardware: Figure 3 can already fold laundry and do dishes, and Figure is testing in 20–100 unseen California homes at any given time. He hopes that within roughly six months a robot can do hours-long tasks end to end in any home. Consumer sales come later, after safety and reliability work.",
+          "anchorQuote": "we don't want to be teleyoperating the home",
+          "tSeconds": 299,
+          "link": "https://www.youtube.com/watch?v=E864U582FVY&t=299"
+        },
+        {
+          "headline": "Humanoids progress in four chapters; the K-cup demo unlocked chapter two",
+          "detail": "Adcock's thesis has four stages: (1) build great, affordable hardware at volume; (2) find an AI recipe that runs long-horizon, whole-body work end to end; (3) scale intelligence; (4) scale robot production. The turning point was Figure 1 putting a K-cup in a Keurig using only a neural net for the upper body, replacing hand-coded C++. He had bet the team on a post-it that it would raise $500M, and Figure raised nearly $700M soon after. The hard lesson that followed was that walking and manipulating had to be trained as one unified network. The legs and hips matter more than the hands because the whole body exists to place the hands and head while staying balanced. Getting there took another year.",
+          "anchorQuote": "I put $500 million on a post-it note",
+          "tSeconds": 837,
+          "link": "https://www.youtube.com/watch?v=E864U582FVY&t=837"
+        },
+        {
+          "headline": "China's dancing robots solve a problem unrelated to general robotics",
+          "detail": "Viral Chinese humanoid videos mostly show robots replaying motion-capture choreography through reinforcement-learning controllers. These run open loop: they don't react to the environment and use lidar mainly to avoid colliding in parades. Adcock says a college senior with one robot could build this. He calls it '180 degrees' from the closed-loop, zero-shot manipulation that useful work requires. He also criticizes hardware like Unitree's, which ships with no hands and USB-stick-sized compute. Still, he names 'collective China,' with roughly 150 humanoid companies improving fast year to year, as Figure's main competitor rather than Tesla, which he says hasn't shown much in two or three years.",
+          "anchorQuote": "We see robots dancing and these are these are like deep learning RL controllers",
+          "tSeconds": 1009,
+          "link": "https://www.youtube.com/watch?v=E864U582FVY&t=1009"
+        },
+        {
+          "headline": "Robot scaling laws have appeared, making compute the new bottleneck",
+          "detail": "With Helix 2.5, Figure saw what it calls the first humanoid data scaling laws. Adding data produced a log-linear drop in model loss and better real-world performance, as in LLMs. That model zero-shot a customer warehouse it had never seen and worked in 30 freshly rented homes. Diverse data helps even unrelated skills: footage of someone hosing down a dog improved laundry folding. Figure now spends low nine figures a year on compute. It signed a $3B+ deal with Nscale for 100,000 Vera Rubin GPUs, more than 100x its current capacity, arriving in the second half of 2027. Adcock expects billion-dollar Helix training runs next summer. He says compute became effectively unavailable in September 2026 and memory makers aren't even forecasting humanoid demand.",
+          "anchorQuote": "we also showed the first like what we think is the first humanoid scaling laws for data",
+          "tSeconds": 1793,
+          "link": "https://www.youtube.com/watch?v=E864U582FVY&t=1793"
+        },
+        {
+          "headline": "Figure 4 is the 'iPhone moment,' designed to help build itself",
+          "detail": "Adcock calls today the 'flip phone era' for humanoids. He predicts Figure 4 will be the biggest generational leap yet and will look nothing like Figures 1–3. A key reason is a new hand, after seven iterations across tendon-driven and non-tendon-driven designs. He claims a gloved Figure 4 hand is almost indistinguishable from a gloved human hand. Figure 4 was also designed to remove features of Figure 3 that blocked closed-loop, 'lights-out' manufacturing, meaning robots running the machines that build robots. Adcock thinks that is certain within five years and possibly much sooner. Current capacity is about 40,000 units a year at the BotQ factory, and he sees a path to a million a year from one facility if the chapter-three intelligence problems get solved.",
+          "anchorQuote": "I would make the maybe call that figure 4 is probably like iPhone one moment",
+          "tSeconds": 1960,
+          "link": "https://www.youtube.com/watch?v=E864U582FVY&t=1960"
+        },
+        {
+          "headline": "Humanoids are needed so superintelligent AI doesn't direct human labor",
+          "detail": "Adcock argues that as digital AI gets smarter, it will need physical work done to act in the economy. Without capable robots, it will hire and boss around humans to do that work. He points to existing task-marketplace services where AI agents already pay people to carry out errands for them, and says they are gaining real traction. In his view, humanoids doing the physical labor of AGI/ASI is a necessary safeguard against this dystopian outcome. He also expects about 20 billion humanoids in an initial phase and $1-an-hour robot labor that is strongly deflationary.",
+          "anchorQuote": "I have like a like a view that robotics is super necessary",
+          "tSeconds": 4598,
+          "link": "https://www.youtube.com/watch?v=E864U582FVY&t=4598"
+        }
+      ]
+    },
+    {
+      "videoId": "7rNz3bheY6k",
+      "videoTitle": "Giving Everyone AI Tools Isn’t Enough",
+      "videoUrl": "https://www.youtube.com/watch?v=7rNz3bheY6k",
+      "channelName": "Every",
+      "publishedDate": "2026-11-19",
+      "guests": [
+        "Jeremy (Anthropic)",
+        "Hugh"
+      ],
+      "summary": "A panel with an Anthropic applied-AI lead (Jeremy) and an AI-transformation engineer (Hugh) on why handing employees AI tools rarely transforms a company. Their throughline is that real ROI comes from reimagining whole processes rather than speeding up existing ones. Getting there depends on extracting the tacit knowledge in people's heads, measuring value with real evals, and driving adoption through concrete demonstrations and enjoyable products rather than top-down mandates.",
+      "insights": [
+        {
+          "headline": "Full-scale rewrites of production systems are no longer a forbidden bet",
+          "detail": "Software engineering has long held that you should never fully rewrite a production system, because such projects usually fail catastrophically. Jeremy says AI has broken that rule. Bun, the JavaScript runtime behind Claude Code, rewrote its 1-million-line codebase in Rust autonomously in about a week, plus a few weeks of verification; a team would have needed over a year. Anthropic also rewrote its first-party API in Rust using engineers who don't know Rust. His point is that the common failure is a lack of ambition: companies slot AI into today's workflow when they could hand it ownership of an entire system.",
+          "anchorQuote": "traditional wisdom in software engineering is that you should never",
+          "tSeconds": 325,
+          "link": "https://www.youtube.com/watch?v=7rNz3bheY6k&t=325"
+        },
+        {
+          "headline": "Experts can articulate only about half of what they actually do",
+          "detail": "Hugh says most failed AI transformations are really change-management and knowledge problems. The Bun rewrite was an ideal case because it had extensive tests and precisely defined behavior. Human workflows are the opposite: ask domain experts how they work and their list covers roughly half of what is in their heads. The fix is user-testing-style observation. You watch them work and ask why they ignored a particular document. Over time you can add shadow-mode systems that log every human correction, with smart models reviewing the transcripts to surface patterns nobody knew to look for.",
+          "anchorQuote": "There's so much implicit knowledge um in a human workflow",
+          "tSeconds": 468,
+          "link": "https://www.youtube.com/watch?v=7rNz3bheY6k&t=468"
+        },
+        {
+          "headline": "Use AI for its patience and scale, not superior insight",
+          "detail": "A Google attendee said his insight-mining agents kept finding nothing meaningful. Hugh's advice was to stop relying on models being smarter than you and rely instead on their having more patience and time. You read transcripts yourself, make discoveries, and turn them into evals. AI judges themselves get evals, in layers. You then iterate until the agent performs at your level, at which point it can review thousands of hours of material instead of the 10 to 100 you could manage.",
+          "anchorQuote": "it's much easier if you aren't relying on the models being smarter than you",
+          "tSeconds": 1658,
+          "link": "https://www.youtube.com/watch?v=7rNz3bheY6k&t=1658"
+        },
+        {
+          "headline": "Some use cases are justified by error cost, not labor savings",
+          "detail": "Hugh described a client in a heavily regulated field where saving labor is irrelevant and only the error rate matters. Each mistake in its pipeline costs a median of $700,000, with tail risk of $100 million. At those stakes, spending heavily on inference to cut errors from 0.03% to 0.01%, and lower still, is easily worth it. More generally, Jeremy says a use case is mature when it has unsaturated evals, measures cost per task against value, and has tested guardrails. He cites a government agency that cut a months-long, multimillion-dollar contractor compliance process to about a week with Claude. Both admit that measuring AI ROI remains immature across the industry.",
+          "anchorQuote": "the human labor that we're trying to save doesn't matter at all",
+          "tSeconds": 872,
+          "link": "https://www.youtube.com/watch?v=7rNz3bheY6k&t=872"
+        },
+        {
+          "headline": "The biggest payoffs are often ones nobody predicted",
+          "detail": "Hugh's team built an expert-knowledge system to augment experienced staff, who barely used it. It took off as an onboarding tool instead, replacing a three-month apprenticeship because new hires could simply question the AI. Those new hires then worked closely with it, and veterans of 20 years adopted it only after watching the newcomers outpace them. Hugh also points to Jevons paradox: making an expensive process cheap can expand a company's addressable market rather than just saving time. Jeremy adds that the cost of intelligence per dollar is falling roughly 100x a year, so customers who spent heavily on early exploration now see strong margins.",
+          "anchorQuote": "they had like a threemonth apprenticeship process",
+          "tSeconds": 1143,
+          "link": "https://www.youtube.com/watch?v=7rNz3bheY6k&t=1143"
+        },
+        {
+          "headline": "Adoption spreads through fun products and concrete demos, not mandates",
+          "detail": "Pfizer and Royal Caribbean attendees asked how to manage change when the end state is unknown. Hugh argues against top-down mandates. AI usually automates the parts of a job people dislike, so a well-made, even gamified product, where reviewers fix prefilled work and earn points, drives adoption through use. Jeremy adds that a small group of early adopters with generous token budgets should produce concrete demos, which then spread grassroots. Getting people to rethink their work requires showing them an ambitious success in their own domain, such as collapsing a painful 12-step pharma process.",
+          "anchorQuote": "I think a lot of the products that we can offer, we can actually gify",
+          "tSeconds": 1410,
+          "link": "https://www.youtube.com/watch?v=7rNz3bheY6k&t=1410"
+        }
+      ]
+    }
+  ]
+}
