@@ -48,7 +48,7 @@ _updated: 2026-12-08_
 
 ## Decisions
 
-- 2026-12-08 — FY2027 budget (Alex): a new Product Manager's bonus starts after a three-month probation (the Head of Product's after four); the CPO's pay stays a fixed UAH amount through March 2027, and from April it is the USD amount at the forecast average rate for April–September; the CPO's bonus is paid after its period, in April 2027 for October–December 2026 and in July 2027 for January–June 2027, at the same share of salary. (chat, 2026-12-08)
+- 2026-12-08 — FY2027 budget (Alex): a new Product Manager's bonus starts after a three-month probation (the Head of Product's after four); the CPO's pay stays a fixed UAH amount through March 2027, and from April it is the USD amount at the forecast average rate for April–September; the Head of Product's USD salary is converted once at the January rate and fixed in UAH for the year; the CPO's bonus is paid after its period, in April 2027 for October–December 2026 and in July 2027 for January–June 2027, at the same share of salary. (chat, 2026-12-08)
 - 2026-11-22 — Head of Product test text: the AI-permission line removed; «answers used only for evaluation» kept; no feedback promised to candidates; the follow-up meeting is with the CPO. (chat, 2026-11-22)
 - 2026-11-22 — Task 2 of the Head of Product test keeps the scale «кілька проєктів на місяць». (chat, 2026-11-22)
 - 2026-11-22 — Task 1 of the Head of Product test stays on Ukrainian customers; international GTM is checked at the meeting instead (question 5 in the [evaluation key](docs/hop-test-assignment/evaluation-key.md)). (chat, 2026-11-22)
