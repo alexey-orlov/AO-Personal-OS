@@ -1,0 +1,231 @@
+{
+  "schema": 1,
+  "generatedAt": "2026-12-08T13:02:45.761Z",
+  "runStamp": "20261208T1302",
+  "episodes": [
+    {
+      "videoId": "Bg-lonhuqQ8",
+      "videoTitle": "We built an AI basketball coach with Claude Code",
+      "videoUrl": "https://www.youtube.com/watch?v=Bg-lonhuqQ8",
+      "channelName": "How I AI",
+      "publishedDate": "2026-12-07",
+      "guests": [
+        "Bill (Hoopsalytics)",
+        "Mike (Hoopsalytics)"
+      ],
+      "summary": "Coaches Bill and Mike, who built the basketball stats platform Hoopsalytics, show how they layered AI onto years of play-by-play data to give youth and high school coaches a 'Moneyball'-style assistant. Their argument is that AI is valuable when it is fed rich, unstructured domain data and tuned with expert knowledge, not used out of the box. That tuning includes how to read the stats and even the coach's own teaching vocabulary. The host frames this as a template for any team or business, and her nine-year-old son demonstrates turning his game stats into a presentation for his coach.",
+      "insights": [
+        {
+          "headline": "Claude Code made a legacy PHP/MySQL product easy to extend",
+          "detail": "Hoopsalytics was originally hand-built on MySQL and PHP. Because that infrastructure already existed, Claude Code could read the codebase and learn the team's conventions. Bill can now 'vibe code' requests like 'add this statistic to this report' in plain language. The non-obvious point is that an older, established codebase is a strong use case for AI coding, not a weak one. Bill still describes it as a back-and-forth collaboration rather than full hands-off automation.",
+          "anchorQuote": "we've discovered that, you know, Cloud Code could really help us out",
+          "tSeconds": 206,
+          "link": "https://www.youtube.com/watch?v=Bg-lonhuqQ8&t=206"
+        },
+        {
+          "headline": "AI turns six hours of film study into a minutes-long scouting report",
+          "detail": "Scouting an opponent used to mean watching three games (three hours) and breaking them down (another three hours). Busy volunteer coaches with families rarely have that time. The platform tracks about 120 data points per box score plus full play-by-play. AI can synthesize this into a scouting report or practice plan on request, such as 'my best player is out, what's my next best rotation?' It also explains analytics many coaches don't understand, for example why a player with high net points-per-possession should be on the floor.",
+          "anchorQuote": "present a scouting report to a coach in minutes, whereas prior",
+          "tSeconds": 486,
+          "link": "https://www.youtube.com/watch?v=Bg-lonhuqQ8&t=486"
+        },
+        {
+          "headline": "Off-the-shelf models misread domain stats until experts correct them",
+          "detail": "Early on, the AI assumed a higher pace number meant faster play. In their metric, a higher number actually means slower play. The coaches therefore had to write explanations into their prompts for what each stat means and why it matters. They call this prompt layer their 'secret sauce.' It is the difference between a coach pasting a box score into a chatbot and getting analysis that reflects real basketball expertise.",
+          "anchorQuote": "initially it thought that uh a higher number was faster pace",
+          "tSeconds": 1018,
+          "link": "https://www.youtube.com/watch?v=Bg-lonhuqQ8&t=1018"
+        },
+        {
+          "headline": "Feeding AI the coach's own vocabulary makes feedback actually teachable",
+          "detail": "Mike teaches shooting through 'three Rs': room, rhythm, and range. He writes clip comments in that language, and the AI builds each player's shooting evaluation and practice plan around those same terms. This sits alongside standard labels like catch-and-shoot or step-back. Players therefore get feedback in the words they already hear at practice, not generic analytics. The host saw the payoff at home: her son's high shooting percentage came less from being a better shooter and more from being better at getting into range.",
+          "anchorQuote": "one of the things that I really emphasize with shooting is the three Rs",
+          "tSeconds": 635,
+          "link": "https://www.youtube.com/watch?v=Bg-lonhuqQ8&t=635"
+        },
+        {
+          "headline": "Model choice is cost-driven and judged by coaches' eyes, not formal evals",
+          "detail": "They started on Gemini and now use OpenRouter to swap models; at recording time they were on an OpenAI model. Their 'evals' are informal: Mike coaches a game, reads the AI summary, and checks whether it matches what he saw. Sometimes the summary surfaces something he missed. They deliberately avoid the most expensive frontier model because cheaper ones are 'just as good and faster' for this task. Bill's one structured test was having models predict a game's final score, tying the benchmark to real outcomes.",
+          "anchorQuote": "we use open router to test different models",
+          "tSeconds": 1066,
+          "link": "https://www.youtube.com/watch?v=Bg-lonhuqQ8&t=1066"
+        },
+        {
+          "headline": "A nine-year-old's best prompt idea: teammates learning from each other",
+          "detail": "Henry pastes his team's stats into Claude, saves the output as a PDF, and turns it into a Gamma presentation he prints for his coach. The most distinctive part came from him, not Claude: a section pairing players by what they can teach each other. An early version said 'shoot more like Henry,' which his mom steered toward peer-to-peer framing. Coach Bill said he'd steal the idea for his own practice. It illustrates a theme of the episode: AI output gets far more useful when a human reshapes it for a specific audience.",
+          "anchorQuote": "what they can learn from each other. So the original version",
+          "tSeconds": 1770,
+          "link": "https://www.youtube.com/watch?v=Bg-lonhuqQ8&t=1770"
+        }
+      ]
+    },
+    {
+      "videoId": "JPt21ArQ8Ec",
+      "videoTitle": "Robotics Hype vs. Reality | YC Paper Club",
+      "videoUrl": "https://www.youtube.com/watch?v=JPt21ArQ8Ec",
+      "channelName": "Y Combinator",
+      "publishedDate": "2026-12-07",
+      "guests": [
+        "Vincent",
+        "Hanming (Waddle Labs)",
+        "Josh (Tutor Intelligence)",
+        "Nolan (MIT, Pulkit Agrawal's lab)"
+      ],
+      "summary": "Four short research talks on how today's robotics is actually being built. Two talks show frontier LLM coding agents acting as robot controllers that explore, write and debug their own code, and then compile what they learn into fast programs or small policies. The other two show where real-world data and simulation still matter: Tutor Intelligence's 100-robot data factory and agent-built simulations, and MIT's humanoid soccer work on closing the sim-to-real gap. The shared view is that agents work best as orchestrators of conventional robotics tools, not as replacements for them.",
+      "insights": [
+        {
+          "headline": "Coding agents can learn robot tasks by exploring, with no demonstrations",
+          "detail": "The RAGs/Rex system drops an off-the-shelf coding agent into a new physical environment. It has only generic tools: camera and force readings, forward and inverse kinematics, and collision checks. There are no demos, no reward signal and no hand-built templates. The agent proposes its own experiments (push this, test how heavy that is), saves notes and verified skills to a persistent memory, and then writes and debugs task programs until they work. Once debugged, the agent is no longer needed to run them: opening an air fryer went from 72 minutes of step-by-step agent reasoning to an 18-second program. The approach reportedly scores about 78% on hard benchmarks, works across arms, dexterous hands, mobile robots and humanoids, and runs nearly as well on Gemini or DeepSeek as on top models.",
+          "anchorQuote": "is that we're going to try to depart from using imitation learning",
+          "tSeconds": 213,
+          "link": "https://www.youtube.com/watch?v=JPt21ArQ8Ec&t=213"
+        },
+        {
+          "headline": "Saved code skills don't save reasoning; replaying past experience works better",
+          "detail": "Waddle Labs expected a library of reusable Python skills to amortize reasoning, so an agent wouldn't have to solve the same problem twice. In practice simple skills saved almost nothing, because the agent could just rewrite that code quickly. Complex skills, meanwhile, rarely transferred correctly to new environments, and other teams building skills through self-play hit the same bloat. Waddle's alternative is to feed a raw rollout trace into a new agent's context window. Shown a trace where an agent discovered how to tilt and grab a cylinder sideways, a second agent applied that strategy to a variant of the task almost instantly. Their explanation is that raw context lets the agent decide at runtime what level to reuse, whether the high-level strategy or the low-level code. A skill locks that choice in ahead of time.",
+          "anchorQuote": "if your skill is simple, uh it did not really save much reasoning at all",
+          "tSeconds": 1361,
+          "link": "https://www.youtube.com/watch?v=JPt21ArQ8Ec&t=1361"
+        },
+        {
+          "headline": "Agents should orchestrate a trade-off between generality and speed",
+          "detail": "Waddle frames robotics as a curve running from slow, general LLMs to fast, specialized small policies or deterministic code, with agents moving work along that curve. Distilling downward already works: an agent ran real-world Lego self-play, then trained a faster ACT neural network on its own sped-up rollouts. The harder problem is escalating back up, because using the big model to watch every step makes the whole system as slow as the big model. Their fix is uncertainty estimation inside the small policy, using predictive coding plus Gaussian mixtures, so the policy can flag 'I'm out of distribution' and hand off to the large model. Their larger claim is that 'agentic robotics' isn't a separate field. Agents are simply a good coordinator over existing methods like VLAs and planning.",
+          "anchorQuote": "some kind of intrinsic um quantification of uncertainty",
+          "tSeconds": 1719,
+          "link": "https://www.youtube.com/watch?v=JPt21ArQ8Ec&t=1719"
+        },
+        {
+          "headline": "Tutor's data is 99.99% teleoperation, made workable by open-loop VR",
+          "detail": "Tutor Intelligence built Data Factory 1, 100 real robots in Boston, because it can't experiment on paying customers' factory floors. Teleoperators sit in places like Mexico and the Philippines, where video latency of 100 ms or more would normally ruin dexterous work. Tutor's insight was that most target tasks don't really need fast reactivity. So it recreates the scene in VR, operators execute the task open-loop using their own body sense, and the rollout usually still succeeds on the real robot. Tutor also normalizes demonstrations to be uniformly fast, so the model isn't confused by operators working at different speeds. Human graders score rollouts to train reward models. Egocentric human video is kept for building evaluations rather than training, which Tutor considers too low-quality a use of it.",
+          "anchorQuote": "the tasks we want our robots to do mostly aren't actually that closed loop",
+          "tSeconds": 2260,
+          "link": "https://www.youtube.com/watch?v=JPt21ArQ8Ec&t=2260"
+        },
+        {
+          "headline": "Agents can autonomously rebuild real scenes in simulation for RL",
+          "detail": "Tutor's TRACE pipeline has frontier models reconstruct a deployment site in simulation, then train a policy there with reinforcement learning and transfer it back to the robot. Agents go to surprising lengths: one Googled a toy bucket and found its exact dimensions even though parts of it weren't visible. Visual fidelity is now easy to get right. Physics parameters like friction and mass are harder, so the agents fit them from real robot telemetry. To stop the RL from technically finishing the job in an unwanted way ('reward hacking'), agents define discrete stages for the task, such as grasp, lift, place, settle and return home. The aim is to turn GPU spend at a customer site into fast, reliable behavior from limited data.",
+          "anchorQuote": "Uh agents do really funky things when you ask them to do real-world reconstruction.",
+          "tSeconds": 2538,
+          "link": "https://www.youtube.com/watch?v=JPt21ArQ8Ec&t=2538"
+        },
+        {
+          "headline": "Ten minutes of real data can fix the simulator for agile humanoids",
+          "detail": "MIT's humanoid soccer project found that RL readily discovers natural soccer behaviors in simulation without demonstrations, so the real bottleneck is transfer to hardware. Randomizing uncertain parameters makes policies too cautious, and adapting on the fly can't capture effects that were never modeled, like ball-detection errors that depend on the robot's motion. Instead they collected about 10 minutes of hardware data per model and learned corrections, called residuals, for both perception and whole-body actuation. A key snag was that sim and real states had to be aligned first: being millimeters off makes contact forces completely wrong. The residual then learns to fix state-estimation errors instead of real physics. They solved this by training foot-height estimators and modeling the G1's coupled ankle motors, which noticeably improved turning accuracy.",
+          "anchorQuote": "if you're just like millimeters off, the contact force totally wrong",
+          "tSeconds": 3304,
+          "link": "https://www.youtube.com/watch?v=JPt21ArQ8Ec&t=3304"
+        }
+      ]
+    },
+    {
+      "videoId": "7K5iguP0wC8",
+      "videoTitle": "Runway’s Bet on Live Video as Software",
+      "videoUrl": "https://www.youtube.com/watch?v=7K5iguP0wC8",
+      "channelName": "Every",
+      "publishedDate": "2026-12-07",
+      "guests": [
+        "Alejandro (Runway)"
+      ],
+      "summary": "Alejandro from Runway, who leads Runway Labs, argues that real-time generated video will become the next computing interface, displacing today's fixed, coded software and supplementing the chat box. He bases the bet on how fast generative film improved, from a pixelated 2019 short to fully generated narrative video. He then introduces Solaris, an 'interface world model' that renders interactive screens frame by frame in response to user actions, and shows Runway Labs prototypes. He admits the tech is early, costly and not production-ready.",
+      "insights": [
+        {
+          "headline": "Generative film closed its credibility gap in about six years",
+          "detail": "In 2019 Runway showed investors and Hollywood an inconsistent, low-fidelity AI short film and called it the future of film. Many people laughed, and the speaker now admits there was a big gap between the claim and the demo. By contrast, a Runway creative with no prior experience of the tools made a two-minute, fully generated narrative video in under two days, with no real characters or locations. That trajectory is the evidence behind his next bet: if video closed the gap this fast, video-as-interface could follow the same curve.",
+          "anchorQuote": "a creative in our team made in under two days",
+          "tSeconds": 167,
+          "link": "https://www.youtube.com/watch?v=7K5iguP0wC8&t=167"
+        },
+        {
+          "headline": "World models serve humans, robots, and a third use: interfaces",
+          "detail": "Runway treats video models as 'general world models' that learn how the world behaves and can simulate it. The obvious uses are media for people to watch and simulated experience for machines, which could become the 'brain layer of robotics' by letting robots learn the physical consequences of actions. The less obvious third use is generating the interface itself. The model would read your intention and continuously generate the experience around you, rather than you navigating software someone else pre-designed.",
+          "anchorQuote": "But there is a third possibility between these two",
+          "tSeconds": 543,
+          "link": "https://www.youtube.com/watch?v=7K5iguP0wC8&t=543"
+        },
+        {
+          "headline": "Solaris replaces coded software with interfaces generated frame by frame",
+          "detail": "Solaris is the first of what Runway calls 'interface world models.' Every click, drag or text input is fed back to the model to decide what the next frame shows, with no code. The speaker's key claim is that any image, even a JPEG from your camera roll, can become an interactive application, and that the app stays 'alive' as you use it. His examples: furnishing a room by moving objects and recoloring a couch, a storefront that becomes a dressing room, and a listing that becomes a walkthrough. He expects interface generation to improve on the same curve as image and video models: faster, more consistent and more controllable.",
+          "anchorQuote": "I want to introduce you to Solaris.",
+          "tSeconds": 569,
+          "link": "https://www.youtube.com/watch?v=7K5iguP0wC8&t=569"
+        },
+        {
+          "headline": "With video rendering, even resizing a window becomes a model input",
+          "detail": "Runway Labs, a design studio inside Runway, is prototyping what video-rendered computing feels like. Resizing a window is treated as an input, just like a click, so the model generates a new video for the available space instead of scaling or cropping. Other prototypes include 'visual thinking,' a real-time visual feed grounded in an AI agent's reasoning steps, and 'portals,' generated windows that show the content you are reading in another format. A demo called Continuum combines these into a sketch of an operating system powered by real-time video.",
+          "anchorQuote": "the model treats the window resized as a new input",
+          "tSeconds": 853,
+          "link": "https://www.youtube.com/watch?v=7K5iguP0wC8&t=853"
+        },
+        {
+          "headline": "Video models are small world models that improve with scale",
+          "detail": "Asked how video work feeds Runway's world-model focus, he says they are the same project. Runway has worked on world models for about three years and sees its video models as small world models. They already capture visual structure plus some physics and cause and effect, and scaling them with more and different data yields a fuller representation of how the world works. So the entertainment business and the simulation ambitions share one research path.",
+          "anchorQuote": "We consider our video models uh as small world model",
+          "tSeconds": 1190,
+          "link": "https://www.youtube.com/watch?v=7K5iguP0wC8&t=1190"
+        },
+        {
+          "headline": "It's expensive and not production-ready, but will follow the cars' path",
+          "detail": "He concedes that Solaris and the Labs prototypes are not ready for production and that compute cost is a real obstacle to universal deployment, for example across shopping brands. His view is that the field hasn't yet started optimizing models to cut costs. His analogy: we have just invented the car and are in the big, gas-guzzling era, and efficient, cheap hybrids will come. He also expects a hybrid world in which code-based software and generative UI remain useful alongside video-rendered interfaces.",
+          "anchorQuote": "we we invented a car, and we're still in the phase",
+          "tSeconds": 1497,
+          "link": "https://www.youtube.com/watch?v=7K5iguP0wC8&t=1497"
+        }
+      ]
+    },
+    {
+      "videoId": "k7bTg1mmwUA",
+      "videoTitle": "I Agentified my Entire Customer Feedback Loop",
+      "videoUrl": "https://www.youtube.com/watch?v=k7bTg1mmwUA",
+      "channelName": "Aakash Gupta",
+      "publishedDate": "2026-12-08",
+      "guests": [
+        "Avinash Zelenko (Atlassian)"
+      ],
+      "summary": "Atlassian PM Avinash Zelenko demos how he automated almost everything around customer conversations except the conversation itself. Two simple automation rules turn in-product feedback into booked calls and auto-shared insights. His throughline is that deterministic automation should handle the repeatable 'boring' work, with an agent dropped in only for fuzzy reasoning, so the PM can focus on presence, relationships and judgment. He also argues that trust, not capability, is what blocks enterprise AI adoption, and that the PM role now demands more judgment, not less.",
+      "insights": [
+        {
+          "headline": "Auto-replying to feedback with your calendar link fills your week with customers",
+          "detail": "When anyone outside Atlassian files feedback in a product feedback collector (a Jira project), an automation sends them a warm, human-sounding email from Avinash with an open link to his calendar. Customers expect feedback to vanish into an abyss, so a PM personally inviting them to talk is delightful. The result is about three or four self-scheduled calls a day with zero manual outreach, which he calls ROI-negative when done by hand. You control volume by how many hours you open on your calendar: widen it when you need input, narrow it when you're busy.",
+          "anchorQuote": "I'm basically sending them a follow-up email from me",
+          "tSeconds": 412,
+          "link": "https://www.youtube.com/watch?v=k7bTg1mmwUA&t=412"
+        },
+        {
+          "headline": "Wrap deterministic workflows around an agent that handles only fuzzy work",
+          "detail": "Loom auto-records every call and writes a private Confluence meeting-notes page. A second rule waits for the page, confirms it came from Loom, adds a delay so the call can finish, then hands it to a 'transcript insights reporter' agent with a structured prompt and an example output. The agent's response is passed as a variable into a Slack post to an open channel of 218+ people across departments. Atlassian's teamwork graph tags the relevant owners, so cross-functional threads and bug triage start the moment the call ends. A scheduled agent also summarizes feedback themes every two days, which kept six to eight teams in the 'Modernize' program aligned on customer sentiment.",
+          "anchorQuote": "the mixture between deterministic logic uh and then throwing in an agent",
+          "tSeconds": 997,
+          "link": "https://www.youtube.com/watch?v=k7bTg1mmwUA&t=997"
+        },
+        {
+          "headline": "A simple PM workflow spread to design, project management and HR",
+          "detail": "Because the flow is built from point-and-click automation rules in tools people already use, colleagues can copy a rule and adapt it. Designers adopted it to recruit research participants, project managers used it for internal processes, and HR used it to build a candidate-tracking pipeline. Avinash says it spread to more than 12 departments. His point is that if you strip out the title 'PM', the flow fits any process where a person needs to reach out to someone, gather feedback and collaborate on improving something. Keeping it deliberately unfancy is what made it scale.",
+          "anchorQuote": "That's where we got people from design doing this to recruit customers",
+          "tSeconds": 1702,
+          "link": "https://www.youtube.com/watch?v=k7bTg1mmwUA&t=1702"
+        },
+        {
+          "headline": "Trust, not capability, is the biggest blocker to enterprise AI adoption",
+          "detail": "Avinash argues that 'boring' solved problems from classic enterprise SaaS, especially permissions, will decide agent adoption. Picture a multi-person interaction where one person brings Claude and Cursor agents and another brings Rovo and Codex agents. Nobody can yet guarantee those agents won't leak an HR policy or someone's salary. His hypothesis is that large organizations won't adopt agents at scale until they trust the agent to do what it's supposed to do and can hold it accountable. Model capability, people's willingness and privacy matter less than that.",
+          "anchorQuote": "the single biggest inhibitor of adopting AI and agents at scale",
+          "tSeconds": 2093,
+          "link": "https://www.youtube.com/watch?v=k7bTg1mmwUA&t=2093"
+        },
+        {
+          "headline": "Enforce content hygiene when agents write, not by cleaning up afterward",
+          "detail": "Agents like Claude and Codex read company wikis over MCP and treat whatever they find as a source of truth. Stale, duplicated or orphaned docs therefore turn directly into bad recommendations. The old approach is to chase cleanup after the fact with labeling, staleness and deduplication agents. Atlassian's newer approach is 'space instructions', an agents.md-style file for each Confluence space. It is generated and kept up to date from the teamwork graph, and it covers the team, timelines, templates and decision protocols. Any agent writing into the space must follow it, so content stays uniform without nagging people to update pages.",
+          "anchorQuote": "So I actually call it frontloading content hygiene.",
+          "tSeconds": 2247,
+          "link": "https://www.youtube.com/watch?v=k7bTg1mmwUA&t=2247"
+        },
+        {
+          "headline": "AI raises the bar on PM judgment, and Atlassian now interviews for it",
+          "detail": "Building used to limit you to prioritizing a few things. Now you can build almost anything, so you have to choose among potentially infinite options, which takes a much deeper understanding of the customer problem. AI capability should also be part of the definition of done, for example asking how a feature is exposed to MCP and agents, rather than bolted on afterward. Atlassian is piloting an 'AI fluency' interview that tests judgment, curiosity and how candidates help others work better with AI. Live AI exercises turned into awkward one-shot prompting under pressure. Talking through how a candidate's approach has evolved has worked better.",
+          "anchorQuote": "I think PMs level of judgment and level of really really going deep",
+          "tSeconds": 2442,
+          "link": "https://www.youtube.com/watch?v=k7bTg1mmwUA&t=2442"
+        }
+      ]
+    }
+  ]
+}
