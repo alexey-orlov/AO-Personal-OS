@@ -143,6 +143,7 @@ context/areas/softserve/calls/jumpstart-pm/2026-12-03_082336_default_20261203081
 context/areas/softserve/calls/jumpstart-pm/2026-12-04_063145_sales-call_20261204060243703917F1.md
 context/areas/softserve/calls/jumpstart-pm/2026-12-04_080629_default_202612040716245625FF1B.md
 context/areas/softserve/calls/jumpstart-pm/2026-12-04_091706_sales-call_20261204085632643F58B4.md
+context/areas/softserve/calls/jumpstart-pm/2026-12-07_183257_sales-call_20261207160205B42135CA.md
 context/areas/softserve/calls/jumpstart-science/2026-10-19_201609_default_pasted-science-jumpstart-sync.md
 context/areas/softserve/calls/jumpstart-science/2026-10-20_default_pasted-science-program-design.md
 context/areas/softserve/calls/jumpstart-science/2026-10-21_140416_default_pasted-science-workflows-session.md
