@@ -2,7 +2,7 @@
 
 _status: live theme — founder communications, personal brand, new media vs. legacy PR, going direct_
 _slug: narrative-and-media-strategy_
-_updated: 2026-12-05 · 30 insights from 12 episodes_
+_updated: 2026-12-08 · 31 insights from 13 episodes_
 
 ## The throughline
 The media landscape has inverted: where legacy broadcast media demanded corporate polish and atomic soundbites, new media rewards sustained human conversations and strong personal identities. The unified playbook has four beats. (1) Lead with the person — audiences follow individuals (Elon, Palmer, Alex Karp) not logos, so deciding who carries the company's narrative publicly is a foundational strategic choice. (2) Go direct — own your channels (podcasts, newsletters, Substack, posts) rather than depending on legacy press to carry your message; this gives control over context and cadence. (3) Message before distribution — crystallize the desired outcome (hiring, fundraising, enterprise sales) and the audience it must move before chasing reach; distribution multiplies the message, good or bad. (4) Be interesting enough to be hated — neutral audiences mean invisibility; strategic controversy amplifies reach and builds distinct brand identity. (5) Attention is a capital asset — Anti Fund's thesis makes the economic argument explicit: cultural mindshare (the ability to drive taste and distribution) is a co-investment lever as tangible as cash, capable of accelerating category narratives and increasing startup expected value. Attention and capital are no longer separate inputs; the most powerful investors wield both. A third a16z voice sharpens the psychological corollary: the world 'can't be half and half' — prestige anxiety about legacy outlets is the residual drag that blocks full adoption, and the winning disposition is complete commitment to new formats paired with a bias for precedent-free production bets (a four-week virtual-production approved before anyone had done it before).
@@ -145,11 +145,16 @@ Thompson expects media to split into many one- to six-person outfits and a few b
 Roose found Claude Code bad at compiling his book's endnotes. The higher-quality the source, such as Bloomberg, the FT, or The Atlantic, the more likely it blocked crawlers, so agents fell back on random aggregators. He frames this as an information-commons problem. Thompson's answer is that AI companies should pay instead of scraping. The Atlantic blocks all crawlers while pursuing paid deals, including a micropayment partnership with Parallel, to fund human journalism.
 — Every · 2026-11-25 · guest: Nick Thompson (The Atlantic), Kevin Roose (Hard Fork) · [▶ 21:02](https://www.youtube.com/watch?v=jSceRLMu8Fg&t=1262) · `pi-jSceRLMu8Fg-06`
 
+### Run one big brand moment every month
+Monaco treats brand as a monthly series of big moments, some that happen naturally and some it creates. Natural ones included its February product launch with its Series A, its Series B announcement, and SaaStr. When nothing was coming up, it invented the Monaco Invitational, a poker tournament with a $100,000 prize, playing on Monaco's casino association. These moments compound rather than add up, so for example the San Francisco billboards work better because people have heard about the poker tournament. The process runs about 30 days ahead: give the five most creative people a prompt, meet 48 hours later, whiteboard five ideas and pick two or three. He argues a $15,000 banner plane is good ROI on top of a $100,000 sponsorship.
+— SaaStr AI · 2026-11-20 · guest: Sam Blond (Monaco) · [▶ 21:48](https://www.youtube.com/watch?v=zDU_nw2TNOU&t=1308) · `pi-zDU_nw2TNOU-06`
+
 ## Related themes
 - [Founders & fundraising](founders-and-fundraising.md) — founder personal brand + company-building playbooks
 - [Growth, GTM & pricing](growth-gtm-and-pricing.md) — distribution, GTM motions, and channel fit
 
 ## Source episodes
+- [SaaStr AI — I Was a VC at Founders Fund. Here's What Everyone Gets Wrong with Sam Blond, CEO of Monaco (2026-11-20)](../episodes/2026/2026-11-20--saastr--i-was-a-vc-at-founders-fund-here-s-what-everyone-g.md)
 - [Every — $4M in 4 Weeks: How This AI Alien Companion App Took Off (Best of the Pod) (2026-08-19)](../episodes/2026/2026-08-19--every--4m-in-4-weeks-ai-alien-companion-app-tolen.md)
 - [Every — WATCH MY WRITING PROCESS LIVE WITH CHATGPT FOR WORK (2026-07-30)](../episodes/2026/2026-07-30--every--watch-my-writing-process-live-with-chatgpt-for-work.md)
 - [Y Combinator — Opencode CEO: Blocked, 20X Growth in 6 Months, Building the Coding Agent for the World (2026-07-24)](../episodes/2026/2026-07-24--yc--opencode-ceo-blocked-20x-growth-in-6-months.md)

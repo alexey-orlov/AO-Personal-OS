@@ -2,7 +2,7 @@
 
 _status: live theme — AI agents doing go-to-market work: lead qualification, inbound chat, outbound, renewals, marketing ops, and headless CRM_
 _slug: agents-in-gtm-and-revenue-ops_
-_updated: 2026-12-04 · 46 insights from 21 episodes_
+_updated: 2026-12-08 · 48 insights from 23 episodes_
 
 ## The throughline
 _Synthesis, not evidence._ Across these cases (chiefly SaaStr's own agent stack), agents win on narrow, recurring GTM tasks — inbound qualification, outbound follow-up, renewals, newsletters, ad ops — at a fraction of human cost, and they work best when the CRM is exposed headlessly so one central agent can orchestrate; the limiting factor is the sales organisation's process quality, not demand.
@@ -215,12 +215,21 @@ The hosts demonstrate agent-to-agent workflows: they built a shared 'agent inbox
 The hosts describe a campaign where 10K and Muse built the account list, found contacts with enrichment tools, sent personalized outreach, answered follow‑ups, produced a deck, drafted the contract and drove signature — the human only approved the contract. The result was a solid five‑figure closed deal handled ~90% by agents, showing that for many non‑enterprise deals agents can run full sales workflows autonomously. This reframes parts of GTM as self‑serve/PLG on steroids: instant, data‑driven, and preferable to some buyers who want quick answers without calls.
 — SaaStr AI · 2026-12-02 · guest: — · [▶ 49:04](https://www.youtube.com/watch?v=SVcgq0OogmU&t=2944) · `pi-SVcgq0OogmU-04`
 
+### Doing work AI does better means you're behind competitors
+Blond lists the tasks where AI already beats humans. These include building and scoring the total addressable market (TAM), roughly 20,000-30,000 startups for Monaco, which AI can score by firmographics in a day or two. AI also enriches accounts, picks up signals like funding rounds or new hires, and runs automated outbound over email and LinkedIn. It handles pipeline maintenance too, creating and updating opportunities from call transcripts. His point is that AI is actually better at this, not just cheaper: the agent remembers which corporate card a prospect said they used, while the rep forgets. Every hour spent prospecting on LinkedIn or filtering lists has an opportunity cost.
+— SaaStr AI · 2026-11-20 · guest: Sam Blond (Monaco) · [▶ 11:06](https://www.youtube.com/watch?v=zDU_nw2TNOU&t=666) · `pi-zDU_nw2TNOU-04`
+
+### Outsourcing go-to-market to AI is a mistake; humans should move upstream
+Blond says founders are wrong to think they can plug in a tool like Monaco and go back to coding. Enterprise buyers still want to talk to a person about their business needs and implementation, not to an avatar. AI also can't come up with or carry out creative or operationally complex campaigns. The right use of AI is to free time for the highest-ROI work: his own days are 'wall to wall' customer calls, and Monaco deliberately puts an unusual amount of effort into standout campaigns.
+— SaaStr AI · 2026-11-20 · guest: Sam Blond (Monaco) · [▶ 19:09](https://www.youtube.com/watch?v=zDU_nw2TNOU&t=1149) · `pi-zDU_nw2TNOU-05`
+
 ## Related themes
 - [Growth, GTM & pricing](growth-gtm-and-pricing.md) — parent; split off 2026-10-25. Distribution, pricing, early-customer acquisition, open-weights economics
 - [Enterprise Sales Strategy & Playbook](enterprise-sales-playbook.md) — human-led enterprise sales execution
 - [Agent engineering & production infra](agent-engineering-patterns.md) — guardrails, headless surfaces and infra behind GTM agents
 
 ## Source episodes
+- [SaaStr AI — I Was a VC at Founders Fund. Here's What Everyone Gets Wrong with Sam Blond, CEO of Monaco (2026-11-20)](../episodes/2026/2026-11-20--saastr--i-was-a-vc-at-founders-fund-here-s-what-everyone-g.md)
 - [SaaStr AI — We Doubled Revenue with Agents. Here's Exactly How. (2026-09-18)](../episodes/2026/2026-09-18--saastr--we-doubled-revenue-with-agents-heres-exactly-how.md)
 - [SaaStr AI — CRO Confidential: 0 to $600M in Under 4 Years. The ElevenLabs GTM Playbook with Carles Reina (2026-09-09)](../episodes/2026/2026-09-09--saastr--cro-confidential-0-to-600m-elevenlabs-gtm-playbook.md)
 - [a16z — Kavak's Playbook for Rebuilding a Company Around AI (2026-08-10)](../episodes/2026/2026-08-10--a16z--kavaks-playbook-rebuilding-company-around-ai.md)

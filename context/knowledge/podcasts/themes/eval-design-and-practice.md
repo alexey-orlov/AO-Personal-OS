@@ -2,7 +2,7 @@
 
 _status: live theme — the concrete craft of building, scoring, and maintaining eval suites for agentic AI: dataset/prompt-set design, automated scoring, benchmark gaming, judge-rubric calibration, "evals as the new PRD"_
 _slug: eval-design-and-practice_
-_updated: 2026-12-05 · 31 insights (29 attributions — two insights double-cited) from 22 episodes_
+_updated: 2026-12-08 · 32 insights from 23 episodes_
 
 ## The throughline
 
@@ -156,10 +156,15 @@ Drawing on Hamel Husain's new book on evals, Mike splits agent failures into two
 Mike built a personal eval to decide which of the roughly 4,000 accounts he follows on Twitter to unfollow. After he had rated 459 and kept 97, the predictive model reported very high accuracy. Yet when he asked who it would cut, everyone it named was someone he'd keep. The fix was a 'confidence audit' that surfaces adversarial examples at the tails, where the model thinks a decision is a no-brainer. Overruling a confident prediction teaches the model far more about your preferences than labeling a 50/50 case. Mike flagged this as the first lesson to put in his pack.
 — Every · 2026-12-04 · guest: — · [▶ 32:52](https://www.youtube.com/watch?v=D7pWsEhsaFk&t=1972) · `pi-D7pWsEhsaFk-03`
 
+### Verifying open-ended research progress is a defining RSI problem
+Automated researchers need reliable signals that their work actually improves models. In pre-training this is relatively easy, because the field has hill-climbed a single metric for years: how well the model predicts held-out text, a measure of compression. That gives automated pre-training research a clear target. Downstream capabilities are much harder to measure. Mark notes that evals now have shorter and shorter shelf lives, so much of OpenAI's downstream work is creating harder benchmarks and automating that creation.
+— a16z · 2026-11-20 · guest: John Schulman (Thinking Machines Lab), Mark Chen (OpenAI) · [▶ 8:57](https://www.youtube.com/watch?v=h_aA1-R70E8&t=537) · `pi-h_aA1-R70E8-04`
+
 ## Related themes
 - [Agent engineering & production infra](agent-engineering-patterns.md) — parent theme; split off 2026-08-25. Production infra, guardrail/governance patterns, and the still-unresolved headless/infra/stair-step, multimodel-orchestration, and agentic-web-protocols clusters stay there.
 
 ## Source episodes
+- [a16z — OpenAI’s Cofounder & Research Chief Explain Self-Improving AI (2026-11-20)](../episodes/2026/2026-11-20--a16z--openai-s-cofounder-research-chief-explain-self-imp.md)
 - [How I AI — The AI factory playbook for engineering teams (2026-09-21)](../episodes/2026/2026-09-21--howiai--the-ai-factory-playbook-for-engineering-teams.md)
 - [a16z — Inside the Race to Measure Frontier Intelligence (2026-09-09)](../episodes/2026/2026-09-09--a16z--inside-the-race-to-measure-frontier-intelligence.md)
 - [Aakash Gupta — How to Build Effective Product Loops in Claude Code | Tyler Folkman | Chief AI Officer, JobNimbus (2026-09-04)](../episodes/2026/2026-09-04--aakash--how-to-build-effective-product-loops-in-claude-code.md)

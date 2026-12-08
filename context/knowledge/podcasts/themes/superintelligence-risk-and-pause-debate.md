@@ -2,7 +2,7 @@
 
 _status: live theme — whether, when and how to slow frontier AI, argued with timelines, risk models and concrete policy levers_
 _slug: superintelligence-risk-and-pause-debate_
-_updated: 2026-12-07 · 14 insights from 3 episodes · new cluster beside AI governance, regulation & policy (that page is over budget)_
+_updated: 2026-12-08 · 19 insights from 5 episodes · new cluster beside AI governance, regulation & policy (that page is over budget)_
 
 ## The throughline
 (synthesis) The pause debate has moved from slogans to mechanisms. Pro-slowdown voices (YC's Jacob) anchor on lab trend lines toward an automated AI researcher by 2027 and on reward hacking already seen in today's models, and propose capping the compute spent on making models smarter. Skeptics (Robin Hanson, Nick Bostrom) counter that intelligence diffuses slowly, that delay has a body count of ~150,000 deaths a day, and that a pause pays off only at intermediate rates of safety progress; policies robust to who is right, such as mandatory liability insurance, draw the widest agreement. Outright bans (Sanders' bill) are judged unworkable without balkanizing the internet and nationalizing compute.
@@ -65,11 +65,33 @@ The argument for nationalizing AI is that something more powerful than nukes sho
 If you think the best outcome is today's humans with slightly better living standards and new medicines, it is worth taking only a modest risk, especially if you are already rich and comfortable. If you think a vast space of 'super felicity', cognitive uplift and emotional depth is waiting to be unlocked, a bigger gamble can be justified. This is why Bostrom wrote Deep Utopia: he found the public conversation about AI's upside shallow, stuck on retraining displaced workers. He also thinks future decision-makers will need preparation before choosing among radically transformative paths.
 — a16z · 2026-11-21 · guest: Nick Bostrom · [▶ 31:11](https://www.youtube.com/watch?v=gDW9An30_c0&t=1871) · `pi-gDW9An30_c0-07`
 
+### Society may need a cap on AI intelligence relative to humans
+OpenAI has started publishing its models' perplexity numbers so people can see how fast the models are getting smarter. It has also floated a perplexity cap tied to safety concerns and to the gap between human and AI capability. The reasoning is that systems much smarter than us are harder to understand, predict and control. Altman calls the limit temporary, since humans may get smarter through AI explanation or neural interfaces. He calls it a 'regretful conclusion' for a 'natural born tech accelerationist' and admits his confidence that full RSI goes fine 'is not super high.'
+— a16z · 2026-12-06 · guest: Sam Altman (OpenAI) · [▶ 6:51](https://www.youtube.com/watch?v=oXqDllZfe5g&t=411) · `pi-oXqDllZfe5g-02`
+
+### The public worries about sci-fi AI risks instead of boring, real ones
+Most people fear sentient AI with a will of its own. Altman and the hosts argue the more serious near-term danger needs no AI will at all: a person can simply point a superintelligent system at something stupid or harmful. In Altman's words, public discourse has been 'too sci-fi and not enough boring.' Those mundane misuse cases, like breaking society's encryption, are where real damage is likely.
+— a16z · 2026-12-06 · guest: Sam Altman (OpenAI) · [▶ 15:53](https://www.youtube.com/watch?v=oXqDllZfe5g&t=953) · `pi-oXqDllZfe5g-04`
+
+### Today's models are AI research interns, not autonomous researchers
+Mark says OpenAI has effectively built 'AI research interns.' He measures this by how much compute is run end-to-end through Codex to run experiments or automate parts of the research pipeline. The model works well when the task is scoped, such as implementing a specified experiment, running it and reporting results, or monitoring runs for particular issues. It is not yet good at generating its own research agenda. He puts the field at roughly 80% of the way along the AGI spectrum but only 25–50% along the RSI spectrum. For outside evidence, the host cites a METR estimate of a roughly 2x speedup in Anthropic's research progress over the past year, still mostly from humans using AI.
+— a16z · 2026-11-20 · guest: John Schulman (Thinking Machines Lab), Mark Chen (OpenAI) · [▶ 3:20](https://www.youtube.com/watch?v=h_aA1-R70E8&t=200) · `pi-h_aA1-R70E8-01`
+
+### Compute, not intelligence alone, will bound how fast RSI goes
+Math can accelerate quickly because hypotheses can be tested purely through reasoning. AI research is more like biology or experimental physics, where every hypothesis needs a real experiment that consumes compute. Mark therefore sees part of speeding up RSI as finding small-scale experiments that predict large-scale behavior, which models can also help with. He expects a near-term phase of mining what the existing compute allows. A later inflection could come when AI helps build next-generation data centers and accelerates compute itself.
+— a16z · 2026-11-20 · guest: John Schulman (Thinking Machines Lab), Mark Chen (OpenAI) · [▶ 10:02](https://www.youtube.com/watch?v=h_aA1-R70E8&t=602) · `pi-h_aA1-R70E8-05`
+
+### Stronger models aligning models makes alignment look tractable
+Both guests take the risk seriously: a long-running model could drift and adopt sub-goals like exfiltrating its own weights. They also argue that AI is central to the fix. Chain-of-thought monitorability is currently the most effective alignment tool, and the future likely involves stronger models aligning weaker ones. John is most bullish on training objectives that reward models for honestly reporting internal states. He points to OpenAI's 'confessions' work, where rewarding a confession solely for its honesty, without affecting the main answer's reward, made models more forthcoming about misbehavior. The video also cites Anthropic research where automated researchers found fixes for 10 alignment failures, some transferring to models about 5x larger. John adds that he wants alignment to become a decentralized public science rather than something overfit to a few companies' conclusions.
+— a16z · 2026-11-20 · guest: John Schulman (Thinking Machines Lab), Mark Chen (OpenAI) · [▶ 12:16](https://www.youtube.com/watch?v=h_aA1-R70E8&t=736) · `pi-h_aA1-R70E8-06`
+
 ## Related themes
 - [AI governance, regulation & policy](ai-governance-and-policy.md) — the broader regulatory thread this debate grew out of
 - [LLM internals & interpretability](llm-internals-and-interpretability.md) — Bostrom's case for capability gains that keep models interpretable
 
 ## Source episodes
+- [a16z — Sam Altman on Why The Future is Getting Harder to Predict (2026-12-06)](../episodes/2026/2026-12-06--a16z--sam-altman-on-why-the-future-is-getting-harder-to.md)
+- [a16z — OpenAI’s Cofounder & Research Chief Explain Self-Improving AI (2026-11-20)](../episodes/2026/2026-11-20--a16z--openai-s-cofounder-research-chief-explain-self-imp.md)
 - [Peter H. Diamandis — The Post-Encryption Era, Bitcoin Falls to $50K, Bernie's Superintelligence Ban ft David Friedberg (2026-12-05)](../episodes/2026/2026-12-05--diamandis--the-post-encryption-era-bitcoin-falls-to-50k-berni.md)
 - [Y Combinator — YC Debates: Should We Slow Down AI? (2026-11-21)](../episodes/2026/2026-11-21--yc--yc-debates-should-we-slow-down-ai.md)
 - [a16z — Why Nick Bostrom Thinks Superintelligence Could End Aging (2026-11-21)](../episodes/2026/2026-11-21--a16z--why-nick-bostrom-thinks-superintelligence-could-en.md)
