@@ -7,7 +7,7 @@ _updated: 2026-12-08_
 
 - **Why:** Alex's US move ([relocation](../relocation/README.md)). He goes part-time at GigaCloud in Q3'FY2026 and to ad-hoc consulting after that ("like Misha Sakun"); the proposal redistributes the product function's work around that. (chat, 2026-10-16)
 - **Fiscal years:** FY2026 = April 2026 – March 2027 (the department budget runs April → March), so Q3'FY2026 = Oct–Dec 2026. **FY2027 = January – December 2027**: from 2027 the fiscal year follows the calendar, so FY2027's January–March overlap the FY2026 budget's last quarter. (chat, 2026-12-08)
-- **FY2027 budget (draft, 2026-12-08), on Alex's assumptions:** the CPO stays in the budget for six months (January–June 2027) at reduced pay; the Head of Product is budgeted from January 2027, with a bonus only after a four-month probation; one more Product Manager vacancy from July 2027 (likely the plan's Presales transfer, inferred). Headcount goes from 5 in FY2026 to 6 in every month of FY2027 (the new PM joins as the CPO leaves the budget), so headcount-driven team costs (training and conferences, team activities) grow ×1.2. The file, `~/Downloads/Products department FY2027 budget.xlsx` on KN7X2Y65NX, has the company's department template, an assumptions sheet and the FY2026 sheet from «Олексій фінал.xlsx»; never committed (payroll by name). (chat, 2026-12-08)
+- **FY2027 budget (draft, 2026-12-08), on Alex's assumptions:** the CPO stays in the budget for six months (January–June 2027) at reduced pay; the Head of Product is budgeted from January 2027, with a bonus only after a four-month probation; one more Product Manager vacancy from July 2027 (likely the plan's Presales transfer, inferred), with a bonus after a three-month probation. Headcount goes from 5 in FY2026 to 6 in every month of FY2027 (the new PM joins as the CPO leaves the budget), so headcount-driven team costs (training and conferences, team activities) grow ×1.2. The file, `~/Downloads/Products department FY2027 budget.xlsx` on KN7X2Y65NX, has the company's department template, an assumptions sheet and the FY2026 sheet from «Олексій фінал.xlsx»; never committed (payroll by name). (chat, 2026-12-08)
 - **Plan, Q3'FY2026 → later** (chat, 2026-10-16):
   - Alex — part-time, focused on four projects + helping Edik → later ad-hoc consults.
   - **Fork into Q4'FY2026** (Alex's Miro picture, 2026-10-20): no replacement found → Alex stays part-time CPO; Product Operations moved into Operations / a Head of Product found → Alex becomes **Advisor** (product strategy, automation architecture). Advisor is the same role as the plan's ad-hoc consults and the TO BE «Advisor?» for Product Strategy (the deck now says Advisor in all three places).
@@ -48,6 +48,7 @@ _updated: 2026-12-08_
 
 ## Decisions
 
+- 2026-12-08 — FY2027 budget (Alex): a new Product Manager's bonus starts after a three-month probation (the Head of Product's after four); the CPO's bonus is paid after its period, in April 2027 for October–December 2026 and in July 2027 for January–June 2027, at the same share of salary. (chat, 2026-12-08)
 - 2026-11-22 — Head of Product test text: the AI-permission line removed; «answers used only for evaluation» kept; no feedback promised to candidates; the follow-up meeting is with the CPO. (chat, 2026-11-22)
 - 2026-11-22 — Task 2 of the Head of Product test keeps the scale «кілька проєктів на місяць». (chat, 2026-11-22)
 - 2026-11-22 — Task 1 of the Head of Product test stays on Ukrainian customers; international GTM is checked at the meeting instead (question 5 in the [evaluation key](docs/hop-test-assignment/evaluation-key.md)). (chat, 2026-11-22)
@@ -57,7 +58,7 @@ _updated: 2026-12-08_
 ## Open loops
 
 - Mine — the seven next steps above.
-- Mine — FY2027 budget: the new Product Manager's salary is a placeholder to confirm, and the 2027 USD/UAH rate comes from the draft 2027 State Budget (average 47.1, year-end 48.3) until Finance issues its 2027 rate table. (chat, 2026-12-08)
+- Mine — FY2027 budget: the 2027 USD/UAH rate comes from the draft 2027 State Budget (average 47.1, year-end 48.3) until Finance issues its 2027 rate table. (chat, 2026-12-08)
 - Head of Product hiring loops (test decisions, the JD vs TO BE product-operations tension) → [head-of-product-hiring](head-of-product-hiring.md#open-loops).
 - Theirs (Alex) — owner, scope and CPO / team role for «Синергія з Київстар» (TBD on the projects slide). (chat, 2026-10-20)
 - Mine — questions on the deck v1 for Alex: the two near-identical «Координація команди» stickies (merged), «Product Lead + перегляд» read as a review of terms, the duplicated description of the two long-term COO projects, the Gantt's November start and April 2027 annual refresh (not on the board), what the 65 / 20 / 15 % measure, Country Director named on the projects slide but owning nothing on the Gantt. (chat, 2026-10-16)
