@@ -40,7 +40,7 @@ _tracker: [California Jumpstart Outreach](https://claude.ai/artifact/5spjsfxGjGh
 
 Mine:
 - Once marketing posts the three films on SoftServe's corporate YouTube channel, re-point the one-pager's short links there in Short.io (script-protocol-steps, test-app-and-robot, surgeon-app-map; today unlisted copies on Alex's channel); the PDF stays as is (chat, 2026-12-07).
-- At the catch-up with Denay, moved to Tue 2026-12-08 (Alex, 2026-12-07): send her the message for Wiz (final 2026-12-01), the reviewed deck (2026-12-03, with the three use-case videos; small copies in OneDrive `Accounts/Horizon Surgical Systems/Videos/`) and the one-pager (2026-12-04) for her OK on the focus areas.
+- Denay's OK at the catch-up on Tue 2026-12-08 (Alex, 2026-12-07) on what went to her by 2026-12-07: the message for Wiz (final 2026-12-01), the reviewed deck (2026-12-03, with the three use-case videos; small copies in OneDrive `Accounts/Horizon Surgical Systems/Videos/`) and the one-pager (2026-12-04) for her OK on the focus areas.
 - Walk through the [FDA talking points](https://claude.ai/artifact/CwNjhK1nEcZEQoQMJjYBD3) (Claude Doc, 2026-11-30: the one-line answer, seven angles, nine likely questions, the session's flow, what not to say, the ask) before the session with Wiz.
 - Take the Brain Corp intro through Denay (Matternet and Terra Firma: → jumpstart-science).
 - Carry Olena's 12-01 facts (informal Cursor use, AI governance still being built, Anthropic coming) and the 12-03 review's deciding questions into the talking points.

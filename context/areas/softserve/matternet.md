@@ -38,7 +38,7 @@ _tracker: [California Jumpstart Outreach](https://claude.ai/artifact/5spjsfxGjGh
 
 Mine:
 - Once marketing posts the three films on SoftServe's corporate YouTube channel, re-point the one-pager's short links there in Short.io (autopilot-carryover, sim-tests-per-change, field-fault-sim-test; today unlisted copies on Alex's channel); the PDF stays as is (chat, 2026-12-07).
-- Send Denay the deck, the one-pager and the forward note for her OK, at the catch-up moved to Tue 2026-12-08 (Alex, 2026-12-07).
+- Denay's OK at the catch-up on Tue 2026-12-08 on the deck, the one-pager and the forward note, all sent to her by 2026-12-07 (Alex, 2026-12-07).
 - Ask Denay what SoftServe delivered before and why it ended.
 
 Theirs:
