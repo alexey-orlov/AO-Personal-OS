@@ -76,6 +76,15 @@
       "port": 8797
     },
     {
+      "name": "physical-ai-site",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-lc",
+        "exec python3 \"$HOME/Documents/GitHub/Physical-AI-Site/tools/serve.py\" 8799 \"$HOME/Documents/GitHub/Physical-AI-Site/site\""
+      ],
+      "port": 8799
+    },
+    {
       "name": "trainer-app-harness",
       "runtimeExecutable": "bash",
       "runtimeArgs": [
