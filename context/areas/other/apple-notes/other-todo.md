@@ -1,8 +1,8 @@
 ---
 note: "Other  Todo"
 area: other
-snapshot: 2026-12-07 22:11
-chars: 1375
+snapshot: 2026-12-08 22:00
+chars: 2025
 scope: above relevance marker
 ---
 Other  Todo
@@ -17,6 +17,26 @@ Matternet
 Koh Young America
 Brain Corp
 Terra Forma
+Rob Duckworth
+Moss & Associates - construction, Oracle / AIDP Q&A кейси
+SHI / Teoco
+General-Pacific
+L’Oreal
+Chris Chandler
+Granit Construction - construction, Oracle  / AIDP Q&A кейси
+Mykola Shvachka
+AES - Oracle, field service / Oracle project management Primavera / AIDP Q&A кейси
+NextEnergy - Oracle, field service / Oracle project management Primavera / AIDP Q&A кейси
+Olha Bilik
+Allied Universal - Oracle, field service / AIDP Q&A кейси
+Enoch
+Abbott NA (Tony Ge)  - Oracle AIDP Q&A кейси
+GE HealthCare NA (Tony Ge)
+William
+Johnson controls (Tony Ge) - Oracle AIDP Q&A кейси
+Leonid 
+Siemens Energy - Project management, field service, AIDP Q&A
+
 Ecobee / Generac: deck
 QNX - tailored message
 Maximo Robotics: исправленные слайды + видео
@@ -30,6 +50,7 @@ Hexagon Mining
 Loreal
 Портал по Jumpstart
 Meeting with the team - hold until Tuesday (after meetings with Maximo and Also)
+
 
 
 https://softserveinc-my.sharepoint.com/:v:/p/olekorlov/IQA5JOoRVJlOQ4bca3l-1vh5ATjPPjG7h9DNaxVYoIdil0k?e=tCjz4e
