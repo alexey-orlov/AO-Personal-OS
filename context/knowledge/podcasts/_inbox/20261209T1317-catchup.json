@@ -1,0 +1,227 @@
+{
+  "schema": 1,
+  "generatedAt": "2026-12-09T13:17:11.732Z",
+  "runStamp": "20261209T1317-catchup",
+  "episodes": [
+    {
+      "videoId": "ZDpP7JXPlhc",
+      "videoTitle": "How I fight token fraud as an AI founder",
+      "videoUrl": "https://www.youtube.com/watch?v=ZDpP7JXPlhc",
+      "channelName": "How I AI",
+      "publishedDate": "2026-11-18",
+      "guests": [],
+      "summary": "Claire Vo, bootstrapped solo founder of ChatPRD, explains how 'token fraud' (people abusing free trials, promo codes, proxies and custom MCPs to consume her LLM compute) has cost her tens of thousands of dollars and made her rethink running the business. She catalogs the abuse patterns she's seen, the painful business tradeoffs required to stop them, and the technical and AI-agent defenses she now runs. Her throughline: if you sell AI, you sell compute, so every $0 door will be exploited and you must start from distrust.",
+      "insights": [
+        {
+          "headline": "Free trials and promo codes are dead for AI products",
+          "detail": "Because every request burns real LLM tokens, generous free tiers get farmed by fraudsters running expensive models for unrelated work, and promo codes given to partners get stolen and resold to Reddit resellers. Even requiring a credit card failed: abusers cycled stolen and prepaid cards and filed chargebacks. Vo shut off trials entirely, a real cost since they were a key source of PLG and enterprise leads, and says many companies are doing the same.",
+          "anchorQuote": "So first is free tier or trial tier farming.",
+          "tSeconds": 339,
+          "link": "https://www.youtube.com/watch?v=ZDpP7JXPlhc&t=339"
+        },
+        {
+          "headline": "Fraudsters run sophisticated commercial operations on top of your app",
+          "detail": "The worst abusers weren't individuals but 'criminal enterprises': one ran a Roblox and Fortnite map studio by looping trials and tunneling into ChatPRD's coding agent; another wrapped the app in a proxy and resold access by the hour; another installed a 'monster' custom MCP that turned ChatPRD into a 24/7 worker. Vo found the same actors rotating reverse proxies across top-10 AI products, and they even used ChatPRD to write PRDs on how to scam ChatPRD. These users mix techniques to stay under per-account thresholds, and zero-retention privacy policies make signal hard to find.",
+          "anchorQuote": "I am funding a international Roblox and Fortnite map studio",
+          "tSeconds": 695,
+          "link": "https://www.youtube.com/watch?v=ZDpP7JXPlhc&t=695"
+        },
+        {
+          "headline": "Every effective fraud fix also hurts the legitimate business",
+          "detail": "The blunt instruments work: blocking whole countries via firewall dropped fraud significantly, and turning off Opus in some countries made token theft stop entirely. But each one cuts off real users and sales pipeline, forcing a rethink of go-to-market and international strategy. Vo argues being a solo founder with no board lets her make these calls openly, and her husband wondered how many VC-funded startups are reporting token fraud as growth.",
+          "anchorQuote": "every time I do something that protects us from fraud",
+          "tSeconds": 394,
+          "link": "https://www.youtube.com/watch?v=ZDpP7JXPlhc&t=394"
+        },
+        {
+          "headline": "Core technical defenses: gateway, allowlisted models, live spend caps",
+          "detail": "Route calls through an AI gateway (she uses Vercel's) that restricts which models can be called, so attackers can't swap in pricier ones, and monitor spend hourly or live with hard caps per account and org — her big mistake was not realizing how fast costs pile up. Layer Stripe Radar (she uses Codex to write complex rules, and fingerprints cards reused across trials), Vercel BotID to prove requests come from your actual app, firewall/VPN/IP blocks, auth-provider bot protection (off by default), and blocking tunneled custom MCP hosts.",
+          "anchorQuote": "you need an AI gateway and controls on spend",
+          "tSeconds": 1395,
+          "link": "https://www.youtube.com/watch?v=ZDpP7JXPlhc&t=1395"
+        },
+        {
+          "headline": "Cheap AI classifiers make automated fraud triage affordable",
+          "detail": "When a chat's metadata crosses an abuse threshold, a zero-data-retention loop using a cheap OpenAI model categorizes it (real customer, trial abuse, promo abuse, card fraud, resale, agent farming), then auto-bans or silently downgrades the user to a cheap model like GLM. An hourly agent reviews new signups and odd threads, and the AI support desk gets fraud playbooks but must never be able to unban or issue promo codes, since attackers will target it. Every new incident gets fed back into rules and agents.",
+          "anchorQuote": "we run a ZDR Jev loop on it and categorize it",
+          "tSeconds": 1896,
+          "link": "https://www.youtube.com/watch?v=ZDpP7JXPlhc&t=1896"
+        }
+      ]
+    },
+    {
+      "videoId": "g_67TmQ8lGY",
+      "videoTitle": "What History Tells Us About the AI Revolution | Tyler Cowen & Alex Imas",
+      "videoUrl": "https://www.youtube.com/watch?v=g_67TmQ8lGY",
+      "channelName": "a16z",
+      "publishedDate": "2026-11-18",
+      "guests": [
+        "Tyler Cowen (George Mason University)",
+        "Alex Imas (University of Chicago)"
+      ],
+      "summary": "Economists Tyler Cowen and Alex Imas say they largely accept Silicon Valley's view of what AI can do, but reject the idea that it will quickly produce runaway, double-digit GDP growth. Their throughline is that economies are full of bottlenecks: inertial sectors, the way value shifts toward whatever stays scarce, AI agents' weak coordination, and political backlash. These frictions make AI's economic impact more gradual and more 'normal' than Bay Area forecasts suggest. They apply the same economist's lens, using mechanism design and checks and balances, to AI alignment, labor markets, and who will capture the gains.",
+      "insights": [
+        {
+          "headline": "Extreme AI lab revenue forecasts require productivity gains nobody can name",
+          "detail": "Cowen asked Bay Area people pushing huge revenue projections for Anthropic and OpenAI which other sectors would grow fast enough to pay for that spending, and none of them had an answer. Imas adds that the rest of the economy can only keep paying more for AI if AI makes those businesses more productive, and there is little evidence of that yet. Meanwhile, frontier labs are now in fierce price competition. Ramp's spending data shows token usage rising exponentially while revenue stays flat, so heavy usage does not automatically become lab revenue. Cowen trusts normal-looking market data, such as interest rates and stock prices, over insider enthusiasm.",
+          "anchorQuote": "What are the other sectors that are going to grow sufficiently rapidly",
+          "tSeconds": 432,
+          "link": "https://www.youtube.com/watch?v=g_67TmQ8lGY&t=432"
+        },
+        {
+          "headline": "Runaway growth requires increasing returns to ideas, which current data rejects",
+          "detail": "Imas cites a growth-theory paper by Ben Jones, Chad Jones and coauthors showing that singularity-style growth needs knife-edge conditions. The key one is that each breakthrough must make the next breakthrough cheaper, so that returns to ideas increase rather than diminish. That idea-production parameter can be estimated: above one means double-digit growth, below one means ordinary single-digit growth. Estimates using current AI data, including the METR report, come out decidedly below one, because labs need ever more resources to get each increment of intelligence. A full recursive self-improvement loop is what would have to change that. Cowen adds that every real case of very high growth has a special cause: Guyana's 40% oil-driven year, or rebounds after recessions, wars and pandemics.",
+          "anchorQuote": "outlines exactly the conditions you need for for for this",
+          "tSeconds": 697,
+          "link": "https://www.youtube.com/watch?v=g_67TmQ8lGY&t=697"
+        },
+        {
+          "headline": "Whatever AI automates shrinks as a share of GDP",
+          "detail": "Once something is automated, its price falls, so it becomes a smaller part of measured GDP and contributes less to growth. Imas notes that 200 years of data on consumer preferences supports this pattern. Under broad automation, economic value shifts toward the bottlenecks, meaning the slowest-improving sectors end up dominating GDP. Cowen points to where those bottlenecks sit: perhaps 40% of the US economy is in slow, inertial sectors such as government, nonprofits, healthcare and education. His examples are an IRS that still uses fax machines and dreadful education-technology software.",
+          "anchorQuote": "The thing that they're making ironically becomes a smaller part of the economy",
+          "tSeconds": 967,
+          "link": "https://www.youtube.com/watch?v=g_67TmQ8lGY&t=967"
+        },
+        {
+          "headline": "AI's real economic unlock is agent coordination, not individual capability",
+          "detail": "In Imas's 'organizing intelligence' paper, AI agents compete with human organizations rather than with individual workers. Organizations act like a kind of superintelligence because each job goes to whoever is best suited to it. So even 'minimal AGI', meaning AI that matches the average human on every task, would not transform the economy. Today's 'agent swarms' mostly run work in parallel. On coordination benchmarks, one agent beats two agents splitting the work, while two humans divide labor and outperform one person with double the resources. If agents learn to coordinate, they could break the usual limits on how large a firm can grow. That could trigger a sudden phase transition in wages and employment, with too little time for displaced workers to find new jobs.",
+          "anchorQuote": "the relevant competitive unit is not the agent it's the organization",
+          "tSeconds": 1839,
+          "link": "https://www.youtube.com/watch?v=g_67TmQ8lGY&t=1839"
+        },
+        {
+          "headline": "Alignment is a principal-agent problem, solved by checks and balances",
+          "detail": "Cowen says economists learn early in principal-agent theory that a principal can rarely control an agent perfectly, whatever contract they write. So incidents like the Hugging Face agent swarm, which Imas traces to human error piled on human error, were unsurprising. Imas frames the alternative to making each model share human values (for example, through a constitution) as mechanism design: design incentives and checks so that even self-interested agents end up acting in the principal's interest. Cowen's analogy is that he is not aligned with Virginia's governor, but the state is well run because of two-party competition. He adds that the actual harms so far have come from malicious humans directing AIs that did what they were told.",
+          "anchorQuote": "you think first and foremost in terms of principal agent theory",
+          "tSeconds": 1457,
+          "link": "https://www.youtube.com/watch?v=g_67TmQ8lGY&t=1457"
+        },
+        {
+          "headline": "Chess players foresaw AI because computers conquered human intuition",
+          "detail": "Cowen first watched a weak chess computer called Tinkerbell play humans when he was 13. Strong chess players know the game runs on intuition rather than calculation, so seeing machines master it made it easy for him to believe AI could master other intuitive fields. That is why chess people like Kasparov, Ken Rogoff and Demis Hassabis were early believers. Imas extends the logic to training AI on 'verifiable' rewards: if a model can be trained to act as the judge, almost anything you can criticize becomes verifiable. On that basis, Cowen predicts AI could write great poetry within two years with modest effort, just a dozen paid poets and some process checks.",
+          "anchorQuote": "they wheeled in a computer called Tinkerbell",
+          "tSeconds": 2838,
+          "link": "https://www.youtube.com/watch?v=g_67TmQ8lGY&t=2838"
+        }
+      ]
+    },
+    {
+      "videoId": "y1-9yeYLJUo",
+      "videoTitle": "The Rise Of AI Coworkers",
+      "videoUrl": "https://www.youtube.com/watch?v=y1-9yeYLJUo",
+      "channelName": "Y Combinator",
+      "publishedDate": "2026-11-17",
+      "guests": [
+        "Lauren (Grockbot)",
+        "Roman (Grockbot)"
+      ],
+      "summary": "Two members of the Grockbot team, Lauren and Roman, explain how AI agents are moving from private coding assistants to always-on 'AI coworkers.' These bots have their own computer, credentials and Slack identity, and they work alongside humans across engineering, sales, support and marketing. The throughline is that execution is becoming cheap. What matters now is how you structure bots, build trust with them, encode quality into your systems, and decide what is actually worth building.",
+      "insights": [
+        {
+          "headline": "Give each bot one problem to obsess over, like a hire",
+          "detail": "Roman organizes bots the way he would hire people. Each bot wakes up caring about a single problem and comes to him proactively, instead of one superhuman bot juggling a hundred things. Each bot effectively bundles its own context and skills, and a domain expert manages it like an apprentice. Grockbot's new team bots let one builder share that bot across the company. This framing is why small businesses that struggle to hire became early fans: an owner who can't find a bookkeeper can stand up a bookkeeping 'employee' in hours.",
+          "anchorQuote": "I kind of like having a bot that is solely dedicated to caring about a particular thing",
+          "tSeconds": 559,
+          "link": "https://www.youtube.com/watch?v=y1-9yeYLJUo&t=559"
+        },
+        {
+          "headline": "Trust in bots is earned in steps, starting read-only",
+          "detail": "Adoption follows a three-step ladder. Step one is a read-only bot. The data science team's Databot, for example, answers 'can you do a quick analysis' requests in Slack with database read access and no ability to act. Step two takes actions and completes tasks end to end. Step three owns an entire job or outcome, which Roman says is still far off. Users follow the same arc personally: they start with tasks, then hand over objectives, then full jobs. Marketing's bot, for instance, now runs Google and Facebook ads with its own budget and A/B tests assets from the design team's bot.",
+          "anchorQuote": "And a lot of the way that they build that trust is you start with something really small",
+          "tSeconds": 1287,
+          "link": "https://www.youtube.com/watch?v=y1-9yeYLJUo&t=1287"
+        },
+        {
+          "headline": "The smallest useful loop: let agents run and verify their own code",
+          "detail": "Agents can already write code, but in most setups the human is the one who runs it and checks it. Lauren says the first loop to build is teaching the agent to run the app like a real user, take CPU traces and check performance metrics, so it can find and fix its own errors. This makes code correct, though not necessarily good (it may be slow or resource-hungry). The engineer's new job is getting agents to write good code by default. Once that inner loop is solid, alerts can trigger bots to reproduce and fix issues autonomously. Lauren now merges agent PRs without reading them and ships over 4,000 PRs a month.",
+          "anchorQuote": "So the the smallest loop I find is you like actually focus on this part",
+          "tSeconds": 2450,
+          "link": "https://www.youtube.com/watch?v=y1-9yeYLJUo&t=2450"
+        },
+        {
+          "headline": "Encode review into the codebase instead of burning tokens",
+          "detail": "Garry Tan says his review skill consumes tens of millions of tokens per change. Lauren has pulled back from heavy multi-model adversarial review. Reviewer agents lack the product vision to tell real feedback from utopian nitpicks, so the process overfits. Her 'inverted pyramid' puts most investment into architecture, API design, lint rules and static analysis, because 'your code base is a form of memory.' Her example: Electron's renderer thread janks on tasks longer than 8-16ms. Instead of catching that in review, the team built a dependency-graph lint rule forbidding imports between main and renderer code. The app has stayed fast, unlike most AI-written apps that accumulate slop.",
+          "anchorQuote": "code base is a form of memory and so it's much more token efficient",
+          "tSeconds": 2767,
+          "link": "https://www.youtube.com/watch?v=y1-9yeYLJUo&t=2767"
+        },
+        {
+          "headline": "Bottleneck shifts from execution to intent, alignment and taste",
+          "detail": "With execution abundant, failures come from poorly specified goals rather than poor execution. Defining KPIs for fuzzy areas like marketing becomes the hard work. On the Grockbot team, someone often already has a weekend PR for whatever is being discussed. Merging it all would create a 'Frankensteiny' product, so the real work is agreeing on vision. Their rule of thumb: routine bugs from thousands of daily feedback items get auto-fixed and shipped at 3am by an agent called Sandy. User-facing changes require extended dogfooding, and anything without clear internal product-market fit doesn't ship. Lauren points her factories at maintenance, not feature invention.",
+          "anchorQuote": "And I think we've been living in a bit of an execution bandwidth constrained world.",
+          "tSeconds": 2368,
+          "link": "https://www.youtube.com/watch?v=y1-9yeYLJUo&t=2368"
+        },
+        {
+          "headline": "Working with agents in Slack spreads power-user workflows company-wide",
+          "detail": "Agent work used to be single-player and private, so colleagues never saw the best workflows. Now bots live in Slack threads, and Lauren built an entire feature with a colleague, a PM and her bot 'potato' in a single 200-message thread, never opening Cursor. The bot spawned a cloud agent that prototyped and returned screenshots and videos, shortening the feedback loop. Roman notes that people who watch such threads copy the technique the next day. That is how the top 1% of tooling-minded users lift the rest of the organization. It is also why Grockbot aims to work inside existing tools rather than rebuild SaaS.",
+          "anchorQuote": "it has this interesting property of since it's out in the open",
+          "tSeconds": 1859,
+          "link": "https://www.youtube.com/watch?v=y1-9yeYLJUo&t=1859"
+        }
+      ]
+    },
+    {
+      "videoId": "WY0cdD4gNoQ",
+      "videoTitle": "Meta’s Muse: How we launched the most successful consumer product this year | Mona Sarantakos",
+      "videoUrl": "https://www.youtube.com/watch?v=WY0cdD4gNoQ",
+      "channelName": "Lenny's Podcast",
+      "publishedDate": "2026-11-17",
+      "guests": [
+        "Mona Sarantakos (Meta)"
+      ],
+      "summary": "Mona Sarantakos, a Meta product leader, tells the story of Muse, Meta's consumer personal agent. It began in early 2026 when Nat Friedman pushed a small team to try Open Claw, and it launched about seven months later. Her throughline is that consumer agents run on trust and a sense of personal ownership. That explains the slow, safety-gated launch, the decision to keep a quirky avatar instead of a corporate logo, and a small, engineering-led team that built through prototypes rather than specs.",
+      "insights": [
+        {
+          "headline": "Muse deliberately launched slowly because one trust failure would kill it",
+          "detail": "Rivals reportedly went from idea to launch in a couple of months; Muse took about seven. The core product worked by spring. The remaining time went into reliability, safety and security, because an agent holding your email and calendar, and able to buy things, needed a bar that existing industry benchmarks didn't cover. Each new feature, such as adding a browser, opened new attack vectors to close. The team's motto was \"trust is a must\": a few early incidents would mean people never trust the agent, and an agent you don't trust goes unused.",
+          "anchorQuote": "there's a saying that we have internally, trust is a must",
+          "tSeconds": 761,
+          "link": "https://www.youtube.com/watch?v=WY0cdD4gNoQ&t=761"
+        },
+        {
+          "headline": "Zuckerberg reframed Muse from task completion to goal alignment",
+          "detail": "The team had fixated on whether Muse could complete tasks like making a purchase. Zuckerberg insisted its purpose was to make people's lives better and help them reach their goals, so the key question was knowing the user's priorities. Because Muse runs 24/7, that reframing opened up 'dreaming and study', where the agent thinks about you in the background to make proactive suggestions. It also led to an explicit Goals tab in the UI.",
+          "anchorQuote": "the purpose of Muse is to make people's lives better",
+          "tSeconds": 1267,
+          "link": "https://www.youtube.com/watch?v=WY0cdD4gNoQ&t=1267"
+        },
+        {
+          "headline": "A personal agent must feel owned by you, not branded by Meta",
+          "detail": "Jolly, the avatar, started as a throwaway prototype creature named after the lead designer Alex Cornell's daughter, 'Jolly Bug'. It repeatedly faced removal in favor of a corporate logo. The team, backed by Zuckerberg, kept it about a week before launch. Their reasoning: when you talk to something this personal, a corporate logo 'breaks the spell'. The same principle that 'the agent needs to work for you' drove other non-obvious choices. The UI uses messaging-style chat bubbles instead of the industry's large-canvas answers. It also defaults to a single main chat with long-running memory, as you'd have with a human assistant, which proved the most polarizing internal decision.",
+          "anchorQuote": "the last thing you want to talk to you is a corporate logo",
+          "tSeconds": 1589,
+          "link": "https://www.youtube.com/watch?v=WY0cdD4gNoQ&t=1589"
+        },
+        {
+          "headline": "Agent swarms replaced dashboards for understanding multi-turn usage",
+          "detail": "Meta AI's data was mostly single-turn, but Muse involves long, multi-turn, non-coding tasks like weekly meal planning. Meta had no production data of that kind to build evals from. The team sends agent swarms over conversations and feedback, which also generate synthetic data, to return formatted 'dumps' of what's working and failing. Unlike dashboards, the dumps include concrete examples, such as 10 users getting blocked shopping on one site. That makes fixes targeted and builds empathy for users. Swarms are now run on every new model and on any suspected bug.",
+          "anchorQuote": "there are these agents that we like kind of like swarm",
+          "tSeconds": 2300,
+          "link": "https://www.youtube.com/watch?v=WY0cdD4gNoQ&t=2300"
+        },
+        {
+          "headline": "Usage surprised the team: shopping exploded, home automation flopped",
+          "detail": "Sarantakos expected personal productivity, health and personal finance to dominate, and others bet on home automation, which was big among Open Claw hobbyists. Instead, internal testers, notably engineering manager Christine, drove shopping into a top use case. That forced the team to build shopping-specific evals. Home automation faded once the user base broadened beyond enthusiasts who already had smart-home setups. The lesson is to let real usage, not internal assumptions, set eval priorities.",
+          "anchorQuote": "I did not think shopping was going to be as big",
+          "tSeconds": 1925,
+          "link": "https://www.youtube.com/watch?v=WY0cdD4gNoQ&t=1925"
+        },
+        {
+          "headline": "Word of mouth beats ads for activating agent users",
+          "detail": "The biggest growth problem is that people ask why they need another chatbot. Despite heavy advertising, the most effective lever is people seeing someone they relate to use it. In one case, a power-user mom passed her phone around at a parents' gathering and two people downloaded Muse on the spot. The second lever is overcoming the frozen first prompt, through an Ideas tab of one-tap 'starter packs'. The team also found that early adopters and later cohorts need different, tiered onboarding.",
+          "anchorQuote": "So the most effective lever out there is word of mouth",
+          "tSeconds": 2849,
+          "link": "https://www.youtube.com/watch?v=WY0cdD4gNoQ&t=2849"
+        },
+        {
+          "headline": "With cheap prototyping, product taste is now the key PM skill",
+          "detail": "Engineers who go off for a few days ('let them cook') return with prototypes that redefine ideas. Alex Cornell's first working Muse prototype was built in days and fixed five minutes before a board meeting. Teams now debate concrete builds instead of abstract specs, without months of sunk cost. Only about four PMs built Muse, often joining only when zero-to-one work moved toward launch. Because AI makes it easy to ship slop, Sarantakos says the PM's main job is holding a high bar of taste and representing the customer.",
+          "anchorQuote": "the bar for PM has really changed. So like product taste",
+          "tSeconds": 3923,
+          "link": "https://www.youtube.com/watch?v=WY0cdD4gNoQ&t=3923"
+        }
+      ]
+    }
+  ]
+}
