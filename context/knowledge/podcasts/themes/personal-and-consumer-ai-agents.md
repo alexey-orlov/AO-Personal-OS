@@ -2,7 +2,7 @@
 
 _status: live theme — personal agents, consumer agent products (Muse, Dots, Grok Bot), and the memory, permission and voice patterns that make them trusted_
 _slug: personal-and-consumer-ai-agents_
-_updated: 2026-12-04 · 55 insights from 27 episodes_
+_updated: 2026-12-09 · 61 insights from 28 episodes_
 
 ## The throughline
 _Synthesis, not evidence._ A personal agent is a different product from an enterprise agent: it earns trust through user-editable identity and memory, a visible activity feed, goals as a first-class primitive and progressive permission prompts; it wins on distribution and interaction surface (voice, chat) rather than raw capability; and it runs on the user's own data and accounts, which raises the question of whether personal AGI must be owned infrastructure rather than a rented product.
@@ -246,6 +246,30 @@ Ankit set OpenClaw to cron every four hours to check items pending his approval,
 One of the high-value use cases he built is a voice agent that calls people who ignore Slack messages, plus it can learn negotiation scripts to secure reservations or upgrades on his behalf. He uses this for urgent internal follow-ups (e.g., waking a partner to help with childcare) and for consumer tasks like getting better restaurant seating for an anniversary. This shows agents can replace low-response human escalation and even capture soft skills (negotiation) after targeted training.
 — How I AI · 2026-11-25 · guest: Ankit Maheshwari (Innovacer) · [▶ 14:54](https://www.youtube.com/watch?v=DuYVOYsoJcw&t=894) · `pi-DuYVOYsoJcw-03`
 
+### Your computer already holds a rich, untapped record of your life
+Apple, Microsoft and Linux already expose a continuous stream of OS events: app switches, pauses on websites, typing patterns, Wi-Fi state. Second runs agents over this raw stream around the clock and builds understanding in layers. Typing in one app becomes 'sending a message', and switching between a browser and a code editor becomes 'doing research'. Ken argues people badly underestimate how much context already sits there unused. Connectors to Slack or WhatsApp mainly speed up learning; they are not the core data source.
+— a16z · 2026-11-20 · guest: Ken (First Person Labs) · [▶ 4:56](https://www.youtube.com/watch?v=kBJe4H_WobA&t=296) · `pi-kBJe4H_WobA-01`
+
+### The real value is reflective, unprompted help, not reactive notifications
+Ken separates 'reactive' productivity (an email arrived, so ping the user), which is easy, from 'reflective' productivity, which connects dots across many events over months: your stated goals, current priorities, to-do items and preferences. A host described the payoff. While he was planning an event, Second, without being asked, kept tracking a 20% chance of rain and updated him on whether to rent a tent. Ken's view is that having to ask is the biggest bottleneck today, and that you shouldn't have to ask a superintelligence.
+— a16z · 2026-11-20 · guest: Ken (First Person Labs) · [▶ 7:23](https://www.youtube.com/watch?v=kBJe4H_WobA&t=443) · `pi-kBJe4H_WobA-02`
+
+### You'll have many specialized agents but only one trusted 'second'
+Ken thinks today's pile of overlapping personal agents is transitional, because agents will specialize the way people do. A shopping agent, for example, will be good at Amazon because it has that data. One agent, though, should exist specifically to guard your data and act in your interest: a single consistent vault of your life's context that other agents query. He compares it to Alfred buying Batman's cheeseburger, stating the preference without revealing who it's for. Temporary sub-agents can spin up and disappear, but the value comes from that one persistent store.
+— a16z · 2026-11-20 · guest: Ken (First Person Labs) · [▶ 9:23](https://www.youtube.com/watch?v=kBJe4H_WobA&t=563) · `pi-kBJe4H_WobA-03`
+
+### Confidential inference offers proof of privacy, unlike zero-data-retention promises
+Ken notes that AI comes down to data plus inference, so privacy means controlling what inference touches your data. Zero data retention is a policy promise, legally backed but still 'I give you my word.' Confidential computing on Nvidia GPUs lets you cryptographically attest that only the model runs inside and nobody can see in, so you trust the hardware rather than the operator. Second's storage follows the same idea. Data is either kept local, or encrypted locally like iCloud and password managers and decrypted only inside an attested confidential container. He says OpenAI has recently begun offering confidential inference too.
+— a16z · 2026-11-20 · guest: Ken (First Person Labs) · [▶ 12:44](https://www.youtube.com/watch?v=kBJe4H_WobA&t=764) · `pi-kBJe4H_WobA-04`
+
+### Always-on personal AI is expensive now but getting cheaper fast
+Ken's rough math: 10 agents running 24/7 at 60 tokens per second costs about $1,000 per day at Opus pricing, versus about $60 per day on a DeepSeek flash model. That's why the early market is busy professionals. Token prices have already fallen more than 50% since the company started. Costs can also be cut by using a mix of models. Cheap ones label moment-to-moment events, and expensive ones infer things like 'what's Joel's goal this week' only occasionally. Users can trade some understanding for cost by doing less pre-analysis up front, but answering from raw logs takes roughly 10 times longer at query time.
+— a16z · 2026-11-20 · guest: Ken (First Person Labs) · [▶ 18:33](https://www.youtube.com/watch?v=kBJe4H_WobA&t=1113) · `pi-kBJe4H_WobA-05`
+
+### Second is personal infrastructure: APIs of you for others to build on
+Instead of building a polished interface, First Person Labs deliberately cut its product surfaces back to texting and an API after its interface work proved hard. Second exposes APIs for what you did 10 minutes ago, your priorities for next week, your reminders, and a wiki of people in your life. Ken likens this to the Altair 8800, which did nothing useful until someone invented the spreadsheet. In one early example, a designer friend's personal app already knew his preferred button placement and colors, so it took far fewer iterations to build.
+— a16z · 2026-11-20 · guest: Ken (First Person Labs) · [▶ 24:32](https://www.youtube.com/watch?v=kBJe4H_WobA&t=1472) · `pi-kBJe4H_WobA-06`
+
 ## Related themes
 - [AI agents & applications](ai-agents-and-applications.md) — parent theme: enterprise and workflow agents; this cluster was split out of it
 - [Agent engineering & production infra](agent-engineering-patterns.md) — the plumbing behind these products
@@ -281,3 +305,4 @@ One of the high-value use cases he built is a voice agent that calls people who 
 - [Every — OpenAI Dots Took Over Our Company (2026-12-02)](../episodes/2026/2026-10-09--every--openai-dots-took-over-our-company.md)
 - [Every — How OpenAI Decides What to Ship (2026-12-02)](../episodes/2026/2026-12-02--every--how-openai-decides-what-to-ship.md)
 - [How I AI — He built a personal AI Chief of Staff with OpenClaw (2026-11-25)](../episodes/2026/2026-11-25--howiai--he-built-a-personal-ai-chief-of-staff-with-opencla.md)
+- [a16z — What It Takes to Build an AI That Actually Knows You (2026-11-20)](../episodes/2026/2026-11-20--a16z--what-it-takes-to-build-an-ai-that-actually-knows-y.md)

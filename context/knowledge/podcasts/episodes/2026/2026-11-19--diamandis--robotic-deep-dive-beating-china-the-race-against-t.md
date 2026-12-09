@@ -1,0 +1,37 @@
+# Peter H. Diamandis — Robotic Deep-Dive: Beating China, the Race Against Tesla, & New Robotics Timeline With Brett Adcock
+
+_source: youtube · channel: Peter H. Diamandis · published: 2026-11-19_
+_video: https://www.youtube.com/watch?v=E864U582FVY_
+_guests: Brett Adcock (Figure AI, Hark)_
+_captured: 2026-12-09 (Path A) · digest run 20261208T1317-catchup_
+
+## Summary
+Figure AI founder Brett Adcock explains where humanoid robotics stands and why he thinks general-purpose robots are close. His central argument is that the hard problems are no longer hardware or architecture. Figure believes it has a working end-to-end neural-net 'brain' (Helix), and the remaining bottleneck is scaling data and compute. He also covers Figure 4, why Chinese humanoid demos are misleading, a global compute and memory crunch, and why he thinks humanoids are needed to avoid a future where AI directs human labor.
+
+## Insights extracted (6)
+
+- `pi-E864U582FVY-01` — **Home robots ship only when fully autonomous, possibly within six months** → theme [Robot learning: world models, simulation & foundation-model controllers](../../themes/robot-learning-world-models-and-simulation.md)
+  - detail: Figure's launch bar for the home is an 'Apple-quality' product. It must walk into a never-seen home, take spoken commands, and work reliably for a dozen-plus hours a day with no teleoperation and no stalling. Adcock compares rivals who launch early to failed AI gadgets like Humane and Rabbit. The binding constraint is intelligence, not hardware: Figure 3 can already fold laundry and do dishes, and Figure is testing in 20–100 unseen California homes at any given time. He hopes that within roughly six months a robot can do hours-long tasks end to end in any home. Consumer sales come later, after safety and reliability work.
+  - anchor: "we don't want to be teleyoperating the home" · t=299 · [▶ 4:59](https://www.youtube.com/watch?v=E864U582FVY&t=299)
+
+- `pi-E864U582FVY-02` — **Humanoids progress in four chapters; the K-cup demo unlocked chapter two** → theme [Robot learning: world models, simulation & foundation-model controllers](../../themes/robot-learning-world-models-and-simulation.md)
+  - detail: Adcock's thesis has four stages: (1) build great, affordable hardware at volume; (2) find an AI recipe that runs long-horizon, whole-body work end to end; (3) scale intelligence; (4) scale robot production. The turning point was Figure 1 putting a K-cup in a Keurig using only a neural net for the upper body, replacing hand-coded C++. He had bet the team on a post-it that it would raise $500M, and Figure raised nearly $700M soon after. The hard lesson that followed was that walking and manipulating had to be trained as one unified network. The legs and hips matter more than the hands because the whole body exists to place the hands and head while staying balanced. Getting there took another year.
+  - anchor: "I put $500 million on a post-it note" · t=837 · [▶ 13:57](https://www.youtube.com/watch?v=E864U582FVY&t=837)
+
+- `pi-E864U582FVY-03` — **China's dancing robots solve a problem unrelated to general robotics** → theme [Robot learning: world models, simulation & foundation-model controllers](../../themes/robot-learning-world-models-and-simulation.md)
+  - detail: Viral Chinese humanoid videos mostly show robots replaying motion-capture choreography through reinforcement-learning controllers. These run open loop: they don't react to the environment and use lidar mainly to avoid colliding in parades. Adcock says a college senior with one robot could build this. He calls it '180 degrees' from the closed-loop, zero-shot manipulation that useful work requires. He also criticizes hardware like Unitree's, which ships with no hands and USB-stick-sized compute. Still, he names 'collective China,' with roughly 150 humanoid companies improving fast year to year, as Figure's main competitor rather than Tesla, which he says hasn't shown much in two or three years.
+  - anchor: "We see robots dancing and these are these are like deep learning RL controllers" · t=1009 · [▶ 16:49](https://www.youtube.com/watch?v=E864U582FVY&t=1009)
+
+- `pi-E864U582FVY-04` — **Robot scaling laws have appeared, making compute the new bottleneck** → theme [Robot learning: world models, simulation & foundation-model controllers](../../themes/robot-learning-world-models-and-simulation.md)
+  - detail: With Helix 2.5, Figure saw what it calls the first humanoid data scaling laws. Adding data produced a log-linear drop in model loss and better real-world performance, as in LLMs. That model zero-shot a customer warehouse it had never seen and worked in 30 freshly rented homes. Diverse data helps even unrelated skills: footage of someone hosing down a dog improved laundry folding. Figure now spends low nine figures a year on compute. It signed a $3B+ deal with Nscale for 100,000 Vera Rubin GPUs, more than 100x its current capacity, arriving in the second half of 2027. Adcock expects billion-dollar Helix training runs next summer. He says compute became effectively unavailable in September 2026 and memory makers aren't even forecasting humanoid demand.
+  - anchor: "we also showed the first like what we think is the first humanoid scaling laws for data" · t=1793 · [▶ 29:53](https://www.youtube.com/watch?v=E864U582FVY&t=1793)
+
+- `pi-E864U582FVY-05` — **Figure 4 is the 'iPhone moment,' designed to help build itself** → theme [Physical abundance signals: robotics, drones & energy hardware](../../themes/physical-abundance-signals.md)
+  - detail: Adcock calls today the 'flip phone era' for humanoids. He predicts Figure 4 will be the biggest generational leap yet and will look nothing like Figures 1–3. A key reason is a new hand, after seven iterations across tendon-driven and non-tendon-driven designs. He claims a gloved Figure 4 hand is almost indistinguishable from a gloved human hand. Figure 4 was also designed to remove features of Figure 3 that blocked closed-loop, 'lights-out' manufacturing, meaning robots running the machines that build robots. Adcock thinks that is certain within five years and possibly much sooner. Current capacity is about 40,000 units a year at the BotQ factory, and he sees a path to a million a year from one facility if the chapter-three intelligence problems get solved.
+  - anchor: "I would make the maybe call that figure 4 is probably like iPhone one moment" · t=1960 · [▶ 32:40](https://www.youtube.com/watch?v=E864U582FVY&t=1960)
+
+- `pi-E864U582FVY-06` — **Humanoids are needed so superintelligent AI doesn't direct human labor** → theme [Physical abundance signals: robotics, drones & energy hardware](../../themes/physical-abundance-signals.md)
+  - detail: Adcock argues that as digital AI gets smarter, it will need physical work done to act in the economy. Without capable robots, it will hire and boss around humans to do that work. He points to existing task-marketplace services where AI agents already pay people to carry out errands for them, and says they are gaining real traction. In his view, humanoids doing the physical labor of AGI/ASI is a necessary safeguard against this dystopian outcome. He also expects about 20 billion humanoids in an initial phase and $1-an-hour robot labor that is strongly deflationary.
+  - anchor: "I have like a like a view that robotics is super necessary" · t=4598 · [▶ 1:16:38](https://www.youtube.com/watch?v=E864U582FVY&t=4598)
+
+_Provenance archive — generated, never hand-edited. Theme pages are the curated view._

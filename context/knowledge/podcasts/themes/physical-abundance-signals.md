@@ -2,7 +2,7 @@
 
 _status: live theme — hardware-for-abundance cluster (robots, drones, fusion/microreactors, physical-AI fleets) distinct from the compute/energy-grid/labs material in Tech frontier & abundance_
 _slug: physical-abundance-signals_
-_updated: 2026-12-02 · 30 insights from 14 episodes_
+_updated: 2026-12-09 · 32 insights from 15 episodes_
 
 ## The throughline
 _Synthesis, not evidence._ The feed's bet is that value is moving back to atoms: companies touching the physical economy (delivery, transport, aviation, manufacturing) can outgrow digital-only firms because they touch GDP directly, as robot hardware heads toward commodity pricing and software becomes the value. What gates them is not the model but the field: proprietary fleet data, curation and labeling, many-nines reliability, redundant sensing and safety engineering (Applied Intuition, Encord, Waymo). Hardware founders (Boom, Hart Aerospace) answer with software-like iteration and in-house builds, while Kevin Kelly is the counterweight: physics and biology keep robots slower than the hype. How robots learn (world models, simulation, robot policies) now lives in the child theme.
@@ -147,6 +147,16 @@ A benchmark from Robo Dojo showed the cost for a frontier model to complete a ro
 Tesla is building a 7 million sq ft factory in Texas with a stated "target capacity of 10 million Optimus robots per year," while current global robot shipments are in the tens of thousands—an extreme disparity the hosts emphasize. If produced and commercialized, humanoid robots at that scale would change labor markets, supply chains, and urban life: robots could shift from niche industrial roles into construction, logistics, and household tasks and potentially overtake automotive revenue within years. The implication: physical instantiation of AI (robots, drones) will be the moment many people "feel" the singularity, and it will force rapid social, regulatory, and economic adaptation.
 — Peter H. Diamandis · 2026-10-09 · guest: — · [▶ video](https://www.youtube.com/watch?v=LRdb8UmPnh0) · `pi-LRdb8UmPnh0-05`
 
+### Figure 4 is the 'iPhone moment,' designed to help build itself
+Adcock calls today the 'flip phone era' for humanoids. He predicts Figure 4 will be the biggest generational leap yet and will look nothing like Figures 1–3. A key reason is a new hand, after seven iterations across tendon-driven and non-tendon-driven designs. He claims a gloved Figure 4 hand is almost indistinguishable from a gloved human hand. Figure 4 was also designed to remove features of Figure 3 that blocked closed-loop, 'lights-out' manufacturing, meaning robots running the machines that build robots. Adcock thinks that is certain within five years and possibly much sooner. Current capacity is about 40,000 units a year at the BotQ factory, and he sees a path to a million a year from one facility if the chapter-three intelligence problems get solved.
+— Peter H. Diamandis · 2026-11-19 · guest: Brett Adcock (Figure AI, Hark) · [▶ 32:40](https://www.youtube.com/watch?v=E864U582FVY&t=1960) · `pi-E864U582FVY-05`
+related: theme → [Robot learning](robot-learning-world-models-and-simulation.md) (Figure's scaling laws, Helix 2.5 and the four-chapter thesis, same episode)
+
+### Humanoids are needed so superintelligent AI doesn't direct human labor
+Adcock argues that as digital AI gets smarter, it will need physical work done to act in the economy. Without capable robots, it will hire and boss around humans to do that work. He points to existing task-marketplace services where AI agents already pay people to carry out errands for them, and says they are gaining real traction. In his view, humanoids doing the physical labor of AGI/ASI is a necessary safeguard against this dystopian outcome. He also expects about 20 billion humanoids in an initial phase and $1-an-hour robot labor that is strongly deflationary.
+— Peter H. Diamandis · 2026-11-19 · guest: Brett Adcock (Figure AI, Hark) · [▶ 1:16:38](https://www.youtube.com/watch?v=E864U582FVY&t=4598) · `pi-E864U582FVY-06`
+related: theme → [Robot learning](robot-learning-world-models-and-simulation.md) (same Adcock episode)
+
 ## Related themes
 - [Robot learning: world models, simulation & foundation-model controllers](robot-learning-world-models-and-simulation.md) — child theme; split off 2026-11-25. The robot-learning research cluster (Amilabs world models, Scenix and Atlas real-to-sim, the YC Paper Club robot-policy papers, the robot-use-agents panel, GPT-6 Astra's DriveBench demo) moved there.
 - [Resource Abundance: Nuclear Microreactors, Minerals Mining & Ocean Robotics](resource-abundance-nuclear-minerals-ocean.md) — child theme; split off 2026-08-25. Nuclear microreactor, critical-minerals mining, and ocean-robotics company case studies (Radiant, Mariana Minerals, Ulysses, Kalanick's mining/wheeled-robots segment) moved there.
@@ -170,3 +180,4 @@ Tesla is building a 7 million sq ft factory in Texas with a stated "target capac
 - [Y Combinator — Why Physical AI Is the Next Platform Shift (2026-07-25)](../episodes/2026/2026-07-25--yc--why-physical-ai-is-the-next-platform-shift.md)
 - [Peter H. Diamandis — Flying Tesla Car, Robot Brains Halving in Cost Every 3 Weeks, and Why Incentives Decide AI Alignment (2026-10-19)](../episodes/2026/2026-10-19--diamandis--flying-tesla-car-robot-brains-halving-in-cost-ever.md)
 - [Peter H. Diamandis — The Fight Over Claude's Consciousness, AI's 1942 Moment, & Why Altman Says "Accept Some Bad Things" (2026-12-02)](../episodes/2026/2026-10-09--diamandis--the-fight-over-claude-s-consciousness-ai-s-1942-mo.md)
+- [Peter H. Diamandis — Robotic Deep-Dive: Beating China, the Race Against Tesla, & New Robotics Timeline With Brett Adcock (2026-11-19)](../episodes/2026/2026-11-19--diamandis--robotic-deep-dive-beating-china-the-race-against-t.md)
