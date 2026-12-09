@@ -1,5 +1,5 @@
 {
-  "_how_to_use": "Fill every field, drop all keys starting with '_', then write with ArtifactData. The offer the account does not get keeps its fields: empty arrays, empty sum_* strings and size_<side> {applies:false, note}. Shapes match the reviewed rows (nextera-energy, blackberry, generac).",
+  "_how_to_use": "Fill every field, drop all keys starting with '_', then write with db_write. The offer the account does not get keeps its fields: empty arrays, empty sum_* strings and size_<side> {applies:false, note}. Shapes match the reviewed rows (nextera-energy, blackberry, generac).",
   "account": "<Display name, as Alex calls the account>",
   "priority": 0,
   "tier": "P1 | P2 | P3",

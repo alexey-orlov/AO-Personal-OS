@@ -2,7 +2,7 @@
 """Check one Jumpstart account before delivery: its tracker doc and, optionally, its two-pager file.
 
 Usage:
-  python3 check_account.py --doc <accounts/<slug>.json from ArtifactData get out_dir>
+  python3 check_account.py --doc <accounts/<slug>.json saved from db_get>
                            [--two-pager <one-pager-build/accounts/<slug>.json>]
                            [--tracking <tracking/<slug>.json>] [--today YYYY-MM-DD]
 

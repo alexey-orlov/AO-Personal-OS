@@ -19,9 +19,9 @@ The row passes the same gate the reviewed rows passed before it is marked `done`
 
 | What | Home |
 |---|---|
-| Research: company, units, signals, people, sizes, Oracle, Edge AI, Teams note | tracker `accounts/<slug>`, https://claude.ai/artifact/FcEphALf6KFGgQqFXYzrPJ (`ArtifactData`) |
+| Research: company, units, signals, people, sizes, Oracle, Edge AI, Teams note | tracker `accounts/<slug>`, https://claude.ai/artifact/FcEphALf6KFGgQqFXYzrPJ (`db_get` / `db_write`) |
 | Status, next step, contacts, account summary; the wiki side | tracker `tracking/<slug>`, per `.claude/references/jumpstart-outreach-tracker.md` |
-| Bio and hardware definitions, personas, where signals come from, the Oracle and Edge AI column rules | the tracker page's fold "What counts as bio or hardware…" (`Artifact` read). It wins over any summary here. |
+| Bio and hardware definitions, personas, where signals come from, the Oracle and Edge AI column rules | the tracker page's fold "What counts as bio or hardware…" (`read_artifact`). It wins over any summary here. |
 | Research rules: signal rubric, second pass, sizing, Sales Navigator, the new-row gate | `.claude/references/research-standards.md` |
 | Teams note: structure, hook rule, Alex's EN and UA forms | the `message-writing` skill, playbook "Chat first contact" |
 | Two-pager build kit, its rules and sources | OneDrive `Projects/Jumpstart for scientists/Current offerings/one-pager-build/` (`README.md`, `PROVENANCE.md`) |

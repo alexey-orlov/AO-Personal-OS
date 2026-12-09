@@ -1,7 +1,7 @@
 # 9 · Check and report
 
 **Run the checks**
-1. `ArtifactData get accounts/<slug>` with an `out_dir`.
+1. `db_get accounts/<slug>` and save the document's data as `<out_dir>/accounts/<slug>.json`.
 2. Run:
    `python3 .claude/skills/jumpstart-account/scripts/check_account.py --doc <out_dir>/accounts/<slug>.json --two-pager "<kit>/accounts/<slug>.json"`
    - Add `--tracking <file>` when re-checking a sent account.

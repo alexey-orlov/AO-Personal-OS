@@ -1,6 +1,6 @@
 # Jumpstart outreach: the tracker ↔ wiki contract
 
-The AI Jumpstart outreach accounts live in two places that must not drift apart. The outreach tracker artifact holds the live state Alex works from; the repo wiki holds the history behind it. Every session that touches one of these accounts follows this file (Alex, 2026-11-22). The account list, the slugs and the sync ledger are in [`context/_meta/outreach-tracker.md`](../../context/_meta/outreach-tracker.md).
+The AI Jumpstart outreach accounts live in two places that must not drift apart. The outreach tracker artifact holds the live state Alex works from; the repo wiki holds the history behind it. Every session that touches one of these accounts follows this file (Alex, 2026-11-22). The account list, the slugs and the sync ledger are in [`context/_meta/outreach-tracker.md`](../../context/_meta/outreach-tracker.md). Sessions read and write the tracker's database with the claude-artifacts MCP tools `db_get`, `db_list`, `db_query` and `db_write`, on the slug in the registry header; every write to an existing doc is pinned with `ifVersion`.
 
 ## One home per field
 
@@ -26,8 +26,8 @@ One slug per account. It is the doc id in both tracker collections, the account 
 
 ## Repo → tracker: every fold that changes an outreach account
 
-1. `ArtifactData get` the account's `tracking` doc and note its `version`.
-2. `update` it, never `set`, pinned with `if_version`. Re-judge the status on every update, whether or not the artifact names a stage: test the facts against each later stage above and set the furthest one they meet. A stage is met by the commitment (the account team agreed the meeting), not by its calendar form (an invite sent, an exact date) (Alex, 2026-12-01: Maximo stayed `board` after Roksolana agreed a client meeting for "next week, approx." because it wasn't booked). Rewrite `notes` to the current next step, keeping every point Alex wrote that still holds. Set `account_summary` when SoftServe's context changed. Set `milestone_date` and `milestone_note` when an artifact sets or moves the next customer milestone, and clear both once it has happened and no next one is set. Touch `contacts` only to add a SoftServe person. Set `updated_at` only when the status or the next step changed.
+1. `db_get` the account's `tracking/<slug>` doc and note its `version`.
+2. `db_write` it with op `update`, never `set`, pinned with `ifVersion`. Re-judge the status on every update, whether or not the artifact names a stage: test the facts against each later stage above and set the furthest one they meet. A stage is met by the commitment (the account team agreed the meeting), not by its calendar form (an invite sent, an exact date) (Alex, 2026-12-01: Maximo stayed `board` after Roksolana agreed a client meeting for "next week, approx." because it wasn't booked). Rewrite `notes` to the current next step, keeping every point Alex wrote that still holds. Set `account_summary` when SoftServe's context changed. Set `milestone_date` and `milestone_note` when an artifact sets or moves the next customer milestone, and clear both once it has happened and no next one is set. Touch `contacts` only to add a SoftServe person. Set `updated_at` only when the status or the next step changed.
 3. New people or research go to `accounts/<slug>`. An array is replaced whole, so build it with jq from the current doc.
 4. Write the resulting `tracking` version into the ledger.
 
@@ -35,7 +35,7 @@ A run that cannot write the tracker (the headless call pipeline and the cloud ro
 
 ## Tracker → repo: every sweep, and every session that works on the outreach
 
-1. `ArtifactData list` the `tracking` collection and compare each doc's `version` with the ledger.
+1. `db_list` the `tracking` collection and compare each doc's `version` with the ledger.
 2. For each newer doc, fold what changed (status, next step, customer milestone, contacts, summary) into its wiki home as dated facts with `(tracker, <date of updated_at>)` provenance, then write the new version into the ledger.
 3. A `tracking` doc with no registry row is a new account: add its row and wiki home, and set its `accounts/<slug>.wiki_path`.
 4. Push everything under Pending pushes, then clear them.
