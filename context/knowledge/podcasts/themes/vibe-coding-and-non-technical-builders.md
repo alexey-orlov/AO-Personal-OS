@@ -2,7 +2,7 @@
 
 _status: live theme — how non-engineers and non-PMs use AI as a stepwise architect and engineer to independently design, build, and ship real production apps, automations, and hardware_
 _slug: vibe-coding-and-non-technical-builders_
-_updated: 2026-12-07 · 22 insights from 14 episodes_
+_updated: 2026-12-09 · 25 insights from 16 episodes_
 
 ## The throughline
 Across hobbyists, consulting/ops staff, editorial teams, and makers, a repeatable pattern emerges: AI collapses the execution gap between "I have an idea" and "it's shipped" for people with no formal engineering background. Bryce ships a production iPhone app to the App Store using Claude in a three-tier workflow — plan mode for a stepwise checklist, Claude Code for snippets, and the terminal for execution — paired with hyper-literal prompting and a deliberate beginner's mindset. The same pattern generalizes past apps: Lovable's Elena Verna cites a student reaching $130k ARR in 30 days; Every's Head of Consulting delegates an overnight CRM build to Codex; an editorial team turns a vague feature idea into an engineer-actionable spec via deep research, then practices on personal side projects (build-your-own-CMS) before touching production code; and a maker wires a Raspberry Pi to a thermal printer using Cursor as a conversational design partner. The throughline is architectural, not just executional: AI supplies the technical judgment (what to build, in what order, with what stack) that these builders lack, while they supply the idea, the persistence to iterate, and — per Bryce's and the editorial team's shared instinct — the discipline to practice on low-stakes projects first.
@@ -105,6 +105,19 @@ Zhao separates software into three buckets. The first is tools you want to modif
 Clay is fine-grained but collapses in untrained hands, while Lego has inherent structure that makes tall towers achievable. Coding agents hand people raw JavaScript, which is clay, but most makers lack the expertise to structure it well. Zhao thinks the industry is converging on 'the LEGOs of vibe coding,' where permissions, syncing, and collaboration come pre-built and users express only their business logic. Notion's version opens its UI pattern library to agents, letting them build freer interfaces that still read Notion databases and respect Notion's permission system.
 — Every · 2026-11-21 · guest: Ivan Zhao (Notion) · [▶ 24:16](https://www.youtube.com/watch?v=PGWvMrF4XIA&t=1456) · `pi-PGWvMrF4XIA-06`
 
+### Claude Code made a legacy PHP/MySQL product easy to extend
+Hoopsalytics was originally hand-built on MySQL and PHP. Because that infrastructure already existed, Claude Code could read the codebase and learn the team's conventions. Bill can now 'vibe code' requests like 'add this statistic to this report' in plain language. The non-obvious point is that an older, established codebase is a strong use case for AI coding, not a weak one. Bill still describes it as a back-and-forth collaboration rather than full hands-off automation.
+— How I AI · 2026-12-07 · guest: Bill (Hoopsalytics), Mike (Hoopsalytics) · [▶ 3:26](https://www.youtube.com/watch?v=Bg-lonhuqQ8&t=206) · `pi-Bg-lonhuqQ8-01`
+
+### A nine-year-old's best prompt idea: teammates learning from each other
+Henry pastes his team's stats into Claude, saves the output as a PDF, and turns it into a Gamma presentation he prints for his coach. The most distinctive part came from him, not Claude: a section pairing players by what they can teach each other. An early version said 'shoot more like Henry,' which his mom steered toward peer-to-peer framing. Coach Bill said he'd steal the idea for his own practice. It illustrates a theme of the episode: AI output gets far more useful when a human reshapes it for a specific audience.
+— How I AI · 2026-12-07 · guest: Bill (Hoopsalytics), Mike (Hoopsalytics) · [▶ 29:30](https://www.youtube.com/watch?v=Bg-lonhuqQ8&t=1770) · `pi-Bg-lonhuqQ8-06`
+
+### Non-engineers now ship code, similar to Toyota's kaizen
+In Q2, non-engineers created 7,000 pull requests at Ramp, mostly from the customer experience team. Two years earlier the number was essentially zero. A bug that used to travel through ticket, PM, designer and engineer over months, or die marked 'P3 won't fix,' can now be fixed the same day by the person who heard the complaint. Ramp went from one or two major releases a year to one every month. Growth is now more than 25% faster than a year ago at over $2B in revenue.
+— Y Combinator · 2026-11-20 · guest: Eric Glyman (Ramp) · [▶ 44:52](https://www.youtube.com/watch?v=0Hvs6-XODgU&t=2692) · `pi-0Hvs6-XODgU-04`
+related: theme → [AI agents & applications](ai-agents-and-applications.md) (Ramp: AI pays off only once integrated into company systems, same episode)
+
 ## Related themes
 - [AI & the PM craft](ai-and-the-pm-craft.md) — parent theme; split off 2026-08-25. PM-specific AI craft (prototyping, model selection, curation, org-level workflow) stays there; this page isolates the non-engineer/non-PM builder pattern.
 
@@ -123,3 +136,5 @@ Clay is fine-grained but collapses in untrained hands, while Lego has inherent s
 - [How I AI — How Reddit’s designers build ultra-realistic prototypes with Figma + Cursor (2026-10-31)](../episodes/2026/2026-10-31--howiai--how-reddit-s-designers-build-ultra-realistic-proto.md)
 - [Aakash Gupta — If This Video Doesn’t Make You a Product Builder, I’ll Delete My Channel (2026-12-02)](../episodes/2026/2026-10-10--aakash--if-this-video-doesn-t-make-you-a-product-builder-i.md)
 - [Every — Notion’s Founder on the One Thing Your AI Is Missing (2026-11-21)](../episodes/2026/2026-11-21--every--notion-s-founder-on-the-one-thing-your-ai-is-missi.md)
+- [How I AI — We built an AI basketball coach with Claude Code (2026-12-07)](../episodes/2026/2026-12-07--howiai--we-built-an-ai-basketball-coach-with-claude-code.md)
+- [Y Combinator — How To Build The Future: Eric Glyman, Co-CEO of Ramp (2026-11-20)](../episodes/2026/2026-11-20--yc--how-to-build-the-future-eric-glyman-co-ceo-of-ramp.md)

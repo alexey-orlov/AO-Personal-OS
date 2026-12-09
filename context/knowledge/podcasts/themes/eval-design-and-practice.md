@@ -2,7 +2,7 @@
 
 _status: live theme — the concrete craft of building, scoring, and maintaining eval suites for agentic AI: dataset/prompt-set design, automated scoring, benchmark gaming, judge-rubric calibration, "evals as the new PRD"_
 _slug: eval-design-and-practice_
-_updated: 2026-12-08 · 32 insights from 23 episodes_
+_updated: 2026-12-09 · 33 insights from 24 episodes_
 
 ## The throughline
 
@@ -160,6 +160,10 @@ Mike built a personal eval to decide which of the roughly 4,000 accounts he foll
 Automated researchers need reliable signals that their work actually improves models. In pre-training this is relatively easy, because the field has hill-climbed a single metric for years: how well the model predicts held-out text, a measure of compression. That gives automated pre-training research a clear target. Downstream capabilities are much harder to measure. Mark notes that evals now have shorter and shorter shelf lives, so much of OpenAI's downstream work is creating harder benchmarks and automating that creation.
 — a16z · 2026-11-20 · guest: John Schulman (Thinking Machines Lab), Mark Chen (OpenAI) · [▶ 8:57](https://www.youtube.com/watch?v=h_aA1-R70E8&t=537) · `pi-h_aA1-R70E8-04`
 
+### Model choice is cost-driven and judged by coaches' eyes, not formal evals
+They started on Gemini and now use OpenRouter to swap models; at recording time they were on an OpenAI model. Their 'evals' are informal: Mike coaches a game, reads the AI summary, and checks whether it matches what he saw. Sometimes the summary surfaces something he missed. They deliberately avoid the most expensive frontier model because cheaper ones are 'just as good and faster' for this task. Bill's one structured test was having models predict a game's final score, tying the benchmark to real outcomes.
+— How I AI · 2026-12-07 · guest: Bill (Hoopsalytics), Mike (Hoopsalytics) · [▶ 17:46](https://www.youtube.com/watch?v=Bg-lonhuqQ8&t=1066) · `pi-Bg-lonhuqQ8-05`
+
 ## Related themes
 - [Agent engineering & production infra](agent-engineering-patterns.md) — parent theme; split off 2026-08-25. Production infra, guardrail/governance patterns, and the still-unresolved headless/infra/stair-step, multimodel-orchestration, and agentic-web-protocols clusters stay there.
 
@@ -187,3 +191,4 @@ Automated researchers need reliable signals that their work actually improves mo
 - [Y Combinator — AI Safety Fact vs. Fiction | YC Paper Club (2026-10-18)](../episodes/2026/2026-10-18--yc--ai-safety-fact-vs-fiction-yc-paper-club.md)
 - [Aakash Gupta — FAANG PM Reveals How to Build & Evaluate AI Agents (and Get Paid $1M+) (2026-11-25)](../episodes/2026/2026-11-25--aakash--faang-pm-reveals-how-to-build-evaluate-ai-agents-a.md)
 - [Every — Exploring compound packs for evals (2026-12-04)](../episodes/2026/2026-12-04--every--exploring-compound-packs-for-evals.md)
+- [How I AI — We built an AI basketball coach with Claude Code (2026-12-07)](../episodes/2026/2026-12-07--howiai--we-built-an-ai-basketball-coach-with-claude-code.md)
