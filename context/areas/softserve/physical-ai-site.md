@@ -1,6 +1,6 @@
 # Physical AI mini-site (for SoftServe sellers)
 
-_status: built and published as a private artifact on 2026-12-09 (version `1796808348-6ce7`); every local check passes; nobody has opened it on the host signed in yet, and it is not shared: sharing, customer-name clearance and a few content calls wait on Alex (→ Open loops)_
+_status: built and published as a private artifact on 2026-12-09 (the live version is named in the site repo's `docs/START-HERE.md`); every local check passes; nobody has opened it on the host signed in yet, and it is not shared: sharing, customer-name clearance and a few content calls wait on Alex (→ Open loops)_
 _updated: 2026-12-09_
 _source files: site repo `~/Documents/GitHub/Physical-AI-Site` (start at its `docs/START-HERE.md`) · SoftServe OneDrive `Projects/Physical AI site/` → [registry](../../_meta/external-sources.md)_
 
