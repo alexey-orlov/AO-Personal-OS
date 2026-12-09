@@ -2,7 +2,7 @@
 
 _status: a former R&D client (a MedTech team extension, mainly on the desktop application, ended early July 2026 after Horizon's financial cuts) whose AE, Denay Wilking, said yes to the AI Jumpstart for Hardware & Embedded R&D. The way in is a low-pressure educational session with Wiz Yoo, VP Software Engineering. On 2026-11-30 Alex drafted the short message for Denay's note to Wiz and built a deck tailored to Horizon, with a compliance block on FDA design controls; on 2026-12-03 a VP and a tech-lead review moved all three focus areas into Wiz's own teams with no robot time, and a generic use-case video now follows each one (34 slides); on 2026-12-04 a customer one-pager with the three videos followed, whose short video links open the films on YouTube (unlisted) since 2026-12-07. The message, the deck and the one-pager wait on Alex sending them to Denay and her OK._
 _updated: 2026-12-07_
-_tracker: [California Jumpstart Outreach](https://claude.ai/artifact/5spjsfxGjGhj9ynmkh67qe), doc `horizon-surgical-systems`: the live status, next step, contacts and account summary · registry and sync ledger: [outreach-tracker](../../_meta/outreach-tracker.md)_
+_tracker: [California Jumpstart Outreach](https://claude.ai/artifact/FcEphALf6KFGgQqFXYzrPJ), doc `horizon-surgical-systems`: the live status, next step, contacts and account summary · registry and sync ledger: [outreach-tracker](../../_meta/outreach-tracker.md)_
 
 ## Snapshot
 

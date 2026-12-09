@@ -2,7 +2,7 @@
 
 _status: Denay Wilking's lost drone-delivery account (SoftServe's earlier work there ended when testing took too long with an offshore third party). On 2026-12-04 the tailored deck was reworked around three focus areas from a case review on the 12-01 process map, each followed by a generic use-case video, and a customer one-pager was built. The deck, the one-pager and the forward note for the COO wait on Alex sending them to Denay for her OK; since 2026-12-07 the page's video links open the films on YouTube (unlisted)._
 _updated: 2026-12-07_
-_tracker: [California Jumpstart Outreach](https://claude.ai/artifact/5spjsfxGjGhj9ynmkh67qe), doc `matternet`: the live status, next step, contacts and account summary · registry and sync ledger: [outreach-tracker](../../_meta/outreach-tracker.md)_
+_tracker: [California Jumpstart Outreach](https://claude.ai/artifact/FcEphALf6KFGgQqFXYzrPJ), doc `matternet`: the live status, next step, contacts and account summary · registry and sync ledger: [outreach-tracker](../../_meta/outreach-tracker.md)_
 
 ## Snapshot
 

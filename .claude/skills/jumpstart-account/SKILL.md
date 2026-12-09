@@ -19,7 +19,7 @@ The row passes the same gate the reviewed rows passed before it is marked `done`
 
 | What | Home |
 |---|---|
-| Research: company, units, signals, people, sizes, Oracle, Edge AI, Teams note | tracker `accounts/<slug>`, https://claude.ai/artifact/5spjsfxGjGhj9ynmkh67qe (`ArtifactData`) |
+| Research: company, units, signals, people, sizes, Oracle, Edge AI, Teams note | tracker `accounts/<slug>`, https://claude.ai/artifact/FcEphALf6KFGgQqFXYzrPJ (`ArtifactData`) |
 | Status, next step, contacts, account summary; the wiki side | tracker `tracking/<slug>`, per `.claude/references/jumpstart-outreach-tracker.md` |
 | Bio and hardware definitions, personas, where signals come from, the Oracle and Edge AI column rules | the tracker page's fold "What counts as bio or hardware…" (`Artifact` read). It wins over any summary here. |
 | Research rules: signal rubric, second pass, sizing, Sales Navigator, the new-row gate | `.claude/references/research-standards.md` |
