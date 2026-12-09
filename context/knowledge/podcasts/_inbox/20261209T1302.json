@@ -1,0 +1,163 @@
+{
+  "schema": 1,
+  "generatedAt": "2026-12-09T13:02:16.445Z",
+  "runStamp": "20261209T1302",
+  "episodes": [
+    {
+      "videoId": "WyVzilBvNuw",
+      "videoTitle": "Turn Your AI Vibe Checks Into Evals",
+      "videoUrl": "https://www.youtube.com/watch?v=WyVzilBvNuw",
+      "channelName": "Every",
+      "publishedDate": "2026-12-08",
+      "guests": [],
+      "summary": "A talk (speaker addressed as Mike, of Every) on turning the informal 'vibe checks' people do on AI outputs into cheap, repeatable evals. His argument: capture every spoken correction as a check, replay past uses of a skill against new skill versions or models, and let AI optimize the skill, while you watch for overfitting. The human's job then shifts to the 'outer loop', which means gathering real-world examples, diagnosing gaps, and calibrating the checks, because reality is the ultimate eval.",
+      "insights": [
+        {
+          "headline": "Rerun the same real task on every model to get meaningful vibe checks",
+          "detail": "Rather than testing a model once and forgetting, he keeps a fixed list of tasks drawn from his actual work. One example is building a teaching deck from the Compound Engineering repo. Because he did the task himself, he remembers what was hard and what mattered, so judging outputs is fast. Over time this exposes trends: Grok surprised him by drawing its own custom SVG, and a task GPT 5.6 failed was solved by 6.1. Once a benchmark like this saturates, you need a more ambitious task.",
+          "anchorQuote": "I have a list of tasks uh, that I run every single time",
+          "tSeconds": 186,
+          "link": "https://www.youtube.com/watch?v=WyVzilBvNuw&t=186"
+        },
+        {
+          "headline": "Vibes are an expensive scoring function; formalize them only when needed",
+          "detail": "Hand-tuned skills like Kieran's Compound Engineering work because an expert spends heavy time and tokens judging outputs, and most companies don't have a Kieran. He says you usually don't need formal evals while you're still building. They become worth it in three situations: when testing gets too time-consuming, when a skill change could cause regressions across a team, or when you must prove to management that a model or skill is worth its cost (for example, before switching to a cheaper open-source model). Of the three eval types (human, LLM-as-judge, code checks), most effort goes into moving human judgment onto LLM judges.",
+          "anchorQuote": "not every company has a Kieran, right?",
+          "tSeconds": 427,
+          "link": "https://www.youtube.com/watch?v=WyVzilBvNuw&t=427"
+        },
+        {
+          "headline": "Every spoken correction should become a reusable check",
+          "detail": "It's far easier to say aloud what you like or dislike than to write a grading rubric. So he captures voice feedback, or interviews domain experts, and has AI turn the unstructured transcript into per-case checks. In his ASCII-art demo, the feedback \"fill the body in with shading\" becomes a check that the cat is lighter on its upper left and darker on its lower right. Past uses of the skill (owl, rocket, lighthouse, cat) form a dataset that each new skill version or model is replayed against. Version 7 passed 74% of checks, and only higher-scoring versions should ship. This matters because a skill file that reads well often isn't actually followed by the model.",
+          "anchorQuote": "it's much easier to say what you like or say what you don't like",
+          "tSeconds": 722,
+          "link": "https://www.youtube.com/watch?v=WyVzilBvNuw&t=722"
+        },
+        {
+          "headline": "Optimizing against checks inevitably overfits, and fixing that is the human's job",
+          "detail": "After he complained that a cat was unrecognizable, the AI wrote a check requiring pointed ears, face, whiskers or tail. The optimizer then wrote 'cat sits facing front' into the skill. That broke the next request, a cat curled up asleep, whose face shouldn't show. The test isn't real life, just as a student who crams for an exam may not do well in the world. So the human's work moves to the outer loop. That means preserving traces (Claude and Codex keep a local JSON of the last 30 days), diagnosing gaps, researching fixes such as the McKinsey pyramid structure for write-ups, and revising both the examples and the checks themselves.",
+          "anchorQuote": "optimizing often leads to overfitting",
+          "tSeconds": 1011,
+          "link": "https://www.youtube.com/watch?v=WyVzilBvNuw&t=1011"
+        },
+        {
+          "headline": "Break hard evals into stages to find the real bottleneck",
+          "detail": "When trying to clone CEO Dan Shipper's feedback, he first did an 'oracle run'. He gave AI all of Dan's Slack history and an effectively unlimited budget to check whether the answers were learnable at all. They were: Dan never contradicted himself. Next he ruled out retrieval as the problem. The true bottleneck turned out to be selection: across 400 attempts AI could predict Dan with 90-95% accuracy, but it couldn't tell which answer Dan would choose that day. The remaining 5%, such as knowing when to break rules or reframe a problem, becomes the most valuable human contribution.",
+          "anchorQuote": "I'll do like kind of like an oracle run I call it",
+          "tSeconds": 1536,
+          "link": "https://www.youtube.com/watch?v=WyVzilBvNuw&t=1536"
+        },
+        {
+          "headline": "In-person alpha matters more as AI absorbs online work",
+          "detail": "He no longer writes prompts himself, because AI out-performs him at it. He sees fiddling with knobs like temperature as mostly unnecessary now; most failures come from missing or poorly retrieved context. He moved to the US partly on the thesis that anything online, AI can already do. In contrast, information people share in person, such as which models are working or how to improve prompts, is alpha that hasn't been published yet. That real-world input is what feeds the outer loop.",
+          "anchorQuote": "being in person is more important, like being in conferences",
+          "tSeconds": 1410,
+          "link": "https://www.youtube.com/watch?v=WyVzilBvNuw&t=1410"
+        }
+      ]
+    },
+    {
+      "videoId": "ly7cXmnB1-Y",
+      "videoTitle": "Why AI Could Launch a New Generation of Movie Studios | Jeffrey Katzenberg",
+      "videoUrl": "https://www.youtube.com/watch?v=ly7cXmnB1-Y",
+      "channelName": "a16z",
+      "publishedDate": "2026-12-08",
+      "guests": [
+        "Jeffrey Katzenberg"
+      ],
+      "summary": "Jeffrey Katzenberg, former Disney studio chief and DreamWorks Animation co-founder, argues that today's Hollywood resistance to AI mirrors Disney's internal resistance to Pixar and computer animation, which he had to personally push through. He believes AI will be a digital-scale transformation that lowers the cost of making animated films, creates more jobs and more stories, and enables new studios that incumbents culturally cannot build. He blames AI leaders' poor storytelling for the fear and insists that consent, compensation, and ownership must be respected for the shift to succeed.",
+      "insights": [
+        {
+          "headline": "Toy Story nearly died because Disney's animation leadership opposed it",
+          "detail": "Katzenberg tried to hire John Lasseter back and even to buy Pixar from Steve Jobs, who refused, so Disney did a three-picture deal instead. Roy Disney, the nominal head of animation, repeatedly told Katzenberg he didn't want Toy Story made, even after Tom Hanks and Tim Allen were cast and the budget came in at about $21 million (a fraction of Aladdin or The Lion King). Katzenberg went around him to Michael Eisner, who screened the story reel and said \"go make the movie and I'll handle Roy\" — the only reason it got made. The lesson: legacy craft cultures, out of love for their heritage, often can't see a new medium's creativity.",
+          "anchorQuote": "Roy came to me and he said um I I I don't",
+          "tSeconds": 683,
+          "link": "https://www.youtube.com/watch?v=ly7cXmnB1-Y&t=683"
+        },
+        {
+          "headline": "The next Pixar can't be built inside an existing studio",
+          "detail": "Even with forward-thinking CEOs like Disney's Josh D'Amaro or Paramount's David Ellison, Katzenberg says starting an AI-native studio inside an incumbent is 'culturally not possible.' It will take a team on a fresh open field that wakes up every day leaning into new tools. His framing is precise: this isn't about AI making a movie, it's about AI tools helping artists make a movie.",
+          "anchorQuote": "You couldn't start Pixar inside of one of these companies",
+          "tSeconds": 854,
+          "link": "https://www.youtube.com/watch?v=ly7cXmnB1-Y&t=854"
+        },
+        {
+          "headline": "AI leaders are 'miserable storytellers' who derailed the narrative",
+          "detail": "Katzenberg credits Sam Altman, Dario Amodei and others as brilliant but says their messaging has been terrifying and misguided. Tools like Sora and Veo 3 were genuinely delightful, but the industry jumped to 'if you can prompt 5 seconds, you can prompt a movie,' which he rejects because it confuses reasoning or generating with creativity. That naive overreach did the damage before tech tried engaging Hollywood, leaving creatives fearful and angry.",
+          "anchorQuote": "if I were to have a single criticism of the AI",
+          "tSeconds": 387,
+          "link": "https://www.youtube.com/watch?v=ly7cXmnB1-Y&t=387"
+        },
+        {
+          "headline": "Cheaper production will mean 25 animated films a year, not fewer jobs",
+          "detail": "Today a Pixar/DreamWorks/Disney-style animated film costs $150–250 million, and a competitive studio needs roughly half a billion dollars to run a pipeline, so fewer than five companies can play. AI will collapse that barrier, so instead of five animated movies a year there could be 25. The precedent: a decade after Toy Story, zero hand-drawn features were being made, yet ten times as many people worked in animation — the goal is to make things better and expand the canvas, not cheaper.",
+          "anchorQuote": "You need half a billion dollars to have a competitive studio",
+          "tSeconds": 1129,
+          "link": "https://www.youtube.com/watch?v=ly7cXmnB1-Y&t=1129"
+        },
+        {
+          "headline": "Without ownership and consent, AI creativity collapses economically",
+          "detail": "Katzenberg says the divide will heal only by showing, not telling — making something in the right way that respects appropriation, consent, and compensation. He points to Seedance as an example of a world where any idea can be taken by anyone the moment it's said, and argues capitalism can't sustain if no one owns anything. He frames fixing that as part of his own plan to help lead an AI-driven storytelling renaissance.",
+          "anchorQuote": "you got to show people and not tell people",
+          "tSeconds": 1331,
+          "link": "https://www.youtube.com/watch?v=ly7cXmnB1-Y&t=1331"
+        }
+      ]
+    },
+    {
+      "videoId": "kVrbqGu1NQM",
+      "videoTitle": "Ollama: How A 16 Person Team Serves 10 Million Developers",
+      "videoUrl": "https://www.youtube.com/watch?v=kVrbqGu1NQM",
+      "channelName": "Y Combinator",
+      "publishedDate": "2026-12-08",
+      "guests": [
+        "Michael (Ollama co-founder)"
+      ],
+      "summary": "YC partner Diana interviews Ollama co-founder Michael at a Taipei startup event about how Ollama, which runs open-source AI models with a single command, came out of a pivot. The company grew to more than 10 million developers with only 16 people. The throughline is speed of learning loops: launch early and often, offload work to AI instead of hiring, and be close to where the action is. For this audience, that means building a bridge to the Bay Area while using Taiwan's early view into the hardware being made.",
+      "insights": [
+        {
+          "headline": "Ollama was a pivot found while trying to secure AI workloads",
+          "detail": "The founders joined YC in winter '21 as a Kubernetes infrastructure company and noticed AI companies adopting their product, Infra. They wanted to secure those AI workloads but first had to learn how to run the models themselves. So they wrapped llama.cpp into an easy local tool and launched it via Hacker News comments on July 18, 2023. Its growth that night exceeded everything the company had done in the preceding two years. The lesson is that the winning idea emerged from building tools for their own learning, not from market analysis.",
+          "anchorQuote": "Ollama was a a pivot. We started off in winter '21",
+          "tSeconds": 107,
+          "link": "https://www.youtube.com/watch?v=kVrbqGu1NQM&t=107"
+        },
+        {
+          "headline": "AI lets a 16-person team do what took Docker 100+",
+          "detail": "Ollama has over 180,000 GitHub stars and serves more than 10 million developers with just 16 employees. Docker, by comparison, had more than 100 employees when it served a similar number. The team's rule is to ask what can be fully offloaded to AI instead of hired for, because each hire also adds management overhead. One example: agents turn customer calls into to-do lists and engineering tickets and help prioritize them.",
+          "anchorQuote": "what can you really automate with AI today that you can",
+          "tSeconds": 426,
+          "link": "https://www.youtube.com/watch?v=kVrbqGu1NQM&t=426"
+        },
+        {
+          "headline": "Open models became agent-capable in 2025, driven largely by Chinese labs",
+          "detail": "DeepSeek R1 came out earlier, but open models only started doing real agentic and coding work this year. Michael credits Moonshot's Kimi, Zhipu's GLM, and Alibaba's Qwen, plus faster release cycles from model labs. The practical result is that teams of one or two can now ship full-fledged MVPs and iterate directly with customers. That shift is what pushed Ollama from purely local use toward the cloud as well.",
+          "anchorQuote": "scaling laws continue to work and from the DeepSeek model",
+          "tSeconds": 264,
+          "link": "https://www.youtube.com/watch?v=kVrbqGu1NQM&t=264"
+        },
+        {
+          "headline": "Calling Ollama a 'wrapper' ignores months of hardware evangelism",
+          "detail": "Ollama did begin as a thin prototype on top of llama.cpp. What outsiders missed is that Michael spent months persuading hardware partners to support llama.cpp, because many didn't see why anyone needed local inference. Today local inference runs broadly on llama.cpp, or on MLX for Apple devices. Much of the moat came from that unglamorous ecosystem work.",
+          "anchorQuote": "it's so easy to call something a wrapper and and that's",
+          "tSeconds": 1325,
+          "link": "https://www.youtube.com/watch?v=kVrbqGu1NQM&t=1325"
+        },
+        {
+          "headline": "Taiwan's hardware vantage point is an unfair software advantage",
+          "detail": "Ollama was a launch partner for NVIDIA's RTX Spark, a local-inference machine built largely by Taiwan's supply chain. MediaTek co-designed the CPU, TSMC made the chip, and ASUS and MSI shipped the machines. Michael argues that people close to hardware see what's coming long before launch, while the US reacts after the fact. That gives them lead time to hyper-optimize software for specific platforms. He points to the industry-wide shift to unified memory (Apple, AMD, NVIDIA, Qualcomm, Intel) as an open opportunity, since the software stack for it is still immature.",
+          "anchorQuote": "the US will have to react on whatever is being built",
+          "tSeconds": 1156,
+          "link": "https://www.youtube.com/watch?v=kVrbqGu1NQM&t=1156"
+        },
+        {
+          "headline": "Stop analyzing markets; ship continuously and be near the action",
+          "detail": "Michael says his earlier companies wasted time debating macroeconomics and where the market was heading. The better move is to build what you want and keep launching, since AI makes those learning loops much faster. He likens being physically in the Bay Area to faster agentic learning loops. In conservative Canada, people asked what Docker was even for. In the Bay Area, they asked what it could enable for them. Founders elsewhere don't need to move permanently, but they should build a bridge there.",
+          "anchorQuote": "it's so easy to overanalyze the market, you know, when Jeff",
+          "tSeconds": 492,
+          "link": "https://www.youtube.com/watch?v=kVrbqGu1NQM&t=492"
+        }
+      ]
+    }
+  ]
+}
