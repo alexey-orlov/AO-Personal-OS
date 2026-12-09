@@ -1,7 +1,7 @@
 # Offering portfolio for hardware and simulation companies
 
 _status: being drafted. Agreed at the 2026-11-24 1:1 as Alex's first piece of work after the move: a generalized, preliminary portfolio of what SoftServe R&D offers hardware and AI-device makers (simulation companies later), since the Jumpstarts alone are "not an offering for the industry". First piece (2026-12-08): the [Beyond R&D AI map](https://claude.ai/artifact/9MGHBYCxAhPMS4gpbzu97a) of 33 AI cases for makers of physical products outside R&D, with three entry points, and the same cases as one table, [Beyond R&D AI cases](https://claude.ai/artifact/3X3kGUPiqFdX9eTfDgLLhX), each with one product that does it today; none of the entry points becomes an offer for now (Alex, 2026-12-08)._
-_updated: 2026-12-08_
+_updated: 2026-12-09_
 
 ## Snapshot
 
@@ -22,6 +22,7 @@ _updated: 2026-12-08_
 
 ## Active threads
 
+- **A seller site now presents the offers (2026-12-09):** the [Physical AI mini-site](physical-ai-site.md) lays ten solutions for makers of physical products along four stages of a product's life, with the kept past projects as proof (the Haemonetics device-fault assistant, Zebra's on-device AI, Bosch / BSH's workforce planning). It was built to its own brief, not as this portfolio, but covers much of the same ground (inferred), so the two are to be reconciled before the portfolio goes to the partner managers. (chat, 2026-12-09)
 - **Beyond R&D AI map and cases table.** Both published 2026-12-08 from one case list, after a cold-read review and a review of the two pages side by side for overlap and wording; asked which entry point to turn into an offer, Alex chose none for now; the same day every case got an example product (see Snapshot). (chat, 2026-12-08)
 - **Vertical offerings from past projects, Haemonetics first:** how to focus it, which tools it uses (its partner footprint), a talk with the colleague who went deep on it, Abbott as a second account; then the teams on the other kept projects (Shell, Zebra, Logitech). [1:1](calls/2026-11-25_092814_one-on-one_20261124144031AE96DFF0.md) Mapped so far only against the agent platforms on the R&D explainer (2026-12-02): all four are partial matches and none repeats a platform's agent end to end: Haemonetics' assistant reads device logs and names the cause, like Nominal Analyst, but guides field operators rather than engineers on test runs (the closest); Zebra fitted vision models onto a handheld's Qualcomm chip by hand, Latent Agent's job; Logitech's research teams build on-device camera and audio models without an agent, ModelCat's ground (thinnest evidence, to confirm with the project teams); Shell got a hand-built fast AI stand-in for a reactor simulation, Luminary Autopilot's ground. Detail → [jumpstart-science](jumpstart-science.md#active-threads). (chat, 2026-12-02)
 
@@ -43,6 +44,7 @@ Mine:
 
 ## Activity
 
+- 2026-12-09 — [Physical AI mini-site](physical-ai-site.md) (chat, 2026-12-09) — a seller site of ten solutions in four stages published privately; to be reconciled with this portfolio.
 - 2026-12-08 — [AI use cases by SoftServe team](https://claude.ai/artifact/B3MUtTgFohA8txVqirvPW6) (chat, 2026-12-08) — recoloured from notes and files instead of CRM categories (Alex): R&D 20, Robotics 4, IoT 2, plant simulation 1, unnamed practice 2, team unknown 10, no SoftServe work 16; cold-read reviewed.
 - 2026-12-08 — [AI use cases by SoftServe team](https://claude.ai/artifact/B3MUtTgFohA8txVqirvPW6) (chat, 2026-12-08) — page created: 55 use cases along the product's life, coloured by the SoftServe team that sold or bid for each (CRM) or R&D's offer; cold-read reviewed.
 - 2026-12-08 — [Beyond R&D AI map](https://claude.ai/artifact/9MGHBYCxAhPMS4gpbzu97a) (chat, 2026-12-08) — plant and line simulation corrected: built by teams outside R&D, not by R&D's Simulations group (an unchecked guess from the map's first build); checked against the account sheet, the GTM deck and the CRM; the map's "Not on this map" line follows.
