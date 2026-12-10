@@ -589,12 +589,37 @@ def main(if_changed=False):
     return rc
 
 
+def shrunk_read(source, now, g_min):
+    """None, or why the SoftServe read can't be trusted: it holds under half the meetings the forward
+    ledger has copies of in the same span (and 6+ fewer). Apple Calendar empties an Exchange account
+    while it re-downloads it (an account reset, or macOS starting its sync over), and a pass on that
+    read would delete every copy and Busy block those meetings carry. Such a pass is held and reported
+    as a failure; once the account is back, the next pass goes through."""
+    hi = now + timedelta(days=DAYS)
+    lo = sc._utc(g_min)
+    expected = 0
+    for v in _load_json(LEDGER, {}).values():
+        try:
+            if lo <= sc._utc(v.get("start_kiev") or "") < hi:
+                expected += 1
+        except ValueError:
+            pass
+    have = len(source)
+    if expected - have >= 6 and have < expected / 2:
+        return ("SoftServe read holds %d meetings, the ledger %d: Apple Calendar is likely re-downloading "
+                "the account; pass held, nothing deleted" % (have, expected))
+    return None
+
+
 def full_pass(now, g_min, g_max):
     """The three legs, logged as one run -> (exit code, had errors)."""
     ek_cals = snapshot_calendars(g_min, g_max)
     # SoftServe is pinned by account title in the reader and the writer, and a title two accounts
     # share fails both (README, gotcha 8), so a second Exchange account can't pass for SoftServe.
     source, placeholders, complete, err = read_ss(now, g_min)
+    if complete:
+        err = shrunk_read(source, now, g_min)
+        complete = err is None
     if not complete:
         sc.log_run({"path": RUNLOG, "ok": False, "error": err or "incomplete read"})
         print("ERROR: %s" % err)
