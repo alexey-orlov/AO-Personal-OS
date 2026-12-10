@@ -1,7 +1,7 @@
 ---
 note: JS todo
 area: job-search
-snapshot: 2026-12-08 22:00
+snapshot: 2026-12-09 22:00
 chars: 5112
 scope: above relevance marker
 ---
