@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Check one Jumpstart account before delivery: its tracker doc and, optionally, its two-pager file.
+"""Check one Jumpstart account before delivery: its tracker doc and, optionally, its account one-pager file.
 
 Usage:
   python3 check_account.py --doc <accounts/<slug>.json saved from db_get>
-                           [--two-pager <one-pager-build/accounts/<slug>.json>]
+                           [--account-page <one-pager-build/accounts/<slug>.json>]   (--two-pager: the old name, still accepted)
                            [--tracking <tracking/<slug>.json>] [--today YYYY-MM-DD]
 
 Prints FAIL / WARN / OK lines. FAIL blocks delivery (exit code 1); WARN needs a decision
@@ -244,7 +244,7 @@ def check_note(t):
     forward = t.get("kind") == "forward"  # run B: a note to whoever brought the account, carrying the customer message
     msgs = t.get("msgs") or []
     if len(msgs) != 3:
-        say("FAIL", w, f"{len(msgs)} messages; the page has three slots (Hi, Pitch, 2-pager)")
+        say("FAIL", w, f"{len(msgs)} messages; the page has three slots (Hi, Pitch, Files)")
     if t.get("author") == "alex":
         return  # Alex's own note, stored as he sent it: no playbook checks
     for i, m in enumerate(msgs + (t.get("alt") or {}).get("msgs", [])):
@@ -254,13 +254,13 @@ def check_note(t):
         if "?" not in msgs[1]:
             say("WARN", f"{w}.msgs[1]", "no question: ask for their view and offer a chat")
         if t.get("lang") == "EN" and not forward and "brief research" not in msgs[2]:
-            say("WARN", f"{w}.msgs[2]", "the two-pager caption should mark the research as brief")
+            say("WARN", f"{w}.msgs[2]", "the caption for the one-pagers should mark the research as brief")
         if forward and not t.get("note"):
             say("WARN", f"{w}.note", "a forward note says who sends which message to whom")
 
 
-def check_two_pager(tp, doc):
-    w = "two-pager"
+def check_account_page(tp, doc):
+    w = "account page"
     for path, s in strings(tp):
         if PLACEHOLDER.search(s):
             say("FAIL", f"{w}.{path}", f"template placeholder left: {PLACEHOLDER.search(s).group(0)}")
@@ -270,15 +270,18 @@ def check_two_pager(tp, doc):
         say("FAIL", w, "template key starting with '_' left in the file")
     offer = tp.get("offer")
     if offer not in ("hw", "bio"):
-        say("FAIL", w, "offer must be hw or bio (page 1 is one Jumpstart)")
+        say("FAIL", w, "offer must be hw or bio (the page serves one Jumpstart)")
     elif doc and doc.get("offer") not in (offer, "both"):
         say("FAIL", w, f"offer '{offer}' does not match the tracker's '{doc.get('offer')}'")
     rows = tp.get("rows") or []
     labels = [r[0] for r in rows]
-    want = ["Account", "Est. R&D headcount", ROW3.get(offer, "?"), "Likely problem"]
-    if labels[:4] != want or not (len(labels) == 4 or (len(labels) == 5 and labels[4] == "Need signals")):
-        say("FAIL", f"{w}.rows", f"labels {labels}; expected {want} + optional 'Need signals'")
+    want = ["Account", "Est. R&D headcount", ROW3.get(offer, "?"), "Likely problem", "Use cases picked"]
+    if labels[:5] != want or not (len(labels) == 5 or (len(labels) == 6 and labels[5] == "Need signals")):
+        say("FAIL", f"{w}.rows", f"labels {labels}; expected {want} + optional 'Need signals' (card 06)")
     text = {r[0]: r[1] for r in rows}
+    uc = text.get("Use cases picked", "")
+    if uc and ":" not in uc:
+        say("WARN", f"{w}.Use cases picked", "say why after a colon, in the same line: the public evidence that this work exists there")
     for lab, s in text.items():
         n = len(s.split())
         if re.search(r"https?://", s):
@@ -348,7 +351,7 @@ def check_two_pager(tp, doc):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--doc", required=True)
-    ap.add_argument("--two-pager")
+    ap.add_argument("--account-page", "--two-pager", dest="account_page")
     ap.add_argument("--tracking")
     ap.add_argument("--today", default=dt.date.today().isoformat())
     a = ap.parse_args()
@@ -356,8 +359,8 @@ def main():
     TODAY[0] = today
     doc = load(a.doc)
     check_doc(doc, today)
-    if a.two_pager:
-        check_two_pager(load(a.two_pager), doc)
+    if a.account_page:
+        check_account_page(load(a.account_page), doc)
     if a.tracking:
         st = load(a.tracking).get("status", "not-started")
         if st != "not-started":
