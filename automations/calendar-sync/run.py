@@ -42,6 +42,11 @@ GC_EMAIL = os.environ.get("CALSYNC_GC_EMAIL") or GC_SOURCE        # the account 
 GC_GOOGLE_COPY = os.environ.get("CALSYNC_GC_GOOGLE_COPY", "")
 GC_LEDGER = os.environ.get("CALSYNC_GC_LEDGER", os.path.join(HERE, ".work/state/gc-ledger.json"))
 GC_DRY = DRY or os.environ.get("CALSYNC_GC_DRY_RUN", "1") == "1"
+# Change-driven runs (2026-12-10): the watcher app asks every minute and on every Apple Calendar change
+# whether a pass is due (run.py --if-changed); WATCH keeps what that check compares against.
+WATCH = os.path.join(HERE, ".work/state/watch.json")
+FULL_EVERY = timedelta(minutes=int(os.environ.get("CALSYNC_FULL_EVERY_MIN", "15")))   # backstop pass
+RETRY_AFTER = timedelta(minutes=int(os.environ.get("CALSYNC_RETRY_MIN", "3")))       # after a pass with errors
 CFG = {
     "days_ahead": DAYS,
     "prefix": os.environ.get("CALSYNC_PREFIX", "SS: "),
@@ -482,9 +487,110 @@ def snapshot_calendars(g_min, g_max):
     return cals
 
 
-def main():
+def ek_fingerprint(g_min, g_max):
+    """A hash of every event the passes read from Apple Calendar (the SoftServe and GigaCloud
+    accounts and the CALSYNC_EK_SOURCES calendars) over the window, our own Busy blocks left out
+    so our writes don't count as a change -> (hash, error). One reader call, no network."""
+    rows, err = _read_window([], g_min, g_max)
+    if err:
+        return None, err
+    accounts = {a.casefold() for a in (SS_SOURCE, GC_SOURCE) if a}
+    ek = {(t, c.casefold()) for t, c, _ in ek_sources()}
+    markers = ("[[%s:" % CFG["reverse_marker"], "[[%s:" % CFG["gc_marker"])
+    keep = [r for r in rows
+            if ((r.get("source") or "").casefold() in accounts
+                or (r.get("source_type"), (r.get("calendar") or "").casefold()) in ek)
+            and not any(m in (r.get("notes") or "") for m in markers)]
+    keep.sort(key=lambda r: (r.get("source") or "", r.get("calendar") or "", r.get("uid") or "", r.get("start") or ""))
+    return sc._sha(json.dumps(keep, sort_keys=True, ensure_ascii=False)), None
+
+
+def google_changed(gcal, st, now):
+    """Has anything changed in Google since the last pass started? Each calendar the passes read is
+    asked for events updated since then (deletions included); our own SS: copies and the copies the
+    last pass deleted don't count, nor do the Google copies Apple Calendar replaces (they follow the
+    Busy blocks we write). -> (calendar that changed or None, error or None)."""
+    start, end = sc._utc(st["full_start"]), sc._utc(st.get("full_end") or st["full_start"])
+    if not st.get("cals") or now - sc._utc(st.get("cals_at") or "2000-01-01T00:00:00Z") > timedelta(hours=1):
+        try:
+            st["cals"] = [c["id"] for c in gcal.list_calendars()]
+            st["cals_at"] = now.isoformat()
+        except Exception as e:
+            return None, "list_calendars: %s" % e
+    skip = {gid for _, _, gid in ek_sources() if gid} | ({GC_GOOGLE_COPY} if GC_GOOGLE_COPY else set())
+    since = (start - timedelta(minutes=2)).isoformat().replace("+00:00", "Z")
+    for cal in st["cals"]:
+        if cal in skip:
+            continue
+        try:
+            items, more = gcal.changed_since(since, calendar_id=cal)
+        except Exception as e:
+            return None, "%s: %s" % (cal, e)
+        for it in items:
+            upd = sc._utc(it.get("updated") or since)
+            if upd <= start or ((it.get("extendedProperties") or {}).get("private") or {}).get("ssSync"):
+                continue                        # seen by the last pass, or our own copy
+            if it.get("status") == "cancelled" and upd <= end + timedelta(seconds=30):
+                continue                        # a copy the last pass deleted
+            return cal, None
+        if more:
+            return cal, None
+    return None, None
+
+
+def pass_due(now, g_min, g_max):
+    """The watcher's question: is a full pass due? -> (reasons, Apple Calendar fingerprint, state).
+    Apple Calendar is checked first (local, free); Google only when nothing else made a pass due."""
+    st = _load_json(WATCH, {})
+    reasons = []
+    if not st.get("full_start") or now - sc._utc(st["full_start"]) >= FULL_EVERY:
+        reasons.append("every %d min" % (FULL_EVERY.total_seconds() // 60))
+    if st.get("retry_at") and now >= sc._utc(st["retry_at"]):
+        reasons.append("retry after errors")
+    fp, err = ek_fingerprint(g_min, g_max)
+    if fp and fp != st.get("ek_fp"):
+        reasons.append("Apple Calendar changed")
+    if not reasons:
+        import gcal
+        cal, gerr = google_changed(gcal, st, now)
+        if cal:
+            reasons.append("Google changed (%s)" % cal.split("@")[0][:24])
+        _save_watch(st)                        # keeps the cached calendar list
+    return reasons, fp, st
+
+
+def _save_watch(st):
+    try:
+        with open(WATCH, "w", encoding="utf-8") as f:
+            json.dump(st, f, indent=1, sort_keys=True)
+    except OSError:
+        pass
+
+
+def main(if_changed=False):
     now = datetime.now(timezone.utc)
     g_min, g_max = window_bounds(now)
+    if if_changed:
+        reasons, fp, st = pass_due(now, g_min, g_max)
+        if not reasons:
+            return 0                           # quiet: nothing to do, nothing printed
+        print("pass due: %s" % ", ".join(reasons))
+    else:
+        st = _load_json(WATCH, {})
+        fp, _ = ek_fingerprint(g_min, g_max)
+    st["full_start"] = now.isoformat()
+    if fp:
+        st["ek_fp"] = fp
+    _save_watch(st)                            # a pass that crashes still counts as started
+    rc, had_errors = full_pass(now, g_min, g_max)
+    st["full_end"] = datetime.now(timezone.utc).isoformat()
+    st["retry_at"] = (now + RETRY_AFTER).isoformat() if (rc or had_errors) else None
+    _save_watch(st)
+    return rc
+
+
+def full_pass(now, g_min, g_max):
+    """The three legs, logged as one run -> (exit code, had errors)."""
     ek_cals = snapshot_calendars(g_min, g_max)
     # SoftServe is pinned by account title in the reader and the writer, and a title two accounts
     # share fails both (README, gotcha 8), so a second Exchange account can't pass for SoftServe.
@@ -492,7 +598,7 @@ def main():
     if not complete:
         sc.log_run({"path": RUNLOG, "ok": False, "error": err or "incomplete read"})
         print("ERROR: %s" % err)
-        return 1
+        return 1, True
     import gcal
 
     counts = {"added": 0, "modified": 0, "deleted": 0, "rev_added": 0, "rev_modified": 0, "rev_deleted": 0,
@@ -530,8 +636,8 @@ def main():
         "DRY-RUN" if DRY else "applied", counts["added"], counts["modified"], counts["deleted"],
         counts["rev_added"], counts["rev_modified"], counts["rev_deleted"], gc_line,
         ("  (%d errors)" % len(errors)) if errors else ""))
-    return 0
+    return 0, bool(errors)
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    sys.exit(main(if_changed="--if-changed" in sys.argv[1:]))
