@@ -40,10 +40,10 @@ In the tracker's priority order. "Folded" is the `tracking` version the wiki ref
 | trimble | Trimble | [jumpstart-science](../areas/softserve/jumpstart-science.md#active-threads) | 2 | 2026-12-09 |
 | briggs-stratton | Briggs & Stratton | [jumpstart-science](../areas/softserve/jumpstart-science.md#active-threads) | 4 | 2026-12-10 |
 | vermeer | Vermeer | [jumpstart-science](../areas/softserve/jumpstart-science.md#active-threads) | 3 | 2026-12-10 |
+| omterra | Omterra (formerly Siemens Energy) | [jumpstart-science](../areas/softserve/jumpstart-science.md#active-threads) | 1 | 2026-12-10 |
 
 ## Pending pushes
 
 Tracker writes that failed, and new account names heard on calls (`new-account:` lines). Headless runs cannot write the tracker, so they queue here, each line worded so it can be applied as is. The desktop app's scheduled task `outreach-tracker-push` pushes slug lines every 15 minutes and clears them (an interactive session does the same before its own task); `new-account:` lines stay for Alex. A line queued over an hour sets off a Telegram alert from the call pipeline.
 
-- new-account: Siemens Energy (context/areas/softserve/calls/oracle/2026-12-10_085004_default_2026121008250650D148F6.md) — discussed for the Oracle offerings, not the AI Jumpstart, which Leonid Pavlovskyi sees no entry point for; client partner Anton Kyrylov (name as heard); Alex decides whether it gets a row
 

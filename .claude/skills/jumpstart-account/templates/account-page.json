@@ -1,10 +1,11 @@
 {
-  "_how_to_use": "Copy to OneDrive one-pager-build/accounts/<slug>.json, fill every <…>, keep the third row's one label (builds for hw, research for bio), drop the Need signals row when no S or M signal is a real hook, drop each 'other' bullet whose tracker verdict is No, keep deal_prices only for a team of about ten or fewer (the build prints it as an Entry price row), and delete every key starting with '_'. check_account.py fails on any leftover '<' or '_' key.",
+  "_how_to_use": "Copy to OneDrive one-pager-build/accounts/<slug>.json, fill every <…>, keep the SoftServe history row only when SoftServe knows the account (the tracker's account_summary is set) and the What-their-R&D row's one label (builds for hw, research for bio), drop the Need signals row when no S or M signal is a real hook, drop each 'other' bullet whose tracker verdict is No, keep deal_prices only for a team of about ten or fewer (the build prints it as an Entry price row), and delete every key starting with '_'. check_account.py fails on any leftover '<' or '_' key.",
   "name": "<Account, as printed>",
   "offer": "hw | bio",
   "source": "California Jumpstart Outreach tracker, account '<slug>'; researched and fact-checked <YYYY-MM-DD>",
   "rows": [
-    ["Account", "<Name> · <kind of company in a few words>, <HQ city>; <SoftServe relationship only as the record proves it>"],
+    ["Account", "<Name> · <kind of company in a few words>, <HQ city>"],
+    ["SoftServe history", "<current engagement; past work; who on our side is in touch. No deal values>"],
     ["Est. R&D headcount", "~<N> <who is counted>, of <total> staff"],
     ["What their R&D builds | What they research", "<concrete nouns: products, devices, chips, modalities>"],
     ["Likely problem", "<named role + situation + what it costs the business> (inferred)."],

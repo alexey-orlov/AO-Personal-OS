@@ -24,7 +24,7 @@ The row passes the same gate the reviewed rows passed before it is marked `done`
 | Bio and hardware definitions, personas, where signals come from, the Oracle and Edge AI column rules | the tracker page's fold "What counts as bio or hardware…" (`read_artifact`). It wins over any summary here. |
 | Research rules: signal rubric, second pass, sizing, Sales Navigator, the new-row gate | `.claude/references/research-standards.md` |
 | Teams note: structure, hook rule, Alex's EN and UA forms | the `message-writing` skill, playbook "Chat first contact" |
-| One-pager build kit (both pages), its rules and sources | OneDrive `Projects/Jumpstart for scientists/Current offerings/one-pager-build/` (`README.md`, `PROVENANCE.md`, `brief/DESIGN.md`) |
+| One-pager kit (both pages), its rules | OneDrive `Projects/Jumpstart for scientists/Current offerings/one-pager-build/` (`README.md`, `brief/DESIGN.md`) |
 | Finished one-pagers | OneDrive `Current offerings/AI Jumpstart for <offer>/Accounts/<Account>/` |
 | Research worth reusing, `deck-inputs.md` included | `one-pager-build/research/<slug>/`, since the scratchpad is temporary |
 | Tailored customer deck: procedure, builder, reviewer briefs | OneDrive `Current offerings/deck-build/customer-decks/` (`TAILORING.md`), run by the `jumpstart-customer-deck` skill |
@@ -41,6 +41,7 @@ Load only the card for the stage you are on:
 3. Sales Navigator, team count and names: `references/03-sales-navigator.md`
 4. Verify, the gate: `references/04-verify.md`, with `briefs-common.md` and `briefs-verify.md`
 5. Write the tracker row: `references/05-tracker.md`, filling `templates/account-doc.json` and `templates/tracking-doc.json`
+5a. Customer one-pager, with its videos: `references/05a-customer-page.md`
 6. Account one-pager content: `references/06-account-page-content.md`, filling `templates/account-page.json`, with `briefs-account-page.md`
 7. Account one-pager build and filing: `references/07-account-page-build.md`
 8. Teams note: `references/08-teams-note.md`
