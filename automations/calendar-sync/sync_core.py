@@ -380,12 +380,26 @@ def reconcile(inp):
     for ev in inp.get("source_events") or []:
         start_kiev, end_kiev = _convert(ev, owa_tz, offset_min, cfg)
         key = source_key(ev, start_kiev)
+        if key in seen:
+            # two source items on one key (never seen in practice): keep them apart by start
+            # time, so they don't overwrite one copy in turn on every run
+            key += "~" + start_kiev.astimezone(timezone.utc).strftime("%H%M")
         seen.add(key)
 
-        if is_cancelled(ev.get("title", "")):
-            # handled in the deletion pass via `seen` exclusion; nothing to create
+        if is_cancelled(ev.get("title", "")) or ev.get("status") == "canceled":
+            # handled in the deletion pass via `seen` exclusion; nothing to create. EventKit's
+            # status catches a cancellation whose title carries no "Canceled:" prefix.
             seen.discard(key)
             continue
+
+        # Key migration: a copy made under the legacy key (EventKit's local id) is adopted, not
+        # re-created: it moves to the new key and is rewritten so Google carries the new key.
+        prev_key = None
+        if key not in existing:
+            lk = legacy_key(ev, start_kiev)
+            if lk != key and lk in existing and existing[lk].get("google_event_id"):
+                existing[key] = existing.pop(lk)
+                prev_key = lk
 
         payload = build_payload(ev, start_kiev, end_kiev, cfg)
         chash = content_hash(normalize_title(ev.get("title", "")),
@@ -398,10 +412,13 @@ def reconcile(inp):
 
         if key in existing:
             cur = existing[key]
-            if cur.get("content_hash") == chash and cur.get("google_event_id"):
+            if cur.get("content_hash") == chash and cur.get("google_event_id") and not prev_key:
                 skips.append({"source_key": key, "reason": "up-to-date"})
             else:
-                updates.append({**rec, "google_event_id": cur.get("google_event_id"), "payload": payload})
+                upd = {**rec, "google_event_id": cur.get("google_event_id"), "payload": payload}
+                if prev_key:
+                    upd["prev_key"] = prev_key
+                updates.append(upd)
         elif _native_duplicate(ev, start_kiev, end_kiev, natives, cfg):
             skips.append({"source_key": key, "reason": "native-duplicate"})
         else:
@@ -778,6 +795,8 @@ def commit(inp):
     now = datetime.now(timezone.utc).isoformat()
     for item in (applied.get("creates") or []) + (applied.get("updates") or []):
         k = item["source_key"]
+        if item.get("prev_key"):          # a copy adopted from its legacy key
+            ledger.pop(item["prev_key"], None)
         ledger[k] = {
             "google_event_id": item.get("google_event_id"),
             "content_hash": item.get("content_hash"),

@@ -102,7 +102,11 @@ def read_ss(now, g_min):
         if sc._utc(e["start"]) >= hi:     # the read rounds up to whole days; mirror only DAYS from now
             continue
         evs.append({
-            "owa_id": e.get("uid"),                 # stable EventKit id -> reschedules = updates
+            "owa_id": e.get("uid"),                 # local EventKit id: the legacy key, kept for migration
+            "ical_uid": e.get("external_id"),       # the meeting's iCal UID (+/RID= when detached): the key
+            "occurrence": e.get("occurrence"),      # original start of a recurring instance
+            "detached": e.get("detached", False),
+            "status": e.get("status", ""),          # "canceled" -> the copy is removed
             "title": e.get("title", ""),
             "start_wall": e.get("start"),           # absolute ISO (Kyiv) — naive-stripped + reinterpreted in tz
             "end_wall": e.get("end"),
@@ -224,7 +228,8 @@ def forward_pass(now, source, g_min, g_max, gcal):
     for x in plan["updates"]:
         try:
             gcal.update_event(x["google_event_id"], to_api_body(x["payload"], x["source_key"], x["content_hash"]))
-            applied["updates"].append({k: x[k] for k in ("source_key", "content_hash", "start_kiev", "title", "google_event_id")})
+            applied["updates"].append({k: x.get(k) for k in ("source_key", "content_hash", "start_kiev", "title",
+                                                             "google_event_id", "prev_key")})
         except Exception as e:
             errors.append("fwd update '%s': %s" % (x["payload"]["summary"], e))
     deleted = 0
