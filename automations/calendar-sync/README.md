@@ -233,16 +233,19 @@ After the reverse pass, `run.py` blocks GigaCloud time the same way (since 2026-
    wall clock as Kyiv time. When it did (until 2026-11-19), a trip put the Mac on CET and every `SS:`
    copy in Google landed an hour early; on PST it would have been ten. Only an offset-less wall time
    (the legacy OWA scrape) is interpreted via `owa_tz`.
-2. **Copies are keyed by the meeting's iCal UID, never EventKit's local id.** The local id
-   (`calendarItemIdentifier`) is re-made for every item when Apple Calendar re-downloads an account
-   (gotcha 11), so keys built on it would re-create every copy; the iCal UID (`external_id`) is the
-   server's. A series shares one UID across its instances, so a recurring or detached occurrence adds
-   the UTC date of its **original** start (`uid:<UID>@YYYYMMDD`); a detached one carries that start as
-   `/RID=<seconds since 2001>` in its id, so moving one occurrence, even to another day, updates its copy
-   (2026-12-10: the Bio AI review moved from Monday to Wednesday kept its key). Items without a UID keep
-   the legacy key (`id:<local id>[@Kyiv date]`), and a copy made under it is adopted onto the new key
-   by an update, not re-created (all 64 current copies moved on the 10:30 PT pass, 2026-12-10). The
-   delete pass dedupes by Google event id, so collided copies get cleaned up.
+2. **Copies are keyed per occurrence by EventKit's external id** (`external_id`,
+   `calendarItemExternalIdentifier`). A series shares one id across its instances, so a recurring or
+   detached occurrence adds the UTC date of its **original** start (`uid:<id>@YYYYMMDD`); a detached
+   one carries that start as `/RID=<seconds since 2001>` in its id, so moving one occurrence, even to
+   another day, updates its copy (2026-12-10: the Bio AI review moved from Monday to Wednesday kept its
+   key). Until 2026-12-10 the key was the local id plus the Kyiv date, so a cross-day move re-created
+   the copy; copies under that legacy key (`id:…`) are adopted onto the new key by an update, never
+   re-created (64 on the 10:30 PT pass that day), and items without an external id keep it. **For an
+   Exchange account the external id is made by macOS, not the server's iCal UID** (verified
+   2026-12-10: after a re-download every meeting had a new one), so re-downloading the account
+   re-creates every copy and Busy block once, silently (no attendees, `sendUpdates=none`). No id that
+   EventKit exposes survives that. The delete pass dedupes by Google event id, so collided copies get
+   cleaned up.
 3. **EventKit returns `attendees` in an unstable order across reads.** `build_description` sorts the
    roster deterministically — without this the description re-hashes every run and the daemon never
    converges (phantom hourly "N modified").
@@ -299,7 +302,8 @@ After the reverse pass, `run.py` blocks GigaCloud time the same way (since 2026-
     Apple Calendar exactly: Apple Calendar vs Google matched to the event. **Fix:** re-download the
     account (Resetting Apple Calendar's copy, below). **Guard:** the weekly drift check
     (`drift-check.md`) compares the server with the last read and alerts on Telegram; the writer never
-    edits a block in place (`ss_cal_write.swift`); keys survive a re-download (gotcha 2).
+    edits a block in place (`ss_cal_write.swift`); a pass on a half-downloaded account is held
+    (`run.py`). The reset on 2026-12-10 cleared all three findings.
 
 ## Setup (one-time)
 1. Add the SoftServe Exchange account to **Apple Calendar** (System Settings → Internet Accounts), so SS
@@ -410,9 +414,11 @@ off, re-download it:
    server (a minute or two).
 3. **Check it is complete:** the copied database (Test / verify) holds about as many timed events in
    the window as before, the ghosts are gone and the missing meetings are there.
-4. **Resume:** `bash setup.sh --watch`. Keys come from iCal UIDs (gotcha 2), so the first pass changes
-   nothing it shouldn't: it removes the ghosts' copies and blocks, adds the missing meetings, and
-   relinks the Busy blocks by their markers.
+4. **Resume:** `bash setup.sh --watch`. Every meeting comes back with a new external id (gotcha 2),
+   so the first pass re-creates every `SS:` copy and GigaCloud block once, and removes the ghosts'
+   copies and blocks; SoftServe's Busy blocks are relinked by their markers. Nobody is notified. On
+   2026-12-10: Google +37 −65, GigaCloud +22 −61, one SoftServe block moved; afterwards Google held
+   exactly one copy per meeting.
 
 ## Uninstall
 ```bash

@@ -133,14 +133,14 @@ def occurrence_utc(ev):
 
 
 def source_key(ev, start_kiev):
-    """Stable PER-OCCURRENCE key from the meeting's iCal UID (EventKit's external id).
+    """PER-OCCURRENCE key from EventKit's external id (calendarItemExternalIdentifier).
 
-    The iCal UID is the meeting's own id on the server, so it survives what the local EventKit
-    id does not: a reset of the account in Apple Calendar, which re-creates every local item
-    under a new id (2026-12-10: the reset that cleared ghost series would otherwise have
-    re-created every copy). A series shares one UID, so a recurring or detached occurrence adds
-    the UTC date of its ORIGINAL start (a detached one's RID), so moving one occurrence, even
-    to another day, updates its copy. Without a UID, the legacy key below is used."""
+    A series shares one external id, so a recurring or detached occurrence adds the UTC date of
+    its ORIGINAL start (a detached one carries it as /RID=), and moving one occurrence, even to
+    another day, updates its copy instead of re-creating it. For an Exchange account the external
+    id is made by macOS, not the server's iCal UID: re-downloading the account (README, Resetting
+    Apple Calendar's copy) gives every meeting a new one and re-creates every copy once
+    (2026-12-10: 37 copies). Without an external id, the legacy key below is used."""
     uid = ev.get("ical_uid")
     if uid:
         base = "uid:" + _RID_RE.sub("", str(uid))
