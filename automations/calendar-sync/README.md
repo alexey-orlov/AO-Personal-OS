@@ -399,8 +399,9 @@ the app is open and the Mac awake, or at the next launch) follows `drift-check.m
 SoftServe's events for the next 13 days through the Microsoft 365 connector, runs `drift_check.py`
 against the last EventKit read, drops changes the sync simply hasn't seen yet (server
 `lastModifiedDateTime` vs the read's time), and sends one Telegram message to General only when
-something differs or the check fails. It is a Claude session, so it costs tokens once a week; the
-sync itself uses none.
+something differs or the check fails. It is a Claude session on Opus (Alex, 2026-12-10: the first
+run took 12 minutes on Fable for mechanical paging), so it costs tokens once a week; the sync itself
+uses none.
 
 ## Resetting Apple Calendar's copy
 When the drift check (or a missing or ghost meeting) shows Apple Calendar's copy of SoftServe is
