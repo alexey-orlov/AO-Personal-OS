@@ -31,19 +31,30 @@ Working recipe (≈ 6–10 s for a 26-slide deck):
    (PowerPoint is sandboxed; its own container is always readable/writable).
 2. `open -a "Microsoft PowerPoint" <that file>` — **never** AppleScript `open`: it hangs and then
    blocks every later Apple Event until PowerPoint is restarted.
-3. Poll `osascript -e 'tell application "Microsoft PowerPoint" to get name of presentations'` until
-   the name appears.
+3. **Look for the repair prompt before trusting that the deck is open.** PowerPoint lists a
+   presentation in `get name of presentations` even while its "PowerPoint found a problem with
+   content in <file>" prompt is up. The prompt is modal: it swallows later `open` requests and
+   makes the export in step 4 return with no error and no file. Find it through System Events
+   (`windows whose subrole is "AXDialog"` of process "Microsoft PowerPoint", whose first static text
+   names the file) and click Cancel on your own file's prompt only; count the name as open after
+   three quiet checks. A deck that raises the prompt is damaged: that is a finding about the
+   build, never something to work around (2026-12-09: every deck the Oracle pack builder had made
+   shared one speaker-notes page between two slides, and QuickLook had drawn them all without
+   complaint).
 4. `tell application "Microsoft PowerPoint" to save presentation "<name>" in (POSIX file "<out.pdf>") as save as PDF`
    (wrap in `with timeout of 270 seconds`; guard the call with `perl -e 'alarm N; exec @ARGV'`).
-   Then check that the PDF exists and is non-empty before trusting the call: on KN7X2Y65NX on
-   2026-10-02 it once returned without an error and wrote no file (View Only suspected, not
-   confirmed); when that happens, fall back to QuickLook plus the builder's fit report.
+   Then check that the PDF exists and is non-empty. A call that returns with no error and no file
+   means a prompt is up (step 3), as on KN7X2Y65NX on 2026-10-02 and 2026-12-09; QuickLook plus
+   the builder's fit report is the fallback only when PowerPoint itself cannot be used.
 5. `close presentation "<name>" saving no` — close by name. `repeat with p in presentations … close p`
    fails with -2763; a variable named `out` collides with PowerPoint's dictionary (-10003).
 6. Rasterise with PyMuPDF (`pip install pymupdf` into a scratchpad venv): `page.get_pixmap(dpi=110)`
    → 2934 × 1650 px for the 2×-scale GigaCloud template.
-A ready script: `context/areas/gigacloud/docs/margin-deck/toolchain/results-deck/pp_render.sh`
-(PDF + per-slide PNGs + contact sheets; `PY=<venv python with pymupdf+pillow>`).
+Ready scripts: `plugins/oracle-packs/skills/build/deck/tools/pp_open_test.sh` in the
+Oracle-Packaging-Skills repo does steps 1 to 5 with the prompt check and prints `OPENS-CLEAN` or
+`NEEDS-REPAIR` (`pp_open_test.sh <deck.pptx> [<out.pdf>]`); it works on its own copy and closes only
+that. `context/areas/gigacloud/docs/margin-deck/toolchain/results-deck/pp_render.sh` adds per-slide
+PNGs and contact sheets (`PY=<venv python with pymupdf+pillow>`) but has no prompt check.
 
 **Exact text widths come from the same export.** When a layout decision depends on whether a label fits on one line (chip
 heights, table rows) and the brand font is not installed as a file (e-Ukraine is only embedded, compressed, in the GigaCloud
