@@ -1,7 +1,7 @@
 # 1 · Intake
 
 **Find the account in the outreach list**
-- Source: OneDrive `Projects/Jumpstart for scientists/Outreach/Physical & Bio AI Accounts(Outreach list).csv`, or the team's newer xlsx.
+- Source: the team's newest xlsx in OneDrive `Projects/Jumpstart for scientists/Outreach/`.
 - Map the columns:
   - Owner → `rd_owner`, as written (the R&D owner);
   - CSL/Delivery → `ss_team`, verbatim, e.g. "Rob Duckworth (owner) · DO: Pavlo Chukhna";
@@ -18,19 +18,14 @@
 - Tiers: P1 is Alex's, P2 is open, P3 is a colleague's.
 - An exception gets a `flag` saying why.
 
-**Internal context comes before the web**
-- Decks in OneDrive `Current offerings/` and `Monthly AI products overviews/`: extract their text yourself (python-pptx) to `<scratch>/<slug>/decks.txt` for the agents.
-- The wiki: `context/areas/softserve/`.
-- Any account history Alex shares. It outranks a deck's summary.
+**SoftServe's history before the web** (Alex, 2026-12-10: a warm account's pages never read as cold outreach)
+- In order: the CRM 3-year export (OneDrive `Projects/Oracle/US account screen 2026-12/_working/_data/crm3y.xlsx`, sheets "Accounts" and "All Deals", subsidiaries too) and `inputs/crm-na-accounts-*.json` beside it; the outreach xlsx's Evidence tab; Teams and SharePoint search; decks in `Current offerings/`; the wiki. Alex's word outranks all.
+- It goes to `<scratch>/<slug>/decks.txt` for the agents (no deal values), `internal`, the account summary and the page's `SoftServe history` row (card 06).
 
 **Choose the offer**
-- Page 1 is one Jumpstart (Biological, or Hardware & Embedded R&D), chosen by what the account's R&D does (the page fold's definitions); stage 4 second-passes the choice.
-- Use "both" only with evidence for both.
-- Weak fit: say so plainly.
-- No fit: skip the account and tell Alex why.
+- One Jumpstart (Biological, or Hardware & Embedded R&D), by what the account's R&D does (the page fold's definitions); stage 4 second-passes it. "Both" only with evidence for both.
+- Weak fit: say so plainly. No fit: skip the account and tell Alex why.
 
-**Exemplars**
-- For the rules: the re-checked rows `nextera-energy` and `blackberry`, in the tracker and as kit account files.
-- For a bio page's altitude and tone: `genentech.json` (its problem row predates the money rule).
+**Exemplars:** rows `nextera-energy` and `blackberry` for the rules; `genentech.json` for a bio page's tone.
 
 **Tell Alex in one line, then carry on:** slug, owner, offer, tier, any rule broken.

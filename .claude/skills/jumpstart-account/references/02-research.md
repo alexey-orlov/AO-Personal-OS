@@ -3,7 +3,7 @@
 **How**
 - Agents take the first five dimensions, one each, in one message (`briefs-research.md`).
 - Each writes `<scratch>/<slug>/<dimension>.json` per unit of work, shaped as `templates/account-doc.json`.
-- You write Angle and Gaps from their output.
+- You write Angle and Gaps from them.
 
 **Dimensions** (fields): what good looks like
 - Company, units, roles (`what_they_do`, `sum_what`, `hq_*`, `headcount`, `*_units`, `sum_units_*`, `*_roles`, `sum_roles_*`): one paragraph to the essence; headcount quoted; each unit with what it builds (F or I); the page fold's personas mapped onto this org; plus `deck-inputs.md` (`briefs-deck-inputs.md`).
