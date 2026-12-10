@@ -4,11 +4,11 @@ Pick the run first.
 
 | Run | When | Stages | Outputs |
 |---|---|---|---|
-| A · From the list | an outreach-list row, nobody asked yet | 1–9; 10 when a customer meeting nears or Alex asks | row, customer and account one-pagers, Teams note to the owner |
+| A · From the list | an outreach-list row, nobody asked yet | 1–9; 10 when a customer meeting nears or Alex asks | row, customer one-pager, then the account one-pager, Teams note to the owner |
 | B · From the account team | an AE, CSM or DO names it on a call or in a chat | 1–5, 8 (forward), 9, 10 | row, the message they send the customer, tailored deck |
 | C · Re-check | "re-check", "same checks for" | 4, then 5–9 for what changed | corrected row |
 
-Run A makes the customer one-pager first (`one-pager-build/brief/DESIGN.md`); stage 6 names its use cases. Run B skips both one-pagers unless Alex asks.
+Run B skips both one-pagers unless Alex asks.
 
 **Run B changes**
 - Stage 1:
