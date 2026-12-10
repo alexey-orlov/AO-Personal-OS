@@ -15,7 +15,7 @@ Prefix each with `briefs-common.md`. The input file holds the row's research.
 > Leave Sales Navigator items unopened: confirm them on the public web, graded on their text.
 
 **Facts and the hook**
-> Each fact the two-pager will print (identity, HQ, sizes, programs, units, people in `<input.json>`) gets a verdict (correct, wrong, outdated or unsupported), a dated source and corrected wording.
+> Each fact the account one-pager will print (identity, HQ, sizes, programs, units, people in `<input.json>`) gets a verdict (correct, wrong, outdated or unsupported), a dated source and corrected wording.
 > Price the likely problem's cost to the business, arithmetic marked "(inferred)".
 > Confirm each champion's title in a public source, or say none exists.
 > Name the strongest current public sign that AI is on the radar of <the team the offer serves> (a hire, mandate, program or budget) and the strongest pain trigger in the exact work, or say plainly none exists.

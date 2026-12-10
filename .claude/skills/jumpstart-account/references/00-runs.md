@@ -4,11 +4,13 @@ Pick the run first.
 
 | Run | When | Stages | Outputs |
 |---|---|---|---|
-| A · From the list | an outreach-list row, nobody asked yet | 1–9; 10 when a customer meeting nears or Alex asks | row, two-pager, Teams note to the owner |
+| A · From the list | an outreach-list row, nobody asked yet | 1–9; 10 when a customer meeting nears or Alex asks | row, customer and account one-pagers, Teams note to the owner |
 | B · From the account team | an AE, CSM or DO names it on a call or in a chat | 1–5, 8 (forward), 9, 10 | row, the message they send the customer, tailored deck |
 | C · Re-check | "re-check", "same checks for" | 4, then 5–9 for what changed | corrected row |
 
-Run B skips the two-pager (6–7) unless Alex asks.
+**Run A's two pages** (Alex, 2026-12-10): sellers get the tailored customer one-pager, which carries the offer, and the internal account one-pager, which carries only the account. Make the customer one-pager first (`one-pager-build/brief/DESIGN.md`, its videos through `usecase-video`); stage 6's `Use cases picked` row names its use cases.
+
+Run B skips both one-pagers unless Alex asks.
 
 **Run B changes**
 - Stage 1:

@@ -27,6 +27,6 @@
 **Names**
 - Search leadership terms or a site name (`"Duane Arnold"`); check names on the web; spell them as the company's pages do ("Jarro").
 - Where titles conflict, use neutral wording.
-- Fill every person field. Confidence is high when a current card or the company's own page shows the person in that role, medium when the role is inferred or the card is unclear. Only high-confidence people go on the two-pager.
+- Fill every person field. Confidence is high when a current card or the company's own page shows the person in that role, medium when the role is inferred or the card is unclear. Only high-confidence people go on the account one-pager.
 
 **Finish:** close the tab; `people_source` = `web + Sales Navigator`.
