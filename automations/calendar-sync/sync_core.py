@@ -116,8 +116,42 @@ def content_hash(norm_title, start_kiev_iso, end_kiev_iso, location, join_url,
                 description or "", resp or "", transparency or "")[:16]
 
 
+_RID_RE = re.compile(r"/RID=(-?\d+)$")
+_APPLE_EPOCH = 978307200   # 2001-01-01T00:00:00Z, the epoch of Apple's RID and Calendar.sqlitedb dates
+
+
+def occurrence_utc(ev):
+    """The ORIGINAL start of an occurrence, in UTC. A detached occurrence (one instance of a
+    series that was moved or edited) carries it in its iCal id as '/RID=<seconds since 2001>';
+    EventKit's occurrence date is the fallback, then the start."""
+    m = _RID_RE.search(str(ev.get("ical_uid") or ""))
+    if m:
+        return datetime.fromtimestamp(int(m.group(1)) + _APPLE_EPOCH, timezone.utc)
+    occ = ev.get("occurrence") or ev.get("start_wall")
+    return _utc(occ) if occ else None
+
+
 def source_key(ev, start_kiev):
-    """Stable PER-OCCURRENCE key. Prefer EventKit's own id; else title + Kyiv date.
+    """Stable PER-OCCURRENCE key from the meeting's iCal UID (EventKit's external id).
+
+    The iCal UID is the meeting's own id on the server, so it survives what the local EventKit
+    id does not: a reset of the account in Apple Calendar, which re-creates every local item
+    under a new id (2026-12-10: the reset that cleared ghost series would otherwise have
+    re-created every copy). A series shares one UID, so a recurring or detached occurrence adds
+    the UTC date of its ORIGINAL start (a detached one's RID), so moving one occurrence, even
+    to another day, updates its copy. Without a UID, the legacy key below is used."""
+    uid = ev.get("ical_uid")
+    if uid:
+        base = "uid:" + _RID_RE.sub("", str(uid))
+        if ev.get("recurring") or ev.get("detached") or _RID_RE.search(str(uid)):
+            occ = occurrence_utc(ev) or start_kiev.astimezone(timezone.utc)
+            base += "@" + occ.strftime("%Y%m%d")
+        return base
+    return legacy_key(ev, start_kiev)
+
+
+def legacy_key(ev, start_kiev):
+    """The key scheme used until 2026-12-10: EventKit's local id; else title + Kyiv date.
 
     A recurring series shares ONE EventKit id across every instance, so for recurring
     events we append the Kyiv date — otherwise weekly/daily occurrences collide on a single
