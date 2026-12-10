@@ -2,7 +2,7 @@
 
 _status: live theme — export-control enforcement mechanics (model suspensions, customer-by-customer gating, China-pegged release caps) colliding with open-weight catch-up, distillation, and runtime-harness countercurrents, framed through the US–China AI race_
 _slug: export-controls-and-us-china-ai-race_
-_updated: 2026-12-08 · 27 insights from 17 episodes_
+_updated: 2026-12-10 · 28 insights from 18 episodes_
 
 ## The throughline
 Export controls turned from policy debate into operating mechanism in three linked moves: the US suspended Fable 5/Mythos 5 access for non-US persons (June), then gated commercial previews customer-by-customer (Mythos to 100 firms, GPT-5.6 to ~20), then let the voluntary review framework quietly exempt open-weight models altogether — each step tightening control over who gets frontier access while narrowing what the controls actually reach. That narrowing matters because every enforcement lever meets a live countercurrent: GLM 5.2 and Qwen close the open-weight gap, Alibaba's alleged 28.8M-interaction distillation campaign extracts capability wholesale, and harnesses (Fugu, Blitzy) let older models match frontier previews without touching the regulated weights at all — while Moonshot's Kimi K3 shows a chip-embargoed team engineering around scarcity to hit the cost-performance frontier anyway, prompting White House proposals to cap US open releases at whatever China has already published. Graylin's stag-hunt reframing (2026-08-18) supplies the interpretive payoff: denial and embargoes measurably accelerated China's own open-model ecosystem and chip self-sufficiency — evidence that the zero-sum "win AGI first" framing may be actively undercutting the enforcement goals it's meant to serve.
@@ -134,6 +134,10 @@ This responds to the Pax Silica declaration, new license requirements for chip s
 — Peter H. Diamandis · 2026-11-21 · guest: — · [▶ 1:11:42](https://www.youtube.com/watch?v=iA2gdwTWJ_E&t=4302) · `pi-iA2gdwTWJ_E-05`
 — also: Peter H. Diamandis · 2026-11-21 · guest: — · [▶ 1:11:38](https://www.youtube.com/watch?v=SMDmpHAWAck&t=4298) · `pi-SMDmpHAWAck-04` (corroboration; re-cut of the same live episode; adds the Indonesia/Singapore/Brazil license list and the Qwen-disclosure rule)
 
+### Open models became agent-capable in 2025, driven largely by Chinese labs
+DeepSeek R1 came out earlier, but open models only started doing real agentic and coding work this year. Michael credits Moonshot's Kimi, Zhipu's GLM, and Alibaba's Qwen, plus faster release cycles from model labs. The practical result is that teams of one or two can now ship full-fledged MVPs and iterate directly with customers. That shift is what pushed Ollama from purely local use toward the cloud as well.
+— Y Combinator · 2026-12-08 · guest: Michael (Ollama co-founder) · [▶ 4:24](https://www.youtube.com/watch?v=kVrbqGu1NQM&t=264) · `pi-kVrbqGu1NQM-03`
+
 ## Related themes
 - [AI governance, regulation & policy](ai-governance-and-policy.md) — parent theme; split off 2026-08-25. Voluntary-review architecture, golden-share proposals, RSI-driven pause requests, biosafety and cybersecurity incident response, and general regulatory philosophy stay there.
 - [Model reviews & benchmarks](model-reviews-and-benchmarks.md) — enterprise trust implications of model export controls
@@ -157,3 +161,4 @@ This responds to the Pax Silica declaration, new license requirements for chip s
 - [Y Combinator — He Helped Build Grok. Now He’s Betting Against the Labs. (2026-12-02)](../episodes/2026/2026-12-02--yc--he-helped-build-grok-now-he-s-betting-against-the.md)
 - [a16z — Why AI Has DHH Working 16-Hour Days (2026-11-22)](../episodes/2026/2026-11-22--a16z--why-ai-has-dhh-working-16-hour-days.md)
 - [Peter H. Diamandis — Anthropic’s $72M Average Employee, SpaceX Catches Starship, and One Hack Hits 178 Sites | LIVE (2026-11-21)](../episodes/2026/2026-11-21--diamandis--anthropic-s-72m-average-employee-spacex-catches-st.md)
+- [Y Combinator — Ollama: How A 16 Person Team Serves 10 Million Developers (2026-12-08)](../episodes/2026/2026-12-08--yc--ollama-how-a-16-person-team-serves-10-million.md)

@@ -537,6 +537,14 @@ Flat per-person token budgets are 'silly,' Glyman says. Spending $1,000 to make 
 Pfizer and Royal Caribbean attendees asked how to manage change when the end state is unknown. Hugh argues against top-down mandates. AI usually automates the parts of a job people dislike, so a well-made, even gamified product, where reviewers fix prefilled work and earn points, drives adoption through use. Jeremy adds that a small group of early adopters with generous token budgets should produce concrete demos, which then spread grassroots. Getting people to rethink their work requires showing them an ambitious success in their own domain, such as collapsing a painful 12-step pharma process.
 — Every · 2026-11-19 · guest: Jeremy (Anthropic), Hugh · [▶ 23:30](https://www.youtube.com/watch?v=7rNz3bheY6k&t=1410) · `pi-7rNz3bheY6k-06`
 
+### In-person alpha matters more as AI absorbs online work
+He no longer writes prompts himself, because AI out-performs him at it. He sees fiddling with knobs like temperature as mostly unnecessary now; most failures come from missing or poorly retrieved context. He moved to the US partly on the thesis that anything online, AI can already do. In contrast, information people share in person, such as which models are working or how to improve prompts, is alpha that hasn't been published yet. That real-world input is what feeds the outer loop.
+— Every · 2026-12-08 · guest: — · [▶ 23:30](https://www.youtube.com/watch?v=WyVzilBvNuw&t=1410) · `pi-WyVzilBvNuw-06` · _(inferred fit)_
+
+### Working with agents in Slack spreads power-user workflows company-wide
+Agent work used to be single-player and private, so colleagues never saw the best workflows. Now bots live in Slack threads, and Lauren built an entire feature with a colleague, a PM and her bot 'potato' in a single 200-message thread, never opening Cursor. The bot spawned a cloud agent that prototyped and returned screenshots and videos, shortening the feedback loop. Roman notes that people who watch such threads copy the technique the next day. That is how the top 1% of tooling-minded users lift the rest of the organization. It is also why Grockbot aims to work inside existing tools rather than rebuild SaaS.
+— Y Combinator · 2026-11-17 · guest: Lauren (Grockbot), Roman (Grockbot) · [▶ 30:59](https://www.youtube.com/watch?v=y1-9yeYLJUo&t=1859) · `pi-y1-9yeYLJUo-06`
+
 ## Related themes
 - [AI agents & applications](ai-agents-and-applications.md) — the gardener/FDE roles agents create
 - [AI & the PM craft](ai-and-the-pm-craft.md) — which IC roles rise as the mix shifts
@@ -607,3 +615,5 @@ Pfizer and Royal Caribbean attendees asked how to manage change when the end sta
 - [Lenny's Podcast — The new rules of product management in the AI era | Sherif Mansour (Head of AI, Atlassian) (2026-11-24)](../episodes/2026/2026-11-24--lenny--the-new-rules-of-product-management-in-the-ai-era.md)
 - [Y Combinator — How To Build The Future: Eric Glyman, Co-CEO of Ramp (2026-11-20)](../episodes/2026/2026-11-20--yc--how-to-build-the-future-eric-glyman-co-ceo-of-ramp.md)
 - [Every — Giving Everyone AI Tools Isn’t Enough (2026-11-19)](../episodes/2026/2026-11-19--every--giving-everyone-ai-tools-isn-t-enough.md)
+- [Every — Turn Your AI Vibe Checks Into Evals (2026-12-08)](../episodes/2026/2026-12-08--every--turn-your-ai-vibe-checks-into-evals.md)
+- [Y Combinator — The Rise Of AI Coworkers (2026-11-17)](../episodes/2026/2026-11-17--yc--the-rise-of-ai-coworkers.md)

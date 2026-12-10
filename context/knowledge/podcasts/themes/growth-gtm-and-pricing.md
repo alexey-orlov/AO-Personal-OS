@@ -457,6 +457,14 @@ Magic Path estimated that the visibility from being in ChatGPT's 'new and newswo
 When users operate your plugin inside their ChatGPT session, the model compute uses their subscription rather than your backend, so Magic Path paid '$0 tokens' for those model calls. That dramatically lowers unit economics and enables a cheaper monetization strategy (e.g., charging a small monthly fee for the surface) because the heavy AI compute is subsidized by the user's ChatGPT plan. This changes how you price and scale AI-enabled products compared with hosting all model usage yourself.
 — Aakash Gupta · 2026-12-03 · guest: Pietro Schirano (Former Anthropic Engineer) · [▶ 14:27](https://www.youtube.com/watch?v=i4drpjZN1CI&t=867) · `pi-i4drpjZN1CI-03`
 
+### Free trials and promo codes are dead for AI products
+Because every request burns real LLM tokens, generous free tiers get farmed by fraudsters running expensive models for unrelated work, and promo codes given to partners get stolen and resold to Reddit resellers. Even requiring a credit card failed: abusers cycled stolen and prepaid cards and filed chargebacks. Vo shut off trials entirely, a real cost since they were a key source of PLG and enterprise leads, and says many companies are doing the same.
+— How I AI · 2026-11-18 · guest: — · [▶ 5:39](https://www.youtube.com/watch?v=ZDpP7JXPlhc&t=339) · `pi-ZDpP7JXPlhc-01`
+
+### Word of mouth beats ads for activating agent users
+The biggest growth problem is that people ask why they need another chatbot. Despite heavy advertising, the most effective lever is people seeing someone they relate to use it. In one case, a power-user mom passed her phone around at a parents' gathering and two people downloaded Muse on the spot. The second lever is overcoming the frozen first prompt, through an Ideas tab of one-tap 'starter packs'. The team also found that early adopters and later cohorts need different, tiered onboarding.
+— Lenny's Podcast · 2026-11-17 · guest: Mona Sarantakos (Meta) · [▶ 47:29](https://www.youtube.com/watch?v=WY0cdD4gNoQ&t=2849) · `pi-WY0cdD4gNoQ-06`
+
 ## Related themes
 - [Enterprise Sales Strategy & Playbook](enterprise-sales-playbook.md) — child theme; split off 2026-08-25. Lighthouse-vs-land-grab GTM strategy and Jen Abel's $100K+ enterprise-sales execution playbook (exec/N−1 targeting, intro calls, co-designed demos, pilots, procurement, win-rate) moved there.
 - [Tech frontier & abundance](tech-frontier-and-abundance.md) — token-economics story behind the GTM constraint
@@ -532,3 +540,5 @@ When users operate your plugin inside their ChatGPT session, the model compute u
 - [Aakash Gupta — Seriously, Please Watch This Before You Declare n8n Dead (2026-12-02)](../episodes/2026/2026-10-07--aakash--seriously-please-watch-this-before-you-declare-n8n.md)
 - [SaaStr AI — The Agents Are Routing Around You. Here's What They Actually Pick. (The Agents #019) (2026-12-02)](../episodes/2026/2026-12-02--saastr--the-agents-are-routing-around-you-here-s-what-they.md)
 - [Aakash Gupta — How to Build & Monetize ChatGPT Plugins | Pietro Schirano | Former Anthropic Engineer (2026-12-03)](../episodes/2026/2026-12-03--aakash--how-to-build-monetize-chatgpt-plugins-pietro-schir.md)
+- [How I AI — How I fight token fraud as an AI founder (2026-11-18)](../episodes/2026/2026-11-18--howiai--how-i-fight-token-fraud-as-an-ai-founder.md)
+- [Lenny's Podcast — Meta’s Muse: How we launched the most successful consumer product this year | Mona Sarantakos (2026-11-17)](../episodes/2026/2026-11-17--lenny--metas-muse-how-we-launched-the-most-successful.md)
