@@ -1,7 +1,7 @@
 # Bohdan Khomych
 
 _Associate Director of R&D, SoftServe · bkhomy@softserveinc.com_
-_updated: 2026-12-07_
+_updated: 2026-12-10_
 
 Alex's primary counterpart and engagement lead for the SoftServe R&D advisory / product-lead role — the "Speaker A" of the recurring 1:1s and the "Bohdan" who owns POC-funding and packaging decisions.
 
@@ -14,7 +14,7 @@ Alex's primary counterpart and engagement lead for the SoftServe R&D advisory / 
 - Introduces himself to Oracle as the R&D director leading SoftServe's Oracle practice, whose team productizes assets for SoftServe and Oracle customers and supplies upskilled engineers for the AI Accelerator Packs, AIDP, AI Lakehouse and, later, the Intelligence Platform (2026-09-29).
 - Sets and defends Alex's OKRs; carries the top-down R&D KPI restructure downward, including unfunded domain mandates (Energy, Life Sciences) he is openly uncomfortable with.
 - Leads the **AI Jumpstart program for scientists** and acts as its life-science SME (a physicist by training, by his own account): he chose its three verticals from his three presales as the life-science expert and owns the deck's Workflow section (2026-10-19) → [softserve/jumpstart-science](../areas/softserve/jumpstart-science.md).
-- Sets Alex's focus after the move (2026-11-24, inferred: the 1:1's unnamed Speaker A): US accounts, hardware and AI devices first; owned Logitech on the outreach list (assigned to Alex on 2026-12-07, chat) and said he would join its new opportunities → [softserve](../areas/softserve/README.md#active-threads-area-level).
+- Sets Alex's focus after the move (2026-11-24, inferred: the 1:1's unnamed Speaker A): US accounts, hardware and AI devices first; owned Logitech on the outreach list (assigned to Alex on 2026-12-07, chat; invited to the 2026-12-10 catch-up with its owner Chris Chandler but appears not to have joined, inferred → [logitech](../areas/softserve/logitech.md)) and said he would join its new opportunities → [softserve](../areas/softserve/README.md#active-threads-area-level).
 
 ## History
 - 2026-06-09 — engagement-scope 1:1: part-time ~50–80 h/mo, product-lead + agentic-SME combo agreed. [1:1](../areas/softserve/calls/2026-06-09_183633_one-on-one_2026060917013100B193F3.md)
