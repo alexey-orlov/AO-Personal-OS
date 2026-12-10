@@ -1,7 +1,7 @@
 # Oracle AIDP — presales playbook (AI Data Platform)
 
-_status: active, **waiting on the first opportunity** — SoftServe has learned Oracle's AIDP demo process from its global product-strategy lead, **Oscar Colino Garcia** (sessions 09-29, 10-02, 10-12), but holds no AIDP opportunity yet: Neil hands them out at the **pipeline call on Tue 2026-10-13**, and Oscar guides SoftServe through the first one. SoftServe's OCI tenancy exists but has **zero credits** after the Tier 2 renewal (partner credits requested, awaiting Oracle approval), so AIDP is not deployed yet._
-_updated: 2026-10-12_
+_status: active, **waiting on the first opportunity** — SoftServe has learned Oracle's AIDP demo process from its global product-strategy lead, **Oscar Colino Garcia** (sessions 09-29, 10-02, 10-12), but holds no AIDP opportunity yet: Neil hands them out at the **pipeline call on Tue 2026-10-13**, and Oscar guides SoftServe through the first one. SoftServe's OCI tenancy lost its credits after the Tier 2 renewal and had them again by 11-09 ([oracle-packs](oracle-packs.md#snapshot)); since 2026-12-10 **Pawel Domal's AI Data Platform accelerator** builds a ready AIDP in an OCI tenancy in one unattended run of about 40 minutes (measured in SoftServe test deployments), which is the environment the demo recipe loads into → [oracle-packs](oracle-packs.md#ai-data-platform-accelerator-technical-accelerator--pawel-domal--built-2026-12-10)._
+_updated: 2026-12-10_
 _source files: reference kits in SoftServe OneDrive `Productization - General/Demo references/` — `2026-09-29 Oracle AIDP Deep Insights demo/` (Qatar Airways) and `2026-10-12 Oracle AIDP Telenor finance demo build/` (12 screens + a README with the call timeline); both Oracle-confidential, study only → [registry](../../_meta/external-sources.md)_
 
 ## Snapshot
@@ -50,8 +50,8 @@ _From Oscar's [walkthrough](calls/oracle/2026-10-12_130100_default_2026101212040
 
 ## Our kit and gaps
 
-- **Have:** the two reference kits; the [interactive demo playbook](../../../.claude/references/interactive-demo-playbook.md) ("lead with the value" matches Oscar's order); the packaging skills (value cases, walkthroughs) → [packaging-skills](packaging-skills.md); SoftServe builds with Claude, and Oracle ships Claude Code plugins.
-- **Missing:** credits and AIDP in the tenancy, then Deep Insights whitelisting; hands-on time with the plugins; a value-pitch and demo-script generator of our own (Oscar keeps his templates) and a video generator; an EBS environment for the templates.
+- **Have:** the two reference kits; the [interactive demo playbook](../../../.claude/references/interactive-demo-playbook.md) ("lead with the value" matches Oscar's order); the packaging skills (value cases, walkthroughs) → [packaging-skills](packaging-skills.md); SoftServe builds with Claude, and Oracle ships Claude Code plugins; since 2026-12-10 the **AI Data Platform accelerator**: one form and one run build the platform, its database and the Workbench in the customer's own tenancy in under an hour, so a demo's environment is no longer the slow part.
+- **Missing:** AIDP standing in SoftServe's own tenancy (whether the accelerator has been run there for the team isn't in the wiki), then Deep Insights whitelisting; hands-on time with the plugins; a value-pitch and demo-script generator of our own (Oscar keeps his templates) and a video generator; an EBS environment for the templates.
 
 ## People
 
@@ -70,7 +70,7 @@ _From Oscar's [walkthrough](calls/oracle/2026-10-12_130100_default_2026101212040
 
 Mine / SoftServe:
 - **Take the first AIDP opportunity from the 10-13 pipeline call through Oscar's recipe**, with Oscar guiding; ask Oracle for the account's install base up front. [10-12](calls/oracle/2026-10-12_130100_default_20261012120404C0E0AA4A.md)
-- **Pawel — partner credits onto the OCI tenancy** (requested; awaiting Oracle approval), then deploy AIDP for the team; then Oscar whitelists the tenancy for Deep Insights.
+- **Pawel — AIDP for the team in SoftServe's tenancy:** the credits were back by 11-09 and his accelerator builds the platform in one run (2026-12-10); then Oscar whitelists the tenancy for Deep Insights.
 - **Telenor:** Oracle presents to the finance group on 10-13; decide with Gero and Oscar where SoftServe (SDLC pillar) joins.
 - **Unassigned:** our own generator chain (value pitch → script → dataset → video); who owns the week-3 security / CISO step and the value case before a pilot.
 
@@ -80,6 +80,7 @@ Theirs:
 
 ## Activity
 
+- 2026-12-10 — [AI Data Platform accelerator](oracle-packs.md#ai-data-platform-accelerator-technical-accelerator--pawel-domal--built-2026-12-10) (chat, 2026-12-10): Pawel Domal's one-run build of a ready AIDP in an OCI tenancy, packaged as a pack; it covers the recipe's environment step.
 - 2026-10-12 — [Demo-build session](calls/oracle/2026-10-12_130100_default_20261012120404C0E0AA4A.md): Oscar's end-to-end process on the Telenor Group Finance build, with Alex's 12 screens → recipe, worked example, OneDrive kit; SoftServe still waiting for opportunities (10-13 pipeline call); tenancy without credits.
 - 2026-10-02 — [Toolchain follow-up](calls/oracle/2026-10-12_125600_default_20261002161130216FBB00.md) (processed 2026-10-12): the plugin flow, Agent Hub whitelisting, EBS templates, Telenor overlap.
 - 2026-09-29 — [Intro](calls/oracle/2026-09-29_192726_default_2026092916023937929FAF.md): the outcome-first motion and the Qatar Airways Deep Insights demo.
