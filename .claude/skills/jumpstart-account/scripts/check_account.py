@@ -259,7 +259,7 @@ def check_note(t):
             say("WARN", f"{w}.note", "a forward note says who sends which message to whom")
 
 
-def check_account_page(tp, doc):
+def check_account_page(tp, doc, tracking=None):
     w = "account page"
     for path, s in strings(tp):
         if PLACEHOLDER.search(s):
@@ -275,9 +275,18 @@ def check_account_page(tp, doc):
         say("FAIL", w, f"offer '{offer}' does not match the tracker's '{doc.get('offer')}'")
     rows = tp.get("rows") or []
     labels = [r[0] for r in rows]
+    # "SoftServe history" sits right after "Account" for an account SoftServe already knows
+    # (Alex, 2026-12-10, Magic Leap: a warm account's page must not read as cold outreach).
+    has_history = len(labels) > 1 and labels[1] == "SoftServe history"
+    core = [labels[0]] + labels[2:] if has_history else labels
     want = ["Account", "Est. R&D headcount", ROW3.get(offer, "?"), "Likely problem", "Use cases picked"]
-    if labels[:5] != want or not (len(labels) == 5 or (len(labels) == 6 and labels[5] == "Need signals")):
-        say("FAIL", f"{w}.rows", f"labels {labels}; expected {want} + optional 'Need signals' (card 06)")
+    if core[:5] != want or not (len(core) == 5 or (len(core) == 6 and core[5] == "Need signals")):
+        say("FAIL", f"{w}.rows", f"labels {labels}; expected {want[:1]} + optional 'SoftServe history' + {want[1:]} + optional 'Need signals' (card 06)")
+    summary = str((tracking or {}).get("account_summary") or "").strip()
+    if summary and not has_history:
+        say("FAIL", f"{w}.rows", "SoftServe already knows this account (tracking.account_summary): add the 'SoftServe history' row right after 'Account' (card 06)")
+    if tracking is not None and has_history and not summary:
+        say("WARN", f"{w}.SoftServe history", "the tracker's account_summary is empty: fill it from the same record")
     text = {r[0]: r[1] for r in rows}
     uc = text.get("Use cases picked", "")
     if uc and ":" not in uc:
@@ -359,10 +368,11 @@ def main():
     TODAY[0] = today
     doc = load(a.doc)
     check_doc(doc, today)
+    tracking = load(a.tracking) if a.tracking else None
     if a.account_page:
-        check_account_page(load(a.account_page), doc)
-    if a.tracking:
-        st = load(a.tracking).get("status", "not-started")
+        check_account_page(load(a.account_page), doc, tracking)
+    if tracking is not None:
+        st = tracking.get("status", "not-started")
         if st != "not-started":
             say("WARN", "tracking", f"status '{st}': the Teams note was probably sent; draft a follow-up, never rewrite it")
     if not out["FAIL"] and not out["WARN"]:
