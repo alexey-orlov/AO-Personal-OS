@@ -4,7 +4,7 @@
 - Use the durable kit in OneDrive (`Current offerings/one-pager-build/`), never a scratchpad copy. Run one command per Bash call:
   `python3 "<kit>/build3.py" "<kit>/hw.json" --account "<kit>/accounts/<slug>.json" --account-only --out "<scratch>/<slug>"`
 - Use `bio.json` for a bio account.
-- Without `--account-only` the build prints the old two-pager, the generic offer page first; only when Alex asks for it.
+- Without `--account-only` it prints the old two-pager; only on Alex's word.
 
 **Pass or fail**
 - A pass needs both:

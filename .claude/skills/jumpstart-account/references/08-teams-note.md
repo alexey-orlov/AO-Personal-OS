@@ -4,7 +4,7 @@
 - Invoke `message-writing` and follow its playbook "Chat first contact": three bubbles, the hook rule, the combined question, and Alex's English and Ukrainian forms.
 
 **Fields** (`teams_note`)
-- `to`, `lang` ("EN" or "UA"), `attach` ("<Account> one-pagers": the customer one-pager and the account one-pager), an optional `note`.
+- `to`, `lang` ("EN" or "UA"), `attach` ("<Account> one-pagers"), an optional `note`.
 - `msgs`: three messages.
 - An optional `alt`: {`label`, `msgs`}, for a co-owner's follow-up.
 
