@@ -29,7 +29,7 @@ EXEC_SRC = re.compile(r"call|remark|interview|keynote|podcast|briefing|conferenc
 CLOSED = re.compile(r"closed|removed|no longer accepting|filled|inactive", re.I)
 PLACEHOLDER = re.compile(r"<[^<>]{2,}>")
 DATE_IN_TEXT = re.compile(r"\((?:[A-Z][a-z]{2,8}\.?\s*(?:[–-]\s*[A-Z][a-z]{2,8}\.?\s*)?\d{4}|\d{4})\)")
-NAME = re.compile(r"^[A-Z][\w'’.-]+(?:\s+[A-Z][\w'’.-]+)+")
+NAME = re.compile(r"^[A-Z][\w'’.-]+(?:\s+(?:(?:de|da|del|der|di|du|la|le|van|von|bin|al)\s+)?[A-Z][\w'’.-]+)+")  # particles: "Matias de Goycoechea"
 MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
 TODAY = [dt.date.today()]
 
