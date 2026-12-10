@@ -4,7 +4,7 @@
 - Invoke `message-writing` and follow its playbook "Chat first contact": three bubbles, the hook rule, the combined question, and Alex's English and Ukrainian forms.
 
 **Fields** (`teams_note`)
-- `to`, `lang` ("EN" or "UA"), `attach` ("<Account> two-pager"), an optional `note`.
+- `to`, `lang` ("EN" or "UA"), `attach` ("<Account> one-pagers": the customer one-pager and the account one-pager), an optional `note`.
 - `msgs`: three messages.
 - An optional `alt`: {`label`, `msgs`}, for a co-owner's follow-up.
 
@@ -27,7 +27,7 @@
 - When the fit is weak, the note says so.
 
 **Alex's own draft**
-- When Alex writes the note himself, edit it with message-writing's editing rules (minimal changes), then store his final text in `teams_note` with `author: "alex"`. The page has three slots (Hi, Pitch, 2-pager), so extra middle bubbles join `msgs[1]`. The checker skips the playbook checks for it.
+- When Alex writes the note himself, edit it with message-writing's editing rules (minimal changes), then store his final text in `teams_note` with `author: "alex"`. The page has three slots (Hi, Pitch, Files), so extra middle bubbles join `msgs[1]`. The checker skips the playbook checks for it.
 
 **Sent stays sent**
 - Before changing a note, read `tracking/<slug>.status`.

@@ -233,12 +233,12 @@
     "author": "agent | alex (Alex's own note, stored as sent; extra middle bubbles joined into msgs[1])",
     "to": "<owner>",
     "lang": "EN | UA",
-    "attach": "<Account> two-pager",
+    "attach": "<Account> one-pagers (the customer one-pager and the account one-pager)",
     "note": "<optional>",
     "msgs": [
       "<hello + CRM line>",
       "<offer, fit, hook, combined question>",
-      "<two-pager caption>"
+      "<caption for the attached one-pagers>"
     ]
   }
 }

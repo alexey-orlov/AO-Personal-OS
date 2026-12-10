@@ -3,14 +3,14 @@
 **Run the checks**
 1. `db_get accounts/<slug>` and save the document's data as `<out_dir>/accounts/<slug>.json`.
 2. Run:
-   `python3 .claude/skills/jumpstart-account/scripts/check_account.py --doc <out_dir>/accounts/<slug>.json --two-pager "<kit>/accounts/<slug>.json"`
+   `python3 .claude/skills/jumpstart-account/scripts/check_account.py --doc <out_dir>/accounts/<slug>.json --account-page "<kit>/accounts/<slug>.json"`
    - Add `--tracking <file>` when re-checking a sent account.
 3. FAIL blocks delivery: fix it and re-run.
 4. WARN needs a decision: fix it, or say in the report why it stays.
 
 **Deliver as each part lands**
 1. The tracker row: a link, plus the two or three findings that matter.
-2. The two-pager (`SendUserFile`), with page 2 looked at.
+2. The customer and account one-pagers (`SendUserFile`), each looked at.
 3. The Teams note, ready to paste.
 
 **Final report**
