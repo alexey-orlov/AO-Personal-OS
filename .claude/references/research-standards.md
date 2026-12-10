@@ -184,7 +184,7 @@ notes, Telegram research summaries. Distilled from his Claude-Chat instructions
   on NextEra and BlackBerry). Run them as one gate:
   - the second pass on each Yes;
   - every signal opened at its source: date, quote, team, and whether the ad is still open ("hiring" only if it is, else "sought");
-  - the hook and the two-pager's signals no older than 18 months and from the team the offer serves;
+  - the hook and the account one-pager's signals no older than 18 months and from the team the offer serves;
   - a likely problem that ends on money;
   - each internal claim traced to its source line and credited to whoever actually said it;
   - each title checked between Sales Navigator and public sources, with neutral wording when they differ;
