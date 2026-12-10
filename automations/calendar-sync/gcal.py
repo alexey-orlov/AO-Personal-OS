@@ -184,15 +184,23 @@ def list_events(time_min, time_max, max_results=2500, calendar_id=None):
     return out
 
 
-def changed_since(updated_min, calendar_id=None, max_results=50):
+def changed_since(updated_min, calendar_id=None, max_results=50, max_pages=5):
     """Events of one calendar created, changed or deleted since `updated_min` (RFC3339), whatever
-    their date -> (items, more). Google always includes deletions when updatedMin is set. A cheap
-    change check: id, status, updated and our private marker only."""
+    their date -> (items, more: pages left unread). Google always includes deletions when
+    updatedMin is set. A cheap change check: id, status, updated and our private marker only."""
     cal = calendar_id or CAL_ID
-    res = _api("GET", "/calendars/%s/events" % urllib.parse.quote(cal),
-               params={"updatedMin": updated_min, "showDeleted": "true", "maxResults": max_results,
-                       "fields": "nextPageToken,items(id,status,updated,extendedProperties/private)"})
-    return res.get("items", []), bool(res.get("nextPageToken"))
+    items, page = [], None
+    for _ in range(max_pages):
+        p = {"updatedMin": updated_min, "showDeleted": "true", "maxResults": max_results,
+             "fields": "nextPageToken,items(id,status,updated,extendedProperties/private)"}
+        if page:
+            p["pageToken"] = page
+        res = _api("GET", "/calendars/%s/events" % urllib.parse.quote(cal), params=p)
+        items.extend(res.get("items", []))
+        page = res.get("nextPageToken")
+        if not page:
+            return items, False
+    return items, True
 
 
 def create_event(body):
