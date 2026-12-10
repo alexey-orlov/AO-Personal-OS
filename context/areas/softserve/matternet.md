@@ -1,7 +1,7 @@
 # Matternet: the hardware Jumpstart pursuit
 
-_status: Denay Wilking's lost drone-delivery account (SoftServe's earlier work there ended when testing took too long with an offshore third party). On 2026-12-04 the tailored deck was reworked around three focus areas from a case review on the 12-01 process map, each followed by a generic use-case video, and a customer one-pager was built. The deck, the one-pager and the forward note for the COO wait on Alex sending them to Denay for her OK; since 2026-12-07 the page's video links open the films on YouTube (unlisted)._
-_updated: 2026-12-08_
+_status: Denay Wilking's lost drone-delivery account (SoftServe's earlier work there ended when testing took too long with an offshore third party). On 2026-12-04 the tailored deck was reworked around three focus areas from a case review on the 12-01 process map, each followed by a generic use-case video, and a customer one-pager was built. The page's video links open the films on YouTube (unlisted) since 2026-12-07. At an in-person meeting on 2026-12-10 Denay said she sees a good opportunity and follows up with Matternet herself on 2026-12-11 or early the next week; the forward note, the deck and the one-pager are ready for that._
+_updated: 2026-12-10_
 _tracker: [California Jumpstart Outreach](https://claude.ai/artifact/FcEphALf6KFGgQqFXYzrPJ), doc `matternet`: the live status, next step, contacts and account summary · registry and sync ledger: [outreach-tracker](../../_meta/outreach-tracker.md)_
 
 ## Snapshot
@@ -38,14 +38,15 @@ _tracker: [California Jumpstart Outreach](https://claude.ai/artifact/FcEphALf6KF
 
 Mine:
 - Once marketing posts the three films on SoftServe's corporate YouTube channel, re-point the one-pager's short links there in Short.io (autopilot-carryover, sim-tests-per-change, field-fault-sim-test; today unlisted copies on Alex's channel); the PDF stays as is (chat, 2026-12-07).
-- Denay's OK at the catch-up on Tue 2026-12-08 on the deck, the one-pager and the forward note, all sent to her by 2026-12-07 (Alex, 2026-12-07).
+- After Denay's follow-up, act on what Matternet says; once Matternet moves, take Terra Firma back up with her (→ [jumpstart-science](jumpstart-science.md#active-threads)) (chat, 2026-12-10).
 - Ask Denay what SoftServe delivered before and why it ended.
 
 Theirs:
-- Denay — her OK, then the ask to the COO for a 30–45 minute session with the VP R&D and the Director of Software.
+- Denay — her follow-up with Matternet on 2026-12-11 or early the next week, then the ask to the COO for a 30–45 minute session with the VP R&D and the Director of Software (chat, 2026-12-10).
 
 ## Activity
 
+- 2026-12-10 — Meeting with Denay (chat, 2026-12-10) — in person: she sees a good opportunity and follows up with Matternet herself, 12-11 or early next week; Terra Firma waits on Matternet's answer; tracker v2.
 - 2026-12-07 — Films on YouTube (chat, 2026-12-07) — the three films uploaded unlisted to Alex's channel and the one-pager's short links re-pointed there from OneDrive; the link check passes signed out, so the page can go to Matternet; the PDF unchanged.
 - 2026-12-04 — One-pager revised (chat, 2026-12-04) — "Where engineering weeks go" with all six challenges as full rows; a cold reader and the M3 engineering-leader persona set bring-up's gate ("before rig time") and made the platform read back its challenge's name; re-delivered, the earlier version in `Customer one-pagers/_previous/`.
 - 2026-12-04 — Deck, videos and one-pager (chat, 2026-12-04) — context evaluated and refreshed; focus areas re-picked in a three-lens case review; three generic videos made and reviewed; deck rebuilt (34 slides) and one-pager built, both reviewed by six lenses; tracker v3.

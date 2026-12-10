@@ -1,7 +1,7 @@
 # Horizon Surgical Systems: the hardware Jumpstart pursuit
 
-_status: a former R&D client (a MedTech team extension, mainly on the desktop application, ended early July 2026 after Horizon's financial cuts) whose AE, Denay Wilking, said yes to the AI Jumpstart for Hardware & Embedded R&D. The way in is a low-pressure educational session with Wiz Yoo, VP Software Engineering. On 2026-11-30 Alex drafted the short message for Denay's note to Wiz and built a deck tailored to Horizon, with a compliance block on FDA design controls; on 2026-12-03 a VP and a tech-lead review moved all three focus areas into Wiz's own teams with no robot time, and a generic use-case video now follows each one (34 slides); on 2026-12-04 a customer one-pager with the three videos followed, whose short video links open the films on YouTube (unlisted) since 2026-12-07. The message, the deck and the one-pager wait on Alex sending them to Denay and her OK._
-_updated: 2026-12-07_
+_status: a former R&D client (a MedTech team extension, mainly on the desktop application, ended early July 2026 after Horizon's financial cuts) whose AE, Denay Wilking, said yes to the AI Jumpstart for Hardware & Embedded R&D. The way in is a low-pressure educational session with Wiz Yoo, VP Software Engineering. On 2026-11-30 Alex drafted the short message for Denay's note to Wiz and built a deck tailored to Horizon, with a compliance block on FDA design controls; on 2026-12-03 a VP and a tech-lead review moved all three focus areas into Wiz's own teams with no robot time, and a generic use-case video now follows each one (34 slides); on 2026-12-04 a customer one-pager with the three videos followed, whose short video links open the films on YouTube (unlisted) since 2026-12-07. At an in-person meeting on 2026-12-10 Denay said she follows up with Horizon on 2026-12-11 or early the next week; her one concern is budget, since Horizon has no money for this now, but the conversation is still worth having for what Wiz's teams tell us._
+_updated: 2026-12-10_
 _tracker: [California Jumpstart Outreach](https://claude.ai/artifact/FcEphALf6KFGgQqFXYzrPJ), doc `horizon-surgical-systems`: the live status, next step, contacts and account summary · registry and sync ledger: [outreach-tracker](../../_meta/outreach-tracker.md)_
 
 ## Snapshot
@@ -40,17 +40,18 @@ _tracker: [California Jumpstart Outreach](https://claude.ai/artifact/FcEphALf6KF
 
 Mine:
 - Once marketing posts the three films on SoftServe's corporate YouTube channel, re-point the one-pager's short links there in Short.io (script-protocol-steps, test-app-and-robot, surgeon-app-map; today unlisted copies on Alex's channel); the PDF stays as is (chat, 2026-12-07).
-- Denay's OK at the catch-up on Tue 2026-12-08 (Alex, 2026-12-07) on what went to her by 2026-12-07: the message for Wiz (final 2026-12-01), the reviewed deck (2026-12-03, with the three use-case videos; small copies in OneDrive `Accounts/Horizon Surgical Systems/Videos/`) and the one-pager (2026-12-04) for her OK on the focus areas.
+- Have the message for Wiz (final 2026-12-01), the reviewed deck (2026-12-03, with the three use-case videos; small copies in OneDrive `Accounts/Horizon Surgical Systems/Videos/`) and the one-pager (2026-12-04) ready for Denay's follow-up; with no budget at Horizon, aim the session at learning what Wiz's teams need (chat, 2026-12-10).
 - Walk through the [FDA talking points](https://claude.ai/artifact/CwNjhK1nEcZEQoQMJjYBD3) (Claude Doc, 2026-11-30: the one-line answer, seven angles, nine likely questions, the session's flow, what not to say, the ask) before the session with Wiz.
-- Take the Brain Corp intro through Denay (Matternet and Terra Firma: → jumpstart-science).
+- Brain Corp's CTO intro, Koh Young's intro and Terra Firma, all through Denay: → [jumpstart-science](jumpstart-science.md#active-threads).
 - Carry Olena's 12-01 facts (informal Cursor use, AI governance still being built, Anthropic coming) and the 12-03 review's deciding questions into the talking points.
 
 Theirs:
-- Denay — the meeting request to Wiz; her OK on the deck before it goes out.
+- Denay — her follow-up with Horizon on 2026-12-11 or early the next week and the meeting request to Wiz (chat, 2026-12-10).
 - Olena — a call with the former developers, if appropriate.
 
 ## Activity
 
+- 2026-12-10 — Meeting with Denay (chat, 2026-12-10) — in person: she follows up with Horizon herself, 12-11 or early next week; budget is her one concern (no money now), the conversation still worth having; tracker v2.
 - 2026-12-07 — Films on YouTube (chat, 2026-12-07) — the three films uploaded unlisted to Alex's channel and the one-pager's short links re-pointed there from OneDrive; the link check passes signed out, so the page can go to Horizon; the PDF unchanged.
 - 2026-12-04 — One-pager revised (chat, 2026-12-04) — "Where engineering weeks go" replaces "What it may mean for Horizon"; all six challenges as full rows after an evidence check and the VP persona's read; re-delivered, the earlier version in `Customer one-pagers/_previous/`.
 - 2026-12-04 — Customer one-pager (chat, 2026-12-04) — built from the reviewed deck with the three videos as cards, reviewed four ways; video links moved to Short.io short links (not yet live: phone verification; public once the films are on YouTube); tracker v15.
@@ -60,4 +61,3 @@ Theirs:
 - 2026-12-01 — Olena's email (chat, 2026-12-01) — the former team's stack (Ubuntu, ROS 2 Humble, C++, Python, Bash; Docker test environments in CI) and AI history: Cursor on SoftServe licenses without a formal process, Horizon still building its AI governance and set to use Anthropic; corrects the call's "AI tools were not used".
 - 2026-11-30 — Compliance block and talking points (chat, 2026-11-30) — the deck's FDA answer became a two-slide, medical-first compliance block (seven angles, then the design-control steps), cold-read and fixed; a talking-points brief for the Wiz session written as a Claude Doc.
 - 2026-11-30 — Message, deck and research (chat, 2026-11-30) — the message for Denay's note to Wiz drafted; a tailored deck with an FDA design-controls slide built; Wiz's org and the FDA answer researched; account page created.
-- 2026-11-30 — [Call with Denay and Olena](calls/jumpstart-pm/2026-11-30_093929_default_2026113009020461AC161B.md) — FDA compliance is the main risk; an educational session with Wiz comes first, requested by Denay from Alex's short message.
