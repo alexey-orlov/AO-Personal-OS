@@ -1,0 +1,283 @@
+{
+ "crossfit": {
+  "cap_min": 12,
+  "format": "rounds",
+  "items": [
+   {
+    "id": "burpees",
+    "reps": 10
+   },
+   {
+    "id": "pull_ups",
+    "reps": 10
+   },
+   {
+    "id": "overhead_plate_squat",
+    "kg": 10,
+    "lb": 25,
+    "reps": 10
+   },
+   {
+    "id": "plank_db_drag",
+    "kg": 10,
+    "lb": 20,
+    "reps": 30
+   }
+  ],
+  "rounds": 3
+ },
+ "date": "2026-12-09",
+ "day": "pull",
+ "note": "",
+ "overrides": {
+  "crossfit": "Draft had only 3 movements. Now 4: 1 plyo (burpees), 1 pull-day movement (pull_ups), 2 others. Only 2 are back-caution (burpees, overhead_plate_squat). Avoided step_ups and lunges from the last pull session."
+ },
+ "pre": {
+  "cleared": [],
+  "pain": [],
+  "readiness": "normal",
+  "time_min": null
+ },
+ "strength": [
+  {
+   "action": "re_entry_up",
+   "id": "lat_pulldown",
+   "kg": [
+    61.2,
+    63.5,
+    63.5
+   ],
+   "lb": [
+    135,
+    140,
+    140
+   ],
+   "reps": "8-10",
+   "sets": 3,
+   "step_lb": 5,
+   "why": "возврат к весу до перерыва (68 кг в Киеве): +1 шаг"
+  },
+  {
+   "action": "re_entry_up",
+   "id": "seated_cable_row",
+   "kg": [
+    59,
+    61.2,
+    61.2
+   ],
+   "lb": [
+    130,
+    135,
+    135
+   ],
+   "reps": "8-10",
+   "sets": 3,
+   "step_lb": 5,
+   "why": "возврат к весу до перерыва (63 кг в Киеве): +1 шаг"
+  },
+  {
+   "action": "hold",
+   "id": "chest_supported_tbar",
+   "kg": [
+    24.9,
+    24.9,
+    24.9
+   ],
+   "lb": [
+    55,
+    55,
+    55
+   ],
+   "reps": "10",
+   "sets": 3,
+   "step_lb": 5,
+   "why": "не все повторы (10-10-8) — держим вес, добираем повторы"
+  },
+  {
+   "action": "re_entry_up",
+   "id": "biceps_curl_machine",
+   "kg": [
+    38.6,
+    40.8,
+    40.8
+   ],
+   "lb": [
+    85,
+    90,
+    90
+   ],
+   "reps": "8-10",
+   "sets": 3,
+   "step_lb": 5,
+   "why": "возврат к весу до перерыва (54 кг в Киеве): +1 шаг"
+  },
+  {
+   "action": "close_ramp",
+   "id": "reverse_pec_deck",
+   "kg": [
+    70.3,
+    70.3,
+    70.3
+   ],
+   "lb": [
+    155,
+    155,
+    155
+   ],
+   "reps": "8-10",
+   "sets": 3,
+   "step_lb": 5,
+   "why": "1-й подход подтягиваем к рабочему весу"
+  }
+ ],
+ "warmup": [
+  {
+   "id": "side_plank_rotation",
+   "reps": 15,
+   "sets": 2
+  },
+  {
+   "id": "bird_dog",
+   "reps": 15,
+   "sets": 2
+  },
+  {
+   "id": "back_extension_seated_db",
+   "kg": 10,
+   "reps": 15,
+   "sets": 2
+  }
+ ],
+ "why": [
+  "Strength follows the engine brief unchanged; same template only 2 sessions, so no swap.",
+  "Crossfit rebuilt to 4 movements with max 2 back-caution and new pieces vs. recent combos."
+ ],
+ "source": "app",
+ "built_by": "claude",
+ "feedback": {
+  "crossfit_time": "11:43",
+  "done": true,
+  "overall": "",
+  "source": "app",
+  "items": {
+   "biceps_curl_machine": {
+    "note": "",
+    "rating": "ok"
+   },
+   "chest_supported_tbar": {
+    "note": "",
+    "rating": "ok"
+   },
+   "lat_pulldown": {
+    "note": "",
+    "rating": "ok"
+   },
+   "reverse_pec_deck": {
+    "note": "",
+    "rating": "ok"
+   },
+   "seated_cable_row": {
+    "note": "",
+    "rating": "hard"
+   }
+  },
+  "actual": {
+   "biceps_curl_machine": {
+    "kg": [
+     38.6,
+     38.6,
+     38.6
+    ],
+    "lb": [
+     85,
+     85,
+     85
+    ],
+    "reps": "10",
+    "reps_per_set": [
+     10,
+     10,
+     10
+    ],
+    "sets": 3
+   },
+   "chest_supported_tbar": {
+    "kg": [
+     24.9,
+     24.9,
+     24.9
+    ],
+    "lb": [
+     55,
+     55,
+     55
+    ],
+    "reps": "10",
+    "reps_per_set": [
+     10,
+     10,
+     10
+    ],
+    "sets": 3
+   },
+   "lat_pulldown": {
+    "kg": [
+     59,
+     65.8,
+     65.8
+    ],
+    "lb": [
+     130,
+     145,
+     145
+    ],
+    "reps": "10-8-8",
+    "reps_per_set": [
+     10,
+     8,
+     8
+    ],
+    "sets": 3
+   },
+   "reverse_pec_deck": {
+    "kg": [
+     70.3,
+     70.3,
+     70.3
+    ],
+    "lb": [
+     155,
+     155,
+     155
+    ],
+    "reps": "10",
+    "reps_per_set": [
+     10,
+     10,
+     10
+    ],
+    "sets": 3
+   },
+   "seated_cable_row": {
+    "kg": [
+     59,
+     59,
+     59
+    ],
+    "lb": [
+     130,
+     130,
+     130
+    ],
+    "reps": "8",
+    "reps_per_set": [
+     8,
+     8,
+     8
+    ],
+    "sets": 3
+   }
+  },
+  "recorded_at": "2026-12-10T05:42:17"
+ }
+}

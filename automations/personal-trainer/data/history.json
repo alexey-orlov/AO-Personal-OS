@@ -3304,8 +3304,114 @@
     "items": []
    },
    "warmup_summary": "Dog birds 2x15 → Бок. планка с поворотом 2x15"
+  },
+  {
+   "date": "2026-12-09",
+   "body_weight": null,
+   "strength": [
+    {
+     "name": "Верт. тяга",
+     "sets": 3,
+     "reps": "10-8-8",
+     "w_start": 59,
+     "w_end": 65.8,
+     "category": "Back"
+    },
+    {
+     "name": "Горизонт. тяга",
+     "sets": 3,
+     "reps": "8",
+     "w_start": 59,
+     "w_end": 59,
+     "category": "Back"
+    },
+    {
+     "name": "Тяга в упоре",
+     "sets": 3,
+     "reps": "10",
+     "w_start": 24.9,
+     "w_end": 24.9,
+     "category": "Back"
+    },
+    {
+     "name": "Сгиб. на бицепс",
+     "sets": 3,
+     "reps": "10",
+     "w_start": 38.6,
+     "w_end": 38.6,
+     "category": "Back"
+    },
+    {
+     "name": "Реверс",
+     "sets": 3,
+     "reps": "10",
+     "w_start": 70.3,
+     "w_end": 70.3,
+     "category": "Shoulders"
+    }
+   ],
+   "warmup": [
+    {
+     "name": "Бок. планка с поворотом",
+     "sets": 2,
+     "reps": "15",
+     "w_start": null,
+     "w_end": null
+    },
+    {
+     "name": "Dog birds",
+     "sets": 2,
+     "reps": "15",
+     "w_start": null,
+     "w_end": null
+    },
+    {
+     "name": "Экстензия сидя с гантелью",
+     "sets": 2,
+     "reps": "15",
+     "w_start": 10,
+     "w_end": 10
+    }
+   ],
+   "crossfit": {
+    "items": [
+     {
+      "name": "Burpees",
+      "sets": 3,
+      "reps": "10",
+      "w_start": null,
+      "w_end": null
+     },
+     {
+      "name": "Pull-ups",
+      "sets": 3,
+      "reps": "10",
+      "w_start": null,
+      "w_end": null
+     },
+     {
+      "name": "Приседания с блином над головой",
+      "sets": 3,
+      "reps": "10",
+      "w_start": 10,
+      "w_end": 10
+     },
+     {
+      "name": "Plank dumbbell drag",
+      "sets": 3,
+      "reps": "30",
+      "w_start": 10,
+      "w_end": 10
+     }
+    ],
+    "summary": "Burpees 10 → Pull-ups 10 → Приседания с блином над головой 10 (10 кг) → Plank dumbbell drag 30 (10 кг)",
+    "rounds": "3",
+    "cap": "12'",
+    "finish": "11:43"
+   },
+   "warmup_summary": "Бок. планка с поворотом 2x15 → Dog birds 2x15 → Экстензия сидя с гантелью (10 кг) 2x15"
   }
  ],
  "source": "My training sheet (connector grid)",
- "synced_at": "2026-12-06T05:41:51"
+ "synced_at": "2026-12-10T05:42:29"
 }
