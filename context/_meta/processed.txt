@@ -187,6 +187,7 @@ context/areas/softserve/calls/oracle/2026-10-29_154500_default_20261020110301719
 context/areas/softserve/calls/oracle/2026-10-29_154600_default_20261021143205EFE16AB6.md
 context/areas/softserve/calls/oracle/2026-11-09_104500_default_202611090811533B23EC44.md
 context/areas/softserve/calls/oracle/2026-12-07_123210_sales-call_202612071201291AD61BA3.md
+context/areas/softserve/calls/oracle/2026-12-10_085004_default_2026121008250650D148F6.md
 context/areas/softserve/calls/payworks-jumpstart/2026-07-30_133224_sales-call_20260729180444E25F29B5.md
 context/areas/softserve/calls/payworks-jumpstart/2026-07-30_135646_default_20260728174009FE3CAD55.md
 context/areas/softserve/calls/payworks-jumpstart/2026-07-30_140626_sales-call_20260727190421FAFCCD62.md
