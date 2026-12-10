@@ -58,7 +58,7 @@ _From Oscar's [walkthrough](calls/oracle/2026-10-12_130100_default_2026101212040
 - **Oscar Colino Garcia** (Oracle) — AIDP product strategy, global; runs the sessions and guides the first opportunity → [oracle-team](oracle-team.md#motion-b--the-data-platform-aidp--ai-lakehouse).
 - **Pelin Ozbozkurt** (Oracle, Oscar's team) — will support SoftServe; EBS-agent and semantic-engine detail. **Oscar's FDE leader** (unnamed) — owns the video plugin.
 - **Neil** (Oracle; "Neil Shulai" as transcribed 10-12) — assigns the opportunities. **Gero Gunkel** — qualifies them; owes the EBS agents document. **Helen** (London) — local AIDP PM.
-- SoftServe: **Bohdan** (sessions, the Neil relationship), **Alex** (productization; the process questions), **Paweł Domal** (manages the OCI tenancy and the partner credits; likely the README's Pavlo Doma, Enterprise Solution Architect, Oracle-only — inferred), **Karsten** (Telenor / NVIDIA side).
+- SoftServe: **Bohdan** (sessions, the Neil relationship), **Alex** (productization; the process questions), **Pawel Domal** (Associate Cloud Architect; manages the OCI tenancy and the partner credits; built the AI Data Platform accelerator → [people page](../../people/pawel-domal.md)), **Karsten** (Telenor / NVIDIA side).
 
 ## Decisions
 
@@ -70,7 +70,7 @@ _From Oscar's [walkthrough](calls/oracle/2026-10-12_130100_default_2026101212040
 
 Mine / SoftServe:
 - **Take the first AIDP opportunity from the 10-13 pipeline call through Oscar's recipe**, with Oscar guiding; ask Oracle for the account's install base up front. [10-12](calls/oracle/2026-10-12_130100_default_20261012120404C0E0AA4A.md)
-- **Paweł — partner credits onto the OCI tenancy** (requested; awaiting Oracle approval), then deploy AIDP for the team; then Oscar whitelists the tenancy for Deep Insights.
+- **Pawel — partner credits onto the OCI tenancy** (requested; awaiting Oracle approval), then deploy AIDP for the team; then Oscar whitelists the tenancy for Deep Insights.
 - **Telenor:** Oracle presents to the finance group on 10-13; decide with Gero and Oscar where SoftServe (SDLC pillar) joins.
 - **Unassigned:** our own generator chain (value pitch → script → dataset → video); who owns the week-3 security / CISO step and the value case before a pilot.
 
