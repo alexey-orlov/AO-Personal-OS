@@ -2,7 +2,7 @@
 
 _status: live theme — how agentic attackers change cyber defense — offensive AI run by defenders, continuous AI red teaming, machine-speed automated response_
 _slug: ai-cybersecurity-and-autonomous-defense_
-_updated: 2026-12-08 · 11 insights from 6 episodes_
+_updated: 2026-12-10 · 15 insights from 7 episodes_
 
 ## The throughline
 (synthesis) Agentic attackers move like coordinated swarms, many parallel actions at machine speed, so periodic human pentests and alert triage no longer describe real exposure. Armadin's answer (a16z) is to run offensive AI continuously against your own network, keep the resulting attacker-view metadata as a live twin for monitoring, and close each proven exploit path automatically with compensating controls, because humans in the response loop are too slow.
@@ -54,6 +54,22 @@ Several things went wrong within six days: an Outlook outage, a record 4-hour FA
 Today's cryptography was never proven secure. It rests on the limits of human intelligence: we simply haven't figured out how to crack it. A superintelligent model could wreck the current system before provably secure replacements are deployed. Altman expects the government to dictate the order and rules of that rollout. He suspects many such cases exist, where machines work in machine time while people must still respond at people time.
 — a16z · 2026-12-06 · guest: Sam Altman (OpenAI) · [▶ 11:45](https://www.youtube.com/watch?v=oXqDllZfe5g&t=705) · `pi-oXqDllZfe5g-03`
 
+### Fraudsters run sophisticated commercial operations on top of your app
+The worst abusers weren't individuals but 'criminal enterprises': one ran a Roblox and Fortnite map studio by looping trials and tunneling into ChatPRD's coding agent; another wrapped the app in a proxy and resold access by the hour; another installed a 'monster' custom MCP that turned ChatPRD into a 24/7 worker. Vo found the same actors rotating reverse proxies across top-10 AI products, and they even used ChatPRD to write PRDs on how to scam ChatPRD. These users mix techniques to stay under per-account thresholds, and zero-retention privacy policies make signal hard to find.
+— How I AI · 2026-11-18 · guest: — · [▶ 11:35](https://www.youtube.com/watch?v=ZDpP7JXPlhc&t=695) · `pi-ZDpP7JXPlhc-02` · _(inferred fit)_
+
+### Every effective fraud fix also hurts the legitimate business
+The blunt instruments work: blocking whole countries via firewall dropped fraud significantly, and turning off Opus in some countries made token theft stop entirely. But each one cuts off real users and sales pipeline, forcing a rethink of go-to-market and international strategy. Vo argues being a solo founder with no board lets her make these calls openly, and her husband wondered how many VC-funded startups are reporting token fraud as growth.
+— How I AI · 2026-11-18 · guest: — · [▶ 6:34](https://www.youtube.com/watch?v=ZDpP7JXPlhc&t=394) · `pi-ZDpP7JXPlhc-03` · _(inferred fit)_
+
+### Core technical defenses: gateway, allowlisted models, live spend caps
+Route calls through an AI gateway (she uses Vercel's) that restricts which models can be called, so attackers can't swap in pricier ones, and monitor spend hourly or live with hard caps per account and org — her big mistake was not realizing how fast costs pile up. Layer Stripe Radar (she uses Codex to write complex rules, and fingerprints cards reused across trials), Vercel BotID to prove requests come from your actual app, firewall/VPN/IP blocks, auth-provider bot protection (off by default), and blocking tunneled custom MCP hosts.
+— How I AI · 2026-11-18 · guest: — · [▶ 23:15](https://www.youtube.com/watch?v=ZDpP7JXPlhc&t=1395) · `pi-ZDpP7JXPlhc-04` · _(inferred fit)_
+
+### Cheap AI classifiers make automated fraud triage affordable
+When a chat's metadata crosses an abuse threshold, a zero-data-retention loop using a cheap OpenAI model categorizes it (real customer, trial abuse, promo abuse, card fraud, resale, agent farming), then auto-bans or silently downgrades the user to a cheap model like GLM. An hourly agent reviews new signups and odd threads, and the AI support desk gets fraud playbooks but must never be able to unban or issue promo codes, since attackers will target it. Every new incident gets fed back into rules and agents.
+— How I AI · 2026-11-18 · guest: — · [▶ 31:36](https://www.youtube.com/watch?v=ZDpP7JXPlhc&t=1896) · `pi-ZDpP7JXPlhc-05` · _(inferred fit)_
+
 ## Related themes
 - [Agent engineering & production infra](agent-engineering-patterns.md) — securing one's own agents (permissions, sandboxes, trusted delegation)
 
@@ -64,3 +80,4 @@ Today's cryptography was never proven secure. It rests on the limits of human in
 - [Peter H. Diamandis — Cybersecurity’s COVID Moment, Dario’s 90-Day Pause, & Models Too Powerful to Release | #318 (2026-12-02)](../episodes/2026/2026-12-02--diamandis--cybersecurity-s-covid-moment-dario-s-90-day-pause.md)
 - [Peter H. Diamandis — The Post-Encryption Era, Bitcoin Falls to $50K, Bernie's Superintelligence Ban ft David Friedberg (2026-12-05)](../episodes/2026/2026-12-05--diamandis--the-post-encryption-era-bitcoin-falls-to-50k-berni.md)
 - [Peter H. Diamandis — Anthropic’s $72M Average Employee, SpaceX Catches Starship, and One Hack Hits 178 Sites | LIVE (2026-11-21)](../episodes/2026/2026-11-21--diamandis--anthropic-s-72m-average-employee-spacex-catches-st.md)
+- [How I AI — How I fight token fraud as an AI founder (2026-11-18)](../episodes/2026/2026-11-18--howiai--how-i-fight-token-fraud-as-an-ai-founder.md)

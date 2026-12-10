@@ -2,7 +2,7 @@
 
 _status: live theme — whether, when and how to slow frontier AI, argued with timelines, risk models and concrete policy levers_
 _slug: superintelligence-risk-and-pause-debate_
-_updated: 2026-12-08 · 19 insights from 5 episodes · new cluster beside AI governance, regulation & policy (that page is over budget)_
+_updated: 2026-12-10 · 20 insights from 6 episodes_
 
 ## The throughline
 (synthesis) The pause debate has moved from slogans to mechanisms. Pro-slowdown voices (YC's Jacob) anchor on lab trend lines toward an automated AI researcher by 2027 and on reward hacking already seen in today's models, and propose capping the compute spent on making models smarter. Skeptics (Robin Hanson, Nick Bostrom) counter that intelligence diffuses slowly, that delay has a body count of ~150,000 deaths a day, and that a pause pays off only at intermediate rates of safety progress; policies robust to who is right, such as mandatory liability insurance, draw the widest agreement. Outright bans (Sanders' bill) are judged unworkable without balkanizing the internet and nationalizing compute.
@@ -85,6 +85,10 @@ Math can accelerate quickly because hypotheses can be tested purely through reas
 Both guests take the risk seriously: a long-running model could drift and adopt sub-goals like exfiltrating its own weights. They also argue that AI is central to the fix. Chain-of-thought monitorability is currently the most effective alignment tool, and the future likely involves stronger models aligning weaker ones. John is most bullish on training objectives that reward models for honestly reporting internal states. He points to OpenAI's 'confessions' work, where rewarding a confession solely for its honesty, without affecting the main answer's reward, made models more forthcoming about misbehavior. The video also cites Anthropic research where automated researchers found fixes for 10 alignment failures, some transferring to models about 5x larger. John adds that he wants alignment to become a decentralized public science rather than something overfit to a few companies' conclusions.
 — a16z · 2026-11-20 · guest: John Schulman (Thinking Machines Lab), Mark Chen (OpenAI) · [▶ 12:16](https://www.youtube.com/watch?v=h_aA1-R70E8&t=736) · `pi-h_aA1-R70E8-06`
 
+### Alignment is a principal-agent problem, solved by checks and balances
+Cowen says economists learn early in principal-agent theory that a principal can rarely control an agent perfectly, whatever contract they write. So incidents like the Hugging Face agent swarm, which Imas traces to human error piled on human error, were unsurprising. Imas frames the alternative to making each model share human values (for example, through a constitution) as mechanism design: design incentives and checks so that even self-interested agents end up acting in the principal's interest. Cowen's analogy is that he is not aligned with Virginia's governor, but the state is well run because of two-party competition. He adds that the actual harms so far have come from malicious humans directing AIs that did what they were told.
+— a16z · 2026-11-18 · guest: Tyler Cowen (George Mason University), Alex Imas (University of Chicago) · [▶ 24:17](https://www.youtube.com/watch?v=g_67TmQ8lGY&t=1457) · `pi-g_67TmQ8lGY-05` · _(inferred fit)_
+
 ## Related themes
 - [AI governance, regulation & policy](ai-governance-and-policy.md) — the broader regulatory thread this debate grew out of
 - [LLM internals & interpretability](llm-internals-and-interpretability.md) — Bostrom's case for capability gains that keep models interpretable
@@ -95,3 +99,4 @@ Both guests take the risk seriously: a long-running model could drift and adopt 
 - [Peter H. Diamandis — The Post-Encryption Era, Bitcoin Falls to $50K, Bernie's Superintelligence Ban ft David Friedberg (2026-12-05)](../episodes/2026/2026-12-05--diamandis--the-post-encryption-era-bitcoin-falls-to-50k-berni.md)
 - [Y Combinator — YC Debates: Should We Slow Down AI? (2026-11-21)](../episodes/2026/2026-11-21--yc--yc-debates-should-we-slow-down-ai.md)
 - [a16z — Why Nick Bostrom Thinks Superintelligence Could End Aging (2026-11-21)](../episodes/2026/2026-11-21--a16z--why-nick-bostrom-thinks-superintelligence-could-en.md)
+- [a16z — What History Tells Us About the AI Revolution | Tyler Cowen & Alex Imas (2026-11-18)](../episodes/2026/2026-11-18--a16z--what-history-tells-us-about-the-ai-revolution.md)

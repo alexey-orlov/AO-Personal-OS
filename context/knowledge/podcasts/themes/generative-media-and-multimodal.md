@@ -2,7 +2,7 @@
 
 _status: live theme — AI-generated video and image production pipelines, creative use cases, and capability ceilings_
 _slug: generative-media-and-multimodal_
-_updated: 2026-12-09 · 50 insights (51 attributions — one insight double-cited) from 20 episodes · (split from ai-agents-and-applications, 2026-06-11)_
+_updated: 2026-12-10 · 54 insights from 23 episodes_
 
 ## The throughline
 AI-generated media crossed a usability threshold for short-form production: composing a Gemini image with a motion-transfer model (Higsfield/Cling 3.0) produced mirrorable exercise demo videos in minutes; Gemini Omni's Flow UI integrates storyboarding, scene generation, and a browser editor into a single 15-minute hype-video pipeline; and Image 2 (Imagen) delivers multilingual character consistency that makes creative localization practical. The ceiling is consistent across all three: avatar likeness holds roughly 50% of the time, emotional expressions frequently hit the uncanny valley, and odd props/HUD artifacts reveal training stereotypes. The production pattern that works is composing specialized models — not using one end-to-end system — and the "last 10%" reliability wall that recurs in coding agents reappears here in long-form or emotionally sensitive content. Higgsfield's growth story extends the usability-threshold thesis to a commercial scale: camera-control and social-first UX (not raw model quality) drove the product from launch to ~$10M ARR in 5–6 weeks and ~$300M ARR since, with a creative-plus-engineering staffing model (≈70 creatives, ≈80 engineers) letting one director produce an end-to-end ad in a day — the same "compose specialized tools around a usability layer" pattern, now proven at revenue scale.
@@ -219,6 +219,22 @@ Asked how video work feeds Runway's world-model focus, he says they are the same
 He concedes that Solaris and the Labs prototypes are not ready for production and that compute cost is a real obstacle to universal deployment, for example across shopping brands. His view is that the field hasn't yet started optimizing models to cut costs. His analogy: we have just invented the car and are in the big, gas-guzzling era, and efficient, cheap hybrids will come. He also expects a hybrid world in which code-based software and generative UI remain useful alongside video-rendered interfaces.
 — Every · 2026-12-07 · guest: Alejandro (Runway) · [▶ 24:57](https://www.youtube.com/watch?v=7K5iguP0wC8&t=1497) · `pi-7K5iguP0wC8-06`
 
+### Toy Story nearly died because Disney's animation leadership opposed it
+Katzenberg tried to hire John Lasseter back and even to buy Pixar from Steve Jobs, who refused, so Disney did a three-picture deal instead. Roy Disney, the nominal head of animation, repeatedly told Katzenberg he didn't want Toy Story made, even after Tom Hanks and Tim Allen were cast and the budget came in at about $21 million (a fraction of Aladdin or The Lion King). Katzenberg went around him to Michael Eisner, who screened the story reel and said "go make the movie and I'll handle Roy" — the only reason it got made. The lesson: legacy craft cultures, out of love for their heritage, often can't see a new medium's creativity.
+— a16z · 2026-12-08 · guest: Jeffrey Katzenberg · [▶ 11:23](https://www.youtube.com/watch?v=ly7cXmnB1-Y&t=683) · `pi-ly7cXmnB1-Y-01` · _(inferred fit)_
+
+### The next Pixar can't be built inside an existing studio
+Even with forward-thinking CEOs like Disney's Josh D'Amaro or Paramount's David Ellison, Katzenberg says starting an AI-native studio inside an incumbent is 'culturally not possible.' It will take a team on a fresh open field that wakes up every day leaning into new tools. His framing is precise: this isn't about AI making a movie, it's about AI tools helping artists make a movie.
+— a16z · 2026-12-08 · guest: Jeffrey Katzenberg · [▶ 14:14](https://www.youtube.com/watch?v=ly7cXmnB1-Y&t=854) · `pi-ly7cXmnB1-Y-02`
+
+### Cheaper production will mean 25 animated films a year, not fewer jobs
+Today a Pixar/DreamWorks/Disney-style animated film costs $150–250 million, and a competitive studio needs roughly half a billion dollars to run a pipeline, so fewer than five companies can play. AI will collapse that barrier, so instead of five animated movies a year there could be 25. The precedent: a decade after Toy Story, zero hand-drawn features were being made, yet ten times as many people worked in animation — the goal is to make things better and expand the canvas, not cheaper.
+— a16z · 2026-12-08 · guest: Jeffrey Katzenberg · [▶ 18:49](https://www.youtube.com/watch?v=ly7cXmnB1-Y&t=1129) · `pi-ly7cXmnB1-Y-04`
+
+### Without ownership and consent, AI creativity collapses economically
+Katzenberg says the divide will heal only by showing, not telling — making something in the right way that respects appropriation, consent, and compensation. He points to Seedance as an example of a world where any idea can be taken by anyone the moment it's said, and argues capitalism can't sustain if no one owns anything. He frames fixing that as part of his own plan to help lead an AI-driven storytelling renaissance.
+— a16z · 2026-12-08 · guest: Jeffrey Katzenberg · [▶ 22:11](https://www.youtube.com/watch?v=ly7cXmnB1-Y&t=1331) · `pi-ly7cXmnB1-Y-05`
+
 ## Related themes
 - [AI agents & applications](ai-agents-and-applications.md) — parent theme; agent deployment and integration use cases
 - [Model reviews & benchmarks](model-reviews-and-benchmarks.md) — the "last 10%" reliability wall recurs across code and video generation
@@ -247,3 +263,4 @@ He concedes that Solaris and the Labs prototypes are not ready for production an
 - [Y Combinator — Magic Patterns CEO Reviews Startup Websites (2026-10-31)](../episodes/2026/2026-10-31--yc--magic-patterns-ceo-reviews-startup-websites.md)
 - [How I AI — Claude Code for creators: AI editing is here (2026-10-20)](../episodes/2026/2026-10-20--howiai--claude-code-for-creators-ai-editing-is-here.md)
 - [Every — Runway’s Bet on Live Video as Software (2026-12-07)](../episodes/2026/2026-12-07--every--runway-s-bet-on-live-video-as-software.md)
+- [a16z — Why AI Could Launch a New Generation of Movie Studios | Jeffrey Katzenberg (2026-12-08)](../episodes/2026/2026-12-08--a16z--why-ai-could-launch-a-new-generation-of-movie.md)

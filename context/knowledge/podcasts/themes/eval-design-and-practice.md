@@ -2,7 +2,7 @@
 
 _status: live theme — the concrete craft of building, scoring, and maintaining eval suites for agentic AI: dataset/prompt-set design, automated scoring, benchmark gaming, judge-rubric calibration, "evals as the new PRD"_
 _slug: eval-design-and-practice_
-_updated: 2026-12-09 · 33 insights from 24 episodes_
+_updated: 2026-12-10 · 38 insights from 25 episodes_
 
 ## The throughline
 
@@ -164,6 +164,26 @@ Automated researchers need reliable signals that their work actually improves mo
 They started on Gemini and now use OpenRouter to swap models; at recording time they were on an OpenAI model. Their 'evals' are informal: Mike coaches a game, reads the AI summary, and checks whether it matches what he saw. Sometimes the summary surfaces something he missed. They deliberately avoid the most expensive frontier model because cheaper ones are 'just as good and faster' for this task. Bill's one structured test was having models predict a game's final score, tying the benchmark to real outcomes.
 — How I AI · 2026-12-07 · guest: Bill (Hoopsalytics), Mike (Hoopsalytics) · [▶ 17:46](https://www.youtube.com/watch?v=Bg-lonhuqQ8&t=1066) · `pi-Bg-lonhuqQ8-05`
 
+### Rerun the same real task on every model to get meaningful vibe checks
+Rather than testing a model once and forgetting, he keeps a fixed list of tasks drawn from his actual work. One example is building a teaching deck from the Compound Engineering repo. Because he did the task himself, he remembers what was hard and what mattered, so judging outputs is fast. Over time this exposes trends: Grok surprised him by drawing its own custom SVG, and a task GPT 5.6 failed was solved by 6.1. Once a benchmark like this saturates, you need a more ambitious task.
+— Every · 2026-12-08 · guest: — · [▶ 3:06](https://www.youtube.com/watch?v=WyVzilBvNuw&t=186) · `pi-WyVzilBvNuw-01`
+
+### Vibes are an expensive scoring function; formalize them only when needed
+Hand-tuned skills like Kieran's Compound Engineering work because an expert spends heavy time and tokens judging outputs, and most companies don't have a Kieran. He says you usually don't need formal evals while you're still building. They become worth it in three situations: when testing gets too time-consuming, when a skill change could cause regressions across a team, or when you must prove to management that a model or skill is worth its cost (for example, before switching to a cheaper open-source model). Of the three eval types (human, LLM-as-judge, code checks), most effort goes into moving human judgment onto LLM judges.
+— Every · 2026-12-08 · guest: — · [▶ 7:07](https://www.youtube.com/watch?v=WyVzilBvNuw&t=427) · `pi-WyVzilBvNuw-02`
+
+### Every spoken correction should become a reusable check
+It's far easier to say aloud what you like or dislike than to write a grading rubric. So he captures voice feedback, or interviews domain experts, and has AI turn the unstructured transcript into per-case checks. In his ASCII-art demo, the feedback "fill the body in with shading" becomes a check that the cat is lighter on its upper left and darker on its lower right. Past uses of the skill (owl, rocket, lighthouse, cat) form a dataset that each new skill version or model is replayed against. Version 7 passed 74% of checks, and only higher-scoring versions should ship. This matters because a skill file that reads well often isn't actually followed by the model.
+— Every · 2026-12-08 · guest: — · [▶ 12:02](https://www.youtube.com/watch?v=WyVzilBvNuw&t=722) · `pi-WyVzilBvNuw-03`
+
+### Optimizing against checks inevitably overfits, and fixing that is the human's job
+After he complained that a cat was unrecognizable, the AI wrote a check requiring pointed ears, face, whiskers or tail. The optimizer then wrote 'cat sits facing front' into the skill. That broke the next request, a cat curled up asleep, whose face shouldn't show. The test isn't real life, just as a student who crams for an exam may not do well in the world. So the human's work moves to the outer loop. That means preserving traces (Claude and Codex keep a local JSON of the last 30 days), diagnosing gaps, researching fixes such as the McKinsey pyramid structure for write-ups, and revising both the examples and the checks themselves.
+— Every · 2026-12-08 · guest: — · [▶ 16:51](https://www.youtube.com/watch?v=WyVzilBvNuw&t=1011) · `pi-WyVzilBvNuw-04`
+
+### Break hard evals into stages to find the real bottleneck
+When trying to clone CEO Dan Shipper's feedback, he first did an 'oracle run'. He gave AI all of Dan's Slack history and an effectively unlimited budget to check whether the answers were learnable at all. They were: Dan never contradicted himself. Next he ruled out retrieval as the problem. The true bottleneck turned out to be selection: across 400 attempts AI could predict Dan with 90-95% accuracy, but it couldn't tell which answer Dan would choose that day. The remaining 5%, such as knowing when to break rules or reframe a problem, becomes the most valuable human contribution.
+— Every · 2026-12-08 · guest: — · [▶ 25:36](https://www.youtube.com/watch?v=WyVzilBvNuw&t=1536) · `pi-WyVzilBvNuw-05`
+
 ## Related themes
 - [Agent engineering & production infra](agent-engineering-patterns.md) — parent theme; split off 2026-08-25. Production infra, guardrail/governance patterns, and the still-unresolved headless/infra/stair-step, multimodel-orchestration, and agentic-web-protocols clusters stay there.
 
@@ -192,3 +212,4 @@ They started on Gemini and now use OpenRouter to swap models; at recording time 
 - [Aakash Gupta — FAANG PM Reveals How to Build & Evaluate AI Agents (and Get Paid $1M+) (2026-11-25)](../episodes/2026/2026-11-25--aakash--faang-pm-reveals-how-to-build-evaluate-ai-agents-a.md)
 - [Every — Exploring compound packs for evals (2026-12-04)](../episodes/2026/2026-12-04--every--exploring-compound-packs-for-evals.md)
 - [How I AI — We built an AI basketball coach with Claude Code (2026-12-07)](../episodes/2026/2026-12-07--howiai--we-built-an-ai-basketball-coach-with-claude-code.md)
+- [Every — Turn Your AI Vibe Checks Into Evals (2026-12-08)](../episodes/2026/2026-12-08--every--turn-your-ai-vibe-checks-into-evals.md)

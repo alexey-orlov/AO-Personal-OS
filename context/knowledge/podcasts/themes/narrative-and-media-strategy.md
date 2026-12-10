@@ -2,7 +2,7 @@
 
 _status: live theme — founder communications, personal brand, new media vs. legacy PR, going direct_
 _slug: narrative-and-media-strategy_
-_updated: 2026-12-08 · 31 insights from 13 episodes_
+_updated: 2026-12-10 · 32 insights from 14 episodes_
 
 ## The throughline
 The media landscape has inverted: where legacy broadcast media demanded corporate polish and atomic soundbites, new media rewards sustained human conversations and strong personal identities. The unified playbook has four beats. (1) Lead with the person — audiences follow individuals (Elon, Palmer, Alex Karp) not logos, so deciding who carries the company's narrative publicly is a foundational strategic choice. (2) Go direct — own your channels (podcasts, newsletters, Substack, posts) rather than depending on legacy press to carry your message; this gives control over context and cadence. (3) Message before distribution — crystallize the desired outcome (hiring, fundraising, enterprise sales) and the audience it must move before chasing reach; distribution multiplies the message, good or bad. (4) Be interesting enough to be hated — neutral audiences mean invisibility; strategic controversy amplifies reach and builds distinct brand identity. (5) Attention is a capital asset — Anti Fund's thesis makes the economic argument explicit: cultural mindshare (the ability to drive taste and distribution) is a co-investment lever as tangible as cash, capable of accelerating category narratives and increasing startup expected value. Attention and capital are no longer separate inputs; the most powerful investors wield both. A third a16z voice sharpens the psychological corollary: the world 'can't be half and half' — prestige anxiety about legacy outlets is the residual drag that blocks full adoption, and the winning disposition is complete commitment to new formats paired with a bias for precedent-free production bets (a four-week virtual-production approved before anyone had done it before).
@@ -149,6 +149,10 @@ Roose found Claude Code bad at compiling his book's endnotes. The higher-quality
 Monaco treats brand as a monthly series of big moments, some that happen naturally and some it creates. Natural ones included its February product launch with its Series A, its Series B announcement, and SaaStr. When nothing was coming up, it invented the Monaco Invitational, a poker tournament with a $100,000 prize, playing on Monaco's casino association. These moments compound rather than add up, so for example the San Francisco billboards work better because people have heard about the poker tournament. The process runs about 30 days ahead: give the five most creative people a prompt, meet 48 hours later, whiteboard five ideas and pick two or three. He argues a $15,000 banner plane is good ROI on top of a $100,000 sponsorship.
 — SaaStr AI · 2026-11-20 · guest: Sam Blond (Monaco) · [▶ 21:48](https://www.youtube.com/watch?v=zDU_nw2TNOU&t=1308) · `pi-zDU_nw2TNOU-06`
 
+### AI leaders are 'miserable storytellers' who derailed the narrative
+Katzenberg credits Sam Altman, Dario Amodei and others as brilliant but says their messaging has been terrifying and misguided. Tools like Sora and Veo 3 were genuinely delightful, but the industry jumped to 'if you can prompt 5 seconds, you can prompt a movie,' which he rejects because it confuses reasoning or generating with creativity. That naive overreach did the damage before tech tried engaging Hollywood, leaving creatives fearful and angry.
+— a16z · 2026-12-08 · guest: Jeffrey Katzenberg · [▶ 6:27](https://www.youtube.com/watch?v=ly7cXmnB1-Y&t=387) · `pi-ly7cXmnB1-Y-03`
+
 ## Related themes
 - [Founders & fundraising](founders-and-fundraising.md) — founder personal brand + company-building playbooks
 - [Growth, GTM & pricing](growth-gtm-and-pricing.md) — distribution, GTM motions, and channel fit
@@ -167,3 +171,4 @@ Monaco treats brand as a monthly series of big moments, some that happen natural
 - [Y Combinator — A Different Approach To Launch Videos (2026-10-31)](../episodes/2026/2026-10-31--yc--a-different-approach-to-launch-videos.md)
 - [Peter H. Diamandis — Neil deGrasse Tyson Judged 5 Visions of the Future. One Won $3.5M. (2026-11-26)](../episodes/2026/2026-11-26--diamandis--neil-degrasse-tyson-judged-5-visions-of-the-future.md)
 - [Every — Readers Don't Trust AI Writing (2026-11-25)](../episodes/2026/2026-11-25--every--readers-don-t-trust-ai-writing.md)
+- [a16z — Why AI Could Launch a New Generation of Movie Studios | Jeffrey Katzenberg (2026-12-08)](../episodes/2026/2026-12-08--a16z--why-ai-could-launch-a-new-generation-of-movie.md)
