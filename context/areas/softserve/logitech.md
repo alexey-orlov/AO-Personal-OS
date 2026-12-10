@@ -41,9 +41,10 @@ _tracker: [California Jumpstart Outreach](https://claude.ai/artifact/FcEphALf6KF
 
 **Mine**
 - Send Chris the two unit one-pagers with the drafted cover note — 12-10 or 12-11, before the delivery-team meeting.
-- Send a one-pager or a few slides on the Oracle AIDP piece — before the delivery-team meeting.
+- Send Chris the Oracle one-pager for Logitech (the AIDP piece) — before the delivery-team meeting. Drafts for Logitech and Granite are built and in review in a separate session, in OneDrive `Projects/Oracle/Account one-pagers/out/` (chat, 2026-12-10).
 - Schedule a 30-minute meeting with Chris, Oleg Khomyk and Yaryna Shtefanitsa on both plays — week of 12-14.
-- Package and send the Saudi Binladin Group / Primavera cases for Granite — no date.
+- Make the use-case videos for both Jumpstart pages once Oleg and Yaryna clear the focus areas — after that meeting.
+- Package and send the Saudi Binladin Group / Primavera cases for Granite: the Oracle one-pager for Granite, with the bid-history case unnamed, is in review in the same folder — no date.
 - Decide with Chris when to pitch the hardware/firmware offer — after the conversation with Oleg.
 - Possibly debrief Bohdan, who appears to have missed the call (inferred).
 
@@ -51,7 +52,7 @@ _tracker: [California Jumpstart Outreach](https://claude.ai/artifact/FcEphALf6KF
 - Chris — brief Oleg and Yaryna before the meeting (he sent their names on 12-10) — no date.
 - Chris — run the Oracle messaging past Hugh, possibly in a meeting, and backchannel to the CTO to gauge interest — CTO outreach likely after the holidays.
 - Chris — check with his Granite contacts whether they use Primavera or Oracle — no date.
-- Open: whether the POC is judged a success after the two-month measurement; whether to make use-case videos for the two pages once they are cleared; whether the CTO still pursues the Oracle AI route and would take a discovery conversation; whether Oleg and Yaryna can surface Logitech's Oracle usage; whether Oracle's North America account managers can be reached through the NVIDIA contact.
+- Open: whether the POC is judged a success after the two-month measurement; whether the CTO still pursues the Oracle AI route and would take a discovery conversation; whether Oleg and Yaryna can surface Logitech's Oracle usage; whether Oracle's North America account managers can be reached through the NVIDIA contact.
 
 ## Activity
 
