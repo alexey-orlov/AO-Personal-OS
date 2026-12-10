@@ -7,7 +7,7 @@
   - CSL/Delivery → `ss_team`, verbatim, e.g. "Rob Duckworth (owner) · DO: Pavlo Chukhna";
   - Relevant service → `list_service`, verbatim;
   - the row's number → `list_row`: file line minus one, for the header.
-- An account Alex adds off the list: `list_row` "—", `rd_owner` Alex, `ss_team` the owner he names, and a `flag` saying so.
+- Off the list: `list_row` "—", `rd_owner` Alex, `ss_team` the owner he names, a `flag` saying so.
 
 **Choose the slug**
 - Lowercase, with hyphens.
