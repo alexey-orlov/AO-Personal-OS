@@ -501,7 +501,17 @@ def ek_fingerprint(g_min, g_max):
             if ((r.get("source") or "").casefold() in accounts
                 or (r.get("source_type"), (r.get("calendar") or "").casefold()) in ek)
             and not any(m in (r.get("notes") or "") for m in markers)]
+    for r in keep:   # EventKit lists attendees in an unstable order (README, gotcha 3)
+        r["attendees"] = sorted(r.get("attendees") or [], key=lambda a: json.dumps(a, sort_keys=True))
     keep.sort(key=lambda r: (r.get("source") or "", r.get("calendar") or "", r.get("uid") or "", r.get("start") or ""))
+    rows_path = os.path.join(HERE, ".work/state/fp-rows.json")
+    try:             # what the last two checks compared, to diff when passes run without a real change
+        if os.path.exists(rows_path):
+            os.replace(rows_path, rows_path + ".prev")
+        with open(rows_path, "w", encoding="utf-8") as f:
+            json.dump(keep, f, ensure_ascii=False, sort_keys=True, indent=0)
+    except OSError:
+        pass
     return sc._sha(json.dumps(keep, sort_keys=True, ensure_ascii=False)), None
 
 
