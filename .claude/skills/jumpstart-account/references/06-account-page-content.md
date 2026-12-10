@@ -9,13 +9,13 @@
 4. `What their R&D builds` (hw) or `What they research` (bio): concrete nouns.
 5. `Likely problem`: a named role and their situation, ending on stage 4's business cost, then "(inferred)".
 6. `Use cases picked`: the customer one-pager's use cases in its names, each with its teams; after a colon, public evidence the work exists there (`accounts/trimble.json`).
-7. `Need signals`: the one or two strongest current signals, each "(Mon YYYY)"; omitted when no S or M signal is a real hook.
+7. `Need signals`: the strongest one or two current signals, each "(Mon YYYY)"; omitted with no S or M hook.
 
 **Other R&D solutions** (tracker verdict Yes only)
-- `Oracle solutions`: the Oracle platforms the account runs, never a use case; caption "Oracle mini-site".
-- `Edge AI Kit`: the tracker's dated one-liner, not starting with the kit's name; caption "Edge AI Kit deck", url from `accounts/_other_rows.json`.
+- `Oracle solutions`: the Oracle platforms it runs, never a use case; caption "Oracle mini-site".
+- `Edge AI Kit`: the tracker's dated one-liner, not opening with the kit's name; caption "Edge AI Kit deck", url from `accounts/_other_rows.json`.
 
-**Champions:** two or three "Name, short title" (six words or fewer), high confidence only, champions first; `champions_note` is required (the build crashes without it).
+**Champions:** two or three "Name, short title" (six words or fewer), high confidence, champions first; `champions_note` is required (else the build crashes).
 
 **Price:** a team of about ten or fewer gets `deal_prices` Essential `"from ~$75K"` ("Entry price").
 
