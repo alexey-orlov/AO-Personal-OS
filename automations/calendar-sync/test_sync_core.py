@@ -249,6 +249,85 @@ class TestSchedule(unittest.TestCase):
         self.assertTrue(sc.schedule({"now_utc": "2026-11-23T16:00:00Z", "config": pst})["is_open_hour"])
 
 
+class TestStableKeys(unittest.TestCase):
+    """Keys from the iCal UID (2026-12-10): they survive an Apple Calendar account reset, which
+    re-creates every local EventKit id, and a moved occurrence keeps its key."""
+    UID = "E08FA2A2-0927-41E6-BD1C-9BC3C6D94468"
+
+    def occ(self, title, start, end, **kw):
+        return src(title, start, end, owa_id=kw.pop("owa_id", "LOCAL-1"), ical_uid=kw.pop("ical_uid", self.UID),
+                   occurrence=kw.pop("occurrence", None), **kw)
+
+    def test_key_survives_a_new_local_id(self):
+        a = sc.reconcile(base([self.occ("One-off", "2026-06-18T06:00:00", "2026-06-18T06:30:00", owa_id="L1")]))
+        b = sc.reconcile(base([self.occ("One-off", "2026-06-18T06:00:00", "2026-06-18T06:30:00", owa_id="L2")]))
+        self.assertEqual(a["creates"][0]["source_key"], "uid:" + self.UID)
+        self.assertEqual(a["creates"][0]["source_key"], b["creates"][0]["source_key"])
+
+    def test_recurring_key_takes_the_occurrence_date(self):
+        ev = self.occ("Weekly", "2026-06-18T06:00:00", "2026-06-18T06:30:00", recurring=True,
+                      occurrence="2026-06-18T13:00:00Z")
+        self.assertEqual(sc.reconcile(base([ev]))["creates"][0]["source_key"], "uid:%s@20260618" % self.UID)
+
+    def test_moved_occurrence_keeps_its_key(self):
+        # RID 818355600 = 2026-12-07T17:00:00Z: the occurrence was moved from Monday to Wednesday
+        moved = self.occ("Account review", "2026-12-09T09:15:00", "2026-12-09T10:00:00", detached=True,
+                         ical_uid=self.UID + "/RID=818355600", occurrence="2026-12-09T17:15:00Z")
+        regular = self.occ("Account review", "2026-12-07T09:00:00", "2026-12-07T09:45:00", recurring=True,
+                           occurrence="2026-12-07T17:00:00Z")
+        k_moved = sc.source_key(moved, sc._utc("2026-12-09T17:15:00Z"))
+        k_regular = sc.source_key(regular, sc._utc("2026-12-07T17:00:00Z"))
+        self.assertEqual(k_moved, "uid:%s@20261207" % self.UID)
+        self.assertEqual(k_moved, k_regular)
+
+    def test_no_uid_falls_back_to_the_legacy_key(self):
+        ev = src("Plain", "2026-06-18T06:00:00", "2026-06-18T06:30:00", owa_id="L9")
+        self.assertEqual(sc.reconcile(base([ev]))["creates"][0]["source_key"], "id:L9")
+
+    def test_legacy_copy_is_adopted_not_recreated(self):
+        ev = self.occ("Weekly", "2026-06-18T06:00:00", "2026-06-18T06:30:00", owa_id="L1", recurring=True,
+                      occurrence="2026-06-18T13:00:00Z")
+        first = sc.reconcile(base([dict(ev, ical_uid="")]))["creates"][0]      # as the legacy scheme made it
+        self.assertTrue(first["source_key"].startswith("id:L1@"))
+        ledger = {first["source_key"]: {"google_event_id": "g1", "content_hash": first["content_hash"],
+                                        "start_kiev": first["start_kiev"]}}
+        copies = [{"google_event_id": "g1", "source_key": first["source_key"],
+                   "content_hash": first["content_hash"], "start_kiev": first["start_kiev"]}]
+        out = sc.reconcile(base([ev], ledger=ledger, google_copies=copies))
+        self.assertEqual(out["counts"], {"create": 0, "update": 1, "delete": 0, "skip": 0})
+        u = out["updates"][0]
+        self.assertEqual((u["google_event_id"], u["prev_key"]), ("g1", first["source_key"]))
+        fd, path = tempfile.mkstemp(suffix=".json")
+        os.close(fd)
+        try:
+            with open(path, "w") as f:
+                json.dump(ledger, f)
+            sc.commit({"path": path, "applied": {"updates": [{k: u.get(k) for k in (
+                "source_key", "content_hash", "start_kiev", "title", "google_event_id", "prev_key")}]}})
+            with open(path) as f:
+                after = json.load(f)
+            self.assertEqual(list(after), [u["source_key"]])                   # legacy key gone
+            again = sc.reconcile(base([ev], ledger=after))
+            self.assertEqual(again["counts"]["skip"], 1)                        # and stable from then on
+        finally:
+            os.unlink(path)
+
+    def test_canceled_status_removes_the_copy(self):
+        ev = self.occ("Review", "2026-06-18T06:00:00", "2026-06-18T06:30:00")
+        c = sc.reconcile(base([ev]))["creates"][0]
+        ledger = {c["source_key"]: {"google_event_id": "g1", "content_hash": c["content_hash"],
+                                    "start_kiev": c["start_kiev"]}}
+        out = sc.reconcile(base([dict(ev, status="canceled")], ledger=ledger))   # no "Canceled:" in the title
+        self.assertEqual([d["google_event_id"] for d in out["deletes"]], ["g1"])
+        self.assertEqual(out["counts"]["create"], 0)
+
+    def test_two_items_on_one_key_stay_apart(self):
+        a = self.occ("A", "2026-06-18T06:00:00", "2026-06-18T06:30:00")
+        b = self.occ("B", "2026-06-18T08:00:00", "2026-06-18T08:30:00")
+        keys = [c["source_key"] for c in sc.reconcile(base([a, b]))["creates"]]
+        self.assertEqual(len(set(keys)), 2)
+
+
 class TestDailySummary(unittest.TestCase):
     def test_aggregate_and_mark(self):
         fd, path = tempfile.mkstemp(suffix=".jsonl")
@@ -276,6 +355,23 @@ class TestDailySummary(unittest.TestCase):
             with open(path) as f:
                 after = [json.loads(l) for l in f if l.strip()]
             self.assertTrue(all(r["reported"] for r in after))
+        finally:
+            os.unlink(path)
+
+    def test_old_reported_rows_are_dropped(self):
+        from datetime import datetime, timedelta, timezone
+        now = datetime.now(timezone.utc)
+        fd, path = tempfile.mkstemp(suffix=".jsonl")
+        os.close(fd)
+        try:
+            with open(path, "w") as f:
+                for days, rep in ((40, True), (40, False), (5, True), (0, False)):
+                    f.write(json.dumps({"ts": (now - timedelta(days=days)).isoformat(), "ok": True,
+                                        "reported": rep}) + "\n")
+            sc.daily_summary({"path": path})
+            with open(path) as f:
+                after = [json.loads(l) for l in f if l.strip()]
+            self.assertEqual(len(after), 3)       # only the old row already reported goes
         finally:
             os.unlink(path)
 
