@@ -71,16 +71,28 @@ gigacloud: SoftServe (EventKit read)        →  sync_core.reverse_reconcile  �
   Skips all-day events; pulls our own `[[gcal-busy]]` placeholders out of the forward source. Writes,
   for diagnostics, `.work/state/last-read.json` (the forward SS read) and `.work/state/calendars.txt` (every Apple
   Calendar calendar with its count of timed events in the window). A DRY run lists every create and
-  delete it would make, in every leg.
-- **Host:** launchd `com.user.calendar-sync` runs `open -g -j -W ~/Applications/CalendarSync.app` every
-  30 minutes (:00 and :30), Mon–Fri Mac-local time. The app is a faceless AppleScript applet built by
-  `setup.sh` (`LSUIElement`: no window, no Dock icon) that runs `run.sh daemon` and holds the macOS
-  privacy grants the run needs, Calendar and the Documents folder; a plain launchd process is denied
-  both. Its output goes to `~/Library/Logs/calendar-sync/host.log` (outside `~/Documents`, so a lost
-  Documents grant still leaves a trace), and a failed run posts a macOS notification. Until 2026-11-20
+  delete it would make, in every leg. **Holds the whole pass** (logged as a failure, nothing written)
+  when the SoftServe read holds under half the meetings the forward ledger has copies of in the same
+  span: Apple Calendar empties an Exchange account while it re-downloads it, and a pass on that read
+  would delete every copy and Busy block. `run.py --if-changed` first asks whether a pass is due (When a
+  pass runs) and exits silently when none is.
+- **Host (since 2026-12-10):** launchd `com.user.calendar-sync.watch` (RunAtLoad, KeepAlive) runs `open
+  -g -j -W ~/Applications/CalendarSyncWatch.app --args --run …/run.sh …`. The app (`cal_watch.swift`,
+  built by `setup.sh`; `LSUIElement`: no window, no Dock icon) only decides **when**: it runs `run.sh
+  tick` 5 seconds after Apple Calendar reports a change (EventKit's change notification; 30 seconds at
+  most while changes keep coming) and once a minute otherwise, one tick at a time, and stops a tick
+  that runs over 5 minutes. It holds the macOS privacy grants the run needs, Calendar and the
+  Documents folder; a plain launchd process is denied both, and `run.sh` and all it starts inherit
+  them. Output goes to `~/Library/Logs/calendar-sync/host.log` (outside `~/Documents`, so a lost
+  Documents grant still leaves a trace; kept under 5 MB, one `.1` copy), and three failed ticks in a
+  row post a macOS notification (at most one per 6 hours). Keep it small: a rebuild changes its
+  ad-hoc signature and macOS asks for both grants again.
+- **Fallback host:** the half-hourly agent used until 2026-12-10, launchd `com.user.calendar-sync`
+  running `open -g -j -W ~/Applications/CalendarSync.app` (a faceless AppleScript applet that runs
+  `run.sh daemon`) at :00 and :30 Mon–Fri; `setup.sh --plist-only` reinstalls it. Until 2026-11-20
   each tick opened a Terminal window to borrow Terminal's grants; the windows popped up every hour and
-  never closed (335 open). `setup.sh --terminal-host` keeps that path as a fallback, with each window
-  closing itself.
+  never closed (335 open). `setup.sh --terminal-host` keeps that path too, with each window closing
+  itself.
 
 ## Files
 | File | Role |
@@ -90,13 +102,15 @@ gigacloud: SoftServe (EventKit read)        →  sync_core.reverse_reconcile  �
 | `sync_core.py` | deterministic core (`reconcile` / `extract` / `reverse-sources` / `eventkit-busy` / `gc-google-busy` / `reverse-reconcile` / `schedule` / `log-run` / `daily-summary` / `commit`) |
 | `gcal.py` | dependency-free Google Calendar client (`auth`/`authurl`/`exchange` once, then library calls) |
 | `run.py` | orchestrator — forward pass (SS→Google), reverse pass (Google+GigaCloud→SS), GigaCloud pass (SS+Google→GigaCloud) |
-| `run.sh` | runner, one run at a time (`.work/state/run.lock`, stale locks taken over): `now` (force) / `daemon` (gated + 08:00 daily summary) |
-| `test_sync_core.py` | unit tests (53) |
+| `run.sh` | runner, one run at a time (`.work/state/run.lock`, stale locks taken over): `tick` (Mon–Fri; a full pass only when one is due, silent otherwise) / `daemon` (Mon–Fri, always a pass) / `now` (force); `tick` and `daemon` send the 08:00 daily summary |
+| `cal_watch.swift` | the watcher app's code (built into `~/Applications/CalendarSyncWatch.app` by `setup.sh`) |
+| `drift_check.py` + `drift-check.md` | the weekly drift check: compares the SoftServe server's events (Microsoft 365 connector) with the last EventKit read; the procedure the scheduled task follows |
+| `test_sync_core.py` | unit tests (61) |
 | `config.sh` | constants + Keychain creds + `LIVE`/`LIVE-GC` flags + `CALSYNC_SS_SOURCE`/`CALSYNC_SS_WRITE_CAL` (SoftServe's account and calendar) + `CALSYNC_GC_*` (GigaCloud's account, calendar, address, Google copy) + `CALSYNC_EK_SOURCES` (calendars read from Apple Calendar) |
-| `setup.sh` | builds the reader + writer (swiftc), builds the host app if missing, installs the launchd agent. `--plist-only` reinstalls just the agent · `--build-host` builds the app only (test before switching) · `--rebuild-host` rebuilds it and reinstalls (macOS asks for the grants again) · `--terminal-host` installs the Terminal fallback. Lints the plist before replacing anything. |
-| `~/Applications/CalendarSync.app` | the faceless host app (built by `setup.sh`, not in git); its grants live in System Settings → Privacy & Security → Calendars / Files and Folders |
-| `~/Library/Logs/calendar-sync/host.log` | every run's console output, plus a line when the host can't start `run.sh` |
-| `.work/state/` | ledger.json, **reverse-ledger.json**, **gc-ledger.json**, run-log.jsonl, gtoken.json, last-read.json, calendars.txt, last-summary-date, LIVE, LIVE-GC (git-ignored) |
+| `setup.sh` | builds the reader + writer (swiftc), builds the watcher app if missing, installs its agent. `--watch` reinstalls just the agent · `--rebuild-watch` rebuilds the app and reinstalls (macOS asks for the grants again) · `--retire-legacy` removes the half-hourly agent · `--plist-only` / `--build-host` / `--rebuild-host` / `--terminal-host` install the fallback hosts. Lints each plist before replacing anything. |
+| `~/Applications/CalendarSyncWatch.app` | the watcher app (built by `setup.sh`, not in git); its grants live in System Settings → Privacy & Security → Calendars / Files and Folders. `~/Applications/CalendarSync.app` is the fallback host |
+| `~/Library/Logs/calendar-sync/host.log` | the output of every pass that ran (ticks that find nothing due print nothing) and the watcher's own lines (`watch: …`); `watch-launchd.log` beside it holds launchd's |
+| `.work/state/` | ledger.json, **reverse-ledger.json**, **gc-ledger.json**, run-log.jsonl, gtoken.json, last-read.json, calendars.txt, **watch.json** (last pass's start/end, the Apple Calendar fingerprint, a retry time), fp-rows.json(.prev) (what the last two checks compared), server-events.json (the drift check's server read), last-summary-date, LIVE, LIVE-GC (git-ignored) |
 
 ## Rules it enforces
 - **One-way** SS → Google. Sole attendee is **always** `orlov.alexej@gmail.com`; every write uses
@@ -105,7 +119,8 @@ gigacloud: SoftServe (EventKit read)        →  sync_core.reverse_reconcile  �
 - Only events carrying our `extendedProperties.private.ssSync` marker (legacy: `[[ss-sync:…]]` in the
   description) are ever updated/deleted in Google, and only events carrying the leg's own marker in
   SoftServe or GigaCloud — **never** a native event.
-- Cancellations (`Отменено:` / `Cancelled:` …) and out-of-window meetings → the copy is **deleted**
+- Cancellations (`Отменено:` / `Cancelled:` … in the title, or EventKit's status `canceled`) and
+  out-of-window meetings → the copy is **deleted**
   (suppressed entirely if the read was incomplete). A copy is deleted only for a time the read covered
   (from Monday of this week): a meeting that has ended keeps its copy, and past weeks are never touched
   (gotcha 10).
@@ -218,9 +233,16 @@ After the reverse pass, `run.py` blocks GigaCloud time the same way (since 2026-
    wall clock as Kyiv time. When it did (until 2026-11-19), a trip put the Mac on CET and every `SS:`
    copy in Google landed an hour early; on PST it would have been ten. Only an offset-less wall time
    (the legacy OWA scrape) is interpreted via `owa_tz`.
-2. **A recurring series shares ONE EventKit id across all instances.** `source_key` therefore appends
-   the Kyiv date for recurring events — otherwise weekly/daily occurrences collide on one key and one
-   copy goes stale. The delete pass dedupes by Google event id so old collided copies get cleaned up.
+2. **Copies are keyed by the meeting's iCal UID, never EventKit's local id.** The local id
+   (`calendarItemIdentifier`) is re-made for every item when Apple Calendar re-downloads an account
+   (gotcha 11), so keys built on it would re-create every copy; the iCal UID (`external_id`) is the
+   server's. A series shares one UID across its instances, so a recurring or detached occurrence adds
+   the UTC date of its **original** start (`uid:<UID>@YYYYMMDD`); a detached one carries that start as
+   `/RID=<seconds since 2001>` in its id, so moving one occurrence, even to another day, updates its copy
+   (2026-12-10: the Bio AI review moved from Monday to Wednesday kept its key). Items without a UID keep
+   the legacy key (`id:<local id>[@Kyiv date]`), and a copy made under it is adopted onto the new key
+   by an update, not re-created (all 64 current copies moved on the 10:30 PT pass, 2026-12-10). The
+   delete pass dedupes by Google event id, so collided copies get cleaned up.
 3. **EventKit returns `attendees` in an unstable order across reads.** `build_description` sorts the
    roster deterministically — without this the description re-hashes every run and the daemon never
    converges (phantom hourly "N modified").
@@ -264,6 +286,20 @@ After the reverse pass, `run.py` blocks GigaCloud time the same way (since 2026-
     Mac off), and since the round-the-clock runs of 11-19 almost none did. Now the read starts Monday,
     `reconcile` gets the read's start as `source_from`, and it never deletes a copy for a time before
     that (nor before Monday). The fix restored this week's 27 copies; earlier weeks' are gone.
+11. **Apple Calendar's copy of an Exchange account can drift from the server, and the sync can't see
+    it.** macOS's `exchangesyncd` keeps that copy by Exchange (EWS) sync, and it drops changes: on
+    2026-12-10 the copy held three meeting series their organizers had ended or replaced weeks before
+    ("(PW) Daily: Jumpstart Program" ×2, "PDLC Agentic Jumpstart - Daily Stand up"; they copied into
+    Google as Free and blocked 28 GigaCloud slots), lacked the new bi-weekly "INT Oracle AI Tech
+    SteerCo", and had never pushed one GigaCloud-driven Busy block's new time to the server (moved
+    locally on 12-09, still at the old time on the server). Its log shows `Error getting event with
+    uniqueId … EKCADErrorDomain Code=1010` (local item not found while applying a change) and re-made
+    exceptions of old July/August series (inferred mechanism: an organizer ending a series and sending a
+    new one, and an edit carrying a stale change key after the server touched the item). The sync copied
+    Apple Calendar exactly: Apple Calendar vs Google matched to the event. **Fix:** re-download the
+    account (Resetting Apple Calendar's copy, below). **Guard:** the weekly drift check
+    (`drift-check.md`) compares the server with the last read and alerts on Telegram; the writer never
+    edits a block in place (`ss_cal_write.swift`); keys survive a re-download (gotcha 2).
 
 ## Setup (one-time)
 1. Add the SoftServe Exchange account to **Apple Calendar** (System Settings → Internet Accounts), so SS
