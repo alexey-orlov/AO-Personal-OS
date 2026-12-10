@@ -335,6 +335,8 @@ def apply_busy(plan, ledger, ledger_path, write, tag):
         if not r.get("ok"):
             errors.append("%s %s %s: %s" % (tag, r.get("op"), r.get("key") or r.get("ss_id"), r.get("error")))
             continue
+        if r.get("error"):                         # done, with a side note (an old block left behind)
+            errors.append("%s %s %s: %s" % (tag, r.get("op"), r.get("key") or r.get("ss_id"), r.get("error")))
         op = r.get("op")
         if op in ("create", "update"):
             ledger[r["key"]] = {"ss_id": r.get("ss_id"), "hash": by_key.get(r["key"], {}).get("hash")}

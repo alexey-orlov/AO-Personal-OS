@@ -5,6 +5,7 @@
 // Input  (stdin): JSON array of commands —
 //   [{"op":"create","key":"cal:evid","start":"<rfc3339>","end":"<rfc3339>","title":"Busy","marker":"[[gcal-busy:key]]"},
 //    {"op":"update","ss_id":"<calendarItemIdentifier>","key":"...","start":"...","end":"...","title":"...","marker":"..."},
+//      (an update saves a new block, then removes the old one; the result's ss_id is the new block's)
 //    {"op":"delete","ss_id":"<calendarItemIdentifier>"}]
 // Output (stdout): JSON array — [{"op","key","ok","ss_id","error"}]; ss_id is the placeholder's stable id
 // (in whichever calendar it writes). Writes only into the calendar --calendar ($CALSYNC_SS_WRITE_CAL) of
@@ -89,16 +90,26 @@ for c in cmds {
     var err = ""
     switch op {
     case "create", "update":
-        let ev: EKEvent
-        if op == "update", !ssid.isEmpty, let existing = eventById(ssid), isOurs(existing) { ev = existing }
-        else { ev = EKEvent(eventStore: store); ev.calendar = targetCal }   // upsert: recreate if the update target vanished
+        // An update is a fresh block, then the old one removed: never an in-place edit. Exchange sync
+        // dropped an in-place time change on 2026-12-09 (the server kept the old time; inferred: the
+        // server had touched the item after it was created, so the edit's change key was stale), while
+        // a create and a delete need no change key. Make-before-break: the old block goes only once
+        // the new one is saved.
+        var old: EKEvent? = nil
+        if op == "update", !ssid.isEmpty, let existing = eventById(ssid), isOurs(existing) { old = existing }
+        let ev = EKEvent(eventStore: store); ev.calendar = targetCal
         if let s = parseDate((c["start"] as? String) ?? ""), let e = parseDate((c["end"] as? String) ?? "") {
             ev.title = (c["title"] as? String) ?? "Busy"
             ev.startDate = s; ev.endDate = e
             ev.availability = .busy                          // show as busy in Exchange free/busy
             ev.notes = (c["marker"] as? String) ?? ""        // hidden marker -> forward leg skips this event
-            do { try store.save(ev, span: .thisEvent, commit: true); ok = true; ssid = ev.calendarItemIdentifier }
-            catch { err = "\(error)" }
+            do {
+                try store.save(ev, span: .thisEvent, commit: true); ok = true; ssid = ev.calendarItemIdentifier
+                if let o = old {
+                    do { try store.remove(o, span: .thisEvent, commit: true) }
+                    catch { err = "new block saved, old one not removed: \(error)" }   // the next run prunes it as a duplicate
+                }
+            } catch { err = "\(error)" }
         } else { err = "bad dates" }
     case "delete":
         if ssid.isEmpty { ok = true }

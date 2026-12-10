@@ -771,11 +771,20 @@ def daily_summary(inp):
             msg += "\n- (+%d more)" % (len(errs) - 5)
 
     if not inp.get("dry_run"):
+        # Rows already reported are kept for KEEP_LOG_DAYS, then dropped: since 2026-12-10 a run
+        # follows every calendar change, so the log no longer grows by a steady 48 rows a day.
+        cutoff = datetime.now(timezone.utc) - timedelta(days=int(inp.get("keep_days", KEEP_LOG_DAYS)))
+        kept = []
         for r in rows:
-            if not r.get("reported"):
+            try:
+                old = r.get("reported") and _utc(r.get("ts", "")) < cutoff
+            except ValueError:
+                old = False
+            if not old:
                 r["reported"] = True
+                kept.append(r)
         with open(path, "w", encoding="utf-8") as f:
-            for r in rows:
+            for r in kept:
                 f.write(json.dumps(r, ensure_ascii=False) + "\n")
     return {"message": msg, "attempts": attempts, "ok": ok,
             "events": events, "deleted": deleted, "had_errors": bool(errs)}
