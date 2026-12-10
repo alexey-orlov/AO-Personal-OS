@@ -251,8 +251,8 @@ After the reverse pass, `run.py` blocks GigaCloud time the same way (since 2026-
    the `Your response:` description line — not the attendee status.
 5. **Read "my status" via `EKParticipant.isCurrentUser`**, not an SMTP email match — Exchange attendee
    URLs are often X500/DN and miss. An empty/unknown status is treated as **no response** (never accepted).
-6. **TCC:** EventKit and `~/Documents` are granted to the **host app**, and `run.sh`, python and the
-   Swift tools inherit them; a plain background/CLI process (including a Claude session's shell) gets
+6. **TCC:** EventKit and `~/Documents` are granted to the **host app** (the watcher, or the fallback
+   applet), and `run.sh`, python and the Swift tools inherit them; a plain background/CLI process (including a Claude session's shell) gets
    `EVENTKIT_DENIED`. The app is ad-hoc signed, so **rebuilding it drops its grants**: `setup.sh` builds
    it only when missing, and after `--rebuild-host` macOS asks again (Calendar, Documents folder) and a
    run that can't get them fails with `EVENTKIT_DENIED` in the daily summary or a host.log line plus a
@@ -304,9 +304,9 @@ After the reverse pass, `run.py` blocks GigaCloud time the same way (since 2026-
 ## Setup (one-time)
 1. Add the SoftServe Exchange account to **Apple Calendar** (System Settings → Internet Accounts), so SS
    events appear in EventKit.
-2. `bash automations/calendar-sync/setup.sh` — builds the reader **and writer** and the host app, and
-   installs the launchd agent. The host app's first run asks for **Calendar** and **Documents folder**
-   access: allow both. It then prints the **Google OAuth** steps:
+2. `bash automations/calendar-sync/setup.sh` — builds the reader **and writer** and the watcher app,
+   and installs its launchd agent. The watcher's first run may ask for **Calendar** and **Documents
+   folder** access: allow both (on 2026-12-10 neither prompt appeared on KN7X2Y65NX). It then prints the **Google OAuth** steps:
    - Enable the Calendar API; create a **Desktop-app** OAuth client; set the consent screen to **In
      production** (a "Testing" app expires the refresh token every 7 days).
    - Store the client id/secret in Keychain (`CALSYNC_GOOGLE_CLIENT_ID` / `_SECRET`).
@@ -323,15 +323,28 @@ After the reverse pass, `run.py` blocks GigaCloud time the same way (since 2026-
    Google copy (`CALSYNC_GC_*`); runs plan only until `touch .work/state/LIVE-GC`.
 
 ## Schedule & notifications
-- **Every 30 minutes (:00 and :30), around the clock, Mon–Fri on the Mac's local clock** (Alex,
-  2026-11-24; hourly from 2026-11-19, because from SF he works with Europe and the US at once and
-  European mornings fall in the Pacific night). launchd's `StartCalendarInterval` fires on that clock,
-  and `run.sh daemon` re-checks the weekday in the zone it reads from `/etc/localtime`, so a weekend tick
-  that launchd coalesces on wake is a no-op and the schedule follows the Mac when it changes timezone.
-  (A gate fixed to Kyiv let 3 of 13 ticks through on PST and never reached the 08:00 summary.) A tick
-  that fires while the previous run still holds `.work/state/run.lock` skips.
-- **Weekend gap:** nothing runs from Friday 23:30 to Monday 00:00 Pacific, so a busy slot added over
-  the weekend reaches SS and GigaCloud at Monday 00:00 PT, which is 09:00 CET / 10:00 Kyiv.
+### When a pass runs (since 2026-12-10)
+Alex wanted a change in one calendar to reach the others at once (2026-12-10; every 30 minutes from
+2026-11-24, hourly from 11-19). Google can't notify this Mac (push needs a public HTTPS endpoint), so
+it is asked; Apple Calendar notifies. Every tick (`run.sh tick` → `run.py --if-changed`) runs a full
+pass only when one of these holds, checked in this order:
+1. **15 minutes since the last pass** started (`CALSYNC_FULL_EVERY_MIN`), the backstop;
+2. **a retry** 3 minutes after a pass that had errors (`CALSYNC_RETRY_MIN`);
+3. **Apple Calendar changed:** a hash of every event the passes read from Apple Calendar over the
+   window (SoftServe's and GigaCloud's accounts, our own Busy blocks left out, attendees sorted)
+   differs from the one taken before the last pass. One reader call, no network;
+4. **Google changed:** any calendar the passes read has an event created, changed or deleted since the
+   last pass started (`events.list` with `updatedMin`, one call per calendar, ~4 a minute, far inside
+   the API quota), not counting our own `SS:` copies, the copies the last pass deleted, or Google's
+   copy of GigaCloud (it follows the Busy blocks we write).
+A tick that finds none prints nothing and costs about a second; a pass takes 6–10 seconds. No Claude,
+no tokens, at any frequency. So a change reaches the other calendars about 5–15 seconds after Apple
+Calendar has it (Exchange pushes to the Mac within seconds) and within about 70 seconds of a change
+in Google. Ticks run around the clock **Mon–Fri on the Mac's local clock**: `run.sh` reads the zone
+from `/etc/localtime`, so the schedule follows the Mac when it changes timezone. A tick that finds
+`.work/state/run.lock` held skips silently.
+- **Weekend gap:** nothing runs from Friday 24:00 to Monday 00:00 Mac-local (Alex, 2026-11-24), so a
+  busy slot added over the weekend reaches SS and GigaCloud at Monday 00:00 PT, 09:00 CET / 10:00 Kyiv.
 - **One** message/day to the **General** Telegram topic right after the 08:00 (local) run:
   `SoftServe calendar sync: X attempts, Y successful. A events added/modified.` — plus a
   `Google+GigaCloud→SS busy-blocks: N added/updated` line when the reverse leg changed something, a
@@ -343,13 +356,17 @@ After the reverse pass, `run.py` blocks GigaCloud time the same way (since 2026-
 ```bash
 # unit tests (no Calendar/network needed)
 cd /Users/olekorlov/Documents/GitHub/AO-Personal-OS/automations/calendar-sync && python3 -m unittest test_sync_core
-# one real pass through the host app, no window (output in ~/Library/Logs/calendar-sync/host.log)
-open -g -j -W ~/Applications/CalendarSync.app
-# trigger the installed daemon out-of-cycle (the same path the half-hourly tick takes)
-launchctl kickstart -k "gui/$(id -u)/com.user.calendar-sync"
+# force a pass at the next tick (within a minute): make the backstop due
+python3 -c "import json;p='.work/state/watch.json';w=json.load(open(p));w['full_start']='2000-01-01T00:00:00+00:00';json.dump(w,open(p,'w'))"
+# restart the watcher (it ticks at once on start)
+launchctl kickstart -k "gui/$(id -u)/com.user.calendar-sync.watch"
+# is it running? ('watch: started … Calendar access granted' in host.log on every start)
+launchctl list | grep calendar-sync; pgrep -lx cal-watch
 ```
-A Claude session's shell can't read Calendar (gotcha 6): it runs the host app and reads host.log,
-`.work/state/calendars.txt` and the ledgers.
+A Claude session's shell can't read Calendar (gotcha 6): it reads host.log, `.work/state/
+last-read.json`, `calendars.txt`, `watch.json` and the ledgers. It can copy Apple Calendar's database
+(`~/Library/Group Containers/group.com.apple.calendar/Calendar.sqlitedb*`) to the scratchpad and query
+the copy with sqlite3 (dates are seconds since 2001; add 978307200 for Unix time).
 
 ## Limits
 - Runs only while the **Mac is awake**. The daily summary makes liveness observable. On the power
@@ -361,16 +378,44 @@ A Claude session's shell can't read Calendar (gotcha 6): it runs the host app an
   own timer. Observed 2026-10-26 → 11-24: GigaCloud changes landed in Google in 28 batches, always at
   :15 past an hour and never less than 5 h apart (25 of 27 gaps 6 h or more), so Google fetches the
   feed about every 5–6 h or less often (inferred). Reading GigaCloud's Exchange account in Apple
-  Calendar (Reverse leg) cuts that to Calendar.app's own refresh of the account (Calendar → Settings →
-  Accounts → Refresh Calendars) plus the next run, at most 30 min later. Google's own GigaCloud calendar
-  stays hours behind, and Calendar.app refreshes only while the Mac is awake.
+  Calendar (Reverse leg) cuts that to Exchange's push to the Mac plus a few seconds. Google's own
+  GigaCloud calendar stays hours behind, and Apple Calendar syncs only while the Mac is awake.
+- **Apple Calendar's copy of SoftServe can drift from the server** (gotcha 11); the sync copies the
+  copy. The weekly drift check finds it within a week; between checks a meeting someone ended or moved
+  may still show in Google, or a new one be missing. The fix is a re-download (next section).
 - **GigaCloud's blocks show up in Google, hours later** (inferred: the feed publishes every event with
   its details). After Google's next fetch, the GigaCloud calendar in Google shows a "Busy" next to each
   `SS:` copy and personal event it came from. They never feed back (Anti-recursion).
 - A Google refresh-token lapse (only if the consent screen reverts to "Testing") needs a re-`auth`;
   surfaced via the daily summary as a write error.
 
+## Weekly drift check
+The desktop app's scheduled task `calendar-sync-drift-check` (Mondays 07:10 Mac-local; runs while
+the app is open and the Mac awake, or at the next launch) follows `drift-check.md`: it lists
+SoftServe's events for the next 13 days through the Microsoft 365 connector, runs `drift_check.py`
+against the last EventKit read, drops changes the sync simply hasn't seen yet (server
+`lastModifiedDateTime` vs the read's time), and sends one Telegram message to General only when
+something differs or the check fails. It is a Claude session, so it costs tokens once a week; the
+sync itself uses none.
+
+## Resetting Apple Calendar's copy
+When the drift check (or a missing or ghost meeting) shows Apple Calendar's copy of SoftServe is
+off, re-download it:
+1. **Pause the sync:** `launchctl bootout "gui/$(id -u)/com.user.calendar-sync.watch"; pkill -x
+   cal-watch`. While an account re-downloads, Apple Calendar holds part of it; `run.py` holds any pass
+   whose SoftServe read shrank by half or more, but a pass on a read 60% complete would still delete
+   the copies of the meetings not yet back.
+2. **System Settings → Internet Accounts → the SoftServe Exchange account → Calendars off**, wait
+   ~10 seconds, **on**. Apple Calendar drops the account's events and downloads them again from the
+   server (a minute or two).
+3. **Check it is complete:** the copied database (Test / verify) holds about as many timed events in
+   the window as before, the ghosts are gone and the missing meetings are there.
+4. **Resume:** `bash setup.sh --watch`. Keys come from iCal UIDs (gotcha 2), so the first pass changes
+   nothing it shouldn't: it removes the ghosts' copies and blocks, adds the missing meetings, and
+   relinks the Busy blocks by their markers.
+
 ## Uninstall
 ```bash
-launchctl bootout "gui/$(id -u)" "$HOME/Library/LaunchAgents/com.user.calendar-sync.plist"
+launchctl bootout "gui/$(id -u)" "$HOME/Library/LaunchAgents/com.user.calendar-sync.watch.plist"; pkill -x cal-watch
+launchctl bootout "gui/$(id -u)" "$HOME/Library/LaunchAgents/com.user.calendar-sync.plist"   # the fallback agent, if installed
 ```
