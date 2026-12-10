@@ -13,4 +13,4 @@ SoftServe's hands-on Oracle Cloud Infrastructure person on the Oracle engagement
 
 ## Open / unverified
 
-- No photograph on the mini-site yet; his Contacts card shows *PD*.
+-
