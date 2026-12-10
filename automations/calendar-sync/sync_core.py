@@ -54,6 +54,7 @@ DEFAULT_CONFIG = {
     "gc_email": "",                         # GigaCloud identity: a meeting GigaCloud holds isn't blocked there
     "gc_google_copy": "",                   # Google's copy of GigaCloud's calendar: never blocks GigaCloud
 }
+KEEP_LOG_DAYS = 30                          # reported run-log rows older than this are dropped
 
 # Titles that mean "this meeting is off" — RU / UK / EN. Case-insensitive.
 _CANCEL_RE = re.compile(
