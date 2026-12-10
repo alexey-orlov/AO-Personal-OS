@@ -12,10 +12,12 @@ Always-on busy sync between Alex's two work calendars, **SoftServe** and **GigaC
   GigaCloud's «Календар», so GigaCloud colleagues can't book over it either.
 
 Reads both work calendars from their **Exchange accounts in Apple Calendar (EventKit)**, reads/writes
-Google via the **Calendar API**, and writes the placeholders back via **EventKit**. Runs **every 30
-minutes around the clock, Monday–Friday, on the Mac's own clock** — Alex is in San Francisco and works
-with Europe and the US at once. Sends **one** Telegram status per day. Every leg guards against feedback
-loops (see Anti-recursion).
+Google via the **Calendar API**, and writes the placeholders back via **EventKit**. A pass follows
+**each change**: seconds after one in Apple Calendar (SoftServe, GigaCloud), within a minute of one in
+Google, and at least every 15 minutes, **around the clock, Monday–Friday, on the Mac's own clock**
+(Alex is in San Francisco and works with Europe and the US at once). Sends **one** Telegram status per
+day, and a weekly check alerts when Apple Calendar's copy of SoftServe drifts from the server. Every
+leg guards against feedback loops (see Anti-recursion).
 
 ## Architecture — pure code, no Claude session, no browser
 SoftServe is Intune/VPN-managed (no third-party API login) and the new Outlook for Mac keeps no
@@ -29,7 +31,7 @@ reverse:   Google Calendar API (all cals)   →  sync_core.reverse_reconcile  �
 gigacloud: SoftServe (EventKit read)        →  sync_core.reverse_reconcile  →  GigaCloud (EventKit write)
            + Google Calendar API (personal cals)
              ss_cal_read.swift / gcal.py        sync_core.py                    ss_cal_write.swift / gcal.py
-               all three passes orchestrated by run.py, hosted by launchd → CalendarSync.app (no window) → run.sh
+   all three passes orchestrated by run.py; launchd → CalendarSyncWatch.app (no window) → run.sh tick
 ```
 
 - **`ss_cal_read.swift`** → compiled to `.work/ss-cal-read`. Reads one account (`--type exchange
@@ -50,7 +52,11 @@ gigacloud: SoftServe (EventKit read)        →  sync_core.reverse_reconcile  �
   leg passes `--source <its account> --calendar Календар --marker busy-sync`. It exits 3 when that isn't
   exactly one writable calendar (an empty `[]` input is the preflight a plan-only run uses) and 4 on a
   bad flag, before touching Calendar. It updates or deletes only events in that calendar that carry its
-  marker, refuses any other, and echoes each event's `calendarItemIdentifier`.
+  marker, refuses any other, and echoes each event's `calendarItemIdentifier`. **An update is a new
+  block, then the old one removed** (make-before-break), never an in-place edit: on 2026-12-09 Exchange
+  sync never pushed an in-place time change to the server (gotcha 11), while a create and a delete need
+  no change key. The result carries the new block's id; an old block it could not remove is reported
+  and pruned as a duplicate by the next pass.
 - **`sync_core.py`** — deterministic brain: timezone math, per-occurrence keys, content-hash diff,
   ledgers, payload + description building, status→Busy/Free mapping, the busy filters
   (`reverse_sources`, `eventkit_busy`, `gc_google_busy`) + `reverse_reconcile` for either work calendar,
