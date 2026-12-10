@@ -12,7 +12,7 @@ Microsoft 365 connector and runs this script against the last EventKit read.
   python3 -I drift_check.py <server.json> [--last-read <path>] [--from ISO --to ISO]
 
 server.json: the connector's outlook_calendar_search rows for SoftServe's own calendar, as returned
-(subject, start/end {dateTime, timeZone}, isCancelled, isAllDay, summary), one JSON array.
+(uri, subject, start/end {dateTime, timeZone}, isCancelled, isAllDay, summary), one JSON array.
 Prints JSON: {"window", "counts", "drift": [...], "ok"}; exit 0 = no drift, 1 = drift, 2 = bad input.
 Each drift item names its kind:
   missing      a meeting on the server that Apple Calendar lacks
@@ -57,7 +57,7 @@ def _k(title, start, end):
 
 def compare(server_rows, local_rows, lo, hi):
     """-> (drift items, counts). Only timed events that start inside [lo, hi) are compared."""
-    s_meet, s_block, l_meet, l_block = {}, {}, {}, {}
+    s_meet, s_block, l_meet, l_block, s_uri = {}, {}, {}, {}, {}
     for r in server_rows:
         if r.get("isAllDay") or r.get("isCancelled"):
             continue
@@ -67,8 +67,10 @@ def compare(server_rows, local_rows, lo, hi):
         m = _MARK.search(r.get("summary") or "")
         if m:
             s_block[m.group(1)] = (st, en)
+            s_uri[m.group(1)] = r.get("uri")
         elif not sc.is_cancelled(r.get("subject", "")):
             s_meet[_k(r.get("subject", ""), st, en)] = r.get("subject", "")
+            s_uri[_k(r.get("subject", ""), st, en)] = r.get("uri")
     for r in local_rows:
         if r.get("all_day") or r.get("status") == "canceled":
             continue
@@ -82,7 +84,7 @@ def compare(server_rows, local_rows, lo, hi):
             l_meet[_k(r.get("title", ""), st, en)] = r.get("title", "")
     drift = []
     for k in sorted(set(s_meet) - set(l_meet), key=lambda x: x[1]):
-        drift.append({"kind": "missing", "title": s_meet[k], "start_utc": k[1]})
+        drift.append({"kind": "missing", "title": s_meet[k], "start_utc": k[1], "uri": s_uri.get(k)})
     for k in sorted(set(l_meet) - set(s_meet), key=lambda x: x[1]):
         drift.append({"kind": "ghost", "title": l_meet[k], "start_utc": k[1]})
     for key, (st, en) in sorted(l_block.items(), key=lambda x: x[1][0]):
@@ -91,7 +93,8 @@ def compare(server_rows, local_rows, lo, hi):
         elif s_block[key] != (st, en):
             drift.append({"kind": "block-time", "key": key,
                           "local": [st.strftime("%Y%m%dT%H%M"), en.strftime("%H%M")],
-                          "server": [s_block[key][0].strftime("%Y%m%dT%H%M"), s_block[key][1].strftime("%H%M")]})
+                          "server": [s_block[key][0].strftime("%Y%m%dT%H%M"), s_block[key][1].strftime("%H%M")],
+                          "uri": s_uri.get(key)})
     counts = {"server_meetings": len(s_meet), "local_meetings": len(l_meet),
               "server_blocks": len(s_block), "local_blocks": len(l_block)}
     return drift, counts
