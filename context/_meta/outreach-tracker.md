@@ -29,7 +29,7 @@ In the tracker's priority order. "Folded" is the `tracking` version the wiki ref
 | terra-firma | Terra Firma (likely Zohardi) | [jumpstart-science](../areas/softserve/jumpstart-science.md#active-threads) | 2 | 2026-12-10 |
 | allied-universal | Allied Universal | [jumpstart-science](../areas/softserve/jumpstart-science.md#active-threads) | 1 | 2026-12-08 |
 | koh-young-america | Koh Young America | [jumpstart-science](../areas/softserve/jumpstart-science.md#active-threads) | 2 | 2026-12-10 |
-| logitech | Logitech | [logitech](../areas/softserve/logitech.md) | 3 | 2026-12-10 |
+| logitech | Logitech | [logitech](../areas/softserve/logitech.md) | 4 | 2026-12-10 |
 | brain-corp | Brain Corp | [jumpstart-science](../areas/softserve/jumpstart-science.md#active-threads) | 2 | 2026-12-10 |
 | benchling | Benchling | [jumpstart-science](../areas/softserve/jumpstart-science.md#active-threads) | 1 | 2026-12-08 |
 | genentech | Genentech | [jumpstart-science](../areas/softserve/jumpstart-science.md#active-threads) | 2 | 2026-12-09 |
@@ -49,6 +49,6 @@ In the tracker's priority order. "Folded" is the `tracking` version the wiki ref
 
 Tracker writes that failed, and new account names heard on calls (`new-account:` lines). Headless runs cannot write the tracker, so they queue here, each line worded so it can be applied as is. The desktop app's scheduled task `outreach-tracker-push` pushes slug lines every 15 minutes and clears them (an interactive session does the same before its own task); `new-account:` lines stay for Alex. A line queued over an hour sets off a Telegram alert from the call pipeline.
 
-- new-account: Granite Construction (`context/areas/softserve/calls/2026-12-10_123249_default_2026121012052951A223D0.md`) — Chris Chandler's account, raised on the 12-10 call for the Oracle offers, not a Jumpstart: SoftServe's two Saudi Binladin Group POC-stage projects on Primavera data as the reference; its Oracle or Primavera use is unconfirmed (Chris checks with his contacts). Wiki home for now: `context/areas/softserve/logitech.md`.
+- new-account: Granite Construction (`context/areas/softserve/calls/2026-12-10_123249_default_2026121012052951A223D0.md`) — Chris Chandler's account, raised on the 12-10 call for the Oracle offers, not a Jumpstart: SoftServe's two Saudi Binladin Group POC-stage projects on Primavera data as the reference; its Oracle or Primavera use is unconfirmed (Chris checks with his contacts). Its Oracle one-pager (four construction cases, each with a short video) is final in SoftServe OneDrive `Projects/Oracle/Customers/Granite Construction/` and held until Chris confirms (chat, 2026-12-10). Wiki home for now: `context/areas/softserve/logitech.md`.
 
 
