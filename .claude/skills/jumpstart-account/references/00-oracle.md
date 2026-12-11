@@ -2,7 +2,7 @@
 
 Run D. An account team raises an account for the Oracle offers: a proof of concept, then a pack, on the customer's own Oracle data. The offer is `oracle`, its research side `ora`.
 
-**Stages:** 1–5, then 9. Materials only when Alex asks: the Oracle one-pager from the kit in OneDrive `Projects/Oracle/Account one-pagers/` (`TAILORING.md`), then the note to the account team. No Jumpstart one-pagers, no deck.
+**Stages:** 1–5, then 9. Materials only when Alex asks: the Oracle one-pager from the kit in OneDrive `Projects/Oracle/Account one-pagers/` (`TAILORING.md`), then the note to the account team. No Jumpstart one-pagers, no deck. No Oracle page while the account's only Oracle is HR (Alex, 2026-12-11).
 
 **Intake (card 01)**
 - Tier P1, `list_row` "—" unless the list has it, a `flag` naming who raised it on which call.
