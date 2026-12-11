@@ -2,7 +2,7 @@
 
 _status: live theme — export-control enforcement mechanics (model suspensions, customer-by-customer gating, China-pegged release caps) colliding with open-weight catch-up, distillation, and runtime-harness countercurrents, framed through the US–China AI race_
 _slug: export-controls-and-us-china-ai-race_
-_updated: 2026-12-10 · 28 insights from 18 episodes_
+_updated: 2026-12-11 · 29 insights from 19 episodes_
 
 ## The throughline
 Export controls turned from policy debate into operating mechanism in three linked moves: the US suspended Fable 5/Mythos 5 access for non-US persons (June), then gated commercial previews customer-by-customer (Mythos to 100 firms, GPT-5.6 to ~20), then let the voluntary review framework quietly exempt open-weight models altogether — each step tightening control over who gets frontier access while narrowing what the controls actually reach. That narrowing matters because every enforcement lever meets a live countercurrent: GLM 5.2 and Qwen close the open-weight gap, Alibaba's alleged 28.8M-interaction distillation campaign extracts capability wholesale, and harnesses (Fugu, Blitzy) let older models match frontier previews without touching the regulated weights at all — while Moonshot's Kimi K3 shows a chip-embargoed team engineering around scarcity to hit the cost-performance frontier anyway, prompting White House proposals to cap US open releases at whatever China has already published. Graylin's stag-hunt reframing (2026-08-18) supplies the interpretive payoff: denial and embargoes measurably accelerated China's own open-model ecosystem and chip self-sufficiency — evidence that the zero-sum "win AGI first" framing may be actively undercutting the enforcement goals it's meant to serve.
@@ -138,6 +138,10 @@ This responds to the Pax Silica declaration, new license requirements for chip s
 DeepSeek R1 came out earlier, but open models only started doing real agentic and coding work this year. Michael credits Moonshot's Kimi, Zhipu's GLM, and Alibaba's Qwen, plus faster release cycles from model labs. The practical result is that teams of one or two can now ship full-fledged MVPs and iterate directly with customers. That shift is what pushed Ollama from purely local use toward the cloud as well.
 — Y Combinator · 2026-12-08 · guest: Michael (Ollama co-founder) · [▶ 4:24](https://www.youtube.com/watch?v=kVrbqGu1NQM&t=264) · `pi-kVrbqGu1NQM-03`
 
+### Jensen's ouster is likely about plugging China's Singapore GPU pipeline
+Alex Wissner-Gross argues the key to the scandal is 'Pax Silica', the policy of building a silicon curtain between US and Chinese compute. The timing points to this: the story broke via US officials right after the Democrats won the midterms, which revived the Remote Access Security Act (ROSA) to block Chinese cloud access to GPUs. NVIDIA had also quietly stopped reporting its Singapore sales. In this reading, Jensen was a 'permeable membrane' who lobbied to sell more chips to China, so removing him closes the hole. The panel notes there are no charges or evidence of smuggling yet, and treats this as speculative.
+— Peter H. Diamandis · 2026-11-16 · guest: — · [▶ 14:21](https://www.youtube.com/watch?v=GZrDapFXk0I&t=861) · `pi-GZrDapFXk0I-01`
+
 ## Related themes
 - [AI governance, regulation & policy](ai-governance-and-policy.md) — parent theme; split off 2026-08-25. Voluntary-review architecture, golden-share proposals, RSI-driven pause requests, biosafety and cybersecurity incident response, and general regulatory philosophy stay there.
 - [Model reviews & benchmarks](model-reviews-and-benchmarks.md) — enterprise trust implications of model export controls
@@ -162,3 +166,4 @@ DeepSeek R1 came out earlier, but open models only started doing real agentic an
 - [a16z — Why AI Has DHH Working 16-Hour Days (2026-11-22)](../episodes/2026/2026-11-22--a16z--why-ai-has-dhh-working-16-hour-days.md)
 - [Peter H. Diamandis — Anthropic’s $72M Average Employee, SpaceX Catches Starship, and One Hack Hits 178 Sites | LIVE (2026-11-21)](../episodes/2026/2026-11-21--diamandis--anthropic-s-72m-average-employee-spacex-catches-st.md)
 - [Y Combinator — Ollama: How A 16 Person Team Serves 10 Million Developers (2026-12-08)](../episodes/2026/2026-12-08--yc--ollama-how-a-16-person-team-serves-10-million.md)
+- [Peter H. Diamandis — Jensen’s Departure, NVIDIA’s succession plan, AI doomer response, and Demis talks RSI | #311 (Live) (2026-11-16)](../episodes/2026/2026-11-16--diamandis--jensen-s-departure-nvidia-s-succession-plan-ai-doo.md)

@@ -2,7 +2,7 @@
 
 _status: live theme — what stays defensible once AI makes feature-building and model access cheap_
 _slug: moats-and-defensibility_
-_updated: 2026-12-08 · 44 insights from 33 episodes_
+_updated: 2026-12-11 · 45 insights from 34 episodes_
 
 ## The throughline
 Once AI makes feature-building and raw implementation cheap (Verna: AI now writes ~80%+ of code in AI-native orgs; the YC "two levers" framing), the moat has to sit in something a model can't trivially copy — proprietary data and workflow history built up over time (Legora's matter context and firm templates), embedded compliance and money-flow (a16z's enterprise-stickiness thesis, echoed in Supabase's bet on the harder "operate layer"), or network effects and incumbent-held memory (Dust and OpenCode's model-agnostic marketplace framing; Sarah's point that stored memory and personal data lock users to incumbents). A second, sharper thread is about where verticalization beats horizontal abstraction: Evans's "chatbot isn't a product" claim, Every's build-vs-buy argument for a vendor's compiled rule-density, and a16z's warning that middleware layers rarely displace incumbents directly all push toward attacking a vertical or a functional handoff rather than the horizontal layer — while Dust and OpenCode make the countervailing bet that staying model-agnostic and horizontal is itself the moat once models converge and commoditize. Dean's "founders should target domains where general models succeed 0–1%" heuristic supplies the operational test for telling the two situations apart: try the general model first, and build the narrow, opinionated, data-backed product only where it actually fails.
@@ -205,6 +205,10 @@ Jack, echoing Sequoia's Pat Grady, argues the gap between what technology can do
 Best-of-breed point solutions existed because it took huge engineering resources for one company to build everything. Monaco has built a call recorder, an email sequencer, a database provider and more within 18 months, which suggests that constraint is gone. Startups also told Blond they were drowning in tools: a CRM like HubSpot, Attio or Salesforce, plus Apollo or ZoomInfo for data, plus Outreach or Salesloft for email sequencing. He compares the moment to the on-prem-to-cloud shift that let Salesforce overtake Siebel. Older systems were built to react to user input, while AI-native ones let agents do the work before the user even logs in, and he argues incumbents can't pivot to that architecture without starting over.
 — SaaStr AI · 2026-11-20 · guest: Sam Blond (Monaco) · [▶ 6:45](https://www.youtube.com/watch?v=zDU_nw2TNOU&t=405) · `pi-zDU_nw2TNOU-02`
 
+### Capital intensity matters less than whether the work is genuinely hard
+Asked whether capital-heavy robotics will be poor businesses like automakers, Will says it depends on defensibility. A data center's physical shell is prefabricated walls and slabs trucked in and 'basically worth nothing.' What's valuable is the electricity contracts and permission to build. By contrast, SpaceX is capital intensive but valuable because almost no one else can do what it does. Hard, capital-intensive, hard-to-replicate businesses can be among the best in the world; commodity ones won't retain value.
+— Every · 2026-12-09 · guest: Will (Walleye), Lauren (Sequoia) · [▶ 24:42](https://www.youtube.com/watch?v=qnMXWDf4_lQ&t=1482) · `pi-qnMXWDf4_lQ-05`
+
 ## Related themes
 - [Product discovery & strategy](product-discovery-and-strategy.md) — parent theme; split off 2026-08-25. Discovery discipline, system-design, and market-timing threads stay there.
 
@@ -242,3 +246,4 @@ Best-of-breed point solutions existed because it took huge engineering resources
 - [Every — Is the SaaSpocalypse Real? With Basecamp CEO Jason Fried (2026-12-04)](../episodes/2026/2026-12-04--every--is-the-saaspocalypse-real-with-basecamp-ceo-jason.md)
 - [a16z — Why AI Has DHH Working 16-Hour Days (2026-11-22)](../episodes/2026/2026-11-22--a16z--why-ai-has-dhh-working-16-hour-days.md)
 - [Every — Notion’s Founder on the One Thing Your AI Is Missing (2026-11-21)](../episodes/2026/2026-11-21--every--notion-s-founder-on-the-one-thing-your-ai-is-missi.md)
+- [Every — Is AI Overvalued? A VC and a Hedge Fund CEO Weigh In (2026-12-09)](../episodes/2026/2026-12-09--every--is-ai-overvalued-a-vc-and-a-hedge-fund-ceo-weigh-i.md)

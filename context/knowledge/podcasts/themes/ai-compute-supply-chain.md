@@ -2,7 +2,7 @@
 
 _status: live theme — the industry structure under AI compute — chip design and consolidation, memory, packaging, optics/networking, custom silicon and who gets accelerator capacity_
 _slug: ai-compute-supply-chain_
-_updated: 2026-12-05 · 12 insights from 6 episodes_
+_updated: 2026-12-11 · 14 insights from 8 episodes_
 
 ## The throughline
 (synthesis) AI has made chip design fast and cheap, so the bottleneck has moved downstream: fabs, high-bandwidth memory, packaging, power and the networking that ties racks together. Gelsinger expects hundreds of AI-chip startups to consolidate and memory and optical IO to finally change after decades, while the Diamandis panel names RAM as today's chokepoint. The winners so far are the stack owners: AWS cuts cost with its own Graviton/Trainium silicon and rations GPU capacity between labs and startups, and Cisco built a ~$9.3B AI-networking business in two years on demand that agents multiply.
@@ -59,6 +59,16 @@ Blake read that grid interconnect queues run 5-10 years and GE power turbines ha
 The Senate's bipartisan permitting bill speeds up rulings with deadlines such as a 45-day lead-agency decision. It also makes any data center over 20 megawatts pay the full added cost of power generation and transmission. Alex predicts this creates a perverse incentive: a proliferation of small data centers built just under the threshold, instead of large coherent superclusters. He likens it to Jeff Bezos's idea of Earth zoned for light industry only, with light compute staying on Earth and heavy training runs eventually pushed to space. Meanwhile, Trump threatens a 'tremendous tax' on offshore data centers such as Stargate UAE, and 64% of Americans oppose having a data center within 10 miles of home.
 — Peter H. Diamandis · 2026-11-25 · guest: — · [▶ 40:31](https://www.youtube.com/watch?v=CDN5X5z4gLw&t=2431) · `pi-CDN5X5z4gLw-04`
 
+### Today's compute demand leans on VC-funded startups; corporates could replace them
+Will describes how compute flows today. Owners of liquid-cooled data center space lease it and GPUs to intermediaries, who repackage it in a WeWork-style model. VC-backed startups then pay whatever it costs because they have raised money and must make something work. He expects some of those near-term buyers to disappear. However, corporate America is barely adopting AI, held back by cybersecurity and IP worries, and may step in with its own compute needs. He sees a shortage through at least next year and probably 2028, with much more uncertainty beyond. Lauren adds that portfolio companies like Harvey and Pace show real token value, and that venture is self-correcting because failing startups stop getting funded.
+— Every · 2026-12-09 · guest: Will (Walleye), Lauren (Sequoia) · [▶ 28:47](https://www.youtube.com/watch?v=qnMXWDf4_lQ&t=1727) · `pi-qnMXWDf4_lQ-06`
+related: [Post-Jensen NVIDIA could deflate circular financing or kill AI's animal spirits](#post-jensen-nvidia-could-deflate-circular-financing-or-kill-ais-animal-spirits)
+
+### Post-Jensen NVIDIA could deflate circular financing or kill AI's animal spirits
+NVIDIA acted as 'the central bank for the singularity', financing the startups and hyperscalers that buy its chips. Alex compares this to GE financing its own customers right before its collapse. The optimistic case is that a CFO-led NVIDIA unwinds this, and the overall market dodges a credit bubble in the GPU economy. The pessimistic case is that NVIDIA becomes post-Jobs Apple and the capital that fueled AI startups dries up. Imad adds a competitive risk: customers avoided AMD out of fear Jensen would cut off their supply, and AMD is now near technical parity, so buyers will start diversifying.
+— Peter H. Diamandis · 2026-11-16 · guest: — · [▶ 31:25](https://www.youtube.com/watch?v=GZrDapFXk0I&t=1885) · `pi-GZrDapFXk0I-02`
+related: [Today's compute demand leans on VC-funded startups; corporates could replace them](#todays-compute-demand-leans-on-vc-funded-startups-corporates-could-replace-them)
+
 ## Related themes
 - [ML Systems & Inference Engineering](ml-systems-and-inference-engineering.md) — the engineering layer (kernels, decoding, co-design) on top of this hardware
 - [Tech frontier & abundance](tech-frontier-and-abundance.md) — big-picture compute and energy economics
@@ -70,3 +80,5 @@ The Senate's bipartisan permitting bill speeds up rulings with deadlines such as
 - [Y Combinator — How Jeetu Patel Runs Cisco Like the World’s Largest Startup (2026-12-02)](../episodes/2026/2026-10-09--yc--how-jeetu-patel-runs-cisco-like-the-world-s-larges.md)
 - [Y Combinator — How To Build A Jet Engine From Scratch (2026-11-25)](../episodes/2026/2026-11-25--yc--how-to-build-a-jet-engine-from-scratch.md)
 - [Peter H. Diamandis — Trump Brings Back Jensen, OpenAI Pitches an AI Speed Limit, and AI Passes the Mirror Test | EP #315 (2026-11-25)](../episodes/2026/2026-11-25--diamandis--trump-brings-back-jensen-openai-pitches-an-ai-spee.md)
+- [Every — Is AI Overvalued? A VC and a Hedge Fund CEO Weigh In (2026-12-09)](../episodes/2026/2026-12-09--every--is-ai-overvalued-a-vc-and-a-hedge-fund-ceo-weigh-i.md)
+- [Peter H. Diamandis — Jensen’s Departure, NVIDIA’s succession plan, AI doomer response, and Demis talks RSI | #311 (Live) (2026-11-16)](../episodes/2026/2026-11-16--diamandis--jensen-s-departure-nvidia-s-succession-plan-ai-doo.md)

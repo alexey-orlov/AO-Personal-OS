@@ -2,7 +2,7 @@
 
 _status: live theme — founder playbooks for building in atoms rather than bits: hard-tech durability, deep-tech operating cadence, industrial-scale/regulatory transformation_
 _slug: deep-tech-and-industrial-founders_
-_updated: 2026-12-08 · 36 insights from 16 episodes_
+_updated: 2026-12-11 · 42 insights from 17 episodes_
 
 ## The throughline
 Deep-tech and industrial founders face a different operating physics than software founders: durability requires a genuinely hard core — regulatory licenses, hardware physics, brutal B2B sales (Hodak) — that pure software can't fake, and that hard core demands its own operating cadence: fast iteration loops (Hodak's weekly-learning-rate rule) paired with purpose-built purchasing and budgeting infrastructure, because deep-tech teams buy thousands of physical things and naive expense controls either waste time or quietly blow through runway. Kalanick's arc across CloudKitchens/Adams shows the playbook this cadence enables: build in stealth to preserve internal focus while iterating on hard problems, pick an industry beachhead and dominate it before expanding horizontally and vertically, then expect and out-execute the social and political resistance — the 'final boss' — that industrial-scale transformation always provokes. Huang's Nvidia story and Boom's near-death persistence add the founder-character layer underneath all of this: technological leadership can be learned fast from fundamentals rather than credentialed in advance, and vertical integration (Boom's Superpower turbine spin-out, StarCloud's earliest-launch forcing function) can fund or de-risk the multi-year R&D runway hard tech requires — provided the mission is worth outlasting the worst days for.
@@ -162,6 +162,30 @@ SpaceX claims it builds AI compute at about 60% of industry cost while adding 50
 According to SemiAnalysis, xAI/SpaceX finished its 'Minihard' building at the Colossus 2 campus in about five months and is targeting four months for a new Memphis-area site; comparable projects take 8–12 months. Earlier retrofits brought 150MW online in 122 days and 210MW in 91 days. The cited reasons are verticalization (Tesla builds its own modular electrical and cooling gear instead of waiting on vendors) and running construction steps in parallel. Salim Ismail's point is that the fast cycle time compounds: each build teaches lessons competitors haven't reached yet. Blundin adds that AI makes this replicable as a management tool. It answers 'why can't these steps run concurrently?' without contractor pushback, and video AI can track every worker's actions on a site.
 — Peter H. Diamandis · 2026-11-21 · guest: — · [▶ 1:18:14](https://www.youtube.com/watch?v=SMDmpHAWAck&t=4694) · `pi-SMDmpHAWAck-06`
 
+### Redesign bottlenecked parts instead of just building more capacity
+Capacity expansion means making more of what's already designed, and it tends to cut lead times only in a linear way. Producibility means redesigning the part itself to get asymmetric gains in output or lead time. Jay cites a Wall Street Journal story about a scarce fabric used on a missile platform. The capacity answer is to train more people to make that fabric, which is slow. The producibility answer is to stop needing the fabric at all. Much of the old supply chain has never been optimized, so questioning the original design assumptions is where the leverage is.
+— a16z · 2026-12-09 · guest: Jay (Amca) · [▶ 12:36](https://www.youtube.com/watch?v=Hctv7c0tqoc&t=756) · `pi-Hctv7c0tqoc-01`
+
+### American engineering became desk-bound design, and speed collapsed
+Engineering used to mean building parts by hand and flying them within two years. Today it often means designing on a computer from 9 to 5 and having someone else make the part. Jay dates the shift to roughly the 1980s. His contrast: a country that built an atomic bomb in eight years can't now qualify a component in two. He adds that the US has fixated on building whole systems while neglecting the thousands of parts those systems depend on.
+— a16z · 2026-12-09 · guest: Jay (Amca) · [▶ 10:35](https://www.youtube.com/watch?v=Hctv7c0tqoc&t=635) · `pi-Hctv7c0tqoc-02`
+
+### AI designs fast, but the edge is the physical build-test loop
+Amca's in-house AI tools have cut first-pass component design from months to hours. Jay says he has yet to see a model-generated design work on the first try. He has also never seen an engineer build and test a design without learning something new. The defensible advantage is the loop itself: designs are fabricated in Amca's ProtoShop, then tested with instrumented telemetry that feeds the next iteration. The host adds that this factory-floor know-how isn't captured in CAD files or technical data packages, so better models alone won't replicate it.
+— a16z · 2026-12-09 · guest: Jay (Amca) · [▶ 19:04](https://www.youtube.com/watch?v=Hctv7c0tqoc&t=1144) · `pi-Hctv7c0tqoc-03`
+
+### One sensor redesign cut cost 90% and lead time 95%
+A customer brought Amca a sensor for one of the country's most important platforms. It had a 54-week lead time, and its cost had risen 10x in a few years. The only inputs were old drawings, which Amca digitized. In doing so it found that decades-old internal inputs were driving the cost and delay, and it redesigned the sensor around easier-to-source materials and components. ProtoShop fabricated the part within about 48 hours, and it passed environmental stress testing by the end of the week. The customer adopted it, and Amca now produces it.
+— a16z · 2026-12-09 · guest: Jay (Amca) · [▶ 25:51](https://www.youtube.com/watch?v=Hctv7c0tqoc&t=1551) · `pi-Hctv7c0tqoc-04`
+
+### Buying factories solves defense manufacturing's cold-start problem, not an end goal
+Getting qualified to supply programs like the F-35 or Boeing 737 can take years. In a highly regulated industry where other parties control the IP, a newcomer can't just show up with capacity and respond to orders. Amca therefore bought about 10 existing factories to inherit their qualifications, customer trust, and know-how, which is otherwise at risk of disappearing. Jay says this is not private equity: PE firms don't employ 200 engineers and chase EBITDA rather than better engineering. If Amca is still mostly acquiring in a few years, it has failed. It is now shifting toward partnerships, including a co-production deal with the Army's Tobyhanna depot, and toward greenfield capacity.
+— a16z · 2026-12-09 · guest: Jay (Amca) · [▶ 33:22](https://www.youtube.com/watch?v=Hctv7c0tqoc&t=2002) · `pi-Hctv7c0tqoc-05`
+
+### Fragile single-source suppliers plus record demand make now the moment
+Jay saw tens of thousands, possibly millions, of parts with only one or two US suppliers left. Many of those suppliers depend on aging engineers and operators with no succession plans. Meanwhile the gap between demand and supply is the widest in generations, with commercial aerospace backlogs measured in decades and munitions demand stretching beyond a decade. New tools also let less-experienced workers recover lost expertise faster. He predicts a trillion-dollar US manufacturing build-out over 10 to 15 years. He sees the same component problems in energy, semiconductors, and robotics, which are Amca's eventual targets.
+— a16z · 2026-12-09 · guest: Jay (Amca) · [▶ 4:55](https://www.youtube.com/watch?v=Hctv7c0tqoc&t=295) · `pi-Hctv7c0tqoc-06`
+
 ## Related themes
 - [Founders & fundraising](founders-and-fundraising.md) — parent theme; split off 2026-08-25. General founding, YC-style playbooks, and capital-raising threads stay there; this page holds only the hard-tech/industrial-transformation founder playbook.
 
@@ -182,3 +206,4 @@ According to SemiAnalysis, xAI/SpaceX finished its 'Minihard' building at the Co
 - [Y Combinator — Inside The Startup Connecting Bluetooth To Space (2026-12-04)](../episodes/2026/2026-12-04--yc--inside-the-startup-connecting-bluetooth-to-space.md)
 - [a16z — How Covenant Plans to Mass-Produce Long-Range Missiles (2026-12-04)](../episodes/2026/2026-12-04--a16z--how-covenant-plans-to-mass-produce-long-range-miss.md)
 - [Peter H. Diamandis — Steve Jurvetson: IPO-ing the Singularity, SpaceX Bet VCs Rejected, & Voyager’s 1 Light Day | EP #314 (2026-11-23)](../episodes/2026/2026-11-23--diamandis--steve-jurvetson-ipo-ing-the-singularity-spacex-bet.md)
+- [a16z — How Amca Is Bringing the SpaceX Playbook to American Manufacturing (2026-12-09)](../episodes/2026/2026-12-09--a16z--how-amca-is-bringing-the-spacex-playbook-to-americ.md)

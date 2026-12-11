@@ -2,7 +2,7 @@
 
 _status: live theme — AI agents doing go-to-market work: lead qualification, inbound chat, outbound, renewals, marketing ops, and headless CRM_
 _slug: agents-in-gtm-and-revenue-ops_
-_updated: 2026-12-08 · 48 insights from 23 episodes_
+_updated: 2026-12-11 · 49 insights from 24 episodes_
 
 ## The throughline
 _Synthesis, not evidence._ Across these cases (chiefly SaaStr's own agent stack), agents win on narrow, recurring GTM tasks — inbound qualification, outbound follow-up, renewals, newsletters, ad ops — at a fraction of human cost, and they work best when the CRM is exposed headlessly so one central agent can orchestrate; the limiting factor is the sales organisation's process quality, not demand.
@@ -223,6 +223,10 @@ Blond lists the tasks where AI already beats humans. These include building and 
 Blond says founders are wrong to think they can plug in a tool like Monaco and go back to coding. Enterprise buyers still want to talk to a person about their business needs and implementation, not to an avatar. AI also can't come up with or carry out creative or operationally complex campaigns. The right use of AI is to free time for the highest-ROI work: his own days are 'wall to wall' customer calls, and Monaco deliberately puts an unusual amount of effort into standout campaigns.
 — SaaStr AI · 2026-11-20 · guest: Sam Blond (Monaco) · [▶ 19:09](https://www.youtube.com/watch?v=zDU_nw2TNOU&t=1149) · `pi-zDU_nw2TNOU-05`
 
+### Their AI VP of Revenue cost 1,600 human hours; buy before building
+When asked, the 10K agent first lowballed its own build time at about 700 hours before admitting it was over 1,600 hours, roughly 10 months of one full-time person (Amelia). Much of that time was interacting with and implicitly training the agent rather than coding it. The payoff was real: SaaStr went from 10 to 14 employees down to 3 people plus 21 agents, and revenue is up about 72% year over year. Their warning is that most companies lack an 'S-tier' person with 1,600 hours to spare, so buying a $100K tool is often cheaper. Their rule: if you can't get a basic version working in one day, don't build it.
+— SaaStr AI · 2026-12-09 · guest: — · [▶ 13:32](https://www.youtube.com/watch?v=KUAx4Gx2Jmo&t=812) · `pi-KUAx4Gx2Jmo-03`
+
 ## Related themes
 - [Growth, GTM & pricing](growth-gtm-and-pricing.md) — parent; split off 2026-10-25. Distribution, pricing, early-customer acquisition, open-weights economics
 - [Enterprise Sales Strategy & Playbook](enterprise-sales-playbook.md) — human-led enterprise sales execution
@@ -252,3 +256,4 @@ Blond says founders are wrong to think they can plug in a tool like Monaco and g
 - [SaaStr AI — The Agents Live: The Agent-Led Growth Playbook (2026-10-23)](../episodes/2026/2026-10-23--saastr--the-agents-live-the-agent-led-growth-playbook.md)
 - [SaaStr AI — Claudeforce vs. Replit vs. Lovable. Who wins? (2026-10-17)](../episodes/2026/2026-10-17--saastr--claudeforce-vs-replit-vs-lovable-who-wins.md)
 - [SaaStr AI — The Agents Are Routing Around You. Here's What They Actually Pick. (The Agents #019) (2026-12-02)](../episodes/2026/2026-12-02--saastr--the-agents-are-routing-around-you-here-s-what-they.md)
+- [SaaStr AI — It Took Us 1,600 Hours to Build 10K. Now it runs go-to-market, finance, and sales. (The Agents #20) (2026-12-09)](../episodes/2026/2026-12-09--saastr--it-took-us-1-600-hours-to-build-10k-now-it-runs-go.md)
