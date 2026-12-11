@@ -105,4 +105,3 @@ _source files: `~/Desktop/GigaCloud/` on Alex's MacBook Air (live plan + results
 - 2026-11-25 — product committee deck v2, slides 5–11 — on Alex's feedback: a Q2-only strategy slide with what-and-why lines (vSAN and the service contracts added), Q3 statuses cut to the step in progress, margin row 0, table text never under 17 pt. (chat)
 - 2026-11-25 — product committee deck v1 — 11 UA slides; the data behind it folded into [pricing-unit-economics](pricing-unit-economics.md) (8 next-step directions, FY planning), [publication-process](publication-process.md) (PLM 2.0 in Q3) and [product-team-structure](product-team-structure.md) (titles, zones, cadence). (chat)
 - 2026-11-22 — [Head of Product test assignment v2](docs/hop-test-assignment/evaluation-key.md) — UA Google Doc (three tasks) plus evaluation key, re-cut after three fresh-context candidate reads; the vacancy is live on PeopleForce. (chat)
-REMOVE_ME«Ціна продажу», and the lost-deals slide is gone. (chat)

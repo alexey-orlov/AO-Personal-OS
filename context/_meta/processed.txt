@@ -58,6 +58,7 @@ context/areas/gigacloud/calls/other/2026-11-30_110953_default_20261118100840Quot
 context/areas/gigacloud/calls/other/2026-11-30_111153_default_20261130170748Quotes20part2.md
 context/areas/gigacloud/calls/other/2026-12-01_111039_interview_202612010715210BDFC824.md
 context/areas/gigacloud/calls/other/2026-12-07_083352_default_20261207082702D5E610BF.md
+context/areas/gigacloud/calls/other/2026-12-11_102130_interview_202612110913072BCA1628.md
 context/areas/gigacloud/docs/h1-results-deck/HANDOFF.md
 context/areas/gigacloud/docs/hop-test-assignment/evaluation-key.md
 context/areas/gigacloud/docs/margin-deck/HANDOFF.md
