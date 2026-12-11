@@ -85,6 +85,15 @@
       "port": 8799
     },
     {
+      "name": "physical-ai-site-work",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-lc",
+        "exec python3 /private/tmp/claude-502/s/001828920377/scratchpad/homefix/Physical-AI-Site/tools/serve.py 8793 /private/tmp/claude-502/s/001828920377/scratchpad/homefix/Physical-AI-Site/site"
+      ],
+      "port": 8793
+    },
+    {
       "name": "trainer-app-harness",
       "runtimeExecutable": "bash",
       "runtimeArgs": [
