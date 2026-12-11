@@ -449,7 +449,7 @@ related: theme → [AI agents & applications](ai-agents-and-applications.md) (th
 ### Automatically generated "skills" (Hermes) raised answer accuracy by 31%
 They combined OpenClaw (scaffolding) with Hermes because Hermes auto-creates skills from frequent tasks; in A/B tests across five topic areas adding those skills improved recall/accuracy by ~31%. That made previously fuzzy retrievals and task-specific responses substantially more reliable, turning repeated patterns (hiring, board feedback, case building) into first-class agent capabilities.
 — Aakash Gupta · 2026-08-28 · guest: Mikail (CPO, previously Bolt and Yandex) · [▶ 23:24](https://www.youtube.com/watch?v=zocznD8Z-6k&t=1404) · `pi-zocznD8Z-6k-03`
-related: [Encoding 'skills' democratizes 1% AI users' workflows across teams (in Leadership)](leadership-careers-and-teams.md#encoding-skills-democratizes-1-ai-users-workflows-across-teams) (same skills-as-progressive-disclosure pattern, now with a concrete 31% accuracy lift)
+related: [Encoding 'skills' democratizes 1% AI users' workflows across teams (in AI adoption & org change)](ai-adoption-and-org-change.md#encoding-skills-democratizes-1-ai-users-workflows-across-teams) (same skills-as-progressive-disclosure pattern, now with a concrete 31% accuracy lift)
 
 ### Store raw transcripts + vectors (not summaries) to maximize retrieval fidelity
 They use a three-layer memory: knowledge graph, vector DB (for fuzzy retrieval), and raw conversation transcripts. Empirically, summarizing/transmuting transcripts reduced recall and lost nuance—"summarization actually hurts retrieval"—so they keep raw MD transcripts to preserve granular detail and improve matching for ambiguous queries.

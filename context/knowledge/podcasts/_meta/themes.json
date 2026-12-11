@@ -18,7 +18,7 @@
       "created": "2026-06-11",
       "aliases": [],
       "hint": "agent deployment in real products, integration into existing workflows, where value lands, context-is-moat rule",
-      "note": "split 2026-06-11 → generative-media-and-multimodal, agent-engineering-patterns, model-reviews-and-benchmarks; split 2026-10-11 → personal-and-consumer-ai-agents"
+      "note": "split 2026-06-11 → generative-media-and-multimodal, agent-engineering-patterns, model-reviews-and-benchmarks; split 2026-10-11 → personal-and-consumer-ai-agents; split 2026-12-11 → agent-payments-and-commerce-rails"
     },
     "ai-and-the-pm-craft": {
       "title": "AI & the PM craft",
@@ -44,7 +44,7 @@
         "b2b-saas-and-scaling"
       ],
       "hint": "growth loops, distribution, GTM motions, pricing, packaging, monetization, SaaS-agent design",
-      "note": "split 2026-08-25 → enterprise-sales-playbook; split → agents-in-gtm-and-revenue-ops, 2026-10-25"
+      "note": "split 2026-08-25 → enterprise-sales-playbook; split → agents-in-gtm-and-revenue-ops, 2026-10-25; split 2026-12-11 → ai-pricing-and-monetization"
     },
     "founders-and-fundraising": {
       "title": "Founders & fundraising",
@@ -68,7 +68,7 @@
       "created": "2026-06-11",
       "aliases": [],
       "hint": "leadership, org design, careers, ways of working, manager effectiveness, role fluidity",
-      "note": "split 2026-08-11 → hiring-and-recruiting-craft"
+      "note": "split 2026-08-11 → hiring-and-recruiting-craft; split 2026-12-11 → ai-adoption-and-org-change; split 2026-12-11 → labs-and-frontier-teams"
     },
     "tech-frontier-and-abundance": {
       "title": "Tech frontier & abundance",
@@ -76,7 +76,7 @@
       "created": "2026-06-11",
       "aliases": [],
       "hint": "frontier/deep tech, energy, compute economics, the big-picture future (Diamandis-style)",
-      "note": "split 2026-06-25 → ai-governance-and-policy; split 2026-07-11 → orbital-compute-and-earth-observation; split 2026-07-25 → physical-abundance-signals; split 2026-08-25 → ml-systems-and-inference-engineering; split 2026-09-11 → ai-mathematical-research, longevity-and-biotech"
+      "note": "split 2026-06-25 → ai-governance-and-policy; split 2026-07-11 → orbital-compute-and-earth-observation; split 2026-07-25 → physical-abundance-signals; split 2026-08-25 → ml-systems-and-inference-engineering; split 2026-09-11 → ai-mathematical-research, longevity-and-biotech; split 2026-12-11 → ai-economics-capex-and-bubble-debate; split 2026-12-11 → optimistic-sci-fi-and-incentive-prizes"
     },
     "generative-media-and-multimodal": {
       "title": "Generative media & multimodal production",
@@ -406,6 +406,54 @@
       "created": "2026-12-07",
       "aliases": [],
       "hint": "whether and how to slow frontier AI — automated-AI-researcher timelines, reward hacking as early warning, pause/compute-cap/liability-insurance proposals, superintelligence bans, Bostrom's delay-has-a-body-count and pause-timing models; split off from ai-governance-and-policy (over budget) as a fresh cluster, no blocks moved"
+    },
+    "ai-pricing-and-monetization": {
+      "title": "AI pricing & monetization models",
+      "status": "active",
+      "created": "2026-12-11",
+      "aliases": [],
+      "hint": "how AI products charge and make money: usage-based / credit / hybrid / per-outcome pricing, tiers, throttles and fair use, flat-pricing cost risk, CPQ and billing, consumer AI subscriptions vs. ads, API price walls agents route around — distinct from distribution, outreach and GTM motions in growth-gtm-and-pricing",
+      "note": "split from growth-gtm-and-pricing, 2026-12-11"
+    },
+    "ai-economics-capex-and-bubble-debate": {
+      "title": "AI economics: capex, financing & the bubble debate",
+      "status": "active",
+      "created": "2026-12-11",
+      "aliases": [],
+      "hint": "AI macro-economics and finance: hyperscaler capex, compute as a financed asset, neocloud leverage, Jevons paradox and token demand, lab revenue and IPOs, bubble vs. supply-constrained cycle, GDP and growth-theory arguments — distinct from physical chip/memory/power supply (ai-compute-supply-chain) and frontier-capability material in tech-frontier-and-abundance",
+      "note": "split from tech-frontier-and-abundance, 2026-12-11"
+    },
+    "optimistic-sci-fi-and-incentive-prizes": {
+      "title": "Optimistic sci-fi, media & incentive prizes",
+      "status": "active",
+      "created": "2026-12-11",
+      "aliases": [],
+      "hint": "optimistic science fiction and media as value-shapers for humans and AIs, AI as a creative partner for filmmakers, X Prize / hackathon incentive-prize design — distinct from frontier-technology claims in tech-frontier-and-abundance and production tooling in generative-media-and-multimodal",
+      "note": "split from tech-frontier-and-abundance, 2026-12-11"
+    },
+    "ai-adoption-and-org-change": {
+      "title": "AI adoption & org change management",
+      "status": "active",
+      "created": "2026-12-11",
+      "aliases": [],
+      "hint": "company-wide AI adoption as a change-management problem: CEO as chief AI officer, mandatory fluency and training, change agents, sharing power-user workflows, adoption-first then cost, per-user usage data, ROI budgeting, resistance and attrition — distinct from team design, careers and labs material in leadership-careers-and-teams",
+      "note": "split from leadership-careers-and-teams, 2026-12-11"
+    },
+    "labs-and-frontier-teams": {
+      "title": "Labs & frontier teams: pirates, architects and graduation",
+      "status": "active",
+      "created": "2026-12-11",
+      "aliases": [],
+      "hint": "labs / frontier teams inside companies: one- or two-person pods, pirate + architect pairing, protected autonomy, ~90% discard rate and success criteria, bet leads, graduating lab work into product, isolated small teams shipping fast — distinct from general team design and careers in leadership-careers-and-teams",
+      "note": "split from leadership-careers-and-teams, 2026-12-11"
+    },
+    "agent-payments-and-commerce-rails": {
+      "title": "Agent payments & commerce rails",
+      "status": "active",
+      "created": "2026-12-11",
+      "aliases": [],
+      "hint": "payment rails for AI agents: card tokenization and agentic tokens, chargebacks, merchant vaults, one-time cards, stablecoins / crypto rails, blockchain finality and identity, delegated-authority liability — distinct from agent use cases in ai-agents-and-applications and pricing in ai-pricing-and-monetization",
+      "note": "split from ai-agents-and-applications, 2026-12-11"
     }
   }
 }
