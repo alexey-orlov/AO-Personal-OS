@@ -1,8 +1,12 @@
 #!/bin/bash
-# Builds and registers ~/Applications/Folder Opener.app: a faceless app (no Dock
-# icon, no window) that opens aofolder:<path> links in Finder. The outreach
-# tracker's Folder column uses these links. Run once per Mac, and again after
-# editing opener.applescript.
+# Sets up the outreach tracker's local links on this Mac, in two parts:
+# 1. ~/Applications/Folder Opener.app, a faceless app (no Dock icon, no window)
+#    that opens aofolder:<path> links in Finder. Rebuilt only when it is missing
+#    or opener.applescript is newer, so its macOS file-access grant survives
+#    re-runs.
+# 2. linkd.py, a launch agent on 127.0.0.1:47823 that the tracker's links point
+#    to (the claude.ai viewer opens only web links).
+# Run once per Mac, and again after editing either script.
 set -euo pipefail
 HERE="$(cd "$(dirname "$0")" && pwd)"
 APP="$HOME/Applications/Folder Opener.app"
@@ -10,6 +14,7 @@ PB=/usr/libexec/PlistBuddy
 LSREG=/System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/LaunchServices.framework/Versions/A/Support/lsregister
 
 mkdir -p "$HOME/Applications"
+if [ ! -d "$APP" ] || [ "$HERE/opener.applescript" -nt "$APP/Contents/Resources/Scripts/main.scpt" ]; then
 rm -rf "$APP"
 osacompile -o "$APP" "$HERE/opener.applescript"
 
@@ -29,6 +34,9 @@ $PB -c "Add :CFBundleURLTypes:0:CFBundleURLSchemes:0 string aofolder" "$PL"
 codesign --force --deep --sign - "$APP"
 "$LSREG" -f "$APP"
 echo "aofolder: links now open in Finder through $APP"
+else
+  echo "Folder Opener.app is current; not rebuilt"
+fi
 
 # The link helper. The claude.ai viewer opens only web links, so the tracker
 # links to http://127.0.0.1:47823/folder and /teams, and linkd.py hands them to
