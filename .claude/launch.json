@@ -67,15 +67,6 @@
       "port": 8796
     },
     {
-      "name": "oracle-site-scratch-copy",
-      "runtimeExecutable": "bash",
-      "runtimeArgs": [
-        "-lc",
-        "exec python3 /private/tmp/claude-502/s/702214282445/scratchpad/site-copy/tools/serve.py 8781 /private/tmp/claude-502/s/702214282445/scratchpad/site-copy/site"
-      ],
-      "port": 8781
-    },
-    {
       "name": "scratchpad-preview",
       "runtimeExecutable": "bash",
       "runtimeArgs": [
