@@ -301,6 +301,29 @@ counts and the scaffolding, not the essence" and used internal vocabulary
   A heading states the value, never a sequence (*"Where AI agents pay off"*, not *"Where AI on
   Oracle could start"*), and a closing band says what the reader gets and how to start small (the
   packages with their "from" durations), never "first this, then that" (Alex, same day).
+- **On an executive page a case is one sentence, and every line is one the reader needs**
+  (2026-12-11, Alex on the Oracle one-pagers: challenge plus solution on each card was "too much to
+  read", and the platform line "Runs on" was "not that critical"). One sentence, at most two lines:
+  what the agents do, in the buyer's nouns ("supplier invoices", not "the contract"), then what it
+  does to the money, in the terms of the measure beside it. Promise only what agents do alone: they
+  show, check and flag; people dispute, recover and act (a CFO cold read caught "invalid deductions
+  are recovered" and "managers act within days"). A fact the buyer decides nothing on, such as the
+  layer a case runs on, stays in the data. The headline over such cards names the money outcome the
+  buyer is measured on ("Keep more margin with the Oracle data you already own"), never an activity
+  ("faster answers") and never a figure the page can't prove.
+- **Peers differ at a glance, not only by their titles** (2026-12-11, Alex on the same pages: three
+  film previews cut from one series template "look pretty much the same"). When peer pictures come
+  from one template (posters, thumbnails, screens), give each item a fixed mark of its own, there one
+  of the brand's category fills per film, the same on every page it appears on, and check that no two
+  peers on one page share it. Test: cover the titles; can the reader still tell the items apart?
+- **A film or page that carries one case for many accounts frames it as one example and closes on
+  the breadth** (2026-12-11, Alex on the Oracle use-case films: the plant-margin film went into its case
+  "right away", which "shortens the scope and the impact"). Its first seconds name the general
+  problem in the buyer's words (the data is everywhere, putting it together takes weeks, so losses
+  show up too late), then the case comes in as "one example", and the close shows what else the same
+  kind of work covers, as the offering's own site draws it. A change to the set's positioning or proof
+  reaches every piece of the set in the same pass: the one-pagers dropped "flagship" and the customer
+  logos that morning, and the films kept both until Alex watched one.
 - **A picture carries its item's own idea, one picture per idea** (2026-09-25, Alex on the Oracle
   mini-site's category tiles, which set a product screenshot as a window on a chrome photograph:
   *"I don't like current mix of screenshots with backgrounds; purely SoftServe's abstract
