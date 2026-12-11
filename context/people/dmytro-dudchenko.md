@@ -1,7 +1,7 @@
 # Dmytro Dudchenko ("Dima")
 
-_R&D product manager / BA, SoftServe — the SBG PoC's scope owner, the mini-site's lead for Plan vs actual investigation and Project history insights, and a hardware-Jumpstart account owner_
-_updated: 2026-12-09_
+_R&D product manager / BA, SoftServe — the SBG PoC's scope owner, the owner of the Vehicle exception review pack, the mini-site's lead for Plan vs actual investigation, Project history insights and Vehicle exception review, and a hardware-Jumpstart account owner_
+_updated: 2026-12-10_
 
 One of the R&D PdM team (with Leonid, Olya and Vladyslav Butenko → [softserve](../areas/softserve/README.md)). The Oracle-side work he carries is the delivery and scoping of AIQ engagements, first Riyadh Air, then SBG.
 
