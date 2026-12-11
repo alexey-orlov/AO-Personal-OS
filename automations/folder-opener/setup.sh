@@ -29,3 +29,39 @@ $PB -c "Add :CFBundleURLTypes:0:CFBundleURLSchemes:0 string aofolder" "$PL"
 codesign --force --deep --sign - "$APP"
 "$LSREG" -f "$APP"
 echo "aofolder: links now open in Finder through $APP"
+
+# The link helper. The claude.ai viewer opens only web links, so the tracker
+# links to http://127.0.0.1:47823/folder and /teams, and linkd.py hands them to
+# macOS (aofolder: for Folder Opener, msteams: for Teams). It runs from
+# Application Support, outside ~/Documents (which a launchd job may not read
+# without a privacy grant), as a launch agent that launchd keeps alive.
+SUP="$HOME/Library/Application Support/AO-Personal-OS/folder-opener"
+LABEL=com.user.folder-opener.linkd
+PLIST="$HOME/Library/LaunchAgents/$LABEL.plist"
+mkdir -p "$SUP" "$HOME/Library/LaunchAgents" "$HOME/Library/Logs"
+cp "$HERE/linkd.py" "$SUP/linkd.py"
+cat > "$PLIST" <<PL
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>$LABEL</string>
+  <key>ProgramArguments</key>
+  <array><string>/usr/bin/python3</string><string>$SUP/linkd.py</string></array>
+  <key>RunAtLoad</key><true/>
+  <key>KeepAlive</key><true/>
+  <key>StandardErrorPath</key><string>$HOME/Library/Logs/folder-opener-linkd.err</string>
+</dict>
+</plist>
+PL
+launchctl bootout "gui/$(id -u)/$LABEL" 2>/dev/null || true
+launchctl bootstrap "gui/$(id -u)" "$PLIST"
+for _ in 1 2 3 4 5 6 7 8 9 10 11 12; do
+  if curl -fsS -m 2 "http://127.0.0.1:47823/ping" >/dev/null 2>&1; then
+    echo "link helper answering on http://127.0.0.1:47823"
+    exit 0
+  fi
+  sleep 1
+done
+echo "link helper did not answer on 127.0.0.1:47823: see ~/Library/Logs/folder-opener-linkd.err" >&2
+exit 1
