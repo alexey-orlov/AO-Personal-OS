@@ -4,7 +4,7 @@ Lets the outreach tracker ("California Jumpstart Outreach" artifact) open an acc
 
 ## Why two parts
 
-The claude.ai viewer, on the web and in the desktop app, opens only web links. A custom link such as `aofolder:` or `msteams:` is refused with "This link can't be opened here" (the artifact guide says so too). So the tracker links to a web address on this Mac, and two local parts turn it into a Finder window:
+The claude.ai viewer, on the web and in the desktop app, opens only web links. A custom link such as `aofolder:` or `msteams:` is refused with "This link can't be opened here" (the artifact guide says so too). So the tracker links to a web address on this Mac, which the viewer does pass on to the browser (checked from the tracker, 2026-12-11), and two local parts turn it into a Finder window:
 
 1. **`linkd.py`**: a tiny web server on `127.0.0.1:47823`, run by launchd (`com.user.folder-opener.linkd`, kept alive). The link `http://127.0.0.1:47823/folder?p=<path>` makes it run `open "aofolder:<path>"`, then it answers with a page that closes its own tab. It never touches files itself.
 2. **`~/Applications/Folder Opener.app`**: a faceless AppleScript app (no Dock icon, no window) that claims the `aofolder` URL scheme and opens the folder in Finder.
@@ -29,7 +29,7 @@ Run once per Mac, and again after editing either script:
 bash automations/folder-opener/setup.sh
 ```
 
-It rebuilds Folder Opener only when the app is missing or `opener.applescript` is newer (so its file-access grant survives re-runs), copies `linkd.py` to `~/Library/Application Support/AO-Personal-OS/folder-opener/` (launchd jobs may not read `~/Documents` without a privacy grant), writes and loads the launch agent, and checks that `http://127.0.0.1:47823/ping` answers. Done on KN7X2Y65NX: Folder Opener only (2026-12-11); the helper still to install. The MacBook Air has neither.
+It rebuilds Folder Opener only when the app is missing or `opener.applescript` is newer (so its file-access grant survives re-runs), copies `linkd.py` to `~/Library/Application Support/AO-Personal-OS/folder-opener/` (launchd jobs may not read `~/Documents` without a privacy grant), writes and loads the launch agent, and checks that `http://127.0.0.1:47823/ping` answers. Installed on KN7X2Y65NX (2026-12-11); not yet on the MacBook Air.
 
 ## First use
 
