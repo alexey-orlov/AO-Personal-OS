@@ -23,6 +23,10 @@
 - Existing doc: op `update` with `ifVersion` only; never `set`.
 - Never add a field the page's `save()` doesn't know.
 
+**Write `my_steps/<slug>`**, Alex's own next step (same reference)
+- New account: `set` `{text, due, updated_at}`: his first action, verb first ("Send <owner> the note and one-pagers"), due the next working day.
+- Existing doc: op `update` with `ifVersion` when the run changes his step.
+
 **Registry, wiki and ledger**
 - The registry row in `context/_meta/outreach-tracker.md`.
 - A wiki home, and the doc's `wiki_path` pointing to it.
