@@ -1,0 +1,170 @@
+{
+  "schema": 1,
+  "generatedAt": "2026-12-11T13:16:45.494Z",
+  "runStamp": "20261211T1316-catchup",
+  "episodes": [
+    {
+      "videoId": "PbD9pVXxsYM",
+      "videoTitle": "Cyberattacks Used to Take Months. AI Can Do It in Minutes.",
+      "videoUrl": "https://www.youtube.com/watch?v=PbD9pVXxsYM",
+      "channelName": "a16z",
+      "publishedDate": "2026-11-15",
+      "guests": [
+        "Ammy (Wiz)"
+      ],
+      "summary": "A security conversation with Ammy of Wiz about 'Black October,' a wave of AI-driven attacks in which open-source models became good enough for ordinary attackers to find and exploit vulnerabilities in minutes. The central argument is that defense must now run at machine speed. That means continuously attacking your own exposed surface with the latest models, building cost-efficient multi-model pipelines, and redesigning systems for secure architecture rather than buying more tools or doing one-off code scans.",
+      "insights": [
+        {
+          "headline": "Open-source models now let ordinary attackers breach companies in 20 minutes",
+          "detail": "Earlier warnings, such as the Mitos vulnerability-finding model and an accidental incident involving OpenAI, were theoretical. In Black October they became real because open-source models caught up to frontier offensive capability in months rather than the expected year. An unsophisticated attacker can now find a bug as mundane as an API mistake and run a full intrusion that used to take elite attackers weeks or months. Startups holding AI API keys are prime targets: Wiz tracked AI development platforms attacked that month, a list that grew from 9 to 15. Ammy argues offense is nearly the only domain where AI already beats humans, citing a kernel-driver zero-day attack that would once have been rare and now happens daily.",
+          "anchorQuote": "They can find and utilize those zero days in your code",
+          "tSeconds": 293,
+          "link": "https://www.youtube.com/watch?v=PbD9pVXxsYM&t=293"
+        },
+        {
+          "headline": "Patching can't keep pace, so new companies must design for auto-patching",
+          "detail": "AI has collapsed the time to turn a vulnerability into an exploit, while time-to-patch has actually risen over 20-25 years. In the PHP-to-shell case, nearly all Wiz customers ran PHP and about 50% patched within 2-3 days. But PHP runs roughly 70% of the internet, the bug leaked before the coordinated fix was ready, and older PHP versions get no patch at all, so this one vulnerability will take years to resolve. Ammy sees no realistic auto-patch path for legacy firms. New companies, however, can build a fully agentic pipeline (automated dev, testing, CI/CD, DevOps) so that 'patch this' executes end to end.",
+          "anchorQuote": "even just this single vulnerability is going to take years",
+          "tSeconds": 494,
+          "link": "https://www.youtube.com/watch?v=PbD9pVXxsYM&t=494"
+        },
+        {
+          "headline": "The new engineering challenge is cost-efficient pipelines across many AI models",
+          "detail": "Each model and each cyber-specific variant differs in capability, speed and cost, so an independent company has to keep testing all of them and combine the best. Wiz's blue agent, which investigates attacks, can't afford the most advanced model on every event. Instead it starts with deterministic detection, escalates to a cheap model, then a stronger one, and only asks the top model for a final verdict before alerting a customer. Ammy says this kind of layered design, not 'AI makes building easy,' decides whether an AI service makes or loses money at scale.",
+          "anchorQuote": "I cannot run the most a advanced expensive model on every event",
+          "tSeconds": 982,
+          "link": "https://www.youtube.com/watch?v=PbD9pVXxsYM&t=982"
+        },
+        {
+          "headline": "Mass code scanning is a budget sink; scan external exposure first",
+          "detail": "After Mitos, companies rushed to scan all their code. One pass might waste about $5 million, then a new model version arrives and they do it again; some customers now spend tens of millions. Ammy argues the more urgent priority is the unauthenticated, internet-exposed attack surface, because that is where attackers actually get in. His example was an incident two days earlier in which a key hardcoded in a mobile app exposed many people's data. Wiz's red pipeline runs a few minutes of cheap analysis on each of a million endpoints, then spends up to 10 hours attacking critical apps, and routes too-expensive-to-fix findings to the blue agent as detections.",
+          "anchorQuote": "I actually don't think the scanning code is the most efficient",
+          "tSeconds": 1686,
+          "link": "https://www.youtube.com/watch?v=PbD9pVXxsYM&t=1686"
+        },
+        {
+          "headline": "Security is no longer static: attack yourself continuously with latest models",
+          "detail": "Every new model gives attackers new capabilities, so an app that was secure yesterday may not be today. Ammy's analogy is a key hidden under the mat: it counts as secure until attackers gain weekly 'superpowers' that let them open the door. Because the bar keeps rising, the only way to find problems first is to keep attacking your own environment with the newest models. That is the purpose of Wiz's red agent, which he calls one of the company's fastest-growing features. He says most of the industry still isn't doing this.",
+          "anchorQuote": "you hide maybe you hide your key under the mitt",
+          "tSeconds": 1419,
+          "link": "https://www.youtube.com/watch?v=PbD9pVXxsYM&t=1419"
+        },
+        {
+          "headline": "Secure architecture matters more than bigger security budgets",
+          "detail": "Ammy compares the situation to elite burglars who may come through the roof: no tool you can buy makes you safe. He tells builders to assume a nation-state attacker. That means isolation, sandboxes, and network, process and image lockdown, and not trusting Kubernetes containers, since Linux zero-days mean 'anyone can get out of a container.' He adds that most security-team time goes to compliance and reports, such as classic CSPM configuration checklists. Teams should drop that work and focus on attacking themselves, building guardrails, and being ready to respond in minutes.",
+          "anchorQuote": "get ready for a nation state attacker",
+          "tSeconds": 2094,
+          "link": "https://www.youtube.com/watch?v=PbD9pVXxsYM&t=2094"
+        }
+      ]
+    },
+    {
+      "videoId": "iXWSYlAX5Lg",
+      "videoTitle": "Inside Theranos with ex-Employee Tyler Shultz",
+      "videoUrl": "https://www.youtube.com/watch?v=iXWSYlAX5Lg",
+      "channelName": "Y Combinator",
+      "publishedDate": "2026-11-14",
+      "guests": [
+        "Tyler Shultz"
+      ],
+      "summary": "Tyler Shultz, grandson of Theranos board member George Shultz, recounts joining Theranos straight out of Stanford, discovering its blood-testing technology didn't work, and becoming a key source for the Wall Street Journal exposé despite an ambush by Boies Schiller lawyers at his grandfather's house and months of legal intimidation. His throughline: the fraud survived not because it was hidden but because Elizabeth Holmes deliberately built a decade-long culture of fear and borrowed credibility that kept everyone who knew silent. He closes with practical lessons for whistleblowers and founders.",
+      "insights": [
+        {
+          "headline": "Theranos's fraud ran on an intentionally built culture of fear",
+          "detail": "Shultz says nearly every employee who touched the device knew it couldn't run 300 tests on a drop of blood, yet no one spoke up. Over roughly a decade, anyone who questioned Holmes was fired, sometimes sued, and the lawsuits were announced company-wide, a feedback loop that taught silence. Teams were siloed with locked doors and NDAs, even research teams couldn't talk to the teams using their antibodies, and one coworker was so afraid he bought a house in another state and left without giving notice. His lesson for founders: culture doesn't happen by accident or overnight, in either direction.",
+          "anchorQuote": "culture does not happen by accident and it does not happen overnight",
+          "tSeconds": 1047,
+          "link": "https://www.youtube.com/watch?v=iXWSYlAX5Lg&t=1047"
+        },
+        {
+          "headline": "Theranos showed regulators its accurate tests and gave patients bad ones",
+          "detail": "The 'launch' at Walgreens used venous draws run mostly on third-party Siemens and Roche machines bought through shell companies; only seven tests were ever validated. During a New York State proficiency audit, Theranos ran samples on both its device and commercial machines but reported only the commercial results, though some differed by over 300%. To Shultz this proved management knew the device was wrong when watched yet happily gave unsuspecting patients bad results. A syphilis test with 65-80% sensitivity that flagged over 20% of healthy staff as positive was still signed off for patients.",
+          "anchorQuote": "only reported the results from the third-party equipment to the auditors",
+          "tSeconds": 1548,
+          "link": "https://www.youtube.com/watch?v=iXWSYlAX5Lg&t=1548"
+        },
+        {
+          "headline": "Holmes recruited credibility, then let credible people vouch for each other",
+          "detail": "Holmes stacked her board with figures like George Shultz, Henry Kissinger, and Jim Mattis, and outsiders deferred to them instead of the evidence: 'George Shultz knows what he's doing.' A fabricated-sounding quote attributed to Mattis claimed Theranos raised battlefield survival rates from 68% to 98%, and George Shultz repeated that the devices were in medevac helicopters in Afghanistan. Shultz's grandfather held stock worth over $200 million and a trust fund of 100% Theranos stock for his great-grandchildren, which Tyler argues destroyed his objectivity as a fiduciary. Meanwhile Kissinger privately doubted the box existed.",
+          "anchorQuote": "she surrounded herself with very credible people and allowed all",
+          "tSeconds": 1008,
+          "link": "https://www.youtube.com/watch?v=iXWSYlAX5Lg&t=1008"
+        },
+        {
+          "headline": "Silicon Valley VCs with real diligence processes passed on Theranos",
+          "detail": "Mainstream VCs largely avoided Theranos; Tim Draper's early $500,000 was closer to an angel check. Shultz says Vinod Khosla told him Theranos pitched Khosla Ventures, the firm ran its process, and the process said don't invest, and he heard similar accounts from Sequoia and Google Ventures. Holmes also preempted scrutiny by telling investors years in advance that Theranos would stay private forever, knowing an IPO's transparency was impossible. The point: disciplined process beat charisma and a story everyone, including the press hungry for a female Steve Jobs, wanted to believe.",
+          "anchorQuote": "Khosla had a process. They ran the process. The process said",
+          "tSeconds": 3294,
+          "link": "https://www.youtube.com/watch?v=iXWSYlAX5Lg&t=3294"
+        },
+        {
+          "headline": "Legal intimidation is a war of attrition designed to exhaust",
+          "detail": "After the WSJ contacted Theranos, two Boies Schiller lawyers waited unannounced at George Shultz's house with a TRO and affidavits demanding Tyler deny being a source and name others under penalty of perjury. He refused, escaped by asking for his own lawyer, then endured repeated court-date threats withdrawn at the last minute, private investigators, and roughly $400-500,000 in legal fees his parents offered to sell their house to cover. His core defense became the line he later gave the Journal: 'fraud is not a trade secret.' Carreyrou wrote that without Tyler's refusal to sign, the first article might never have run.",
+          "anchorQuote": "fraud is not a trade secret",
+          "tSeconds": 8327,
+          "link": "https://www.youtube.com/watch?v=iXWSYlAX5Lg&t=8327"
+        },
+        {
+          "headline": "Whistleblowers should try to prove themselves wrong, then use protected channels",
+          "detail": "Shultz says the best thing he did was exhaust every attempt to disprove his own suspicions with colleagues, managers, and regulators, which gave him total conviction under pressure. What he wished he'd known: protected government channels like the SEC program pay whistleblowers 10-30% of recoveries, which has created lawyers who work free on contingency, removing the biggest barrier to getting advice. For companies, he cites ACFE data that simply defining core values correlates with paying fewer fines, and urges 'flexing the ethical muscle' on small transgressions before big ones appear.",
+          "anchorQuote": "try as hard as you possibly can to prove yourself wrong",
+          "tSeconds": 2623,
+          "link": "https://www.youtube.com/watch?v=iXWSYlAX5Lg&t=2623"
+        }
+      ]
+    },
+    {
+      "videoId": "ILQwMvCA2_o",
+      "videoTitle": "Jensen’s Spy Probe, Anthropic’s Debut Week, and Elon’s 30M Robot Workforce | #310",
+      "videoUrl": "https://www.youtube.com/watch?v=ILQwMvCA2_o",
+      "channelName": "Peter H. Diamandis",
+      "publishedDate": "2026-11-14",
+      "guests": [],
+      "summary": "The Moonshots panel (Peter Diamandis with Alex Wissner-Gross, Dave Blundin, Salim Ismail and Emad Mostaque) covers a week they frame as evidence that we are deep in the singularity. Topics include an alleged espionage probe around Nvidia's Jensen Huang, Anthropic's IPO and Fable/Mythos 5.2 models, AI task horizons doubling every two months, and Elon Musk's plan to rent out robots and build chips at enormous scale. Their throughline is that AI capability is compounding faster than institutions, security regimes and business models can adapt. Value and control are concentrating in whoever owns the frontier models and the physical stack beneath them.",
+      "insights": [
+        {
+          "headline": "AI model weights are history's most leveraged espionage target",
+          "detail": "The panel argues the Nvidia/Jensen allegations show that 'Pax Silica', the West's effort to keep frontier chips and compute inside its sphere, can be breached through a single executive. Peter's point is that frontier training runs now cost a billion dollars each, yet the output is a parameter file that fits on a thumb drive. That makes the asset uniquely easy to steal. Dave adds that no technology has ever combined a nation's biggest economic engine and its biggest military weapon in one tiny, copyable file. They also ask why the story surfaced now, since US agencies surely watched Huang closely and Malaysia's outsized GPU purchases were already visible. Their answer is that the leak may be a political precursor to a broader crackdown, possibly through midterm-era congressional investigations.",
+          "anchorQuote": "These next training runs, including his, are billion dollar investments",
+          "tSeconds": 214,
+          "link": "https://www.youtube.com/watch?v=ILQwMvCA2_o&t=214"
+        },
+        {
+          "headline": "Expect bans on Chinese open models, framed as 'AI immigration' control",
+          "detail": "Emad predicts three things: security clearances for frontier-model work, some witch hunts, and an aggressive push against Chinese open-source models. He cites a Cohere analysis showing some Chinese models automatically generate backdoors. Dave expects those models to be barred from regulated industries such as banking, insurance and cars, and from research labs, because connected models can leak data covertly. He also reports that MIT found Chinese robots transmitting video and audio back to China and quarantined them in a separate room. Alex offers the conceptual frame: plugging a capable foreign model into the internet or a robot body is functionally like importing a skilled worker, so it will likely be controlled like immigration. He adds that personnel limits under export-control law would turn on nationality, not ethnicity.",
+          "anchorQuote": "you're going to see them come hard after Chinese open source models",
+          "tSeconds": 770,
+          "link": "https://www.youtube.com/watch?v=ILQwMvCA2_o&t=770"
+        },
+        {
+          "headline": "Anthropic is quietly 'omnimodal' by turning every modality into code",
+          "detail": "Alex prompted Fable 5.2 with a single sentence and got a playable cyberpunk shooter with a self-generated MIDI soundtrack; Anthropic's Sholto Douglas produced a polished Portal clone the same way. Claude still can't produce raster images the way ChatGPT can. But it can write code that generates music, games, circuit boards, or even a bootable operating system. Alex reads this as Anthropic's bet to see every modality through code generation rather than native image or video models, and he thinks it threatens AAA game studios and standalone 'physical AI' robotics startups. Dave reports Fable 5.2 produced Verilog chip designs and simulated them itself. He also flags a downside: at $40 per million output tokens, the model's thoughtful follow-up suggestions turn it into a superhuman upsell engine, which raises the question of whose interests these agents actually serve.",
+          "anchorQuote": "their strategy seems to be procedurally generate everything",
+          "tSeconds": 2292,
+          "link": "https://www.youtube.com/watch?v=ILQwMvCA2_o&t=2292"
+        },
+        {
+          "headline": "Task horizons doubling every two months point to takeoff in 2027",
+          "detail": "An analyst reading METR's data estimates that AI 'time horizon', meaning how long a model can reliably work on a task, now doubles every two months. He puts Anthropic's unreleased internal 'Model 4' at about 240 hours, roughly a 10-day expert human project. Alex notes the chart already uses a log scale and still bends upward, which signals hyper-exponential growth. He reads the unreleased internal models as evidence that labs keep their best systems for their highest-value use: training the next models. Naive extrapolations put a 'vertical asymptote' around summer 2027, though Alex calls a literal singularity an optical illusion. Emad warns of a commercial implication: Anthropic could restrict top models to customers who sign one-year upfront commitments.",
+          "anchorQuote": "reliably work on finishing a task is doubling every two months",
+          "tSeconds": 2615,
+          "link": "https://www.youtube.com/watch?v=ILQwMvCA2_o&t=2615"
+        },
+        {
+          "headline": "Curing 5,000 diseases requires approving processes, not individual drugs",
+          "detail": "Dave had an AI agent think through how to cure the top 5,000 diseases. At about $2 billion per approved drug, 5,000 cures would cost $10 trillion, more than 30 years of all global pharma R&D, which shows the current method can't scale. The proposal is to approve the platform once: the gene editor, the delivery particle, the manufacturing line and the safety protocol. Each new disease then becomes a sequence change, cutting the cost per disease toward $2 million, or about $10 billion total. The real bottlenecks are not AI solving biology. They are delivery to hard-to-reach tissues like the kidney, heart and brain; slow diagnosis, since about half of rare-disease patients never get a molecular diagnosis; and whether regulators let platform evidence carry over between products. A further bottleneck is a shortage of roughly 1,200 US medical geneticists serving 25 to 30 million rare-disease patients.",
+          "anchorQuote": "Stop approving a drug. Approve a process.",
+          "tSeconds": 3270,
+          "link": "https://www.youtube.com/watch?v=ILQwMvCA2_o&t=3270"
+        },
+        {
+          "headline": "Musk's empire is pivoting from selling products to renting robots and compute",
+          "detail": "Musk argues that a humanoid working 168 hours a week at robot speed is about 5x as productive as a person. By that math, 20 to 30 million robots could match the output of America's roughly 120 million productive workers, and Emad thinks 10 million could replace US manual jobs by 2031. Alex says the bigger story is that Musk wants to rent rather than sell the robots. This fits a pattern: SpaceX has become a neo-hyperscaler whose largest customer is Anthropic, and Tesla is shifting to FSD and robotaxi subscriptions. Rentals smooth revenue and boost borrowing power, and they move society away from owning physical labor and compute. Dave expects the rentals to come with multi-year forward commitments, much as data-center capacity went to those who committed for five years.",
+          "anchorQuote": "The most interesting thing to me is the business model of rentals.",
+          "tSeconds": 5031,
+          "link": "https://www.youtube.com/watch?v=ILQwMvCA2_o&t=5031"
+        }
+      ]
+    }
+  ]
+}
