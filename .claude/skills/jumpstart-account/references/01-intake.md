@@ -6,7 +6,7 @@
   - Owner → `rd_owner`, as written (the R&D owner);
   - CSL/Delivery → `ss_team`, verbatim, e.g. "Rob Duckworth (owner) · DO: Pavlo Chukhna";
   - Relevant service → `list_service`, verbatim;
-  - the row's number → `list_row`: file line minus one, for the header.
+  - the row's number → `list_row`: file line minus one.
 - Off the list: `list_row` "—", `rd_owner` Alex, `ss_team` the owner he names, a `flag` saying so.
 
 **Choose the slug**
@@ -24,7 +24,7 @@
 
 **Choose the offer**
 - One Jumpstart (Biological, or Hardware & Embedded R&D), by what the account's R&D does (the page fold's definitions); stage 4 second-passes it. "Both" only with evidence for both.
-- Raised for the Oracle offers: `oracle`, run D (`00-oracle.md`).
+- Raised for the Oracle offers: `oracle` (`00-oracle.md`).
 - Weak fit: say so plainly. No fit: skip the account and tell Alex why.
 
 **Exemplars:** rows `nextera-energy` and `blackberry` for the rules; `genentech.json` for a bio page's tone.

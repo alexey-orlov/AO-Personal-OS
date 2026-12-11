@@ -1,6 +1,6 @@
 ---
 name: jumpstart-account
-description: The entry point for a new AI Jumpstart outreach account, end to end. Adds it to the outreach tracker (the "California Jumpstart Outreach" artifact), researched the way the reviewed rows were: what the company and its R&D build, buying signals graded S/M/W and checked at their sources, Oracle and Edge AI Kit fit with an independent second pass, team size by three methods, named people from Sales Navigator, and the deck inputs (team map by workflow, their nouns, product pages). Then it writes the full tracker row, drafts the Teams note to the account's owner (or, for an account the account team brought, the message they forward to the customer), builds the tailored customer one-pager and the internal account one-pager when the run needs them, and hands over to jumpstart-customer-deck for the tailored customer deck. Also re-checks an existing row against the same gate. Use on /jumpstart-account <company>, "add <company> to the outreach table", "research <company> for the Jumpstart", "same for <company>", "do the full pipeline for <company>", "new accounts from <AE>", "research the accounts <AE> shared", "make a two-pager for <company>", "internal and external one-pagers for <company>", "re-check the new rows", "do the same checks for <company>".
+description: The entry point for a new AI Jumpstart outreach account, end to end. Adds it to the outreach tracker (the "California Jumpstart Outreach" artifact), researched the way the reviewed rows were: what the company and its R&D build, buying signals graded S/M/W and checked at their sources, Oracle and Edge AI Kit fit with an independent second pass, team size by three methods, named people from Sales Navigator, and the deck inputs (team map by workflow, their nouns, product pages). Then it writes the full tracker row, drafts the Teams note to the account's owner (or the message an account team forwards to the customer), builds the tailored customer one-pager and the internal account one-pager when the run needs them, and hands over to jumpstart-customer-deck for the tailored customer deck. Also re-checks an existing row against the same gate, and adds an account raised for the Oracle offers (research and row first). Use on /jumpstart-account <company>, "add <company> to the outreach table", "research <company> for the Jumpstart", "research <company> for the Oracle offers", "same for <company>", "do the full pipeline for <company>", "new accounts from <AE>", "research the accounts <AE> shared", "make a two-pager for <company>", "internal and external one-pagers for <company>", "re-check the new rows", "do the same checks for <company>".
 disable-model-invocation: false
 user-invocable: true
 ---
@@ -35,7 +35,7 @@ Client deal values, revenue and CRM notes stay out of this repo, except as wiki 
 
 Load only the card for the stage you are on:
 
-0. Runs, the plan for this request: `references/00-runs.md`
+0. Runs, the plan for this request: `references/00-runs.md`; the Oracle run: `references/00-oracle.md`
 1. Intake: `references/01-intake.md`
 2. Research fan-out: `references/02-research.md`, with `briefs-common.md`, `briefs-research.md` and `briefs-deck-inputs.md`
 3. Sales Navigator, team count and names: `references/03-sales-navigator.md`
@@ -50,7 +50,7 @@ Load only the card for the stage you are on:
 
 **Re-check mode** ("re-check the new rows", "same checks for <account>"): run C in `00-runs.md`.
 
-**Agents:** card 00 (per dimension or per account, one message, about eight web agents at most).
+**Agents:** card 00.
 
 ## Always
 
