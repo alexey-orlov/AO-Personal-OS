@@ -5,6 +5,10 @@ Alex's standing design rules for building or editing slide decks and one-pagers
 2026-07-20 from one-pager feedback). Pointed from root `CLAUDE.md` — read BEFORE any
 deck or one-pager work.
 
+For SoftServe work, brand values (colours, fonts, letter case, shapes, icons, imagery,
+co-branding) come from the Ascend OS design system: `softserve-ascend-os.md`. The rules
+below govern composition and win where the two disagree.
+
 1. **Size containers to content** — a box more than ~half empty means the type is too
    small or the box too big; prefer large editorial statements over small text floating
    in big cards.
@@ -40,7 +44,7 @@ deck or one-pager work.
    promote them to boxes; conversely questions/prompts = outlined containers (frame, no
    fill) while answers/assets = filled containers, and peer answers share ONE color.
 8. **Avoid heavy black/ink fills for small badges (numbers) and CTA banners** — outlined
-   badges with ink numerals, brand-action (blue `1485C3`) CTA — since the 2026 rebrand blue is the action colour and orange is accent-only; reserve a dark fill for at most
+   badges with ink numerals, brand-action (blue `1485C4`) CTA — since the 2026 rebrand blue is the action colour and orange is accent-only; reserve a dark fill for at most
    one anchor node per diagram.
 9. **Compositional variety** (2026-07-20, one-pagers): don't render every section as
    another full-width row of same-shaped cards — content at different abstraction layers
@@ -686,8 +690,8 @@ deck or one-pager work.
     palette of SoftServe's brand book … maybe some refs we saved hold you back").
     - Art-direct first, fit second: one bold idea per band, few large elements, display type at full size (Azurio 28–34 pt hero, 17 pt section
       heads), proof figures as the loudest thing after the headline, and the copy cut to about 380 words to make room. A page that follows
-      every token yet reads as a form of small boxes is the failure; saved brand notes (`SS26-THEME.md`) set the tokens, never the
-      composition. Look at the brand's own bold layouts (its template decks' heroes and collages) before drafting.
+      every token yet reads as a form of small boxes is the failure; the brand system (Ascend OS, `softserve-ascend-os.md`) sets the tokens, never
+      the composition. Look at the brand's own bold layouts (its template decks' heroes and collages) before drafting.
     - A block added to a full page takes its room from a cut elsewhere (a line of copy, a three-line lead set in two), never from
       shaving every gap around it: trimmed paddings read as clutter even when nothing overflows, and an added heading needs air too
       (2026-12-04, Alex on ecobee's program band, fitted with a films heading, a sub line and a rule by trimming its paddings: "налеплено";
