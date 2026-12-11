@@ -2,7 +2,7 @@
 
 _status: live theme — how AI reshapes product management work, skills, workflows, and roles_
 _slug: ai-and-the-pm-craft_
-_updated: 2026-12-10 · 76 insights from 43 episodes_
+_updated: 2026-12-11 · 77 insights from 44 episodes_
 
 ## The throughline
 PMs and full-stack designers gain leverage in the coding-agent era because the gap between "knowing what to build" and "shipping it" collapses. The skill shift is from raw implementation to defining what to build, evaluating quality, and designing where humans and agents collaborate — Shipper bets PMs who "ride the models" out-ship engineers, and an OpenAI PM uses Codex to drive prototypes to 70–80% completion and replace PRDs with runnable artifacts. The same craft scales up the org chart: Customer.io's VP of Product rebuilds a third of an all-hands deck in a morning, but only by treating Claude like an eager junior — rolling context in, forcing clarifying questions, blocking premature deliverables — and the leader's residual value collapses to two choices: *which sources* (recordings, docs, metrics) and *which target form* (deck, Notion page, one-pager). The model-selection beat also sharpens: Fable's "seasoned engineer" verbosity wrecks PRDs, so pair Mythos-class models with cheaper Opus/Sonnet by task type. Ambrosino (OpenAI Codex) sharpens the picture from the supply side: when dozens of people inside a company can stand up polished prototypes from the same idea, implementation is no longer the bottleneck — *curation* is: deciding which of ~90 explorations to keep, fold together, or refine. The same abundance makes design and taste distinctly non-automatable: aesthetic judgment, novelty, and system-level UI coherence lack the grading signals needed to train models to generalize, so models copy patterns (Linear-clone proliferation) but cannot generate the novelty or cross-component semantic reasoning that defines good design. The operational kit that recurs: hyper-literal prompts, screenshots-as-examples, prototypes-not-PRDs, a beginner's mindset, and the discipline to restrain the model until the foundations are set — the non-engineer/non-PM version of this same builder pattern now lives in [Vibe Coding & Non-Technical Builders](vibe-coding-and-non-technical-builders.md).
@@ -359,6 +359,10 @@ With execution abundant, failures come from poorly specified goals rather than p
 Engineers who go off for a few days ('let them cook') return with prototypes that redefine ideas. Alex Cornell's first working Muse prototype was built in days and fixed five minutes before a board meeting. Teams now debate concrete builds instead of abstract specs, without months of sunk cost. Only about four PMs built Muse, often joining only when zero-to-one work moved toward launch. Because AI makes it easy to ship slop, Sarantakos says the PM's main job is holding a high bar of taste and representing the customer.
 — Lenny's Podcast · 2026-11-17 · guest: Mona Sarantakos (Meta) · [▶ 1:05:23](https://www.youtube.com/watch?v=WY0cdD4gNoQ&t=3923) · `pi-WY0cdD4gNoQ-07`
 
+### Identifying the problem, not writing code, is now the bottleneck
+Curtis argues that companies set up product and design orgs as an 'insurance cost.' They existed so that every hour an engineer spent at a keyboard would reliably produce impactful output. As the cost of implementation falls toward zero, that insurance matters less, and it makes sense to hand tools directly to the people who know the customer. In 15 months, Nursa cut more than $1M in non-headcount opex and reduced its reliance on third-party vendors by more than 80%.
+— Every · 2026-11-16 · guest: Curtis (Nursa), Lauren (Lovable) · [▶ 14:12](https://www.youtube.com/watch?v=Q-IcEcSXN1I&t=852) · `pi-Q-IcEcSXN1I-02`
+
 ## Related themes
 - [AI agents & applications](ai-agents-and-applications.md) — the surfaces PMs build in
 - [Leadership, careers & teams](leadership-careers-and-teams.md) — how the manager/IC mix is shifting alongside
@@ -409,3 +413,4 @@ Engineers who go off for a few days ('let them cook') return with prototypes tha
 - [Aakash Gupta — I Agentified my Entire Customer Feedback Loop (2026-12-08)](../episodes/2026/2026-12-08--aakash--i-agentified-my-entire-customer-feedback-loop.md)
 - [Lenny's Podcast — Meta’s Muse: How we launched the most successful consumer product this year | Mona Sarantakos (2026-11-17)](../episodes/2026/2026-11-17--lenny--metas-muse-how-we-launched-the-most-successful.md)
 - [Y Combinator — The Rise Of AI Coworkers (2026-11-17)](../episodes/2026/2026-11-17--yc--the-rise-of-ai-coworkers.md)
+- [Every — Your Next Software Builder Already Works for You (2026-11-16)](../episodes/2026/2026-11-16--every--your-next-software-builder-already-works-for-you.md)

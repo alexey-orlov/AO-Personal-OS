@@ -2,7 +2,7 @@
 
 _status: live theme — how robots learn: world models trained on the physical world, real-to-sim-to-real simulation, robot policies with memory and reasoning, and pretrained LLMs as robot controllers_
 _slug: robot-learning-world-models-and-simulation_
-_updated: 2026-12-09 · 30 insights from 9 episodes · split 2026-11-25 from Physical abundance signals_
+_updated: 2026-12-11 · 31 insights from 10 episodes · split 2026-11-25 from Physical abundance signals_
 
 ## The throughline
 _Synthesis, not evidence._ Robotics lacks an internet of physical-world data, so the feed's researchers attack the data gap from two sides: grounded world models and real-to-sim-to-real simulators that manufacture training and evaluation data (Amilabs, Scenix, Atlas), and robot policies that add memory, selective reasoning and zero-shot generalization (YC Paper Club). A newer thread argues general-purpose models may win anyway: pretrained LLMs already act as robot controllers through code-as-policies, with in-context learning saturating fast and deployment needing the outputs compiled into fast reusable skills. Startups are told to go teleop-first with data infrastructure rather than wait for the research to finish. By December the feed adds that coding agents can now learn robot tasks by exploring with no demos and rebuild real scenes in simulation for RL, that teleop at factory scale (Tutor) still supplies most real data, and that Figure reports the first humanoid data scaling laws, which make compute the next bottleneck.
@@ -141,6 +141,11 @@ With Helix 2.5, Figure saw what it calls the first humanoid data scaling laws. A
 — Peter H. Diamandis · 2026-11-19 · guest: Brett Adcock (Figure AI, Hark) · [▶ 29:53](https://www.youtube.com/watch?v=E864U582FVY&t=1793) · `pi-E864U582FVY-04`
 related: theme → [Robot learning](robot-learning-world-models-and-simulation.md) (scaling laws and the robot-learning recipe, same Adcock episode)
 
+### Models' coding skill is spilling over into robotics and labs
+Lauren pushes back: because models write and control software well, they can automate anything run by software, including robot control systems and lab machines. A robotics startup she backs, founded by early DeepMind robotics alumni, said setting up a robotic arm's control stack once took six months but now took two weeks. The founders set the parameters and models filled in the rest. Will grants the point but notes that scaling, manufacturing and economics remain physical bottlenecks; picking fruit with a robot is still hard and may not even pay off.
+— Every · 2026-12-09 · guest: Will (Walleye), Lauren (Sequoia) · [▶ 14:17](https://www.youtube.com/watch?v=qnMXWDf4_lQ&t=857) · `pi-qnMXWDf4_lQ-03`
+related: [Solving code and math doesn't mean solving the messy real world](tech-frontier-and-abundance.md#solving-code-and-math-doesnt-mean-solving-the-messy-real-world)
+
 ## Related themes
 - [Physical abundance signals: robotics, drones & energy hardware](physical-abundance-signals.md) — parent; split off 2026-11-25. Physical-economy market case, fleet-data moats, Waymo reliability, hardware founders
 - [Generative media & multimodal production](generative-media-and-multimodal.md) — Atlas's 3D world-model capabilities behind the real-to-sim insight
@@ -157,3 +162,4 @@ related: theme → [Robot learning](robot-learning-world-models-and-simulation.m
 - [Y Combinator — What Big Tech Missed And How Startups Can Still Win (2026-07-25)](../episodes/2026/2026-07-25--yc--what-big-tech-missed-and-how-startups-can-still-win.md)
 - [Y Combinator — Robotics Hype vs. Reality | YC Paper Club (2026-12-07)](../episodes/2026/2026-12-07--yc--robotics-hype-vs-reality-yc-paper-club.md)
 - [Peter H. Diamandis — Robotic Deep-Dive: Beating China, the Race Against Tesla, & New Robotics Timeline With Brett Adcock (2026-11-19)](../episodes/2026/2026-11-19--diamandis--robotic-deep-dive-beating-china-the-race-against-t.md)
+- [Every — Is AI Overvalued? A VC and a Hedge Fund CEO Weigh In (2026-12-09)](../episodes/2026/2026-12-09--every--is-ai-overvalued-a-vc-and-a-hedge-fund-ceo-weigh-i.md)
