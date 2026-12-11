@@ -18,12 +18,13 @@
 - Tiers: P1 is Alex's, P2 is open, P3 is a colleague's.
 - An exception gets a `flag` saying why.
 
-**SoftServe's history before the web** (Alex, 2026-12-10: a warm account's pages never read as cold outreach)
+**SoftServe's history before the web** (a warm account's pages never read as cold outreach)
 - In order: the CRM 3-year export (OneDrive `Projects/Oracle/US account screen 2026-12/_working/_data/crm3y.xlsx`, sheets "Accounts" and "All Deals", subsidiaries too) and `inputs/crm-na-accounts-*.json` beside it; the outreach xlsx's Evidence tab; Teams and SharePoint search; decks in `Current offerings/`; the wiki. Alex's word outranks all.
 - It goes to `<scratch>/<slug>/decks.txt` for the agents (no deal values), `internal`, the account summary and the page's `SoftServe history` row (card 06).
 
 **Choose the offer**
 - One Jumpstart (Biological, or Hardware & Embedded R&D), by what the account's R&D does (the page fold's definitions); stage 4 second-passes it. "Both" only with evidence for both.
+- Raised for the Oracle offers: `oracle`, run D (`00-oracle.md`).
 - Weak fit: say so plainly. No fit: skip the account and tell Alex why.
 
 **Exemplars:** rows `nextera-energy` and `blackberry` for the rules; `genentech.json` for a bio page's tone.
