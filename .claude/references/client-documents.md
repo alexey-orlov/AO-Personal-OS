@@ -66,7 +66,10 @@ counts and the scaffolding, not the essence" and used internal vocabulary
   nouns on their desk — *"Account managers can't keep up with all the market signals, internal
   insights and updates happening in their accounts"* — never categories standing in for them
   ("a development", "second order", "the offer"). Test: could that person say the sentence
-  about their own week? The solution line passes the same test from the other side — what
+  about their own week, without it blaming their team? Name where the knowledge sits and why it
+  doesn't reach the decision (*"lessons from past jobs sit in closeout reports that rarely reach the
+  next bid"*), never that they work by guesswork (*"bids are priced on experience"* would insult a
+  mature estimating team; cold read of the Granite one-pager, 2026-12-11). The solution line passes the same test from the other side — what
   they do afterwards, not the machinery. And readable with zero context (2026-09-22, Alex on a
   candidate table whose problem cells read *"the call turns on two millimetres nobody
   measured"*: "hard to comprehend out of context"): a reader outside the company with no
@@ -173,6 +176,17 @@ counts and the scaffolding, not the essence" and used internal vocabulary
   provenance. The AI model or agent tool behind a demo goes unnamed as well, in copy, voice and the
   UI chrome (model chips, logos, product names), since the client may run another. A platform the
   offering is built on and sells, like Oracle or NVIDIA in the packs, stays named on its tech chips.
+- **Proof and partner status claim nothing a partner or a customer would have to confirm**
+  (2026-12-11, Alex on the Oracle one-pagers: "Oracle's flagship partner for AI solutions" became
+  "A leading Oracle partner for AI solutions"; the Riyadh Air and Bosch logos went, and the SBG and
+  DHL results joined them, by industry). A partner line uses no tier word the partner grants
+  (flagship, preferred, premier) unless the partner has said it in writing. A row of results is one
+  form for every item (a pictogram, the industry, the topic, before → after, one line) with no
+  customer name or logo, so cleared and uncleared results stand as peers; a credentials block of
+  top-tier client logos is a different thing (the rule below). Only an unmeasured figure is marked,
+  by one word or sign (the one-pagers: "estimated"; the Physical AI site: "≈"), and nothing on the
+  page says done or not done (proven, pilot, POC, under way, delivered for); the Oracle mini-site's
+  kind chips stay on that site until Alex aligns it.
 - **A "Why us" block is built from the claims it must prove, never from a format** (2026-12-04, Alex
   on the QNX customers proposal, whose Why SoftServe set 11,000 people, a 400 ms latency and a
   <24-hour fault replay as four equal hero figures over an orphan row of three logos: "unclear what
@@ -277,9 +291,16 @@ counts and the scaffolding, not the essence" and used internal vocabulary
   referent sits elsewhere, above all when the heading moves from a deck, where the slides before
   it gave the referent, to a page read cold (2026-12-04, Alex on the tailored one-pagers' *"What
   it may mean for Horizon"*: "it's unclear what 'it' is"). On a page tailored to one company, tailor
-  the content and keep the section headings general: the co-brand already says whom the page is
-  for, and a heading bent around the name reads badly (same day: *"Likely challenges at Horizon"*
-  went back to the general page's *"Where engineering weeks go"*).
+  the content and keep the headline, the section headings and any diagram of the client's systems
+  general: the co-brand already says whom the page is for, a heading bent around the name reads
+  badly (same day: *"Likely challenges at Horizon"* went back to the general page's *"Where
+  engineering weeks go"*), and a headline or diagram built on our read of their systems makes the
+  whole page wrong when the read is (2026-12-11, Alex on the Granite Oracle one-pager, whose
+  headline, lead and diagram rested on JD Edwards while Granite may run Primavera: one broad
+  headline led by value, and a diagram naming every common product so each reader finds theirs).
+  A heading states the value, never a sequence (*"Where AI agents pay off"*, not *"Where AI on
+  Oracle could start"*), and a closing band says what the reader gets and how to start small (the
+  packages with their "from" durations), never "first this, then that" (Alex, same day).
 - **A picture carries its item's own idea, one picture per idea** (2026-09-25, Alex on the Oracle
   mini-site's category tiles, which set a product screenshot as a window on a chrome photograph:
   *"I don't like current mix of screenshots with backgrounds; purely SoftServe's abstract
