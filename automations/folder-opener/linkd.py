@@ -2,14 +2,11 @@
 """Local link helper for the outreach tracker, on 127.0.0.1 only.
 
 The claude.ai artifact viewer (web and desktop app) opens only web links, so
-the tracker's Folder and Teams links point here, and this helper hands them to
-macOS:
+the tracker's Folder links point here, and this helper hands them to macOS:
 
   /folder?p=<path under the SoftServe OneDrive root>
       -> open "aofolder:<path>", answered by ~/Applications/Folder Opener.app,
          which checks the path again and opens the folder in Finder
-  /teams?u=<email>
-      -> open "msteams:/l/chat/0/0?users=<email>" in the Teams desktop app
   /ping
       -> "ok", for setup.sh's check
 
@@ -27,7 +24,6 @@ from urllib.parse import parse_qs, quote, urlsplit
 PORT = int(os.environ.get("AO_LINKD_PORT", "47823"))
 HOSTS = {"127.0.0.1:%d" % PORT, "localhost:%d" % PORT}
 LOG = os.path.expanduser("~/Library/Logs/folder-opener.log")
-EMAIL = re.compile(r"^[A-Za-z0-9._%+'-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$")
 CONTROL = re.compile(r"[\x00-\x1f\x7f]")
 
 PAGE = """<!DOCTYPE html><html><head><meta charset="utf-8"><title>{title}</title>
@@ -98,18 +94,6 @@ class Handler(BaseHTTPRequestHandler):
             log("folder %s" % rel)
             name = rel.rstrip("/").split("/")[-1]
             return self.reply(200, name, "Opening %s in Finder." % name)
-
-        if parts.path == "/teams":
-            who = (query.get("u") or [""])[0].strip()
-            if not EMAIL.match(who):
-                log("refused (bad Teams address): %r" % who)
-                return self.reply(400, "Not opened", "This Teams link is not valid.")
-            target = "msteams:/l/chat/0/0?users=" + quote(who, safe="@")
-            if not hand_to_macos(target):
-                log("failed (open %s)" % target)
-                return self.reply(500, "Not opened", "macOS did not open Teams: is the Teams app installed?")
-            log("teams %s" % who)
-            return self.reply(200, "Teams", "Opening a Teams chat with %s." % who)
 
         return self.reply(404, "Not found", "Unknown link.")
 

@@ -39,8 +39,8 @@ else
 fi
 
 # The link helper. The claude.ai viewer opens only web links, so the tracker
-# links to http://127.0.0.1:47823/folder and /teams, and linkd.py hands them to
-# macOS (aofolder: for Folder Opener, msteams: for Teams). It runs from
+# links to http://127.0.0.1:47823/folder, and linkd.py hands them to
+# macOS as aofolder: links for Folder Opener. It runs from
 # Application Support, outside ~/Documents (which a launchd job may not read
 # without a privacy grant), as a launch agent that launchd keeps alive.
 SUP="$HOME/Library/Application Support/AO-Personal-OS/folder-opener"
