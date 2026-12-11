@@ -1,0 +1,179 @@
+{
+  "schema": 1,
+  "generatedAt": "2026-12-11T13:02:09.028Z",
+  "runStamp": "20261211T1302",
+  "episodes": [
+    {
+      "videoId": "Ylu2hXJCAlw",
+      "videoTitle": "How to Future-Proof Your Career in the Age of AI",
+      "videoUrl": "https://www.youtube.com/watch?v=Ylu2hXJCAlw",
+      "channelName": "Every",
+      "publishedDate": "2026-12-10",
+      "guests": [
+        "Katie (Microsoft)"
+      ],
+      "summary": "Katie from Microsoft explains how Microsoft is rolling out AI across its workforce. Her central argument is that AI value comes from redesigning how work gets done around clear business goals, not from handing out tools or automating isolated use cases. That means cross-functional teams, continuous learning built into real work, and a shift toward T-shaped, skills-based careers. Because jobs will keep changing, she argues that individuals can protect their careers, not their current roles, by building judgment, systems thinking and business acumen.",
+      "insights": [
+        {
+          "headline": "Start AI rollouts from business aspirations, not lists of use cases",
+          "detail": "Katie says the recipe starts with leaders being clear about what will 'bend the curve' competitively, and she warns that cost savings alone rarely create competitive advantage. In sales, Microsoft tried to encode its go-to-market 'secret sauce' into its AI tools. That required its sellers and business leaders to work alongside tech, process and people experts. The takeaway is that AI implementation is an organizational design problem, not a software install: 'adopt copilot and snap magic happens' is a myth.",
+          "anchorQuote": "not about what use cases, but really what business aspirations",
+          "tSeconds": 260,
+          "link": "https://www.youtube.com/watch?v=Ylu2hXJCAlw&t=260"
+        },
+        {
+          "headline": "Automating single use cases just moves the bottleneck elsewhere",
+          "detail": "Knowledge work is tacit and undocumented, so Microsoft uses lean tools such as gemba walks, value stream maps and kaizens to make workflows visible end-to-end. In supply chain, people often had no idea which groups were involved further down the line. Automating one step just left work 'stuck somewhere else.' Microsoft's finance team responded by defining six core end-to-end processes, each with clear KPIs, and teams now improve those processes with AI rather than chasing individual use cases. Katie sees this as a sign that the old functional matrix is giving way to organization around workflows.",
+          "anchorQuote": "a use case approach often just ends up shifting the bottleneck",
+          "tSeconds": 780,
+          "link": "https://www.youtube.com/watch?v=Ylu2hXJCAlw&t=780"
+        },
+        {
+          "headline": "Jobs can't be future-proofed, but careers can through continuous learning",
+          "detail": "Katie says Microsoft can't future-proof anyone's job, including her own, but it can help people future-proof their careers by involving them in redesigning their own work. This breaks from traditional change management, which moved people from a current state to a defined future state once. The goal now is a permanent culture of learning and adapting. She argues that 'change fatigue' is no longer an acceptable stance: the cultures that win will be the ones whose people are energized by change.",
+          "anchorQuote": "we can't future proof anyone's job at Microsoft",
+          "tSeconds": 446,
+          "link": "https://www.youtube.com/watch?v=Ylu2hXJCAlw&t=446"
+        },
+        {
+          "headline": "Immersive team bootcamps inside real projects change mindsets in three weeks",
+          "detail": "Camp Air is a three-week program that started with engineering and has spread to functions like HR. Intact cross-functional teams of product managers, designers and engineers attend together. On day one they are told to 'leave your discipline at the door' because they are all now 'builders.' Week one covers tools and mindset; week two has teams apply AI to their actual projects. Coaching comes from a power-user peer one step ahead rather than a professional facilitator. Even anxious engineers come out saying they don't want to go back to the old way. The program scales itself, because each camp surfaces the power users who coach the next one.",
+          "anchorQuote": "We run a program called Camp Air, which is an immersive three-week boot camp",
+          "tSeconds": 579,
+          "link": "https://www.youtube.com/watch?v=Ylu2hXJCAlw&t=579"
+        },
+        {
+          "headline": "Expertise still matters, but juniors must compress time to judgment",
+          "detail": "Katie rejects the idea that AI makes expertise obsolete. Deep expertise is still needed to guide AI, exercise judgment and do quality control, but roles are becoming 'T-shaped,' with people expected to work across the whole process. For early-career hires, the challenge is to compress experience. Microsoft's Start Strong onboarding added a simulation on exercising judgment in ambiguous, business-goal-driven scenarios. It also pairs AI-native new hires with senior staff in a two-way apprenticeship: juniors question old ways of working, and seniors make sure the innovation serves business value. The skills she would build at 23 are systems thinking, business acumen, entrepreneurial instincts and the habit of stepping back to examine how you work.",
+          "anchorQuote": "how do you compress experience and compress the time to judgment",
+          "tSeconds": 968,
+          "link": "https://www.youtube.com/watch?v=Ylu2hXJCAlw&t=968"
+        },
+        {
+          "headline": "Don't ration AI access; heavy token users are your best people",
+          "detail": "Asked whether cost concerns lead companies to throttle employees' AI access and data connections, Katie said Microsoft tracks token use but hasn't made it a major focus. Leaders reviewing budgets say of their heaviest token users, 'I need more of those.' Microsoft's finance team pairs a central team with bottom-up innovation: anyone can get some funding to prototype against the six KPI-backed processes. The best ideas get scaled to everyone, and their creators are publicly celebrated. Clear objectives keep experimentation focused, and the scaling mechanism keeps good ideas from staying 'little islands of innovation.'",
+          "anchorQuote": "Those people who are using the most tokens, I need more",
+          "tSeconds": 1200,
+          "link": "https://www.youtube.com/watch?v=Ylu2hXJCAlw&t=1200"
+        },
+        {
+          "headline": "Skills, not job titles, will anchor professional identity",
+          "detail": "Katie sees two emerging models. One is fluid project 'pods,' as in some engineering teams, where people managers are separated from project DRIs (directly responsible individuals) and staff rotate between projects. The other is longer-lived teams whose titles reflect the value they create, for example 'supply chain assurance' rather than 'supply planning of X.' What bridges both is skills-based talent management and internal marketplaces, where people track their portfolio of skills and choose projects that keep their value proposition fresh. She expects this shift to be evolutionary rather than revolutionary and still a long way from dominant.",
+          "anchorQuote": "I really do believe in skill-based internal marketplaces",
+          "tSeconds": 1636,
+          "link": "https://www.youtube.com/watch?v=Ylu2hXJCAlw&t=1636"
+        }
+      ]
+    },
+    {
+      "videoId": "OrBOXb4EoX8",
+      "videoTitle": "Microsoft Shipped a Copilot Excel Agent That Was Worse Than Humans",
+      "videoUrl": "https://www.youtube.com/watch?v=OrBOXb4EoX8",
+      "channelName": "Aakash Gupta",
+      "publishedDate": "2026-12-10",
+      "guests": [
+        "Sumit Chauhan (Microsoft)"
+      ],
+      "summary": "Host Akash interviews Sumit Chauhan of Microsoft Office about how Microsoft built and shipped the Copilot Excel agent. Her throughline is that layered evals, grounded in real customer workflows, let a team ship an imperfect agent early and then 'hill climb.' Business metrics like retention and thumbs-down rate, not benchmark parity with humans, decide when a product is ready. She also covers why PowerPoint lagged Excel, why Microsoft lets OpenAI and Anthropic build Office plugins, and her bet that most people won't write prompts.",
+      "insights": [
+        {
+          "headline": "Layer evals from atomic actions up, because failure compounds",
+          "detail": "Microsoft split Excel agent evals into three tiers. L1 checks atomic actions, such as whether a pivot table or formula is built correctly. L2 checks combinations of those actions, and L3 checks full tasks like a reconciliation, which the agent must break into parts. The reason is that in finance one wrong decimal invalidates the whole workbook, and errors multiply across steps. So each small step needs very high reliability before the complex task can be trusted.",
+          "anchorQuote": "failure compounds, right? Like if you look at a reconciliation task",
+          "tSeconds": 204,
+          "link": "https://www.youtube.com/watch?v=OrBOXb4EoX8&t=204"
+        },
+        {
+          "headline": "Ship when users refuse to give it up, not at human parity",
+          "detail": "At launch, the Copilot agent scored about 54% on Microsoft's Spreadsheet Bench, while humans scored around 71%. Chauhan's test for shipping was usefulness, not matching humans. She gave the agent to the person who handles GPU allocation for all of Microsoft and asked how he'd feel if it were taken away. He said it couldn't be taken away, and that told her the agent was ready. She also notes that benchmarks are only an indication and don't fully represent real-world use.",
+          "anchorQuote": "If I took away Excel agent from you, how would you feel",
+          "tSeconds": 276,
+          "link": "https://www.youtube.com/watch?v=OrBOXb4EoX8&t=276"
+        },
+        {
+          "headline": "PMs own evals by translating real customer workflows into tests",
+          "detail": "Chauhan argues product managers belong at the front of eval work. Scenarios imagined behind a closed office door will miss what customers actually do. Her team visits customers such as BlackRock, Goldman, and small businesses, observes their workflows, and brings those back as automated, repeatable validations that engineering can hill climb on. She calls validation one of the hardest problems in AI. Generating code is easy, but proving each release improves rather than regresses is not.",
+          "anchorQuote": "I can sit in my closed door office and imagine all",
+          "tSeconds": 349,
+          "link": "https://www.youtube.com/watch?v=OrBOXb4EoX8&t=349"
+        },
+        {
+          "headline": "Retention and thumbs-down rate are the real success metrics",
+          "detail": "Every week, Chauhan's teams report three things: usage growth, retention, and thumbs-down rate (TDR) on individual tasks. Excel agent's retention is above 60%, the highest of any product she has shipped at Microsoft, and strong early retention is rare. Its thumbs-down rate started around 30% and has fallen to single digits. Together these output metrics complement the L1–L3 accuracy evals.",
+          "anchorQuote": "I have never shipped a product with the retention rate",
+          "tSeconds": 650,
+          "link": "https://www.youtube.com/watch?v=OrBOXb4EoX8&t=650"
+        },
+        {
+          "headline": "Taste-based products like PowerPoint need tight customer loops",
+          "detail": "When Microsoft first published engagement numbers, Excel's lift was in the 60% range but PowerPoint's was only about 11%. Excel's outputs can be verified mathematically, while a 'good deck' is a matter of taste. The fix came from customers' consistent request that decks match their brand: tone, colors, fonts, and how the company tells its story. Microsoft worked in a tight month-long loop with a few customers, generalized the result into brand kit support, and combined image-generation and reasoning models. PowerPoint engagement is now in the same range as Excel's.",
+          "anchorQuote": "Excel is a very mathematical product. You can verify input",
+          "tSeconds": 738,
+          "link": "https://www.youtube.com/watch?v=OrBOXb4EoX8&t=738"
+        },
+        {
+          "headline": "Most people won't prompt, so AI should surface the work itself",
+          "detail": "Chauhan says Microsoft built the product ahead of the models in 2023, so it could launch the moment the models were good enough. Applying the same look-ahead now, she argues that power-user autopilots won't reach most people, because the vast majority are 'lazy' and won't write complex prompts. Her answer is a feature called Today for Outlook and Teams. It reasons across emails, messages, and tasks, shows a feed of the most important work, and does that work after you approve it. She calls it 'point and click for work.' Separately, Microsoft lets OpenAI and Anthropic build Office plugins, yet Copilot 'dwarfs' their usage.",
+          "anchorQuote": "the vast majority of humans are lazy. You know, they",
+          "tSeconds": 993,
+          "link": "https://www.youtube.com/watch?v=OrBOXb4EoX8&t=993"
+        }
+      ]
+    },
+    {
+      "videoId": "MlasZDbo5YQ",
+      "videoTitle": "Why AI Could Create More Biotech Companies Than Ever",
+      "videoUrl": "https://www.youtube.com/watch?v=MlasZDbo5YQ",
+      "channelName": "a16z",
+      "publishedDate": "2026-12-10",
+      "guests": [
+        "Nicole (Tacit Labs)"
+      ],
+      "summary": "Nicole, founder of Tacit Labs, argues that the next frontier for language models is science. She says the biggest gains will come from modeling how scientists and biotechs actually make decisions, not only from modeling biology itself. That decision-making knowledge is tacit and absent from the public internet, so someone has to collect it. Her long-run target is a 'zero person biotech' that turns drug development into a function of compute. She thinks that would lead to more biotech companies, more science and drugs for markets that were previously uneconomic.",
+      "insights": [
+        {
+          "headline": "The bigger AI-for-science opportunity is modeling scientists, not just molecules",
+          "detail": "Science has two layers. One is the physical biology and chemistry, the focus of the first AI-bio wave (protein folding, virtual cells). The other is the scientific process on top of it. Making a drug means running hundreds of noisy, conflicting experiments and integrating them into go/no-go decisions on things like target validation, selectivity and toxicity, which are contextual judgments the biology alone doesn't dictate. The host adds the strategic point: modeling biology resembles robotics, with unclear sim-to-real scaling, whereas modeling knowledge work follows LLM scaling recipes that are already understood. The catch is that there is no 'GitHub for science', so the trajectory data has to be collected from private biotechs.",
+          "anchorQuote": "science kind of has these two layers of of of abstraction",
+          "tSeconds": 323,
+          "link": "https://www.youtube.com/watch?v=MlasZDbo5YQ&t=323"
+        },
+        {
+          "headline": "Models jumped from chemistry trivia to expert-level workflows in a year",
+          "detail": "Around late last year, the hard questions for models were advanced-undergrad trivia, such as identifying a molecule from an esoteric string representation. The jump in coding ability mattered because much of biology reduces to building and running code. Joe, a transcriptomics scientist at Tacit, would have said a year ago that AI could never build his complex analysis pipelines. He now says AI beats 98% of people in the field at that analysis. The next push is realism: giving models a data room, inbox or Google Drive and having them decide what to look for, which experiments to request, and how to reduce uncertainty over longer horizons.",
+          "anchorQuote": "the kinds of questions that were difficult for the models to solve",
+          "tSeconds": 941,
+          "link": "https://www.youtube.com/watch?v=MlasZDbo5YQ&t=941"
+        },
+        {
+          "headline": "Plan backward from a 'zero person biotech' run entirely by compute",
+          "detail": "Having been repeatedly surprised by model progress, Nicole imagines the most radical endpoint and works backward. A Microsoft Research senior scientist once told her the SAT wouldn't be solved in his lifetime. The endpoint she has in mind: specify a disease, a therapeutic hypothesis and a budget, then roll out many parallel AI-run discovery programs. Working backward produces the capability roadmap. Models must understand the strengths and failure modes of assays, trade off between paths, use scientific software and GUIs, and orchestrate new wet-lab experiments. Each step then gets its own benchmark and training data to hill-climb.",
+          "anchorQuote": "you almost just want to take the most radical perspective you can",
+          "tSeconds": 1467,
+          "link": "https://www.youtube.com/watch?v=MlasZDbo5YQ&t=1467"
+        },
+        {
+          "headline": "Lab execution infrastructure is the coming bottleneck for agentic science",
+          "detail": "Biotechs do the planning, but most experiments are outsourced to contract research organizations (CROs), which are slow, unreliable and run over email, 'basically fax.' The result is reasoning that feels like 2032 paired with execution stuck in 2004. If AI drives 10x to 100x more experiments, as Tacit expects (more science in 10 years than the past 100), that latency and capacity become the bottleneck. She compares it to GitHub being strained by agentic code. Scientific infrastructure will need rebuilding, with tighter coupling between models and the experimental data stack, partly because models will also design new assays.",
+          "anchorQuote": "many of them are going to be outsourced to these external wet labs",
+          "tSeconds": 1733,
+          "link": "https://www.youtube.com/watch?v=MlasZDbo5YQ&t=1733"
+        },
+        {
+          "headline": "Cheaper drug programs mean more biotechs and viable rare-disease drugs",
+          "detail": "Zero-person biotech need not mean one entity owns all of drug discovery. If a program becomes mostly compute, its cost falls and its odds of success rise, which changes which programs are worth pursuing. Rare diseases are the main example: today they are neglected because the market at the end of the pipeline is too small. The host frames it as Jevons paradox, as with vibe-coded one-off apps. Cheap intelligence could make drugs for tiny genomic subgroups worthwhile, and possibly better, more selective drugs than one-size-fits-all blockbusters.",
+          "anchorQuote": "we'll have more biotech companies than ever because the cost of running a program",
+          "tSeconds": 2110,
+          "link": "https://www.youtube.com/watch?v=MlasZDbo5YQ&t=2110"
+        },
+        {
+          "headline": "Frontier labs can judge code data but almost nobody there has made a drug",
+          "detail": "Coding data could be built largely in-house because every lab researcher can write code and recognize a good coding environment. Almost nobody at OpenAI, Anthropic or DeepMind has ever made a drug, so they cannot judge the quality of scientific-process data themselves. That is why Tacit's team is about half language-model people (evals, post-training) and half people with hands-on drug development experience, as opposed to academic science. The ML half shapes the form of the data and the drug-development half supplies its content. The company name reflects the core thesis: the most valuable scientific knowledge is tacit, like a medicinal chemist who can squint at a molecule and know how to optimize it.",
+          "anchorQuote": "how many people at OpenAI or Anthropic or DeepMind do you think",
+          "tSeconds": 2585,
+          "link": "https://www.youtube.com/watch?v=MlasZDbo5YQ&t=2585"
+        }
+      ]
+    }
+  ]
+}
