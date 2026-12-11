@@ -4,7 +4,7 @@ Maps each AI Jumpstart outreach account to its tracker docs and its wiki home, a
 
 - **Tracker:** [California Jumpstart Outreach](https://claude.ai/artifact/FcEphALf6KFGgQqFXYzrPJ), a private claude.ai artifact (database slug `764b7dd1-4747-436e-8e52-80995e6aa209`). Collections `accounts` (research) and `tracking` (status, next step, contacts, account summary), one doc per slug; read and written with the claude-artifacts MCP database tools. It moved to this Claude account on 2026-12-08 with every record intact, and each doc's version restarted at 1 (earlier notes cite the old account's numbers).
 - **Last full sync:** 2026-12-02, both directions, all rows below.
-- **Last comms sweep:** 2026-12-11T21:45:00Z (Teams chats and Outlook mail read up to this time by `outreach-comms-sweep`; the 12-07 → 12-11 backlog was read by hand on 2026-12-11)
+- **Last comms sweep:** 2026-12-11T21:20:00Z (Teams chats and Outlook mail read up to this time by `outreach-comms-sweep`; the 12-07 → 12-11 backlog was read by hand on 2026-12-11)
 
 ## Accounts
 
