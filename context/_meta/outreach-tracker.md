@@ -48,6 +48,8 @@ In the tracker's priority order. "Folded" is the `tracking` version the wiki ref
 | granite-construction | Granite Construction | [logitech](../areas/softserve/logitech.md) | 2 | 2026-12-11 |
 | moss-associates | Moss & Associates | [oracle](../areas/softserve/oracle.md#open-loops) | 2 | 2026-12-11 |
 | tbc-corp | TBC Corp | [oracle](../areas/softserve/oracle.md#open-loops) | 2 | 2026-12-11 |
+| northrop-grumman | Northrop Grumman | [jumpstart-science](../areas/softserve/jumpstart-science.md#active-threads) | 1 | 2026-12-11 |
+| tetra-technologies | Tetra Technologies | [oracle](../areas/softserve/oracle.md#open-loops) | 1 | 2026-12-11 |
 
 ## Pending pushes
 
