@@ -30,11 +30,12 @@ When rules disagree:
    softserveinc.com), the deck kit's template measurements and the packaging skills'
    `brand-tokens.md`.
 
-**Existing work stays as it is** (Alex, 2026-12-11). This covers the Oracle mini-site, the
-Physical AI site, the OneDrive build kits (deck, one-pager, video, team-sync page, discovery),
-the Oracle packaging skills and everything already delivered. They keep their own look until
-Alex decides to align one, item by item. A new episode of an existing series (the
-`usecase-video` films) keeps its series template.
+**Existing work stays as it is until Alex aligns it, item by item** (Alex, 2026-12-11). This
+covers the Oracle mini-site, the OneDrive build kits (deck, one-pager, video, team-sync page,
+discovery), the Oracle packaging skills and everything already delivered. A new episode of an
+existing series (the `usecase-video` films) keeps its series template. Aligned so far: the
+Physical AI site's pages (2026-12-11). The files that site hands out (the one-pagers and slides
+it builds, its overview PDFs, the kit files) and its interactive demos keep their earlier look.
 
 ## Alex's decisions where our rules differed (2026-12-11)
 
@@ -126,11 +127,48 @@ Alex decides to align one, item by item. A new episode of an existing series (th
 - **Videos**: a new series follows the motion card above. The existing `usecase-video`
   series keeps its template.
 
+## Aligning existing work (learned on the Physical AI site, 2026-12-11)
+
+- **Say the size first, and keep to the thing itself.** Aligning a piece is a restyle of what
+  it shows: colour, type, letter case, shapes, logo, buttons. Its structure, copy and pictures
+  stay. Before building, tell Alex in one line how much will change. The scope is the piece
+  itself (a site's pages); what it hands out (generated files, PDFs, decks) and its demos stay
+  as they are unless he names them (Alex, 2026-12-11: "I did not expect that to be a complete
+  overhaul", then "just the website itself").
+- **Copy the token file unchanged and point the page's own variables at it.** Ascend's token
+  names can clash with a page's variables, so its file loads first and is never edited.
+- **Type is one table.** Every text class gets one role (the site has 24, in its
+  `tools/type_roles.json`). A script builds the type stylesheet from the table, a lint fails
+  on a type declaration anywhere else, and an audit measures every rendered text against its
+  role. Letter case belongs to the role: a script sets Title Case on headlines and on names
+  that stand alone, and the data keeps sentence case.
+- **Pilot, review, then the rest.** Restyle two pages, have them read by fresh reviewers, then
+  do the others, then measure every page, state and option.
+- **Legibility on a shared screen comes before the system's sizes.** Keep labels at 12 px or
+  more, light weights only at large sizes, and contrast at AA. List every departure, with its
+  reason, in a table in the work's own handbook (the site: `docs/START-HERE.md`, "Deviations
+  from Ascend OS") and change the table with the code.
+- **Pictures that identify an industry or a product stay real photographs.** Ascend's imagery
+  is for a band that shows no product.
+- **Traps met.**
+  - A cut corner (`clip-path`) hides an outside focus ring and any shadow: draw the ring
+    inside, and separate cards with the grey step instead of a shadow.
+  - A card file read from the artifact can arrive with its `<style>` block stripped: read the
+    token and component CSS for the values, not the card.
+  - Roboto Mono gives a decimal point a full cell: set it in its own narrower span.
+  - The system's header is taller, which costs first-screen height on a short laptop.
+  - A restyled header is wider. Set each width where the layout switches (menu to button,
+    wider margins) where the contents fit, and measure one pixel each side of it: on the site
+    the header ran out of the window between two of the six standard sizes.
+  - Ascend contradicts itself in two places. On icons on a dark ground one rule says never,
+    while its README allows a white icon through an invert filter: white on dark is fine. On
+    body leading follow the CSS (above).
+
 ## Where existing work differs from Ascend (left as is, Alex decides per item)
 
 | Item | Differs in |
 |---|---|
-| Oracle mini-site, Physical AI site (SS26 theme) | Sentence-case headlines, Replica Light figures, blue action buttons with white labels, no shadows, 12 px plate cut, orange once per page |
+| Oracle mini-site (SS26 theme); the files the Physical AI site hands out and its interactive demos | Sentence-case headlines, Replica Light figures, blue action buttons with white labels, no shadows, 12 px plate cut, orange once per page |
 | Deck kit, `deck-build`, packaging `brand-tokens.md` | Template hexes (`1485C3`, `F36949`, `26282B`), true greys, pills on chips and badges |
 | Seller one-pager (`one-pager-build/build.py`, packaging one-pager template) | Helvetica only, rounded corners, bold Helvetica figures, widely tracked eyebrows |
 | Customer one-pager (`build_customer.py`) | Its linter flags "we" as an error |
