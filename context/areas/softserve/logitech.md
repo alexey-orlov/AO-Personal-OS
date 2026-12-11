@@ -41,10 +41,11 @@ _tracker: [California Jumpstart Outreach](https://claude.ai/artifact/FcEphALf6KF
 
 **Mine**
 - Send Chris the two unit one-pagers with the drafted cover note — 12-10 or 12-11, before the delivery-team meeting.
-- Send Chris the Oracle one-pager for Logitech (the AIDP piece) — before the delivery-team meeting. Drafts for Logitech and Granite are built and in review in a separate session, in OneDrive `Projects/Oracle/Account one-pagers/out/` (chat, 2026-12-10).
+- Send Chris the Oracle one-pager for Logitech (final 12-10, OneDrive `Projects/Oracle/Customers/Logitech/`) as its own message, since the drafted cover note covers only the Jumpstart pages — with them, before the delivery-team meeting.
+- Before the Oracle pages go beyond Chris: the films' before/after figures are SoftServe estimates, to be read by practitioners (→ [oracle](oracle.md#open-loops)) — no date.
 - Schedule a 30-minute meeting with Chris, Oleg Khomyk and Yaryna Shtefanitsa on both plays — week of 12-14.
 - Make the use-case videos for both Jumpstart pages once Oleg and Yaryna clear the focus areas — after that meeting.
-- Package and send the Saudi Binladin Group / Primavera cases for Granite: the Oracle one-pager for Granite, with the bid-history case unnamed, is in review in the same folder — no date.
+- Send Chris the Granite Oracle one-pager (final 12-10, OneDrive `Projects/Oracle/Customers/Granite Construction/`) once he confirms Granite uses Oracle or Primavera — no date.
 - Decide with Chris when to pitch the hardware/firmware offer — after the conversation with Oleg.
 - Possibly debrief Bohdan, who appears to have missed the call (inferred).
 
@@ -56,5 +57,6 @@ _tracker: [California Jumpstart Outreach](https://claude.ai/artifact/FcEphALf6KF
 
 ## Activity
 
+- 2026-12-10 — Oracle one-pagers final (chat) — Logitech's (three cases) and Granite Construction's (four cases), each case with a short generic film, filed in OneDrive; the tracker at v4.
 - 2026-12-10 — Account research and one-pagers (chat) — the tracker row researched (units, about 410 engineers, Oracle EBS R12, Edge AI yes), the Jumpstart one-pager built as two unit pages and filed in OneDrive, the cover note to Chris drafted; the delivery leads named by Chris; ledger at tracking v3.
 - 2026-12-10 — [Catch-up with Chris Chandler](calls/2026-12-10_123249_default_2026121012052951A223D0.md) — page created: two plays agreed (hardware/firmware Jumpstart, Oracle AIDP), the POC's state, Granite Construction as a second Oracle target, the delivery-team meeting set for the week of 12-14.
