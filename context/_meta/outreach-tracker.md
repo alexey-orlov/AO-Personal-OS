@@ -45,7 +45,7 @@ In the tracker's priority order. "Folded" is the `tracking` version the wiki ref
 | honeywell | Honeywell | [jumpstart-science](../areas/softserve/jumpstart-science.md#active-threads) | 4 | 2026-12-11 |
 | gallagher-kaiser | Gallagher-Kaiser | [jumpstart-science](../areas/softserve/jumpstart-science.md#active-threads) | 3 | 2026-12-10 |
 | magic-leap | Magic Leap | [jumpstart-science](../areas/softserve/jumpstart-science.md#active-threads) | 2 | 2026-12-10 |
-| granite-construction | Granite Construction | [logitech](../areas/softserve/logitech.md) | 2 | 2026-12-11 |
+| granite-construction | Granite Construction | [logitech](../areas/softserve/logitech.md) | 3 | 2026-12-11 |
 | moss-associates | Moss & Associates | [oracle](../areas/softserve/oracle.md#open-loops) | 2 | 2026-12-11 |
 | tbc-corp | TBC Corp | [oracle](../areas/softserve/oracle.md#open-loops) | 2 | 2026-12-11 |
 | northrop-grumman | Northrop Grumman | [jumpstart-science](../areas/softserve/jumpstart-science.md#active-threads) | 1 | 2026-12-11 |
