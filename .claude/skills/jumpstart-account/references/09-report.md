@@ -22,6 +22,7 @@
 
 **Keep the homes in sync**
 - Fold the account into the wiki with `context-update`, and update the registry's Folded version.
+- Once the run saved a file in the account's OneDrive folder, `set` `folders/<slug>` `{url, path, updated_at}` (the tracker contract) so the page's Folder column links it.
 - When Alex corrects something that generalizes, write the rule to its home and say where in one line:
   - `research-standards.md`;
   - a card here;
