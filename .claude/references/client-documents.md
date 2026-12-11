@@ -6,7 +6,11 @@ living-documents rule for updating anything already delivered. Pointed from root
 
 ## Offers / proposals (2026-07-07)
 
-- Write in third person ("the instructor" — never I/we/my).
+- Write in third person ("the instructor" — never I/we/my). This holds for Alex's own offers
+  and proposals, and for SoftServe material read by SoftServe people (seller mini-sites such as
+  the Physical AI site, internal one-pagers, account pages). SoftServe copy a customer reads
+  says "we" (SoftServe) and "you" (the customer), Ascend OS's voice (Alex, 2026-12-11;
+  `softserve-ascend-os.md`).
 - Keep Alex's internal strategic framings out of the document (e.g. "part-advisory" is
   an internal read, not client language).
 - Don't echo the client's brief back verbatim — restate it in own words and add Alex's
@@ -234,11 +238,12 @@ counts and the scaffolding, not the essence" and used internal vocabulary
   Oracle's platforms to agents in production."*: "too long of a heading"). Uppercase display
   type multiplies length, so budget from the rendered size before writing: an H1 is two to
   four words (≤ ~24 characters a line, two lines at most), an H2 five words or fewer (≤ ~30
-  characters), and the argument moves into the lead. **Since SoftServe's 2026 rebrand the
-  display type is sentence case, not uppercase** (Azurio serif at weight 400), so the
-  multiplier is gone but the budget is not: measured on the mini-site's own hero, an H1
-  holds ~15 characters a line at 96px in a 700px column, a product name ~22 at 64px and an
-  H2 ~30. Re-measure against the rendered size rather than reusing the uppercase numbers.
+  characters), and the argument moves into the lead. **New SoftServe work sets Azurio
+  display headlines in Title Case and short Replica headlines in ALL CAPS** (Ascend OS, Alex
+  2026-12-11; the two mini-sites were built in sentence case and keep it). Budget from the
+  rendered size: measured on the Oracle mini-site's hero, an Azurio H1 holds ~15 characters
+  a line at 96px in a 700px column, a product name ~22 at 64px and an H2 ~30; an ALL CAPS
+  Replica headline holds fewer, so measure it rather than reuse these numbers.
   Record: `~/Documents/GitHub/Oracle-Solutions-Site/docs/SS26-THEME.md` §6. Check the phone break too: no line
   left holding a lone short word.
 - **Every lead is the promise, not the procedure, and no line answers a reviewer** (2026-09-24,

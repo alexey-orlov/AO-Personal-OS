@@ -30,25 +30,23 @@ folder are content decks, not templates.
 
 ## Brand tokens
 
-> **Deck values vs web values (2026-09-18).** The hexes below were measured out of
-> SoftServe's own EMEA template, and softserveinc.com's live token set is **one channel
-> step away** on three of them: action blue `1485C3` here vs `1485C4` on the web, accent
-> orange `F36949` vs `F46A4A`, ink `26282B` vs `26292B`. Keep the template's values for
-> deck work — fidelity to SoftServe's own master beats fidelity to the website — and use
-> the web set for anything rendered in a browser. The full measured web token set is in
-> `~/Documents/GitHub/Oracle-Solutions-Site/docs/SS26-THEME.md` §3. The template's neutral greys
-> (`808080`, `DCDCDC`, `595959`) are true greys, while the web ramp is blue-tinted
-> (`f7f9fa → edf0f2 → e1e7eb → d1dae2 → bdcbd7 → 97a2ac → 717a81 → 4c5156 → 26292b`) —
-> **unresolved**, and worth one look at the current template before the next deck.
+> **Brand source (2026-12-11).** SoftServe's brand values come from the Ascend OS design
+> system (`softserve-ascend-os.md`): blue `1485C4`, orange `F46A4A`, ink `26292B` and a
+> blue-tinted neutral ramp (`f7f9fa → edf0f2 → e1e7eb → d1dae2 → bdcbd7 → 97a2ac → 717a81 →
+> 4c5156 → 26292b`). This template, measured 2026-09-18, is one channel step off on three of
+> them (`1485C3`, `F36949`, `26282B`) and uses true greys (`808080`, `DCDCDC`, `595959`).
+> An element that takes its colour from the master's theme keeps it; every colour a builder
+> hard-codes on a new deck uses the Ascend value. Decks already built keep theirs.
 
-- Colors: accent orange `F36949` · label grey `808080` · hairline rules `DCDCDC` ·
-  footnote text `595959` · body black `000000`.
+- Template colours as measured (existing decks; new hard-coded colours use Ascend): accent
+  orange `F36949` · label grey `808080` · hairline rules `DCDCDC` · footnote text `595959` ·
+  body black `000000`.
 - Fonts: titles `+mj-lt` (= Azurio; keep the theme reference, don't hardcode) — **but the
   layout default fights you**: `slideLayout20`'s title placeholder is `cap="all"` with
-  `+mn-lt`, so a title added the normal way comes out UPPERCASE in Replica, which is the
-  *pre-rebrand* display convention. The base's own slide overrides it (`cap="none"`,
-  `+mj-lt`) and that override is the only thing making it sentence-case Azurio — carry it
-  explicitly on every title run you add. · body
+  `+mn-lt`, so a title added the normal way comes out UPPERCASE in Replica. The base's own
+  slide overrides it (`cap="none"`, `+mj-lt`): carry that override on every title run you
+  add, and type the title in Title Case, Ascend OS's rule for Azurio display (Alex,
+  2026-12-11). · body
   `ReplicaLLTT-Regular` (panose `020B0504010101010104`, pitchFamily 34, charset 77) ·
   table labels / small keys `Roboto Mono` (pitchFamily 49, cs `Calibri`).
 - Sizes that worked: title 2800 · table values 1600 · table labels 1150 · footnote 1000.
@@ -87,9 +85,8 @@ partnership section (slides 30–34):
   three `<a:t>` runs.
 - **Content slides** = layout `Title-1Column` (slideLayout17): placeholders `body idx=34`
   (top-right running label), `sldNum idx=4`, `title` — the template's own title run is
-  `Replica LL TT` bold sz 4800 `26292B`, UPPERCASE (a **legacy setting**: since the 2026
-  rebrand display type is sentence-case Azurio at weight 400, so new slides set
-  `cap="none"` + `+mj-lt`), at (538101, 1622980); keep it to ONE line (≤ ~40 chars at
+  `Replica LL TT` bold sz 4800 `26292B`, UPPERCASE (Ascend OS's short-headline style; a
+  longer title goes to Azurio in Title Case with `cap="none"` + `+mj-lt`), at (538101, 1622980); keep it to ONE line (≤ ~40 chars at
   16.4M width) or it eats the intro line. Content area y 3.45M → 9.5M, x 538101 → 17772000.
 - **Palette in use:** blue accent `459FDD` (labels, stat numbers) / `1485C3` (diagram
   fills), ink `26292B`, body `262626`, muted `4C5156`, panel `F7F9FA`, hairline `E1E7EB`,
