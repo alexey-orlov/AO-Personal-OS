@@ -290,7 +290,7 @@ if [ "${CONTEXT_UPDATE:-1}" = "1" ] && [ -f "$SKILLS_DIR/context-update/SKILL.md
     # "outreach-tracker-push" drains the queue every 15 min (a headless run
     # cannot write the artifact). A queue still non-empty an hour after it was
     # first seen means the drain is stuck → one Telegram alert per 6 h.
-    pending="$(awk '/^## Pending pushes/{f=1;next} /^## /{f=0} f && /^- /' "$REPO_ROOT/context/_meta/outreach-tracker.md" 2>/dev/null | sed -E 's/^- ([a-z0-9-]+).*/\1/' | sort -u | tr '\n' ' ')"
+    pending="$(awk '/^## Pending pushes/{f=1;next} /^## /{f=0} f && /^- /' "$REPO_ROOT/context/_meta/outreach-tracker.md" 2>/dev/null | sed -E -e 's/^- new-account: *([a-z0-9-]+) *[|].*/new:\1/' -e 's/^- new-account:.*/new:(unparsed)/' -e 's/^- ([a-z0-9-]+).*/\1/' | sort -u | tr '\n' ' ')"
     since_f="$STATE/tracker_pending_since"; alerted_f="$STATE/tracker_pending_alerted"
     if [ -n "$pending" ]; then
       [ -f "$since_f" ] || date +%s >"$since_f"
