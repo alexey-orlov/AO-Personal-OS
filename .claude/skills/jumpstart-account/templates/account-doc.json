@@ -1,5 +1,5 @@
 {
-  "_how_to_use": "Fill every field, drop all keys starting with '_', then write with db_write. The offer the account does not get keeps its fields: empty arrays, empty sum_* strings and size_<side> {applies:false, note}. Shapes match the reviewed rows (nextera-energy, blackberry, generac).",
+  "_how_to_use": "Fill every field, drop all keys starting with '_', then write with db_write. The offer the account does not get keeps its fields: empty arrays, empty sum_* strings and size_<side> {applies:false, note}. Shapes match the reviewed rows (nextera-energy, blackberry, generac). An account for the Oracle offers (card 00-oracle) has offer oracle and fills ora_units, ora_roles, ora_people, ora_signals and sum_units_ora, sum_roles_ora, sum_people_ora, sum_signals_ora in the hw shapes; its hw_* and bio_* stay empty and both size_* are {applies:false, note}.",
   "account": "<Display name, as Alex calls the account>",
   "priority": 0,
   "tier": "P1 | P2 | P3",
@@ -7,7 +7,7 @@
   "ss_team": "<Owner> (owner) · DO <Delivery owner>",
   "list_row": "<row number on the outreach list, or '—'>",
   "list_service": "<Relevant service, verbatim from the list>",
-  "offer": "hw | bio | both",
+  "offer": "hw | bio | both | oracle",
   "flag": "<why the account breaks a selection rule, or a pending merger a seller must know; '' when none>",
   "internal": "<SoftServe's own context from decks, CRM or account history, each with file/slide or who said it>",
   "research_status": "queued | partial | done",

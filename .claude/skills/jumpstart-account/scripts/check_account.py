@@ -32,6 +32,7 @@ DATE_IN_TEXT = re.compile(r"\((?:[A-Z][a-z]{2,8}\.?\s*(?:[–-]\s*[A-Z][a-z]{2,8
 NAME = re.compile(r"^[A-Z][\w'’.-]+(?:\s+(?:(?:de|da|del|der|di|du|la|le|van|von|bin|al)\s+)?[A-Z][\w'’.-]+)+")  # particles: "Matias de Goycoechea"
 MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
 TODAY = [dt.date.today()]
+HELD = set()  # parts Alex holds (--held), e.g. the Teams note while only the research is wanted
 
 out = {"FAIL": [], "WARN": [], "OK": []}
 
@@ -84,7 +85,7 @@ def underscore_keys(obj, path=""):
 
 def sides(doc):
     o = doc.get("offer")
-    return ["hw", "bio"] if o == "both" else [o] if o in ("hw", "bio") else []
+    return ["hw", "bio"] if o == "both" else [o] if o in ("hw", "bio") else ["ora"] if o == "oracle" else []
 
 
 def check_doc(doc, today):
@@ -94,15 +95,15 @@ def check_doc(doc, today):
     for key_path in underscore_keys(doc):
         say("FAIL", key_path, "template key starting with '_' left in the doc")
     for f in ["account", "what_they_do", "sum_what", "hq_text", "tier", "ss_team", "angle", "sum_angle",
-              "gaps", "people_source", "wiki_path", "teams_note"]:
+              "gaps", "people_source", "wiki_path"] + ([] if "note" in HELD else ["teams_note"]):
         if not doc.get(f):
             say("FAIL", f, "missing or empty")
     if not isinstance(doc.get("priority"), int):
         say("FAIL", "priority", "must be an integer")
     if not (doc.get("headcount") or {}).get("value"):
         say("FAIL", "headcount", "no value")
-    if doc.get("offer") not in ("hw", "bio", "both"):
-        say("FAIL", "offer", "must be hw, bio or both")
+    if doc.get("offer") not in ("hw", "bio", "both", "oracle"):
+        say("FAIL", "offer", "must be hw, bio, both or oracle")
     for f in ["research_status", "sizing_status"]:
         if doc.get(f) != "done":
             say("WARN", f, f"is '{doc.get(f)}', not 'done'")
@@ -123,7 +124,8 @@ def check_doc(doc, today):
                 say("WARN", f, f"{len(v)} characters; keep the summary to one or two dated facts")
         check_signals(doc.get(f"{side}_signals") or [], side, today)
         check_people(doc.get(f"{side}_people") or [], side)
-        check_size(doc.get(f"size_{side}"), side)
+        if side != "ora":  # the Oracle offers train no team: no size (card 00-oracle)
+            check_size(doc.get(f"size_{side}"), side)
 
     for side in ("hw", "bio"):
         if side not in sides(doc):
@@ -160,9 +162,12 @@ def check_doc(doc, today):
             say("WARN", "edge_ai", "Yes rests only on evidence older than 18 months")
         if not str(ea.get("caveats", "")).startswith("Second pass"):
             say("WARN", "edge_ai.caveats", "no record of the Yes's second pass ('Second pass DD Mon YYYY: …')")
-    if not any(m in str(doc.get("angle", "")) for m in MODULES):
+    if doc.get("offer") != "oracle" and not any(m in str(doc.get("angle", "")) for m in MODULES):
         say("WARN", "angle", "names no module from the decks' MODULES list")
-    check_note(doc.get("teams_note") or {})
+    if "note" in HELD:
+        say("OK", "teams_note", "held: Alex asked for the research only; the note comes with the materials")
+    else:
+        check_note(doc.get("teams_note") or {})
 
 
 def check_signals(sig, side, today):
@@ -363,7 +368,9 @@ def main():
     ap.add_argument("--account-page", "--two-pager", dest="account_page")
     ap.add_argument("--tracking")
     ap.add_argument("--today", default=dt.date.today().isoformat())
+    ap.add_argument("--held", default="", help="comma-separated parts Alex holds for now: note")
     a = ap.parse_args()
+    HELD.update(x.strip() for x in a.held.split(",") if x.strip())
     today = dt.date.fromisoformat(a.today)
     TODAY[0] = today
     doc = load(a.doc)
