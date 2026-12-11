@@ -6,7 +6,7 @@
 - Keep the shapes exactly: the page renders them field by field.
 
 **Header fields**
-- `priority`: an integer. Alex's P1 accounts come first, in his order, then the list's order. When inserting, shift the following rows by one in one pinned `db_write`.
+- `priority`: an integer: Alex's P1 accounts first, in his order, then the list's. When inserting, shift the following rows by one in one pinned `db_write`.
 - `research_status` and `sizing_status`: `done` only after stage 4.
 
 **Write `accounts/<slug>`**
@@ -16,11 +16,11 @@
 - Several docs: one `db_write` call, an op per doc (at most 50), each pinned.
 - On a version mismatch: re-read and redo, never overwrite.
 
-**Write `tracking/<slug>` and `my_steps/<slug>`**, per `.claude/references/jumpstart-outreach-tracker.md`
+**Write `tracking/<slug>`**, per `.claude/references/jumpstart-outreach-tracker.md`
 - New account:
   - `set` from `templates/tracking-doc.json`: status `not-started`, `notes` empty, `contacts` with the note's recipient first;
   - `account_summary` from `internal`: SoftServe's own context in one or two lines, or empty;
-  - `my_steps/<slug>`: `set` `{text, due, updated_at}`, Alex's first action, verb first, due the next working day.
+  - `my_steps/<slug>`: `set` Alex's first action, verb first, due the next working day.
 - Existing doc: op `update` with `ifVersion` only; never `set`.
 - Never add a field the page's `save()` doesn't know.
 
