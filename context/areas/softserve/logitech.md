@@ -57,6 +57,7 @@ _tracker: [California Jumpstart Outreach](https://claude.ai/artifact/FcEphALf6KF
 
 ## Activity
 
+- 2026-12-11 — Oracle one-pagers, second review (chat) — headline now "Keep more margin with the Oracle data you already own.", each case one sentence (Logitech: margin, part shortage, deductions "disputed"), posters on distinct fills; the Logitech and Granite pages re-filed at the same paths.
 - 2026-12-11 — Oracle one-pagers redesigned (chat) — Alex's review applied: the Logitech and Granite pages share the general page's headline, diagram, results and closing band and differ only in their cases, teams and chips; Granite down to three cases; the tracker notes still hold (v4, unchanged).
 - 2026-12-10 — Oracle one-pagers final (chat) — Logitech's (three cases) and Granite Construction's (four cases), each case with a short generic film, filed in OneDrive; the tracker at v4.
 - 2026-12-10 — Account research and one-pagers (chat) — the tracker row researched (units, about 410 engineers, Oracle EBS R12, Edge AI yes), the Jumpstart one-pager built as two unit pages and filed in OneDrive, the cover note to Chris drafted; the delivery leads named by Chris; ledger at tracking v3.
