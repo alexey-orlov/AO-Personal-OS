@@ -45,6 +45,7 @@ _updated: 2026-12-11_
 
 ## Activity
 
+- 2026-12-11 — [Interview: Vadym](calls/other/2026-12-11_102130_interview_202612110913072BCA1628.md) — second recorded candidate interview; strong turnaround execution and strategy-led prioritisation, weak domain fit, profitability outcome missing, low tolerance for revisited decisions.
 - 2026-12-08 — FY2027 department budget carries the role from January 2027 (bonus after a four-month probation). (chat)
 - 2026-12-01 — [Interview: Dmytro](calls/other/2026-12-01_111039_interview_202612010715210BDFC824.md) — first recorded candidate interview; strong business sense and a DevSecOps line built in-house, a repeated growth grievance and an evasive people-management answer; page created.
 - 2026-11-22 — [Test assignment v3](docs/hop-test-assignment/evaluation-key.md) — cut to the PM test's wording (939 → 547 words), same link; v2 and the evaluation key earlier the same day.
