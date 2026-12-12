@@ -128,12 +128,16 @@ Gracious and brief. If the other side moved it: "No worries at all" + confirm th
 
 **Goal:** lock a time with minimum back-and-forth.
 
-**Structure:** state availability or drop the Calendly link clearly. The user's default move is to share his standing Calendly link and invite the person to grab a slot ("Here is my Calendly: [link] - feel free to book a suitable time"). Mention a constraint only if it actually helps (timezone, a hard window). No apologies, no over-explanation.
+**Who gets what:**
+- *Colleagues and anyone whose calendar Alex can see* (SoftServe people above all): two concrete slots on different days, checked against both calendars, in their time zone, with the length and a soft out. The slots, the length and who is invited come from the `meeting-scheduling` skill. The draft Alex took after correcting a "let me know a time" version (2026-12-11, a retry after two missed calls): "Could we grab 15 min next week? Tuesday 10:30am PT or Wednesday 10am PT work on my side - or let me know what suits you better."
+- *People outside the company* (recruiters, cold contacts, external partners): share the standing Calendly link and invite them to grab a slot ("Here is my Calendly: [link] - feel free to book a suitable time"), with the soft out "(or let me know if nothing works)".
 
-**Example:**
+Mention a constraint only if it actually helps (a hard window). No apologies, no over-explanation.
+
+**Example (external):**
 > Hi Dana,
 >
-> Happy to connect. Here's my Calendly so you can grab whatever works: https://calendly.com/a-orlov/online-meeting. I'm in Kyiv time, so earlier in your day is easiest on my end.
+> Happy to connect. Here's my Calendly so you can grab whatever works: https://calendly.com/a-orlov/online-meeting (or let me know if nothing works).
 
 **Real-time micro-logistics (live thread, RU/UA).** When a time is being sorted in the moment with someone he's actively talking to, he drops to a single line, no signature, matching the speed of the exchange: `Давай в 17:00 за тим же посиланням зайду?` / `у тебя будет еще время сегодня позднее? Через 15 минут и позже?` Don't wrap these in a full email shell.
 
