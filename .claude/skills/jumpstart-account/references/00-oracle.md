@@ -2,7 +2,7 @@
 
 Run D. An account team raises an account for the Oracle offers: a proof of concept, then a pack, on the customer's own Oracle data. The offer is `oracle`, its research side `ora`.
 
-**Stages:** 1–5, then 9. Materials only when Alex asks: the Oracle one-pager from the kit in OneDrive `Projects/Oracle/Account one-pagers/` (`TAILORING.md`), then the note to the account team. No Jumpstart one-pagers, no deck. No Oracle page while the account's only Oracle is HR (Alex, 2026-12-11). New pages wait while Alex reviews the kit's layout, then follow the signed-off version (Alex, 2026-12-11).
+**Stages:** 1–5, then 9. Materials only when Alex asks: the Oracle one-pager from the kit in OneDrive `Projects/Oracle/Account one-pagers/` (`TAILORING.md`), then the note to the account team. No Jumpstart one-pagers, no deck. No Oracle page while the account's only Oracle is HR; new pages wait while Alex reviews the kit's layout, then follow the signed-off version (Alex, 2026-12-11).
 
 **Intake (card 01)**
 - Tier P1, `list_row` "—" unless the list has it, a `flag` naming who raised it on which call.
@@ -12,7 +12,7 @@ Run D. An account team raises an account for the Oracle offers: a proof of conce
 
 **Sales Navigator (card 03):** names, no team count: the Oracle owner (ERP or enterprise applications), finance (FP&A, finance transformation), and whoever owns the numbers of the case that fits.
 
-**Verify (card 04):** the offer choice's second pass tests whether a Jumpstart applies, and whose it is.
+**Verify (card 04):** the offer choice's second pass tests whether a Jumpstart applies and whose.
 
 **Row (card 05)**
 - `ora_units`, `ora_roles`, `ora_people`, `ora_signals` and `sum_*_ora` in the hw shapes; `hw_*` and `bio_*` empty; `size_hw` and `size_bio` `{applies:false, note}`; `sizing_status` "done".
