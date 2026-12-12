@@ -49,6 +49,16 @@ A fresh-context reviewer ran the skill on the three runs above plus a new Chicag
 - Calendly read as fitting a colleague whose calendar couldn't be read. Now only for recruiters and cold contacts.
 - The claim that calendar-sync copies every calendar into every other was wrong: only SoftServe Outlook holds all busy time.
 
+## 2026-12-11 · Physical AI site walkthrough for the R&D weekly group
+
+**Ask:** a 20-min follow-up to the weekly R&D meeting ("Weekly sync-up - R&D Product", 11 people) to show the Physical AI site, "the same participants", Tuesday or ideally Wednesday; critical: Alex, Bohdan, Inna, Dmytro Dudchenko, Leonid; Olha and "Natalia, the marketing person" (Nadiia Vykhrystiuk, inferred) preferred; everyone else nice to have.
+
+1. My first slots ran from 05:30 PT to 19:00 Kyiv. Alex: "it should start ideally not later than 18.30 kyiv time", then "not earlier than 6 AM PT". **Rules:** Alex's day starts at 06:00 PT; a meeting with Europe starts by 18:30 Kyiv.
+2. I offered slots where Bohdan, a critical attendee, had a tentative hold. Alex: "Bohdan shouldn't be tentative". **Rule:** a critical attendee must be fully free; tentative counts as busy for them.
+3. I proposed marking the nice-to-have people optional. Alex chose "Everyone required". **Rule:** who is critical decides the slot, not the invite.
+4. With those limits, the only fit was Tue 06:00–06:15 PT (Bohdan free 06:00–06:30, Alex's own bi-weekly from 06:15); Alex took 15 min over moving his bi-weekly or asking for time inside Thursday's weekly.
+5. My title "Physical AI site: walkthrough and how we use it" became "Physical AI offerings internal site", and Alex added the site's link to the description. **Rules:** the title names the subject in Alex's name for it, not the activity; an invite about a site, deck or document carries its link.
+
 ## Sessions with calendar work and no correction
 
 - 2026-11-19: the Oracle AI Experience Live conference (18 Feb 2027) added to Alex's Google calendar, then read back.

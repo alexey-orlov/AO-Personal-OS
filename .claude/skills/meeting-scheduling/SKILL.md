@@ -20,8 +20,11 @@ A run ends with the right people in the right slot, an invite each of them under
 
 ## Step 2. Find slots
 
+- **Who is critical decides the slot, never the invite.** A slot offered must have every critical attendee fully free: a tentative hold counts as busy for them. Nice-to-have attendees may be tentative or busy, said next to the slot. Everyone invited goes on as required unless Alex says optional.
 - **Check every attendee's free/busy** before proposing anything, not only Alex's. When someone's calendar can't be read, say whose next to the slots, pick times that fall in working hours in every time zone they might be in (for the US, 10:00–13:00 PT is 13:00–16:00 ET), and give the message a soft out. [SoftServe] one more place to look first is in the reference.
 - **Alex's windows.** He is in San Francisco (Pacific time).
+  - His day starts at 06:00 PT: never propose an earlier start.
+  - A meeting with anyone in Europe starts no later than 18:30 Kyiv (08:30 PT most of the year; convert on the day, since the US and Europe change clocks on different dates).
   - The early Pacific morning is his only overlap with Europe: keep it for meetings with people in Europe.
   - A meeting with people in the US only starts at 10:00 PT or later.
   - A meeting with people in both Europe and the US goes in the early PT morning, or as close to it as the calendars allow.
@@ -49,7 +52,8 @@ A run ends with the right people in the right slot, an invite each of them under
   - When someone else proposed the meeting, it says so: "Setting this up as Kenneth suggested: a quick sync on ..."
   - It never states what will happen to anyone named (an intro, a handover, a new role) unless that person agreed to it. A plan heard from someone else stays out.
   - The topic and why these people, in plain words; no pitch.
-- **Title:** the topic, short ("Honeywell: Agentic Engineering & Oracle AI offers").
+- **Title:** the subject itself, short, in the name Alex uses for it ("Honeywell: Agentic Engineering & Oracle AI offers", "Physical AI offerings internal site"), not what happens in the meeting ("walkthrough", "how we use it"). The context line uses the same name.
+- **A meeting about a site, deck or document carries its link** in the invite, on its own line under the context line.
 - Online meeting on when anyone joins remotely; shown as busy.
 - After the write, read the event back: time, attendees, link.
 
@@ -69,7 +73,9 @@ One short block: what was booked or moved, the time in every attendee's zone, wh
 
 - Did I read the whole thread and include everyone it names for the meeting?
 - Did I check every attendee's free/busy, and say whose I couldn't read?
-- Does the slot keep the early PT morning for Europe, start a US-only meeting at 10:00 PT or later, and avoid blocks marked unavailable?
+- Does the slot start at 06:00 PT or later, by 18:30 Kyiv when anyone is in Europe, keep the early PT morning for Europe, start a US-only meeting at 10:00 PT or later, and avoid blocks marked unavailable?
+- Is every critical attendee fully free (not tentative), and is everyone invited as required unless Alex said optional?
+- Does the title name the subject (not the activity), and does an invite about a site, deck or document carry its link?
 - Is the length right (15 min for a catch-up or a retry, 30 otherwise)?
 - Is it a move of the existing event, where one exists?
 - Did Alex say yes to this exact write, and is it the only write in this step?
