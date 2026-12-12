@@ -1,0 +1,222 @@
+{
+  "schema": 1,
+  "generatedAt": "2026-12-12T13:02:42.370Z",
+  "runStamp": "20261212T1302",
+  "episodes": [
+    {
+      "videoId": "RN0RgOeBXNE",
+      "videoTitle": "The Two Things That Changed in AI This Year",
+      "videoUrl": "https://www.youtube.com/watch?v=RN0RgOeBXNE",
+      "channelName": "a16z",
+      "publishedDate": "2026-12-11",
+      "guests": [
+        "Benedict Evans",
+        "Steven Sinofsky"
+      ],
+      "summary": "Benedict Evans and Steven Sinofsky argue that the AI conversation is distorted by a narrow focus on a few model labs, chips, and token spend. History suggests value usually accrues to the many companies building applications on top, not to infrastructure. Adoption looks broad but shallow because most people aren't builders: workflows, interfaces, domain context, and imaginative new products all have to be invented. As with PCs, the web, and Spotify, the real payoff comes from asking new questions rather than automating old tasks.",
+      "insights": [
+        {
+          "headline": "Building AI infrastructure may resemble telecom: world-changing but commodity",
+          "detail": "Evans, a former telecoms analyst, notes that mobile networks earn about $1 trillion a year and spend about $200B a year on capex. Traffic grew roughly 1,500x in 10-15 years, yet the operators make little money because they sell commodity infrastructure. When Valley people talk about 'dollars per token per watt,' he hears oil, electricity, and telco language, which is not a path to value capture. The same thing happened with ISPs and PCs: the valuable work got built further up the stack by other people. That suggests foundation models may end up as infrastructure for '2,000 other companies,' with the economics flowing there.",
+          "anchorQuote": "I started my career as a telecoms analyst.",
+          "tSeconds": 300,
+          "link": "https://www.youtube.com/watch?v=RN0RgOeBXNE&t=300"
+        },
+        {
+          "headline": "AI usage is extremely broad but very shallow outside tech",
+          "detail": "Ramp data shows the top 1% of its tech-heavy sample spending about $10,000 a month per employee on AI, while the median spends about $15. In general-population surveys, 50-60% of people say they use AI, but only 5-15% use it daily. For most people it's a curiosity they might open next week. Evans argues better models and time alone won't close this gap; someone has to build hundreds or thousands of products around the models to make them useful.",
+          "anchorQuote": "why is it that use is so broad and so shallow?",
+          "tSeconds": 421,
+          "link": "https://www.youtube.com/watch?v=RN0RgOeBXNE&t=421"
+        },
+        {
+          "headline": "Slow early agent adoption echoes 1990s e-commerce skepticism",
+          "detail": "After Cyber Monday data, commentators said agentic shopping 'isn't taking off,' even though agents didn't exist a year earlier. Sinofsky found a 1998 Wall Street Journal article dismissing web shopping because online orders had 'only doubled,' from 3 million to 7 million. Early Amazon customers even faxed in their credit card numbers. Doubling from near zero looks like nothing for a few years, then suddenly it's everywhere. AI also has a 'head fake': ChatGPT reached a billion people instantly because it was just a website. The connective infrastructure, such as protocols and integrations, still takes years to build.",
+          "anchorQuote": "everybody looked at Cyber Monday and suddenly there was there",
+          "tSeconds": 513,
+          "link": "https://www.youtube.com/watch?v=RN0RgOeBXNE&t=513"
+        },
+        {
+          "headline": "Most workers aren't builders, so handing them AI changes little",
+          "detail": "Everyone in the Valley makes new things for a living, but a great lawyer or salesperson doesn't spend the day reinventing their firm. A middle manager in accounts payable at JPMorgan isn't allowed to rework a 1,000-person team's process on a weekend idea. Dropping a 'multi-colored star' icon on every desktop is like giving every Walmart employee Netscape in 1997; it didn't make Walmart an internet retailer. PowerPoint took about 15 years to become how staff meetings run. CRM required years of enterprise change management because salespeople had never used software. Founders must therefore deliver the workflow and the change, not just the tool.",
+          "anchorQuote": "everybody in the valley kind of by definition is a builder",
+          "tSeconds": 803,
+          "link": "https://www.youtube.com/watch?v=RN0RgOeBXNE&t=803"
+        },
+        {
+          "headline": "AI is creating a 'denial of service' on human verification",
+          "detail": "AI makes producing work almost free, but someone still has to read, check, and take responsibility for it. Sinofsky cites an eighth-grade teacher grading 40 four-page AI-padded papers instead of one-pagers. He also mentions a 250-page M&A agreement for a tiny company, and expects judges to start enforcing page limits. Toby of Shopify calls this a 'slop grenade.' Putting AI on both sides of every transaction fails because there's no accountability; 'you're not going to send AI to jail.' That keeps people, such as radiologists now facing more scans, firmly in the loop.",
+          "anchorQuote": "the AI is almost a denial of service broadly across industries",
+          "tSeconds": 1539,
+          "link": "https://www.youtube.com/watch?v=RN0RgOeBXNE&t=1539"
+        },
+        {
+          "headline": "Chat is the most natural yet least effective AI interface",
+          "detail": "Managers spend whole careers learning two hard skills: delegating and asking good questions. Chat and agent interfaces demand exactly those two skills from every user, with no context. A GUI encodes institutional knowledge about what you should be doing, and the spreadsheet won because it matched how finance people think. The missing layer is domain-specific applications that bring in business context and real constraints. A P&G marketer can't run 10 campaigns to see which works, so a blank prompt that says 'solve my marketing plan' isn't enough.",
+          "anchorQuote": "the user interface of chat, if you had to dream up an interface",
+          "tSeconds": 2563,
+          "link": "https://www.youtube.com/watch?v=RN0RgOeBXNE&t=2563"
+        },
+        {
+          "headline": "The big wins come from changing the question, not automating old tasks",
+          "detail": "Evans contrasts automation, such as filling in Salesforce or building a new dashboard, with 'changing the layer of abstraction.' The second means asking which customers will churn, or having the system tell you who to call. That is what SQL and PCs did for management. His closing example is recorded music, whose revenue fell by about half after 2000 and recovered to about three quarters. The decline came from people asking 'what if I don't pay $15 a track.' The recovery came from Spotify asking 'what if $15 a month gets you all music,' which first seemed weird and even evil. Someone had to invent that; it didn't emerge on its own.",
+          "anchorQuote": "what I call changing the layer of abstraction or changing the question",
+          "tSeconds": 2008,
+          "link": "https://www.youtube.com/watch?v=RN0RgOeBXNE&t=2008"
+        }
+      ]
+    },
+    {
+      "videoId": "mwM_jdO-3jc",
+      "videoTitle": "GPT 6.3 Astra Is Good. That’s Still Not Enough.",
+      "videoUrl": "https://www.youtube.com/watch?v=mwM_jdO-3jc",
+      "channelName": "Every",
+      "publishedDate": "2026-12-11",
+      "guests": [],
+      "summary": "A hands-on review from Every of OpenAI's Astra 6.3 across writing, coding, design, knowledge work, and audio. The model fixes the frustrations of Astra 6.2 and is consistently concise, fast, and actionable, but that same bias costs it creativity and contextual judgment. The throughline: after a bad release drives users away, merely correcting flaws isn't enough to win them back — you need a standout capability, and Astra 6.3's best candidate is native audio understanding.",
+      "insights": [
+        {
+          "headline": "Astra 6.3's concise, plain style is both its strength and its limit",
+          "detail": "Every's analysis found Astra 6.3 uses the fewest Latinate (fancier, Latin-derived) word endings of any model and leans on 'I' and 'you,' so it reads like a person giving advice rather than a critic. That makes answers relatable and actionable, but it can't shift registers when a task calls for length, formality, or critical thinking-partner mode. The reviewer uses it mainly for cleanup editing and as a second opinion when Neon or Claude miss.",
+          "anchorQuote": "it uses the fewest Latinate endings of any model",
+          "tSeconds": 159,
+          "link": "https://www.youtube.com/watch?v=mwM_jdO-3jc&t=159"
+        },
+        {
+          "headline": "Big coding gains, but speed and persistence can backfire",
+          "detail": "On a 'senior engineer' benchmark fixing a broken vibe-coded codebase, Astra 6.3 jumped from 6.2's 72% to 90%, beating Fable 5.2's 83%. But its new 'persistence' setting (e.g., 'work for 24 hours') actually lowered scores by overbuilding the solution. On a backlog-clearing 'junior engineer' test it opened 26 PRs (21 mergeable) in about 20 minutes yet scored near the bottom, because it aggressively worked tickets that were blocked on decisions or already done — so it's not the pick if you want careful, minimal work.",
+          "anchorQuote": "Astro 6.2 scored a 72% on extra high reasoning",
+          "tSeconds": 227,
+          "link": "https://www.youtube.com/watch?v=mwM_jdO-3jc&t=227"
+        },
+        {
+          "headline": "It fakes visual detail with a 'Potemkin Village' trick",
+          "detail": "Asked to build a 3D city from Italo Calvino's Invisible Cities, Astra 6.3 looked far more detailed than Fable 5.2 at first glance. But it generates images and paints them onto simple 3D objects — doors are just pictures, not modeled geometry — whereas Fable's arches have real depth. Similarly in design, testers couldn't push it off its defaults: landing pages looked alike and posters kept returning to a red/white/black theme, which the reviewer frames as the cost of OpenAI's focus on reliability, speed, and cost versus Claude's creativity.",
+          "anchorQuote": "this thing that I call the Potemkin Village",
+          "tSeconds": 384,
+          "link": "https://www.youtube.com/watch?v=mwM_jdO-3jc&t=384"
+        },
+        {
+          "headline": "Native audio understanding is the one reason to switch",
+          "detail": "Astra 6.3 can actually listen to music or speech, something other models can't do. Kieran Classen used it to build a tool that took his own piano riff and orchestrated it layer by layer into a full multi-instrument piece. Beyond music, a model that hears tone of voice in a meeting gets far more context than one reading a transcript and guessing between the lines.",
+          "anchorQuote": "It has native audio understanding. That means it can",
+          "tSeconds": 598,
+          "link": "https://www.youtube.com/watch?v=mwM_jdO-3jc&t=598"
+        },
+        {
+          "headline": "Recovering from a bad release requires a standout, not fixes",
+          "detail": "Every lab occasionally ships a release bad enough that users leave — Astra 6.2 for OpenAI, Opus 5 for Anthropic. Once people have switched, correcting flaws isn't enough to bring them back; you need something so good it's unavailable elsewhere, as Fable and Neon delivered. Astra 6.3 gets OpenAI back on track quickly, but outside audio it isn't a must-switch against Fable 5.2, Opus 5.5, or Neon — e.g., its PowerPoints were too terse and visually weak next to Opus 5.5's.",
+          "anchorQuote": "you can't just correct your flaws because if people have switched",
+          "tSeconds": 705,
+          "link": "https://www.youtube.com/watch?v=mwM_jdO-3jc&t=705"
+        }
+      ]
+    },
+    {
+      "videoId": "L5Hz5RimWWY",
+      "videoTitle": "I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind.",
+      "videoUrl": "https://www.youtube.com/watch?v=L5Hz5RimWWY",
+      "channelName": "How I AI",
+      "publishedDate": "2026-12-11",
+      "guests": [],
+      "summary": "Host Claire (How I AI) reviews OpenAI's GPT-6.3 Astra and Codex's new 'persistent mode,' explaining why she went from abandoning GPT-6.2 as annoying to calling 6.3 her favorite 'fun' model. Her throughline: pairing a strong coding model with a mode that keeps working for hours lets you take on far bigger jobs, like overnight codebase cleanups, long QA runs, and code-built animations. The catch is that the model is an excellent engineer but a weak product thinker. Her broader argument is that the real bottleneck now is human ambition and knowing the right 'incantations,' not model intelligence.",
+      "insights": [
+        {
+          "headline": "Persistent mode fixes GPT-6.2's biggest flaw: giving up too early",
+          "detail": "Her main complaint about GPT-6.2 was that it stopped working when it shouldn't have, so she kept having to tell it to keep going. Codex's new persistent mode keeps a thread working for hours. You can say 'work overnight, follow these rules, be done by 8am.' It can still finish early when the task is done. That longer time horizon changes which problems you can hand to the agent at all. And because 6.3 costs the same as 6.2 but is more token-efficient, long runs are more affordable.",
+          "anchorQuote": "something else they released today called persistent mode",
+          "tSeconds": 277,
+          "link": "https://www.youtube.com/watch?v=L5Hz5RimWWY&t=277"
+        },
+        {
+          "headline": "An overnight AI cleanup removed roughly a quarter million lines of code",
+          "detail": "Across three repos (ChatPRD, cxo.dev and Jibber Jobber), she ran a 'repository simplification' prompt in persistent mode. On the cxo.dev monorepo it ran about 12 hours with 70 sub-agents, removing 117k lines and adding 64k. It worked because the codebases already had heavy verification: about 8,000 tests, plus browser-use checks that the app still worked. The agent found things like the same 21 questions duplicated across three sub-repos, stale agent documentation and unused libraries. An adversarial review by Gemini Neon, and her co-founder Zach's review with Claude, found only nits. Her conclusion is that 'clean it up later with AI' is now genuinely viable.",
+          "anchorQuote": "between these three repos, I removed almost a quarter million lines of code",
+          "tSeconds": 486,
+          "link": "https://www.youtube.com/watch?v=L5Hz5RimWWY&t=486"
+        },
+        {
+          "headline": "GPT-6.3 Astra is an exceptional engineer but a terrible product thinker",
+          "detail": "6.3's token efficiency sometimes costs it complete thinking. In long persistent runs it gets 'tactical tunnel vision' and loses the plot. In one case she had it mine her Granola transcripts for product ideas. The research was great, but when told to build, it turned a hypothetical usage example into the product itself. Her advice: use persistent mode for bug reproduction, code review, frame-by-frame checks and QA. Turn it off for brainstorming and quick tasks; she accidentally got a whole Bugatti-themed multiplication workbook with answer and teaching keys. Use side chats to preserve context before compaction.",
+          "anchorQuote": "It is a terrible product manager and a thinker",
+          "tSeconds": 820,
+          "link": "https://www.youtube.com/watch?v=L5Hz5RimWWY&t=820"
+        },
+        {
+          "headline": "Persistent mode plus computer use makes a strong autonomous QA tester",
+          "detail": "After the cleanup PRs, she asked whether it had tested the changes on the preview environment. It then spent 22 minutes exercising every use case it could think of for the first PR, and roughly another 85 minutes on the rest. It found a couple of bugs and confirmed the front end worked before recommending a merge. The lesson she draws is to pair persistence with big, tedious tasks (QA, closing the books) and require the agent to show evidence that it did a good job.",
+          "anchorQuote": "pair it with computer use for significant QA testing",
+          "tSeconds": 1034,
+          "link": "https://www.youtube.com/watch?v=L5Hz5RimWWY&t=1034"
+        },
+        {
+          "headline": "Intelligence now outstrips imagination, so the right 'incantations' unlock the most",
+          "detail": "She argues the biggest opportunity cost in AI right now is that people lack big enough ideas to use the available compute. She built code-only animations: a waltzing couple made of about 500 vector pieces, and interactive Blender scenes styled with image generation. The waltz took about 72 hours of prompting, which she then encoded as a reusable skill to generate further stories. Copying five words from Peter at Arena ('custom C++ CPU renderer') produced a physics-accurate rendered video without Blender. Limits remain: it struggles with human bodies ('body horror'), and its creative defaults are clichéd, such as stories opening with 'Every...' and unprompted lighthouses and octopi.",
+          "anchorQuote": "the intelligence far outstrips their own imagination",
+          "tSeconds": 401,
+          "link": "https://www.youtube.com/watch?v=L5Hz5RimWWY&t=401"
+        }
+      ]
+    },
+    {
+      "videoId": "uOB3NkwkiCE",
+      "videoTitle": "Dario Is Person of the Year, Claude Spots Dwarf Planet in 5 Hours, 30M Queries per Shower | EP #321",
+      "videoUrl": "https://www.youtube.com/watch?v=uOB3NkwkiCE",
+      "channelName": "Peter H. Diamandis",
+      "publishedDate": "2026-12-11",
+      "guests": [],
+      "summary": "The Moonshots panel works through the week's AI news. Topics include Dario Amodei's Time Person of the Year award and his comments on open-weight models and nationalization, the rise of cheap Chinese open-weight models, and Mustafa Suleyman's call for controllable AI. They also cover Meta's brain foundation model, OpenAI's energy and water figures per query, and Claude finding a dwarf-planet candidate. The throughline is that AI is fast becoming an instrument of national power and a discovery engine. The panel argues that field 'complexity' matters less than whether AI can validate results and mine unexplored data.",
+      "insights": [
+        {
+          "headline": "Dario's attack on open-weight models looks anti-competitive and inconsistent",
+          "detail": "Alex argues that Dario singled out Nvidia and Meta, the leading American sponsors of open-weight models, and framed open weights as intrinsically unsafe. Alex reads this as self-serving. He calls it hypocritical because the same Time profile shows Anthropic handing complete management of wet-lab experiments to AI, which undercuts any claim to the safety high ground. He also notes that whenever Dario hints at regulation or quasi-nationalization, Anthropic resists once government actually steps in: 'careful what you wish for.'",
+          "anchorQuote": "he's singling out the the leading American open weight competitors",
+          "tSeconds": 153,
+          "link": "https://www.youtube.com/watch?v=uOB3NkwkiCE&t=153"
+        },
+        {
+          "headline": "Chinese open models win on token volume, US labs win on dollars",
+          "detail": "Open-weight models rose from 28% to 78% of OpenRouter traffic in two years. Most of that open-weight traffic is Chinese, with DeepSeek's flash model about 30x cheaper than Claude Opus 5.5. Yet closed US models capture about 75% of spend; Opus is only 3% of tokens but number one in dollars. Salim calls this a classic innovator's dilemma: the US optimizes for maximum intelligence, China for intelligence per dollar, and 'good enough' cheap models can erode the leader. Dave adds that frontier labs are boxed in because they deliberately nerf their models in bio, chemistry and nuclear domains. That pushes them to use their best internal models to launch their own products, such as wet labs and financial advisors, before the cheap models catch up.",
+          "anchorQuote": "Back in November 24, two years ago, openweight models",
+          "tSeconds": 598,
+          "link": "https://www.youtube.com/watch?v=uOB3NkwkiCE&t=598"
+        },
+        {
+          "headline": "Humanity has never fully controlled its most powerful systems",
+          "detail": "Mustafa Suleyman argued in a clip that we should never build something we can't control. Salim counters that we don't control the internet, capitalism, evolution or scientific discovery. Instead we build mechanisms that make those systems resilient. Requiring control before experimentation would block discovery, since emergent properties can't be known in advance, and centralized control raises its own 'who controls the controllers' risk. Alex and Dave add that Mustafa sincerely holds his view, but it also conveniently fits Microsoft's business as a safety and enterprise-management layer over other labs' frontier models.",
+          "anchorQuote": "we don't really control the internet. We don't really control capitalism",
+          "tSeconds": 1524,
+          "link": "https://www.youtube.com/watch?v=uOB3NkwkiCE&t=1524"
+        },
+        {
+          "headline": "Brain-data foundation models put us on a scaling ramp to uploading",
+          "detail": "Meta's Universal Brain Model was trained on 113,000 hours of brain recordings from 35,000+ people across five scanning modalities (EEG to fMRI). It decodes 71% of intended typed characters and appears to follow scaling laws. Alex distinguishes three levels of uploading: behavioral (modeling what you do), functional (modeling brain activity from non-invasive scans) and structural (mapping the connectome). He argues functional pre-training is the easiest, non-invasive path to crude 'facsimiles' of human minds. On this view, Ray Kurzweil was conservative in assuming brain-mapping nanobots would be needed.",
+          "anchorQuote": "Functional neuroscience is going to get cooked.",
+          "tSeconds": 1904,
+          "link": "https://www.youtube.com/watch?v=uOB3NkwkiCE&t=1904"
+        },
+        {
+          "headline": "Fields fall to AI based on verifiability, not complexity",
+          "detail": "Salim argues that biologists and neuroscientists who feel safe because their field is 'too complex' are wrong. What determines whether AI cracks a domain is whether results can be validated quickly and cheaply. That is why math fell first and coding is next. Biology will fall once robotic and synthetic labs can generate and test data fast, which explains Anthropic's wet lab and companies like Lila Biosciences. This is a useful lens for predicting which careers and investments get disrupted next.",
+          "anchorQuote": "The complexity of the area of endeavor is irrelevant.",
+          "tSeconds": 2156,
+          "link": "https://www.youtube.com/watch?v=uOB3NkwkiCE&t=2156"
+        },
+        {
+          "headline": "An AI query uses about a sesame seed of water",
+          "detail": "OpenAI reported that the average ChatGPT/Codex query uses 0.33 watt-hours, about 15 seconds of TV, and 0.002 mL of onsite water, roughly 30 million queries per shower. By comparison, a McDonald's hamburger takes about 2,400 liters of water, and golf courses use about 50x the water of data centers. Salim argues the better metric is value created per unit of energy, or the activity AI replaces. His example: ChatGPT diagnosed a failed diode in his TV from a buzz pattern, saving him a trip to the repair shop. Dave expects photonics to cut energy use by at least 100x.",
+          "anchorQuote": "the average ChatGPT or Codex query used only 0.33 watt hours",
+          "tSeconds": 2392,
+          "link": "https://www.youtube.com/watch?v=uOB3NkwkiCE&t=2392"
+        },
+        {
+          "headline": "Unexplored scientific archives are a once-in-history discovery window",
+          "detail": "A University of Toronto PhD student prompted Claude to 'find Planet Nine.' Within five hours Claude wrote its own search software, validated it on planted fake objects, and searched public data from NASA's TESS telescope. It found a 700–900 km dwarf-planet candidate twice as far from the sun as Pluto, which an MIT team found independently. The panel argues the bottleneck is now asking good questions rather than compute. Decades of data were collected while scientists were looking for one thing and overlooked patterns, from sky plates to corporate databases to EEG records. AI is suddenly here but those archives are still unexplored, a gap Dave calls a one-time opportunity.",
+          "anchorQuote": "he asked Claude Fable 5.2 verbatim quote, please find Planet nine",
+          "tSeconds": 2788,
+          "link": "https://www.youtube.com/watch?v=uOB3NkwkiCE&t=2788"
+        }
+      ]
+    }
+  ]
+}
