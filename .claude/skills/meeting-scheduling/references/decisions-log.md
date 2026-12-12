@@ -40,6 +40,15 @@ Sources: every session transcript on KN7X2Y65NX that used a calendar tool or ask
 2. Alex: "You can check his calendar as well, obviously, so that it's suitable for him as well up front." **Rule:** check every attendee's free/busy before proposing.
 3. **[SoftServe]** Michael's free/busy came back unknown through the connector and in Outlook's Scheduling Assistant (he is outside the company directory), yet he had accepted an invite to mmona@. **Rule:** say whose calendar couldn't be read, pick times that work in every US time zone, and end on a soft out ("or let me know what suits you better").
 
+## 2026-12-11 · Dry run of the first version
+
+A fresh-context reviewer ran the skill on the three runs above plus a new Chicago + Lviv case and found 15 gaps. The ones that would have caused a wrong action:
+- The approval rule applied only "when Alex asked for confirmation", so a slot pick could have booked a meeting. Now every write waits for a yes, and a slot pick is never one.
+- "US people from 10:00 PT" collided with the Europe window: a call with Kyiv and the US East Coast would have landed at 20:00 Kyiv or later. The 10:00 floor is now for US-only meetings, and mixed meetings go in the early PT morning. Alex's Tetra pick (9:00 PT with Kyiv and ET) fits the "as close as calendars allow" part.
+- "Two slots on two different days" broke a request for tomorrow. Now: unless the day was named.
+- Calendly read as fitting a colleague whose calendar couldn't be read. Now only for recruiters and cold contacts.
+- The claim that calendar-sync copies every calendar into every other was wrong: only SoftServe Outlook holds all busy time.
+
 ## Sessions with calendar work and no correction
 
 - 2026-11-19: the Oracle AI Experience Live conference (18 Feb 2027) added to Alex's Google calendar, then read back.

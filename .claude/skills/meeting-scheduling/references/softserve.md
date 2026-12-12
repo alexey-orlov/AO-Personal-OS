@@ -20,14 +20,12 @@ These rules hold only for Alex's SoftServe calendar (Outlook, Microsoft 365) and
 
 ## When someone's free/busy can't be read
 
-1. Open the Scheduling Assistant of Outlook on the web in Alex's Chrome (signed in), read their busy times from a new draft meeting, and discard the draft without sending.
-2. If it still shows unknown, say so next to the slots, pick times that work in every US time zone (10:00–13:00 PT is 13:00–16:00 ET), and end the message with a soft out.
+Before falling back to the general rule (say whose calendar is unknown, pick times that suit every zone they might be in), open the Scheduling Assistant of Outlook on the web in Alex's Chrome (signed in), read their busy times from a new draft meeting, and discard the draft without sending.
 
 ## Teams
 
 - The connector reads Teams chats but cannot post to them. Draft each reply in chat for Alex to paste.
-- A colleague who wrote in Ukrainian gets the reply in Ukrainian.
 
 ## Outreach accounts
 
-- A meeting booked or moved for a Jumpstart or Oracle outreach account changes that account in the outreach tracker: follow `.claude/references/jumpstart-outreach-tracker.md` in the same run (Honeywell, 2026-12-11: not-started → reached-out once the invite went out).
+- When the meeting concerns an account listed under "Accounts" in `context/_meta/outreach-tracker.md` (the accounts Alex is pitching SoftServe's Jumpstart and Oracle offers to), internal calls about it included, update that account in the outreach tracker in the same run, following `.claude/references/jumpstart-outreach-tracker.md` (Honeywell, 2026-12-11: not-started → reached-out once the invite went out).
