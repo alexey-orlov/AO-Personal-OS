@@ -729,6 +729,13 @@ below govern composition and win where the two disagree.
       how value is measured, named proof, one call to action with a contact.
     - Take facts, icons, photos and helpers from other builds; never their layout. The kit, its art direction and its tailoring steps:
       OneDrive `Current offerings/one-pager-build/brief/DESIGN.md`.
+    - Before the page goes to Alex, an independent design review reads its craft the way he does and against SoftServe's Ascend OS
+      (`softserve-ascend-os.md`): the alignment lines across the page, the spaces, the offsets, the colours, the positioning, text against
+      geometry, the sizes, the icons, the fonts (Alex, 2026-12-11, on the Oracle one-pagers: "I don't like many things. The lineage over
+      the page, the spaces, the offsets, the colors, the positioning, the text to geometry type of thing, the sizes, the icons, the fonts
+      … it requires lots of small touches", and make sure it is in line with the brand guideline). The Oracle kit holds each of these as
+      a measured build check (one grid, one spacing scale, one type scale, the lines blocks share): OneDrive
+      `Projects/Oracle/Account one-pagers/SPEC.md`.
 65. **A slide about a session the customer joins shows what gets filled in there, as previews of the real sheets** (2026-12-03, Alex on
     the Maximo discovery workshop slide: four questions in prose became "visualize the artifacts we fill in together"). A workshop,
     discovery or review slide shows its sheets as small documents (a checklist, a datasheet, a measures sheet) with the customer's own
