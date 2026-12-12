@@ -206,10 +206,12 @@
     "Seated Shoulder Press machine"
    ],
    "day": [
-    "push"
+    "push",
+    "legs",
+    "pull"
    ],
-   "role": "secondary",
-   "order": 22,
+   "role": "shoulder",
+   "order": 44,
    "muscles": [
     "front_delts",
     "triceps"

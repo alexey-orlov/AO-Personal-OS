@@ -937,6 +937,10 @@ function checkPlan(plan, ctx) {
   if (sore.has("lower_back") && caution) errors.push("Crossfit: the lower back complains, no back-caution movements");
   const ids = ci.map(x => x.id).sort().join();
   for (const r of recentCf.slice(-3)) if (rIds(r).sort().join() === ids) W("crossfit", `Crossfit: same set as ${r.date}`);
+  // Kyiv: 11 of 13 combos (Sep–Oct) kept at most one movement of the one before, 8 of them none
+  const lastCf = recentCf.length ? rIds(recentCf[recentCf.length - 1]) : [];
+  const rep = ci.filter(it => exC(it.id) && lastCf.includes(it.id));
+  if (!(dose?.known_only) && rep.length >= 2) W("crossfit", `Crossfit: ${rep.length} movements repeat from the last combo (${rep.map(it => exC(it.id).en_short || exC(it.id).en).join(", ")}): the trainer kept it to one`, rep.map(it => it.id));
   const est = estSeconds(cf);
   if (cf.cap_min && est > cf.cap_min * 60 * 1.15) W("crossfit", `Crossfit: about ${pyRound(est / 60)}′ of work for a ${cf.cap_min}′ cap: fewer reps or rounds`);
   if (dose && cf.format === "rounds" && (cf.rounds ?? 3) > dose.rounds) W("crossfit", `Crossfit: ${cf.rounds} rounds, the engine gives ${dose.rounds} (pause, energy or time)`);
@@ -2544,6 +2548,61 @@ function sheetStatusNode(w) {
     el("div", { class: "small", text: st.text }), st.state === "bad" ? el("button", { class: "btn", type: "button", style: "margin-top:8px", on: { click: () => syncToSheet(w) } }, "Try again") : null));
 }
 
+/* "Sync now" (Alex, 2026-12-11): a finished session the trainer hasn't processed yet can be synced on demand instead of
+   at 9:41 pm. The tap schedules a one-off wake of the nightly sync session a minute out, through the viewer's Claude Code
+   Remote connector: the route the sync's README tests by ("Run now" on the nightly task starts a session without the
+   repository). The session then runs its nightly steps; this card turns to "The trainer has it too" when they land. */
+const CCR = "Claude Code Remote";
+const SYNC_NOW_COPY = {
+  server_not_connected: "Claude Code Remote isn't connected for you here. Ask Claude in a comment on this page instead.",
+  selection_required: "Choose which Claude Code Remote connector to use when claude.ai asks, then tap Sync now again.",
+  needs_reauth: "Reconnect Claude Code Remote in claude.ai Settings → Connectors, then tap Sync now again.",
+  not_in_manifest: "This page isn't allowed to schedule the trainer for you. Allow Claude Code Remote in the page's permissions, or ask Claude in a comment.",
+  approval_required: "Scheduling the trainer needs your OK: tap Sync now again and allow it.",
+  blocked_by_policy: "Your organization doesn't let pages schedule Claude. Ask Claude in a comment instead.",
+  tool_error: "Claude refused to schedule the sync. Ask Claude in a comment instead.",
+  rate_limited: "Too many requests just now: wait a minute, then tap Sync now again.",
+  not_granted: "This view can't reach your connectors. Open the page in claude.ai, or ask Claude in a comment.",
+  capability_disabled: "This view can't reach your connectors. Open the page in claude.ai, or ask Claude in a comment.",
+  capability_removed: "This view can't reach your connectors. Open the page in claude.ai, or ask Claude in a comment.",
+  bad_request: "The page's request didn't go through. Ask Claude in a comment instead.",
+  transform_error: "The page's request didn't go through. Ask Claude in a comment instead.",
+};
+/** When Sync now was asked for this session, kept 20 minutes so a second tap can't wake the trainer twice; "?" = no confirmation came back. */
+const syncAskedAt = w => { const v = lsGet("tn.syncnow." + w.id); const t = v && v.replace("?", ""); return t && Date.now() - Date.parse(t) < 20 * 60000 ? v : null; };
+const clock = iso => new Date(iso).toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit" });
+function syncNowNode(w) {
+  const a = S.cfg.automation || {};
+  if (w.sync?.feedback_recorded_at || !a.sync_session_id || !a.sync_env_id || !S.mcp) return null;
+  const st = S.syncNow?.[w.id]; const asked = syncAskedAt(w);
+  const btn = label => el("button", { class: "btn", type: "button", style: "margin-top:8px", on: { click: () => syncNow(w) } }, label);
+  if (st?.state === "busy") return el("div", { class: "small muted" }, el("span", { class: "spin" }), "  Asking the trainer…");
+  if (asked) return el("div", { class: "small muted", text: asked.endsWith("?")
+    ? `Sync asked at ${clock(asked.replace("?", ""))}, but no confirmation came back. If this card hasn't changed in 20 minutes, ask Claude in a comment.`
+    : `Sync asked at ${clock(asked)}: the trainer starts within a few minutes and this card updates when it's done.` });
+  if (st?.state === "bad") return el("div", null, el("div", { class: "small warn-t", text: st.text }), st.again ? btn("Try again") : null);
+  return el("div", null, el("div", { class: "small faint", text: "Not processed yet? The trainer can do it now instead of tonight." }), btn("Sync now"));
+}
+async function syncNow(w) {
+  const a = S.cfg.automation || {};
+  if (S.syncNow?.[w.id]?.state === "busy" || syncAskedAt(w)) return;
+  const set = st => { S.syncNow = Object.assign({}, S.syncNow, { [w.id]: st }); render(); };
+  set({ state: "busy" });
+  const at = new Date(Date.now() + 90000); at.setSeconds(0, 0);   // whole minutes, at least a minute out
+  const input = { name: `Trainer Notebook: sync ${w.date} now (asked in the app)`, initiation: "human_request",
+    run_once_at: at.toISOString().replace(/\.\d{3}Z$/, "Z"), persistent_session_id: a.sync_session_id, environment_id: a.sync_env_id,
+    prompt: `On-demand run, asked from the Trainer Notebook app: Alex tapped "Sync now" on the ${w.date} session. Run the nightly sync now, exactly as your nightly prompt says: start clean from the latest origin/main, follow automations/personal-trainer/app/README.md "Skill side", same scope, same guard rails, same commit and push.` };
+  try {
+    await S.mcp.callTool(CCR, "create_trigger", input, { cache: false });
+    lsSet("tn.syncnow." + w.id, nowISO()); set({ state: "ok" });
+  } catch (e) {
+    const code = e?.code || "";
+    // an unknown outcome (timeout, upstream error, an unknown code): it may be scheduled, so no second tap for 20 minutes
+    if (!SYNC_NOW_COPY[code]) { lsSet("tn.syncnow." + w.id, nowISO() + "?"); return set({ state: "ok" }); }
+    set({ state: "bad", text: SYNC_NOW_COPY[code], again: ["approval_required", "needs_reauth", "selection_required", "rate_limited"].includes(code) });
+  }
+}
+
 /* ---------------- summary + history */
 function summaryView(w) {
   const fb = w.feedback || {}; const nt = w.sync?.next_time || {}; const t = segTimes(w);
@@ -2557,6 +2616,7 @@ function summaryView(w) {
       w.started_at && w.finished_at ? el("p", { class: "muted", style: "margin:0" }, "Session ", el("b", { text: hms(totalSec(w)) }), parts.length ? ` · ${parts.join(" · ")}` : "") : null,
       el("p", { class: "muted", text: synced ? `The trainer has it too (${fmtDate(synced)}).${Object.keys(nt).length ? " Next session's weights are below." : ""}`
         : "Saved. The trainer's engine picks up your ratings at its next sync (“синхронизируй приложение” in Claude Code); until then the next plan starts from what you actually lifted." }),
+      syncNowNode(w),
       sheetStatusNode(w),
       w.gym_reports?.length ? el("p", { class: "small faint", text: "Gym notes for the trainer: " + w.gym_reports.map(r => r.have ? `has ${enName(r.have)}` : r.missing ? `no ${enName(r.missing)}` : `${r.status === "have" ? "has" : "no"} ${KIT_EN[r.equip] || r.equip}`).join(", ") }) : null),
     el("div", { class: "card" }, el("div", { class: "eyebrow", text: "Strength" }), ...rows,

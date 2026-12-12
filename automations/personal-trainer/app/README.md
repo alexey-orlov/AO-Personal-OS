@@ -286,6 +286,18 @@ session, never with "Run now": a manual run starts a separate session
 without the repository, which fails and sends Alex a false failure alert
 (2026-11-30).
 
+**Sync now** (Alex, 2026-12-11: a backup for a session not processed yet):
+the session summary of a finished, unsynced session has a "Sync now"
+button. It calls `create_trigger` through Alex's Claude Code Remote
+connector (manifest `{server: "Claude Code Remote", tools:
+["create_trigger"]}`): a one-shot wake of the nightly session a minute out
+(`persistent_session_id` and `environment_id` from the `config/automation`
+document's `sync_session_id` and `sync_env_id`), whose prompt says to run
+the nightly steps now. That is the same tested route as above, never
+`fire_trigger`. One tap per session per 20 minutes (browser storage); a
+timeout counts as possibly scheduled. The card turns to "The trainer has it
+too" once the run writes `sync.feedback_recorded_at`.
+
 ## What the app does with stale data
 
 The brief is only as fresh as the last push. When finished app sessions are

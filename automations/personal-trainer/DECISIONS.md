@@ -88,6 +88,20 @@ This file is not loaded at runtime. Rules live in `catalog.json`,
 - Loads seen: thrusters 10–25 kg, wall ball 6 kg, lunges 10–15 kg, goblet /
   sumo 16–32 kg, plate 10 kg. 32 kg squats capped at 20 kg (best practice for
   the lower back under fatigue).
+- Variety (Alex, 2026-12-11: "it was a bit diverse from training to another
+  one"): in Kyiv, Sep–Oct, 8 of 13 combos shared no movement with the one
+  before and 11 of 13 at most one; 18 movements over 14 combos. The first five
+  US combos shared 1.75 movements with the one before on average, plank
+  dumbbell drag ran in 4 of 5 and step-ups 3 in a row. The app's own draft
+  already rotated; the repeats came from the in-app Claude rebuilding the
+  combo "all back-safe" with no back pain, which leaves five or six
+  movements. Rule since: at most one movement from the last combo (a warning
+  in both checks); with no back pain, up to two back-caution movements are
+  normal; unconfirmed kit keeps its fallback instead of being left out.
+- The warm-up was checked the same way and needs no change: the trio
+  repeated the last same-day warm-up in 3 of 14 Kyiv sessions (Sep–Oct) and
+  1 of 8 in the US; bird dog and side plank ran in 7 of 8 US sessions, as
+  the side plank did in 11 of 14 in Kyiv.
 
 ## Lower back
 
@@ -235,6 +249,13 @@ said 20 lb for the crossfit dumbbells and he used 27.5 lb, a weight the
   he did 2×27.5 lb on both on 30.11: free weights stay light for the lower
   back, and that combo took 11:52 of its 12′ cap (Alex, 2026-12-02). A
   heavier log is no reason to raise them.
+- The plate-loaded 60° shoulder press (Kyiv's chest-day «Жим в Hammer под
+  углом 60°») is a shoulder-slot exercise on every day since Alex did it in
+  the legs-day shoulder slot on 11.12 (70 lb per arm, 10-8-7, rated failed;
+  his ask: 60–65 per arm next time, which the engine's step back gives):
+  catalog `day` push, legs, pull and `role` shoulder, so the legs template
+  keeps it and a pain swap of the Smith press can land on it. Its weights
+  are per arm, plates on each lever arm.
 
 ## Open questions for Alex
 

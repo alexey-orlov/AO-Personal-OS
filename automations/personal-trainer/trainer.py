@@ -1553,6 +1553,10 @@ def cmd_check(a):
             warns.append(f"кроссфит: {base['ru']} — у тренера не было ни разу")
         if not dose["known_only"] and len(rec) >= 2 and all(it["id"] in r["items"] for r in rec[-2:]):
             warns.append(f"кроссфит: {base['ru']} было в двух последних комбо подряд")
+    # Kyiv: 11 of 13 combos (Sep–Oct) kept at most one movement of the one before, 8 of them none
+    rep = [st.cat.cross[i["id"]]["ru"] for i in ci if i["id"] in st.cat.cross and rec and i["id"] in rec[-1]["items"]]
+    if not dose["known_only"] and len(rep) >= 2:
+        warns.append(f"кроссфит: {len(rep)} движения из прошлого комбо ({', '.join(rep)}) — у тренера максимум одно")
     if len(overlap) >= 3:
         errors.append(f"кроссфит: {len(overlap)} движения добивают мышцы дня ({', '.join(overlap)}) — не больше 2, лучше 1")
     if caution > 2:

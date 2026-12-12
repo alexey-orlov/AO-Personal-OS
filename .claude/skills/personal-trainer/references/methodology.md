@@ -53,14 +53,21 @@ when Alex asks or the gym lacks the kit.
   (`day_muscles` true: pull-ups on a back day, dips or push-ups on a chest
   day, lunges or wall balls on a legs day). Two day-muscle movements at most;
   none after `hard` feedback on that day's muscles.
-- Variety: not the same combo as any in `crossfit.recent`; nothing that was
-  in both of the last two combos; prefer low `uses_last10`; change the
-  cardio piece from last time.
+- Variety, as in Kyiv (Sep–Oct, 8 of 13 combos shared nothing with the one
+  before): at most one movement from the last combo in `crossfit.recent`;
+  not the same combo as any there; nothing that was in both of the last two
+  combos; prefer low `uses_last10`; change the cardio piece from last time.
+- With no lower-back pain today or recently, up to two `back: caution`
+  movements are normal, as the trainer gave them (thrusters, T2B, burpees,
+  box jumps). Never make a combo all back-safe for safety alone: that leaves
+  the same five or six movements every session.
 - When the pool can't satisfy every rule (small pool after a pause), keep
   the count and the composition, drop variety first; repeating the only
   cardio is fine.
 - Equipment the gym hasn't confirmed (`equipment` field): add its
-  `fallback` to the item. Loads in the pool are the trainer's last ones.
+  `fallback` to the item, never leave the movement out for that alone
+  (the app asks Alex "have it / no" on the spot). Loads in the pool are
+  the trainer's last ones.
 - Keep the check's time estimate within the cap: cut reps, not movements.
 
 ## Lower back
