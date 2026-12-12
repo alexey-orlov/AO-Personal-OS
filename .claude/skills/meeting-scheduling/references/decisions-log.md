@@ -17,17 +17,16 @@ Sources: every session transcript on KN7X2Y65NX that used a calendar tool or ask
 **Ask:** Kenneth asked in a Teams thread to move the internal Oracle call to when Zach can attend and to add the Agentic SDLC for R&D offer. "Book this one with my confirmation pls."
 
 1. My first slot search covered Kenneth and Zach only. Alex: "we will need to have Inna on the call as well." Inna was in the thread. **Rule:** attendees are everyone the thread names for the meeting.
-2. I recommended Fri 12/18 6:30 PT (working hours for all); Alex picked Mon 12/14 9:00 PT (19:00 Kyiv for Inna). **Rule (inferred):** a meeting already pushed back goes to the earliest workable day.
-3. My update had no text for the new people. Alex: "The invite should have a brief one-liner on the context of the meeting, so Zach understands it." **Rule:** every invite carries a context line written for the attendee who knows least.
-4. My line ended "ahead of Zach's intro to Tetra". Alex: "the one-liner should more easy going; i don't like the phrasing of ahead of Zach's intro to Tetra (you can't name people and tell them about what will happen to them if that was not discussed with them)." **Rule:** the line never states a named person's future unless they agreed to it. My slot question had the same leak ("around when Kenneth plans to introduce Zach to Tetra").
-5. Alex: "Note this scheduled as suggested by Kenneth." **Rule:** when someone else proposed the meeting, the invite says so ("Setting this up as Kenneth suggested: ...").
-6. Replacing the body dropped Outlook's formatted Teams block, which I rebuilt by hand as a plain join link. **Rule [SoftServe]:** read the event before a body update and carry its Teams block over.
+2. My update had no text for the new people. Alex: "The invite should have a brief one-liner on the context of the meeting, so Zach understands it." **Rule:** every invite carries a context line written for the attendee who knows least.
+3. My line ended "ahead of Zach's intro to Tetra". Alex: "the one-liner should more easy going; i don't like the phrasing of ahead of Zach's intro to Tetra (you can't name people and tell them about what will happen to them if that was not discussed with them)." **Rule:** the line never states a named person's future unless they agreed to it. My slot question had the same leak ("around when Kenneth plans to introduce Zach to Tetra").
+4. Alex: "Note this scheduled as suggested by Kenneth." **Rule:** when someone else proposed the meeting, the invite says so ("Setting this up as Kenneth suggested: ...").
+5. Replacing the body dropped Outlook's formatted Teams block, which I rebuilt by hand as a plain join link. **Rule [SoftServe]:** read the event before a body update and carry its Teams block over.
 
 ## 2026-12-11 · Honeywell (Lowell Gilvin, Joby Kennedy)
 
 **Ask:** a Teams note to two US sellers, with "it will be meeting with both of them with my approval next week. Ideally not taking early morning slots so that I reserve them for European meetings ... meetings with US sellers and US people, not in those very limited early morning slots."
 
-- **Rule:** US meetings start from 10:00 PT; early Pacific mornings stay for Europe. The 10:00 cutoff is my assumption: Alex skipped the question that asked for it. Also written in `CLAUDE.md` (About me, Context).
+- **Rule:** early Pacific mornings stay for European meetings, and meetings with people in the US only stay out of them. Also written in `CLAUDE.md` (About me, Context).
 - **Addresses [SoftServe]:** `search_people` found neither seller, since it only returns people Alex has written to. Lowell's address came from the members of a Teams group chat. My guess jkenn@ for Joby came back unknown; jkenne@ was right. **Rule:** the surname pattern is a guess, and a guess is verified by a free/busy check before it goes on an invite.
 - **Slot:** Alex answered the slot question with the two addresses and "invite both", without naming a slot. I booked my recommended Tue 15 Dec 10:00 PT and said so; he did not object. The skill now treats a skipped question as unanswered.
 - The invite moved the account in the outreach tracker (not-started → reached-out), per the tracker contract.
@@ -44,7 +43,6 @@ Sources: every session transcript on KN7X2Y65NX that used a calendar tool or ask
 
 A fresh-context reviewer ran the skill on the three runs above plus a new Chicago + Lviv case and found 15 gaps. The ones that would have caused a wrong action:
 - The approval rule applied only "when Alex asked for confirmation", so a slot pick could have booked a meeting. Now every write waits for a yes, and a slot pick is never one.
-- "US people from 10:00 PT" collided with the Europe window: a call with Kyiv and the US East Coast would have landed at 20:00 Kyiv or later. The 10:00 floor is now for US-only meetings, and mixed meetings go in the early PT morning. Alex's Tetra pick (9:00 PT with Kyiv and ET) fits the "as close as calendars allow" part.
 - "Two slots on two different days" broke a request for tomorrow. Now: unless the day was named.
 - Calendly read as fitting a colleague whose calendar couldn't be read. Now only for recruiters and cold contacts.
 - The claim that calendar-sync copies every calendar into every other was wrong: only SoftServe Outlook holds all busy time.

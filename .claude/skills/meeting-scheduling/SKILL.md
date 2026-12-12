@@ -1,6 +1,6 @@
 ---
 name: meeting-scheduling
-description: Find times, propose slots, and book, move or reschedule meetings in Alex's calendars, with his yes before every calendar write. Covers who must attend (everyone the thread names), checking every attendee's free/busy, Alex's time windows (early Pacific mornings kept for Europe, US-only meetings from 10:00 PT), meeting length, the invite's one-line context, the two concrete slots a scheduling message proposes, and the SoftServe Outlook and Teams mechanics, marked [SoftServe]. Learns from every correction. Use on "suggest time slots", "book a call with X", "schedule this with my confirmation", "move the meeting to tomorrow", "reschedule", "send an invite", "find a time for X and Y", "set up a call", "add to my calendar", "ask him for 15 minutes", or a pasted Teams or mail thread that asks to meet or to move a meeting. The words of any message come from message-writing; this skill decides the people, slots, length and invite.
+description: Find times, propose slots, and book, move or reschedule meetings in Alex's calendars, with his yes before every calendar write. Covers who must attend (everyone the thread names), checking every attendee's free/busy, Alex's time windows (his day starts at 06:00 PT; early Pacific mornings kept for Europe and US-only meetings kept out of them), meeting length, the invite's one-line context, the two concrete slots a scheduling message proposes, and the SoftServe Outlook and Teams mechanics, marked [SoftServe]. Learns from every correction. Use on "suggest time slots", "book a call with X", "schedule this with my confirmation", "move the meeting to tomorrow", "reschedule", "send an invite", "find a time for X and Y", "set up a call", "add to my calendar", "ask him for 15 minutes", or a pasted Teams or mail thread that asks to meet or to move a meeting. The words of any message come from message-writing; this skill decides the people, slots, length and invite.
 disable-model-invocation: false
 user-invocable: true
 ---
@@ -26,11 +26,9 @@ A run ends with the right people in the right slot, an invite each of them under
   - His day starts at 06:00 PT: never propose an earlier start.
   - A meeting with anyone in Europe starts no later than 18:30 Kyiv (08:30 PT most of the year; convert on the day, since the US and Europe change clocks on different dates).
   - The early Pacific morning is his only overlap with Europe: keep it for meetings with people in Europe.
-  - A meeting with people in the US only starts at 10:00 PT or later.
-  - A meeting with people in both Europe and the US goes in the early PT morning, or as close to it as the calendars allow.
-  - When the meeting was already pushed back, the earliest workable day beats the most comfortable hour.
+  - A meeting with people in the US only stays out of the early Pacific morning.
   - Blocks Alex marks as unavailable ("Do not book", focus time) count as busy.
-- **Length:** 15 min for a catch-up, a follow-up or a second try at a call that didn't happen; 30 min otherwise, and for two topics or new people who need context. A moved meeting keeps its length unless its scope grew. The proposal says which length and why.
+- **Length:** 15 min for a catch-up, a follow-up or a second try at a call that didn't happen. Any other length is the one the request or thread names, or the one the slot question proposes for Alex to accept. A moved meeting keeps its length unless its scope grew. The proposal says which length and why.
 - Show every slot in **each attendee's local time** (PT, ET, Kyiv...). A time zone that is a guess is marked "assumed".
 
 ## Step 3. Propose, then confirm the exact write
@@ -73,10 +71,10 @@ One short block: what was booked or moved, the time in every attendee's zone, wh
 
 - Did I read the whole thread and include everyone it names for the meeting?
 - Did I check every attendee's free/busy, and say whose I couldn't read?
-- Does the slot start at 06:00 PT or later, by 18:30 Kyiv when anyone is in Europe, keep the early PT morning for Europe, start a US-only meeting at 10:00 PT or later, and avoid blocks marked unavailable?
+- Does the slot start at 06:00 PT or later, by 18:30 Kyiv when anyone is in Europe, keep the early PT morning for Europe and a US-only meeting out of it, and avoid blocks marked unavailable?
 - Is every critical attendee fully free (not tentative), and is everyone invited as required unless Alex said optional?
 - Does the title name the subject (not the activity), and does an invite about a site, deck or document carry its link?
-- Is the length right (15 min for a catch-up or a retry, 30 otherwise)?
+- Is the length right (15 min for a catch-up or a retry; any other length named in the request or accepted by Alex)?
 - Is it a move of the existing event, where one exists?
 - Did Alex say yes to this exact write, and is it the only write in this step?
 - Does the invite have its context line, name who proposed the meeting, and say nothing about a named person's future?
