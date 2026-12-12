@@ -73,7 +73,8 @@
     "leg_extension": "have",
     "seated_chest_press": "have",
     "pec_deck": "have",
-    "db_fly": "have"
+    "db_fly": "have",
+    "hammer_shoulder_press": "have"
    },
    "substitutions": {
     "lateral_raise_1arm": "cable_lateral_raise_1arm"
@@ -85,7 +86,7 @@
     "barbell": "seen",
     "plate": "seen",
     "pullup_bar": "likely",
-    "dip_bars": "unknown",
+    "dip_bars": "missing",
     "kb": "unknown",
     "rope": "missing",
     "rower": "unknown",

@@ -1,0 +1,268 @@
+{
+ "crossfit": {
+  "cap_min": 12,
+  "format": "rounds",
+  "items": [
+   {
+    "id": "jumping_jacks",
+    "reps": 25
+   },
+   {
+    "id": "push_ups",
+    "reps": 15,
+    "swapped_from": {
+     "fallback": "push_ups",
+     "id": "dips",
+     "reps": 10
+    }
+   },
+   {
+    "id": "plank_db_drag",
+    "kg": 10,
+    "lb": 20,
+    "reps": 30
+   },
+   {
+    "id": "walking_lunges",
+    "kg": 15,
+    "lb": 30,
+    "reps": 20
+   }
+  ],
+  "rounds": 3
+ },
+ "date": "2026-12-11",
+ "day": "legs",
+ "note": "",
+ "overrides": {
+  "crossfit": "Replaced rower, sumo squat and box jumps with all back-safe movements (jumping jacks, dips, plank drag, lunges) so none are back-caution. Cardio differs from last session (burpees). Rower and kettlebell are unconfirmed, so I avoided them.",
+  "shoulder_press_machine": "instead of Smith Shoulder Press: swapped"
+ },
+ "pre": {
+  "cleared": [],
+  "pain": [],
+  "readiness": "normal",
+  "time_min": null
+ },
+ "strength": [
+  {
+   "action": "re_entry_up",
+   "id": "hip_abduction",
+   "kg": [
+    54.4,
+    59,
+    59
+   ],
+   "lb": [
+    120,
+    130,
+    130
+   ],
+   "reps": "15",
+   "sets": 3,
+   "step_lb": 10,
+   "why": "возврат к весу до перерыва (107 кг в Киеве): +1 шаг"
+  },
+  {
+   "action": "re_entry_up",
+   "id": "leg_curl",
+   "kg": [
+    45.4,
+    52.2,
+    52.2
+   ],
+   "lb": [
+    100,
+    115,
+    115
+   ],
+   "reps": "10-12",
+   "sets": 3,
+   "step_lb": 5,
+   "why": "возврат к весу до перерыва (68 кг в Киеве): +1 шаг"
+  },
+  {
+   "action": "add_reps",
+   "id": "leg_extension",
+   "kg": [
+    74.8,
+    74.8,
+    74.8
+   ],
+   "lb": [
+    165,
+    165,
+    165
+   ],
+   "reps": "12",
+   "sets": 3,
+   "step_lb": 5,
+   "why": "вес тот же, добрать до 12 повторов"
+  },
+  {
+   "action": "from_app",
+   "id": "hammer_shoulder_press",
+   "kg": [
+    31.8,
+    31.8,
+    31.8
+   ],
+   "lb": [
+    70,
+    70,
+    70
+   ],
+   "reps": "10",
+   "sets": 3,
+   "swapped_from": {
+    "id": "smith_shoulder_press",
+    "item": {
+     "action": "hold",
+     "id": "smith_shoulder_press",
+     "kg": [
+      31.8,
+      31.8,
+      31.8
+     ],
+     "lb": [
+      70,
+      70,
+      70
+     ],
+     "reps": "10",
+     "sets": 3,
+     "step_lb": 10,
+     "why": "не все повторы (10-10-8) — держим вес, добираем повторы"
+    }
+   },
+   "why": "the plate-loaded machine in Alex's photo; weights are per arm"
+  }
+ ],
+ "warmup": [
+  {
+   "id": "side_plank_rotation",
+   "reps": 15,
+   "sets": 2
+  },
+  {
+   "id": "glute_bridge_single",
+   "reps": 15,
+   "sets": 2
+  },
+  {
+   "id": "bird_dog",
+   "reps": 15,
+   "sets": 2
+  }
+ ],
+ "why": [
+  "Strength follows the engine brief unchanged.",
+  "Crossfit uses only back-safe movements, with lunges as the legs-day piece."
+ ],
+ "source": "app",
+ "built_by": "claude",
+ "feedback": {
+  "crossfit_rating": "easy",
+  "crossfit_time": "9:30",
+  "done": true,
+  "overall": "crossfit part kind of easy / ok; there is a bug - when u finish crossfit timer resets to 0 and is not saved; also, check historical data on crossfit - it was a bit diverse from training to another one; same for the warm up",
+  "source": "app",
+  "items": {
+   "hammer_shoulder_press": {
+    "note": "70 lb per arm (plates on each lever arm), 10-8-7, tough; Alex: 60-65 per arm next time",
+    "rating": "fail"
+   },
+   "hip_abduction": {
+    "note": "",
+    "rating": "ok"
+   },
+   "leg_curl": {
+    "note": "",
+    "rating": "ok"
+   },
+   "leg_extension": {
+    "note": "",
+    "rating": "ok"
+   }
+  },
+  "actual": {
+   "hammer_shoulder_press": {
+    "kg": [
+     31.8,
+     31.8,
+     31.8
+    ],
+    "lb": [
+     70,
+     70,
+     70
+    ],
+    "reps": "10-8-7",
+    "reps_per_set": [
+     10,
+     8,
+     7
+    ],
+    "sets": 3
+   },
+   "hip_abduction": {
+    "kg": [
+     54.4,
+     59,
+     59
+    ],
+    "lb": [
+     120,
+     130,
+     130
+    ],
+    "reps": "15",
+    "reps_per_set": [
+     15,
+     15,
+     15
+    ],
+    "sets": 3
+   },
+   "leg_curl": {
+    "kg": [
+     45.4,
+     52.2,
+     52.2
+    ],
+    "lb": [
+     100,
+     115,
+     115
+    ],
+    "reps": "10-10-8",
+    "reps_per_set": [
+     10,
+     10,
+     8
+    ],
+    "sets": 3
+   },
+   "leg_extension": {
+    "kg": [
+     74.8,
+     83.9,
+     93
+    ],
+    "lb": [
+     165,
+     185,
+     205
+    ],
+    "reps": "12",
+    "reps_per_set": [
+     12,
+     12,
+     12
+    ],
+    "sets": 3
+   }
+  },
+  "recorded_at": "2026-12-12T00:36:26"
+ }
+}
