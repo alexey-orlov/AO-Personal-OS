@@ -3,7 +3,8 @@
 How to render `.pptx`/`.docx` to images for visual QA on Alex's two Macs. Pointed from root
 `CLAUDE.md` — read this BEFORE rendering or QA-ing any deck/doc. Findings are machine-specific
 and dated; check which Mac you are on first (`scutil --get ComputerName`). Rewritten to current
-truth 2026-10-22 (PowerPoint export now works on KN7X2Y65NX too).
+truth 2026-10-22 (PowerPoint export now works on KN7X2Y65NX too); the section on PDFs a script
+builds was added 2026-12-12.
 
 ## Which path to use
 
@@ -107,6 +108,30 @@ that slide:
   `osascript -e 'tell application "Microsoft PowerPoint" to get saved of every presentation'` before quitting it.
 - Prove text fit with the font file where you have it: PIL `ImageFont.truetype(path, pt).getlength(s)/72`
   = inches; leave ~10 % slack.
+
+## A PDF a script builds (pdf-lib in a page, a headless browser, any generator)
+
+A reader opens it in a viewer we do not choose, so one viewer's picture proves nothing.
+
+- `pdftoppm` and `pdftotext` are poppler, which forgives a broken embedded font and draws the text
+  anyway. Apple's viewers (Preview, Quick Look, Mail, an iPhone) show the same text as symbols, and
+  the viewer in Chrome and Edge puts another face in its place and can drop letters. (2026-12-12:
+  every PDF the Physical AI site built had shown its title that way since its first version, behind
+  a check that drew PDFs with poppler alone and passed.)
+- Check three things on KN7X2Y65NX: `pdffonts file.pdf` (every font embedded, and its outline type);
+  a picture from poppler (`pdftoppm -r 90 -png file.pdf out`); a picture from Apple's engine
+  (`qlmanage -t -s 1600 -o <dir> file.pdf`, which writes page one as `<file>.png`; no `timeout` is
+  installed, so guard it with `perl -e 'alarm 60; exec @ARGV' qlmanage …`). Compare the two
+  pictures: text that differs between them is the fault.
+- pdf-lib 1.17.1 with fontkit writes an invalid font program when it subsets a font with PostScript
+  (CFF) outlines, an `.otf` or a `.woff` made from one; fonts with TrueType outlines embed
+  correctly. For a face that exists only with PostScript outlines, draw the words as vector
+  outlines and set the same words under them as invisible text in an embeddable face, so search
+  and copy still work.
+- The working version: the Physical AI site's `site/assets/js/kitgen.js` (`outline`) and its
+  `tools/kits_qa.py`, which fails when the two pictures differ, a font is not embedded or has
+  PostScript outlines, or a viewer's parser complains. Its `CLAUDE.md` ("Generated files") holds
+  the rule.
 
 ## Hand-off default
 
