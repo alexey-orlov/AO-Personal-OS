@@ -14,9 +14,13 @@ These rules hold only for Alex's SoftServe calendar (Outlook, Microsoft 365) and
 
 ## Addresses
 
-- `search_people` only returns people Alex has already written to. For anyone else, look in the members of his Teams chats (`teams_list_chats`), then in his mail.
-- Addresses usually take the first initial plus the first four letters of the surname (rduck@, kgill@, zcran@), but not always: Joby Kennedy is jkenne@.
+- `search_people` only returns people Alex has already written to. For anyone else, look in the members of his Teams chats (`teams_list_chats`), then in his mail, then in the directory: in Alex's Chrome, type the surname into the attendees field of a new event in Outlook on the web, read the address from the suggestion, and close the tab without saving.
+- Addresses often take the first initial plus the first four letters of the surname (rduck@, kgill@, zcran@), but guesses fail: Joby Kennedy is jkenne@, Oleg Khomyk okhomyk@, and Yaryna Shtefanitsa ypavli@, under another surname.
 - An address not read from the directory, a chat or mail is a guess: check it with a free/busy call first. "Unknown" means no such mailbox, so it never goes on an invite. One exception: a person outside the company directory also comes back unknown, and an invite they accepted before proves the address works (mmona@, 2026-12-11).
+
+## Links in an invite
+
+- A file in Alex's OneDrive goes into an invite as a view link anyone at SoftServe can open (SoftServe allows no link for anyone at all). Make it in Alex's Chrome with SharePoint's ShareLink call, as `docs/START-HERE.md` in the Oracle-Solutions-Site repo describes (*A session makes the share links itself*), and check that the answer is LinkKind 2, Scope 1.
 
 ## When someone's free/busy can't be read
 

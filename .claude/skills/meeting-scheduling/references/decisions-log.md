@@ -61,6 +61,14 @@ A fresh-context reviewer ran the skill on the three runs above plus a new Chicag
 
 Alex: "Don't store the guesses." Four rules had come from my reading of his picks or of a skipped question, not from his words: a fixed start hour for US meetings, where meetings with both Europe and the US go, the earliest day over the best hour, and a 30-min default. They were removed from the skill, this log and `CLAUDE.md`. **Rule:** only what Alex said, or an option he chose that stated it, is stored.
 
+## 2026-12-12 · Logitech call with the delivery leads
+
+**Ask:** a meeting with Logitech's account team (Chris Chandler, plus the delivery director Oleg Khomyk and the PM Yaryna Shtefanitsa from Chris's Teams message) on the hardware/firmware Jumpstart and the Oracle AI solutions; 30 min, as agreed with Chris on the 12-10 call. Booked Fri 12-18, 07:00 PT.
+
+1. `search_people` knew neither delivery lead, and the guessed okhom@ and yshte@ came back unknown. The Outlook-web directory gave okhomyk@ and ypavli@ (another surname). **Mechanic:** the directory lookup, now in `softserve.md`.
+2. Asked whether the invite should link the two one-pagers, Alex: "yes, add links. one-liner context text for delivery people - confirm with me first". Both links were made as SoftServe-wide view links (mechanic in `softserve.md`); the confirm step was already the rule.
+3. Alex took context line A without its last clause ("and where you see them fitting on the account"). He gave no reason, so no rule is stored.
+
 ## Sessions with calendar work and no correction
 
 - 2026-11-19: the Oracle AI Experience Live conference (18 Feb 2027) added to Alex's Google calendar, then read back.
