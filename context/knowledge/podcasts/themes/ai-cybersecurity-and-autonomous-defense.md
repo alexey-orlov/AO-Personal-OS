@@ -2,7 +2,7 @@
 
 _status: live theme — how agentic attackers change cyber defense — offensive AI run by defenders, continuous AI red teaming, machine-speed automated response_
 _slug: ai-cybersecurity-and-autonomous-defense_
-_updated: 2026-12-10 · 15 insights from 7 episodes_
+_updated: 2026-12-12 · 21 insights from 8 episodes_
 
 ## The throughline
 (synthesis) Agentic attackers move like coordinated swarms, many parallel actions at machine speed, so periodic human pentests and alert triage no longer describe real exposure. Armadin's answer (a16z) is to run offensive AI continuously against your own network, keep the resulting attacker-view metadata as a live twin for monitoring, and close each proven exploit path automatically with compensating controls, because humans in the response loop are too slow.
@@ -70,6 +70,30 @@ Route calls through an AI gateway (she uses Vercel's) that restricts which model
 When a chat's metadata crosses an abuse threshold, a zero-data-retention loop using a cheap OpenAI model categorizes it (real customer, trial abuse, promo abuse, card fraud, resale, agent farming), then auto-bans or silently downgrades the user to a cheap model like GLM. An hourly agent reviews new signups and odd threads, and the AI support desk gets fraud playbooks but must never be able to unban or issue promo codes, since attackers will target it. Every new incident gets fed back into rules and agents.
 — How I AI · 2026-11-18 · guest: — · [▶ 31:36](https://www.youtube.com/watch?v=ZDpP7JXPlhc&t=1896) · `pi-ZDpP7JXPlhc-05` · _(inferred fit)_
 
+### Open-source models now let ordinary attackers breach companies in 20 minutes
+Earlier warnings, such as the Mitos vulnerability-finding model and an accidental incident involving OpenAI, were theoretical. In Black October they became real because open-source models caught up to frontier offensive capability in months rather than the expected year. An unsophisticated attacker can now find a bug as mundane as an API mistake and run a full intrusion that used to take elite attackers weeks or months. Startups holding AI API keys are prime targets: Wiz tracked AI development platforms attacked that month, a list that grew from 9 to 15. Ammy argues offense is nearly the only domain where AI already beats humans, citing a kernel-driver zero-day attack that would once have been rare and now happens daily.
+— a16z · 2026-11-15 · guest: Ammy (Wiz) · [▶ 4:53](https://www.youtube.com/watch?v=PbD9pVXxsYM&t=293) · `pi-PbD9pVXxsYM-01`
+
+### Patching can't keep pace, so new companies must design for auto-patching
+AI has collapsed the time to turn a vulnerability into an exploit, while time-to-patch has actually risen over 20-25 years. In the PHP-to-shell case, nearly all Wiz customers ran PHP and about 50% patched within 2-3 days. But PHP runs roughly 70% of the internet, the bug leaked before the coordinated fix was ready, and older PHP versions get no patch at all, so this one vulnerability will take years to resolve. Ammy sees no realistic auto-patch path for legacy firms. New companies, however, can build a fully agentic pipeline (automated dev, testing, CI/CD, DevOps) so that 'patch this' executes end to end.
+— a16z · 2026-11-15 · guest: Ammy (Wiz) · [▶ 8:14](https://www.youtube.com/watch?v=PbD9pVXxsYM&t=494) · `pi-PbD9pVXxsYM-02`
+
+### The new engineering challenge is cost-efficient pipelines across many AI models
+Each model and each cyber-specific variant differs in capability, speed and cost, so an independent company has to keep testing all of them and combine the best. Wiz's blue agent, which investigates attacks, can't afford the most advanced model on every event. Instead it starts with deterministic detection, escalates to a cheap model, then a stronger one, and only asks the top model for a final verdict before alerting a customer. Ammy says this kind of layered design, not 'AI makes building easy,' decides whether an AI service makes or loses money at scale.
+— a16z · 2026-11-15 · guest: Ammy (Wiz) · [▶ 16:22](https://www.youtube.com/watch?v=PbD9pVXxsYM&t=982) · `pi-PbD9pVXxsYM-03`
+
+### Mass code scanning is a budget sink; scan external exposure first
+After Mitos, companies rushed to scan all their code. One pass might waste about $5 million, then a new model version arrives and they do it again; some customers now spend tens of millions. Ammy argues the more urgent priority is the unauthenticated, internet-exposed attack surface, because that is where attackers actually get in. His example was an incident two days earlier in which a key hardcoded in a mobile app exposed many people's data. Wiz's red pipeline runs a few minutes of cheap analysis on each of a million endpoints, then spends up to 10 hours attacking critical apps, and routes too-expensive-to-fix findings to the blue agent as detections.
+— a16z · 2026-11-15 · guest: Ammy (Wiz) · [▶ 28:06](https://www.youtube.com/watch?v=PbD9pVXxsYM&t=1686) · `pi-PbD9pVXxsYM-04`
+
+### Security is no longer static: attack yourself continuously with latest models
+Every new model gives attackers new capabilities, so an app that was secure yesterday may not be today. Ammy's analogy is a key hidden under the mat: it counts as secure until attackers gain weekly 'superpowers' that let them open the door. Because the bar keeps rising, the only way to find problems first is to keep attacking your own environment with the newest models. That is the purpose of Wiz's red agent, which he calls one of the company's fastest-growing features. He says most of the industry still isn't doing this.
+— a16z · 2026-11-15 · guest: Ammy (Wiz) · [▶ 23:39](https://www.youtube.com/watch?v=PbD9pVXxsYM&t=1419) · `pi-PbD9pVXxsYM-05`
+
+### Secure architecture matters more than bigger security budgets
+Ammy compares the situation to elite burglars who may come through the roof: no tool you can buy makes you safe. He tells builders to assume a nation-state attacker. That means isolation, sandboxes, and network, process and image lockdown, and not trusting Kubernetes containers, since Linux zero-days mean 'anyone can get out of a container.' He adds that most security-team time goes to compliance and reports, such as classic CSPM configuration checklists. Teams should drop that work and focus on attacking themselves, building guardrails, and being ready to respond in minutes.
+— a16z · 2026-11-15 · guest: Ammy (Wiz) · [▶ 34:54](https://www.youtube.com/watch?v=PbD9pVXxsYM&t=2094) · `pi-PbD9pVXxsYM-06`
+
 ## Related themes
 - [Agent engineering & production infra](agent-engineering-patterns.md) — securing one's own agents (permissions, sandboxes, trusted delegation)
 
@@ -81,3 +105,4 @@ When a chat's metadata crosses an abuse threshold, a zero-data-retention loop us
 - [Peter H. Diamandis — The Post-Encryption Era, Bitcoin Falls to $50K, Bernie's Superintelligence Ban ft David Friedberg (2026-12-05)](../episodes/2026/2026-12-05--diamandis--the-post-encryption-era-bitcoin-falls-to-50k-berni.md)
 - [Peter H. Diamandis — Anthropic’s $72M Average Employee, SpaceX Catches Starship, and One Hack Hits 178 Sites | LIVE (2026-11-21)](../episodes/2026/2026-11-21--diamandis--anthropic-s-72m-average-employee-spacex-catches-st.md)
 - [How I AI — How I fight token fraud as an AI founder (2026-11-18)](../episodes/2026/2026-11-18--howiai--how-i-fight-token-fraud-as-an-ai-founder.md)
+- [a16z — Cyberattacks Used to Take Months. AI Can Do It in Minutes. (2026-11-15)](../episodes/2026/2026-11-15--a16z--cyberattacks-used-to-take-months-ai-can-do-it-in-m.md)

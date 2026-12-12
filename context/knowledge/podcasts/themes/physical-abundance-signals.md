@@ -2,7 +2,7 @@
 
 _status: live theme — hardware-for-abundance cluster (robots, drones, fusion/microreactors, physical-AI fleets) distinct from the compute/energy-grid/labs material in Tech frontier & abundance_
 _slug: physical-abundance-signals_
-_updated: 2026-12-09 · 32 insights from 15 episodes_
+_updated: 2026-12-12 · 33 insights from 16 episodes_
 
 ## The throughline
 _Synthesis, not evidence._ The feed's bet is that value is moving back to atoms: companies touching the physical economy (delivery, transport, aviation, manufacturing) can outgrow digital-only firms because they touch GDP directly, as robot hardware heads toward commodity pricing and software becomes the value. What gates them is not the model but the field: proprietary fleet data, curation and labeling, many-nines reliability, redundant sensing and safety engineering (Applied Intuition, Encord, Waymo). Hardware founders (Boom, Hart Aerospace) answer with software-like iteration and in-house builds, while Kevin Kelly is the counterweight: physics and biology keep robots slower than the hype. How robots learn (world models, simulation, robot policies) now lives in the child theme.
@@ -157,6 +157,10 @@ Adcock argues that as digital AI gets smarter, it will need physical work done t
 — Peter H. Diamandis · 2026-11-19 · guest: Brett Adcock (Figure AI, Hark) · [▶ 1:16:38](https://www.youtube.com/watch?v=E864U582FVY&t=4598) · `pi-E864U582FVY-06`
 related: theme → [Robot learning](robot-learning-world-models-and-simulation.md) (same Adcock episode)
 
+### Musk's empire is pivoting from selling products to renting robots and compute
+Musk argues that a humanoid working 168 hours a week at robot speed is about 5x as productive as a person. By that math, 20 to 30 million robots could match the output of America's roughly 120 million productive workers, and Emad thinks 10 million could replace US manual jobs by 2031. Alex says the bigger story is that Musk wants to rent rather than sell the robots. This fits a pattern: SpaceX has become a neo-hyperscaler whose largest customer is Anthropic, and Tesla is shifting to FSD and robotaxi subscriptions. Rentals smooth revenue and boost borrowing power, and they move society away from owning physical labor and compute. Dave expects the rentals to come with multi-year forward commitments, much as data-center capacity went to those who committed for five years.
+— Peter H. Diamandis · 2026-11-14 · guest: — · [▶ 1:23:51](https://www.youtube.com/watch?v=ILQwMvCA2_o&t=5031) · `pi-ILQwMvCA2_o-06`
+
 ## Related themes
 - [Robot learning: world models, simulation & foundation-model controllers](robot-learning-world-models-and-simulation.md) — child theme; split off 2026-11-25. The robot-learning research cluster (Amilabs world models, Scenix and Atlas real-to-sim, the YC Paper Club robot-policy papers, the robot-use-agents panel, GPT-6 Astra's DriveBench demo) moved there.
 - [Resource Abundance: Nuclear Microreactors, Minerals Mining & Ocean Robotics](resource-abundance-nuclear-minerals-ocean.md) — child theme; split off 2026-08-25. Nuclear microreactor, critical-minerals mining, and ocean-robotics company case studies (Radiant, Mariana Minerals, Ulysses, Kalanick's mining/wheeled-robots segment) moved there.
@@ -181,3 +185,4 @@ related: theme → [Robot learning](robot-learning-world-models-and-simulation.m
 - [Peter H. Diamandis — Flying Tesla Car, Robot Brains Halving in Cost Every 3 Weeks, and Why Incentives Decide AI Alignment (2026-10-19)](../episodes/2026/2026-10-19--diamandis--flying-tesla-car-robot-brains-halving-in-cost-ever.md)
 - [Peter H. Diamandis — The Fight Over Claude's Consciousness, AI's 1942 Moment, & Why Altman Says "Accept Some Bad Things" (2026-12-02)](../episodes/2026/2026-10-09--diamandis--the-fight-over-claude-s-consciousness-ai-s-1942-mo.md)
 - [Peter H. Diamandis — Robotic Deep-Dive: Beating China, the Race Against Tesla, & New Robotics Timeline With Brett Adcock (2026-11-19)](../episodes/2026/2026-11-19--diamandis--robotic-deep-dive-beating-china-the-race-against-t.md)
+- [Peter H. Diamandis — Jensen’s Spy Probe, Anthropic’s Debut Week, and Elon’s 30M Robot Workforce | #310 (2026-11-14)](../episodes/2026/2026-11-14--diamandis--jensen-s-spy-probe-anthropic-s-debut-week-and-elon.md)
