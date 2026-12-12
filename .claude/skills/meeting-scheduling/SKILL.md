@@ -84,7 +84,7 @@ One short block: what was booked or moved, the time in every attendee's zone, wh
 
 When Alex corrects anything in a run (a slot, an attendee, the length, the invite text, the order of steps), before the turn closes:
 
-1. Name the general rule behind the correction: the class of mistake, not the phrase.
+1. Name the general rule behind the correction: the class of mistake, not the phrase. Store only what Alex said, or an option he chose that stated the rule. A rule read into his picks, his silence or a skipped question is never stored: ask it as a question or leave it out.
 2. Write it here under its step, or in `references/softserve.md` when it holds only for SoftServe's calendar or Teams. Sharpen an existing rule rather than add a near-duplicate, and add a self-check line when it can be checked before a write.
 3. Add the run to `references/decisions-log.md`: date, what happened, his words, the rule.
 4. Tell Alex in one line what was generalized and where it was written.

@@ -57,6 +57,10 @@ A fresh-context reviewer ran the skill on the three runs above plus a new Chicag
 4. With those limits, the only fit was Tue 06:00–06:15 PT (Bohdan free 06:00–06:30, Alex's own bi-weekly from 06:15); Alex took 15 min over moving his bi-weekly or asking for time inside Thursday's weekly.
 5. My title "Physical AI site: walkthrough and how we use it" became "Physical AI offerings internal site", and Alex added the site's link to the description. **Rules:** the title names the subject in Alex's name for it, not the activity; an invite about a site, deck or document carries its link.
 
+## 2026-12-11 · Guesses taken out
+
+Alex: "Don't store the guesses." Four rules had come from my reading of his picks or of a skipped question, not from his words: a fixed start hour for US meetings, where meetings with both Europe and the US go, the earliest day over the best hour, and a 30-min default. They were removed from the skill, this log and `CLAUDE.md`. **Rule:** only what Alex said, or an option he chose that stated it, is stored.
+
 ## Sessions with calendar work and no correction
 
 - 2026-11-19: the Oracle AI Experience Live conference (18 Feb 2027) added to Alex's Google calendar, then read back.
