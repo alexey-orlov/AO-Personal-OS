@@ -45,6 +45,7 @@ it builds, its overview PDFs, the kit files) and its interactive demos keep thei
 | Big figures | **Roboto Mono Light** (Ascend's Stat component), labels in mono caps | Replica Light (both sites, video kit), bold Helvetica (seller one-pager) |
 | Voice | **"We" (SoftServe) advise "you"** in copy a customer reads. Material for SoftServe readers stays third person: seller mini-sites such as the Physical AI site, internal one-pagers, account pages. Alex's own offers stay third person. | Third person everywhere; the customer one-pager linter's "we" error |
 | Brand font files | Azurio, Replica and Roboto Mono files **may ship in any page or artifact** | The packaging skills' fonts README ("never copy them into an artifact") |
+| Blue button | A **blue filled button carries a white label**, as on softserveinc.com, and turns darker under the pointer (blue 125, pressed 150: the token file's "web-team" states). White on blue 100 is 4.05:1, so the label stays bold and at least 14 px (Alex, 2026-12-11, on the Physical AI site's hero button) | Ascend's accent button: a black label, lighter (blue 75) on hover |
 
 ## Brand rules from Ascend, applied by default
 
@@ -64,8 +65,9 @@ it builds, its overview PDFs, the kit files) and its interactive demos keep thei
   rounded; only true dots are round. A chamfered element's border is a ring clip
   (`--clip-chamfer-ring-*`), never a box-shadow. Cards are white or `#26292B`, with a
   restrained neutral shadow and never a coloured glow.
-- **Components.** Buttons are Replica bold caps: primary black, accent blue with a black
-  label, warm orange with a black label, secondary outlined. Tags are mono caps. Card titles
+- **Components.** Buttons are Replica bold caps: primary black, accent blue with a white
+  label (Alex's decision above; Ascend's own accent has a black one), warm orange with a
+  black label, secondary outlined. Tags are mono caps. Card titles
   are Replica bold caps. Ascend's composition still yields to Alex's rule 1 (for example,
   no heavy black CTA banners on slides).
 - **Gradients.** Only "Fade to White", "Fade to Soft Tint", and vertical blue or orange hero
@@ -168,7 +170,7 @@ it builds, its overview PDFs, the kit files) and its interactive demos keep thei
 
 | Item | Differs in |
 |---|---|
-| Oracle mini-site (SS26 theme); the files the Physical AI site hands out and its interactive demos | Sentence-case headlines, Replica Light figures, blue action buttons with white labels, no shadows, 12 px plate cut, orange once per page |
+| Oracle mini-site (SS26 theme); the files the Physical AI site hands out and its interactive demos | Sentence-case headlines, Replica Light figures, no shadows, 12 px plate cut, orange once per page |
 | Deck kit, `deck-build`, packaging `brand-tokens.md` | Template hexes (`1485C3`, `F36949`, `26282B`), true greys, pills on chips and badges |
 | Seller one-pager (`one-pager-build/build.py`, packaging one-pager template) | Helvetica only, rounded corners, bold Helvetica figures, widely tracked eyebrows |
 | Customer one-pager (`build_customer.py`) | Its linter flags "we" as an error |
