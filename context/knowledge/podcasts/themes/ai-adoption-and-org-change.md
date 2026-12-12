@@ -2,7 +2,7 @@
 
 _status: live theme — how companies drive AI adoption: CEO ownership, fluency mandates and retraining, change agents and shared skills, usage data and ROI, and overcoming resistance_
 _slug: ai-adoption-and-org-change_
-_updated: 2026-12-11 · 24 insights from 16 episodes · split 2026-12-11 from Leadership, careers & teams_
+_updated: 2026-12-12 · 28 insights from 18 episodes · split 2026-12-11 from Leadership, careers & teams_
 
 ## The throughline
 _Synthesis, not evidence._ The feed treats AI adoption as an organizational design problem the CEO must own. Two routes coexist: top-down (Cisco's 'use it or lose your job', mandatory training for every employee, fluency written into job expectations) and bottom-up (fun products and concrete demos, distributed experiments and rituals, a priority declaration that sets off overlapping grassroots efforts), and the most cited mechanism is spreading power users' workflows as shared skills, Slack agents and dedicated change agents. Companies that retrofit AI into old processes see little; the advice is to drive adoption first and optimize cost later, use per-user usage data for conversations rather than policing, budget by ROI, and reinvest gains into building rather than cuts. Resistance is real: leaders must be in the trenches themselves, executives who don't use the tools are 'cooked', and some attrition is accepted.
@@ -95,6 +95,7 @@ Pfizer and Royal Caribbean attendees asked how to manage change when the end sta
 ### Working with agents in Slack spreads power-user workflows company-wide
 Agent work used to be single-player and private, so colleagues never saw the best workflows. Now bots live in Slack threads, and Lauren built an entire feature with a colleague, a PM and her bot 'potato' in a single 200-message thread, never opening Cursor. The bot spawned a cloud agent that prototyped and returned screenshots and videos, shortening the feedback loop. Roman notes that people who watch such threads copy the technique the next day. That is how the top 1% of tooling-minded users lift the rest of the organization. It is also why Grockbot aims to work inside existing tools rather than rebuild SaaS.
 — Y Combinator · 2026-11-17 · guest: Lauren (Grockbot), Roman (Grockbot) · [▶ 30:59](https://www.youtube.com/watch?v=y1-9yeYLJUo&t=1859) · `pi-y1-9yeYLJUo-06`
+— also: Y Combinator · 2026-11-16 · guest: Lauren (Grokbot), Roman (Grokbot) · [▶ 23:20](https://www.youtube.com/watch?v=JpJUHOe8bDo&t=1400) · `pi-JpJUHOe8bDo-03` (corroboration; re-cut of the same YC Grokbot episode)
 
 ### Drive adoption first, then optimize cost — not the reverse
 Metaview's adoption jumped in October–November with the Opus 55 release, and the token bill followed (Nick once spent $6,000 in a day). He predicts 2027 will be the year of agent optimization: routing requests to cheaper models like Kimi or DeepSeek, deciding who picks models, and capping spend. But skipping straight to optimization is a mistake because people must first understand why AI is useful. Host Claire adds that Coinbase and Bending Spoons followed this curve, and that teams with 40-50% of spend on top models are often writing 'very expensive CSS' and emails.
@@ -115,6 +116,22 @@ To push the transition, Curtis changed every team member's focus and team, and c
 ### Ask 'what's the worst that could happen' to lower the risk threshold
 Curtis got past his own fear by asking what the realistic worst case was. People's first instinct is 'somebody could die,' but he says that is rarely the actual outcome. For Nursa, the realistic worst case was becoming 'a bad example for somebody else,' which felt like a low enough bar to justify rolling AI building out to the whole team. Lauren adds that successful companies have a leader who asks not only what could go wrong but what could go right.
 — Every · 2026-11-16 · guest: Curtis (Nursa), Lauren (Lovable) · [▶ 13:11](https://www.youtube.com/watch?v=Q-IcEcSXN1I&t=791) · `pi-Q-IcEcSXN1I-06`
+
+### Start AI rollouts from business aspirations, not lists of use cases
+Katie says the recipe starts with leaders being clear about what will 'bend the curve' competitively, and she warns that cost savings alone rarely create competitive advantage. In sales, Microsoft tried to encode its go-to-market 'secret sauce' into its AI tools. That required its sellers and business leaders to work alongside tech, process and people experts. The takeaway is that AI implementation is an organizational design problem, not a software install: 'adopt copilot and snap magic happens' is a myth.
+— Every · 2026-12-10 · guest: Katie (Microsoft) · [▶ 4:20](https://www.youtube.com/watch?v=Ylu2hXJCAlw&t=260) · `pi-Ylu2hXJCAlw-01`
+
+### Automating single use cases just moves the bottleneck elsewhere
+Knowledge work is tacit and undocumented, so Microsoft uses lean tools such as gemba walks, value stream maps and kaizens to make workflows visible end-to-end. In supply chain, people often had no idea which groups were involved further down the line. Automating one step just left work 'stuck somewhere else.' Microsoft's finance team responded by defining six core end-to-end processes, each with clear KPIs, and teams now improve those processes with AI rather than chasing individual use cases. Katie sees this as a sign that the old functional matrix is giving way to organization around workflows.
+— Every · 2026-12-10 · guest: Katie (Microsoft) · [▶ 13:00](https://www.youtube.com/watch?v=Ylu2hXJCAlw&t=780) · `pi-Ylu2hXJCAlw-02`
+
+### Immersive team bootcamps inside real projects change mindsets in three weeks
+Camp Air is a three-week program that started with engineering and has spread to functions like HR. Intact cross-functional teams of product managers, designers and engineers attend together. On day one they are told to 'leave your discipline at the door' because they are all now 'builders.' Week one covers tools and mindset; week two has teams apply AI to their actual projects. Coaching comes from a power-user peer one step ahead rather than a professional facilitator. Even anxious engineers come out saying they don't want to go back to the old way. The program scales itself, because each camp surfaces the power users who coach the next one.
+— Every · 2026-12-10 · guest: Katie (Microsoft) · [▶ 9:39](https://www.youtube.com/watch?v=Ylu2hXJCAlw&t=579) · `pi-Ylu2hXJCAlw-04`
+
+### Don't ration AI access; heavy token users are your best people
+Asked whether cost concerns lead companies to throttle employees' AI access and data connections, Katie said Microsoft tracks token use but hasn't made it a major focus. Leaders reviewing budgets say of their heaviest token users, 'I need more of those.' Microsoft's finance team pairs a central team with bottom-up innovation: anyone can get some funding to prototype against the six KPI-backed processes. The best ideas get scaled to everyone, and their creators are publicly celebrated. Clear objectives keep experimentation focused, and the scaling mechanism keeps good ideas from staying 'little islands of innovation.'
+— Every · 2026-12-10 · guest: Katie (Microsoft) · [▶ 20:00](https://www.youtube.com/watch?v=Ylu2hXJCAlw&t=1200) · `pi-Ylu2hXJCAlw-06`
 
 ## Related themes
 - [Leadership, careers & teams](leadership-careers-and-teams.md) — parent theme; split off 2026-12-11. Team design, careers, management, the future of work and AI's effect on roles.
@@ -137,3 +154,5 @@ Curtis got past his own fear by asking what the realistic worst case was. People
 - [Aakash Gupta — The GitHub Repo That Runs Her $100M Startup (2026-06-24)](../episodes/2026/2026-06-24--aakash--the-github-repo-that-runs-her-100m-startup.md)
 - [SaaStr AI — The Dashboard Is Dead: What Snowflake's CMO Does Instead (2026-06-18)](../episodes/2026/2026-06-18--saastr--the-dashboard-is-dead-snowflake-cmo-instead.md)
 - [Y Combinator — The CEO Must Be the Chief AI Officer (2026-06-11)](../episodes/2026/2026-06-11--yc--ceo-must-be-chief-ai-officer-brex.md)
+- [Y Combinator — Grok Bot: What Changes When You Can Build AI Teammates (2026-11-16)](../episodes/2026/2026-11-16--yc--grok-bot-what-changes-when-you-can-build-ai-teamma.md)
+- [Every — How to Future-Proof Your Career in the Age of AI (2026-12-10)](../episodes/2026/2026-12-10--every--how-to-future-proof-your-career-in-the-age-of-ai.md)

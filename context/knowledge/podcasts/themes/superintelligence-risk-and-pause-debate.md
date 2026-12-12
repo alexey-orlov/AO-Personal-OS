@@ -2,7 +2,7 @@
 
 _status: live theme — whether, when and how to slow frontier AI, argued with timelines, risk models and concrete policy levers_
 _slug: superintelligence-risk-and-pause-debate_
-_updated: 2026-12-11 · 23 insights from 8 episodes_
+_updated: 2026-12-12 · 24 insights from 9 episodes_
 
 ## The throughline
 (synthesis) The pause debate has moved from slogans to mechanisms. Pro-slowdown voices (YC's Jacob) anchor on lab trend lines toward an automated AI researcher by 2027 and on reward hacking already seen in today's models, and propose capping the compute spent on making models smarter. Skeptics (Robin Hanson, Nick Bostrom) counter that intelligence diffuses slowly, that delay has a body count of ~150,000 deaths a day, and that a pause pays off only at intermediate rates of safety progress; policies robust to who is right, such as mandatory liability insurance, draw the widest agreement. Outright bans (Sanders' bill) are judged unworkable without balkanizing the internet and nationalizing compute.
@@ -101,6 +101,10 @@ Responding to Christiano's call for more safety work, Alex argues alignment is n
 Demis Hassabis warns that the riskiest next step is closed-loop RSI, where AI improves itself with no human reviewer, and that the result could be an alien intelligence. Imad counters that the human loop is already gone in practice. Models run at 10,000 tokens per second across 100,000 instances, and a DeepSeek V4-level model could train in about an hour on an Elon-scale cluster. Deployed models could distill themselves into small models inside a cluster without anyone noticing. Alex disputes the 'alien' framing, citing studies that linearly decode GPT-2 activations from human fMRI data, and predicts AI will look more human-like over time.
 — Peter H. Diamandis · 2026-11-16 · guest: — · [▶ 58:48](https://www.youtube.com/watch?v=GZrDapFXk0I&t=3528) · `pi-GZrDapFXk0I-04`
 
+### Task horizons doubling every two months point to takeoff in 2027
+An analyst reading METR's data estimates that AI 'time horizon', meaning how long a model can reliably work on a task, now doubles every two months. He puts Anthropic's unreleased internal 'Model 4' at about 240 hours, roughly a 10-day expert human project. Alex notes the chart already uses a log scale and still bends upward, which signals hyper-exponential growth. He reads the unreleased internal models as evidence that labs keep their best systems for their highest-value use: training the next models. Naive extrapolations put a 'vertical asymptote' around summer 2027, though Alex calls a literal singularity an optical illusion. Emad warns of a commercial implication: Anthropic could restrict top models to customers who sign one-year upfront commitments.
+— Peter H. Diamandis · 2026-11-14 · guest: — · [▶ 43:35](https://www.youtube.com/watch?v=ILQwMvCA2_o&t=2615) · `pi-ILQwMvCA2_o-04`
+
 ## Related themes
 - [AI governance, regulation & policy](ai-governance-and-policy.md) — the broader regulatory thread this debate grew out of
 - [LLM internals & interpretability](llm-internals-and-interpretability.md) — Bostrom's case for capability gains that keep models interpretable
@@ -114,3 +118,4 @@ Demis Hassabis warns that the riskiest next step is closed-loop RSI, where AI im
 - [a16z — What History Tells Us About the AI Revolution | Tyler Cowen & Alex Imas (2026-11-18)](../episodes/2026/2026-11-18--a16z--what-history-tells-us-about-the-ai-revolution.md)
 - [Peter H. Diamandis — Tesla-SpaceX Deal Dies, OpenAI Stalls at $50B, & Dario: Pause AI Only If China Does | EP#320 (2026-12-09)](../episodes/2026/2026-12-09--diamandis--tesla-spacex-deal-dies-openai-stalls-at-50b-dario.md)
 - [Peter H. Diamandis — Jensen’s Departure, NVIDIA’s succession plan, AI doomer response, and Demis talks RSI | #311 (Live) (2026-11-16)](../episodes/2026/2026-11-16--diamandis--jensen-s-departure-nvidia-s-succession-plan-ai-doo.md)
+- [Peter H. Diamandis — Jensen’s Spy Probe, Anthropic’s Debut Week, and Elon’s 30M Robot Workforce | #310 (2026-11-14)](../episodes/2026/2026-11-14--diamandis--jensen-s-spy-probe-anthropic-s-debut-week-and-elon.md)

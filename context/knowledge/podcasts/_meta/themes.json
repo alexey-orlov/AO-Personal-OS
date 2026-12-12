@@ -454,6 +454,13 @@
       "aliases": [],
       "hint": "payment rails for AI agents: card tokenization and agentic tokens, chargebacks, merchant vaults, one-time cards, stablecoins / crypto rails, blockchain finality and identity, delegated-authority liability — distinct from agent use cases in ai-agents-and-applications and pricing in ai-pricing-and-monetization",
       "note": "split from ai-agents-and-applications, 2026-12-11"
+    },
+    "startup-fraud-and-whistleblowing": {
+      "title": "Startup fraud, whistleblowing & due diligence",
+      "status": "active",
+      "created": "2026-12-12",
+      "aliases": [],
+      "hint": "how startup fraud is built and sustained (culture of fear, borrowed credibility, legal intimidation), what real investor diligence catches, and how whistleblowers verify and escalate — Theranos as the case"
     }
   }
 }

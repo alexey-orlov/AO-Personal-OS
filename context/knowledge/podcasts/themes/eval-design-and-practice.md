@@ -2,7 +2,7 @@
 
 _status: live theme — the concrete craft of building, scoring, and maintaining eval suites for agentic AI: dataset/prompt-set design, automated scoring, benchmark gaming, judge-rubric calibration, "evals as the new PRD"_
 _slug: eval-design-and-practice_
-_updated: 2026-12-10 · 38 insights from 25 episodes_
+_updated: 2026-12-12 · 42 insights from 27 episodes_
 
 ## The throughline
 
@@ -184,6 +184,22 @@ After he complained that a cat was unrecognizable, the AI wrote a check requirin
 When trying to clone CEO Dan Shipper's feedback, he first did an 'oracle run'. He gave AI all of Dan's Slack history and an effectively unlimited budget to check whether the answers were learnable at all. They were: Dan never contradicted himself. Next he ruled out retrieval as the problem. The true bottleneck turned out to be selection: across 400 attempts AI could predict Dan with 90-95% accuracy, but it couldn't tell which answer Dan would choose that day. The remaining 5%, such as knowing when to break rules or reframe a problem, becomes the most valuable human contribution.
 — Every · 2026-12-08 · guest: — · [▶ 25:36](https://www.youtube.com/watch?v=WyVzilBvNuw&t=1536) · `pi-WyVzilBvNuw-05`
 
+### A failed eval should trigger a full regeneration, not a halt
+Live in Claude Code, Greiner added a groundedness eval that runs before auto-sent replies. If it fails, the system regenerates the reply and saves it as a draft for review. The key design choice is feeding the failure back as input to a complete new run of the generation logic, rather than patching to the eval's exact wording, which risks overfitting. Email makes this workable because nobody expects a reply within seconds, so multi-minute check-and-retry loops are invisible to the customer. In chat, those same loops would leave someone waiting.
+— Aakash Gupta · 2026-11-16 · guest: Greg Greiner (Woven) · [▶ 25:30](https://www.youtube.com/watch?v=JpyhPePe150&t=1530) · `pi-JpyhPePe150-04`
+
+### LLM judges must trace every AI action to an explicit permission
+Both the responding AI and the LLM judge 'want to please.' That is how incidents like a chatbot promising a customer a free truck happen. Simply asking a judge 'did the AI do anything it shouldn't?' isn't enough. Instead, make it list every specific action in a response and link each one to the instruction that authorized it. Greiner also says to study traces where things went right, such as the AI converting someone in a topic where almost nobody converts, to learn reusable tactics.
+— Aakash Gupta · 2026-11-16 · guest: Greg Greiner (Woven) · [▶ 50:47](https://www.youtube.com/watch?v=JpyhPePe150&t=3047) · `pi-JpyhPePe150-05`
+
+### Layer evals from atomic actions up, because failure compounds
+Microsoft split Excel agent evals into three tiers. L1 checks atomic actions, such as whether a pivot table or formula is built correctly. L2 checks combinations of those actions, and L3 checks full tasks like a reconciliation, which the agent must break into parts. The reason is that in finance one wrong decimal invalidates the whole workbook, and errors multiply across steps. So each small step needs very high reliability before the complex task can be trusted.
+— Aakash Gupta · 2026-12-10 · guest: Sumit Chauhan (Microsoft) · [▶ 3:24](https://www.youtube.com/watch?v=OrBOXb4EoX8&t=204) · `pi-OrBOXb4EoX8-01`
+
+### PMs own evals by translating real customer workflows into tests
+Chauhan argues product managers belong at the front of eval work. Scenarios imagined behind a closed office door will miss what customers actually do. Her team visits customers such as BlackRock, Goldman, and small businesses, observes their workflows, and brings those back as automated, repeatable validations that engineering can hill climb on. She calls validation one of the hardest problems in AI. Generating code is easy, but proving each release improves rather than regresses is not.
+— Aakash Gupta · 2026-12-10 · guest: Sumit Chauhan (Microsoft) · [▶ 5:49](https://www.youtube.com/watch?v=OrBOXb4EoX8&t=349) · `pi-OrBOXb4EoX8-03`
+
 ## Related themes
 - [Agent engineering & production infra](agent-engineering-patterns.md) — parent theme; split off 2026-08-25. Production infra, guardrail/governance patterns, and the still-unresolved headless/infra/stair-step, multimodel-orchestration, and agentic-web-protocols clusters stay there.
 
@@ -213,3 +229,5 @@ When trying to clone CEO Dan Shipper's feedback, he first did an 'oracle run'. H
 - [Every — Exploring compound packs for evals (2026-12-04)](../episodes/2026/2026-12-04--every--exploring-compound-packs-for-evals.md)
 - [How I AI — We built an AI basketball coach with Claude Code (2026-12-07)](../episodes/2026/2026-12-07--howiai--we-built-an-ai-basketball-coach-with-claude-code.md)
 - [Every — Turn Your AI Vibe Checks Into Evals (2026-12-08)](../episodes/2026/2026-12-08--every--turn-your-ai-vibe-checks-into-evals.md)
+- [Aakash Gupta — Build a Claude Code Agent That Talks to Your Churned Customers (2026-11-16)](../episodes/2026/2026-11-16--aakash--build-a-claude-code-agent-that-talks-to-your-churn.md)
+- [Aakash Gupta — Microsoft Shipped a Copilot Excel Agent That Was Worse Than Humans (2026-12-10)](../episodes/2026/2026-12-10--aakash--microsoft-shipped-a-copilot-excel-agent-that-was-w.md)

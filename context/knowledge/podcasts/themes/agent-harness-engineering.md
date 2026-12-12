@@ -2,7 +2,7 @@
 
 _status: live theme — the discipline of wrapping an AI agent in enforced structure: human-only zones, PR gates, precise workflows, adapters, and local-first context_
 _slug: agent-harness-engineering_
-_updated: 2026-12-10 · 49 insights from 33 episodes_
+_updated: 2026-12-12 · 49 insights from 34 episodes_
 
 ## The throughline
 A harness is code wrapped around an agent to make it behave consistently for a specific use case — and every practitioner in this cluster converges on the same core moves. Reserve architecture and UX decisions for humans (Conductor's "slot-free zones," "do not touch if you are an AI" markers — corroborated independently by Tony Fadell on the hardware-product side); force agent output through a review chokepoint before it lands (Conductor's strict PR-first workflow; the Sentry bug-triage harness's investigate-only vs. edit-enabled modes); and be extremely specific — write down the exact workflow, data sources, and allowed tools rather than reaching for a general-purpose assistant. Concrete adapters (Sentry, Linear, GitHub, Vercel) plus a persistent artifact store make investigations reproducible, though this is a choice, not a prerequisite — Gusto's much lighter "memory is just a DB column" stack proves harnesses can be minimal too. Codex-as-local-project-environment extends the same instinct beyond bespoke harnesses: a general-purpose local workspace (files on your machine, computer-use access to real tools) that lets an agent work with richer context, reinforced by a local-first/Obsidian-style memory discipline for privacy and accuracy.
@@ -241,6 +241,7 @@ Loom auto-records every call and writes a private Confluence meeting-notes page.
 ### Encode review into the codebase instead of burning tokens
 Garry Tan says his review skill consumes tens of millions of tokens per change. Lauren has pulled back from heavy multi-model adversarial review. Reviewer agents lack the product vision to tell real feedback from utopian nitpicks, so the process overfits. Her 'inverted pyramid' puts most investment into architecture, API design, lint rules and static analysis, because 'your code base is a form of memory.' Her example: Electron's renderer thread janks on tasks longer than 8-16ms. Instead of catching that in review, the team built a dependency-graph lint rule forbidding imports between main and renderer code. The app has stayed fast, unlike most AI-written apps that accumulate slop.
 — Y Combinator · 2026-11-17 · guest: Lauren (Grockbot), Roman (Grockbot) · [▶ 46:07](https://www.youtube.com/watch?v=y1-9yeYLJUo&t=2767) · `pi-y1-9yeYLJUo-04`
+— also: Y Combinator · 2026-11-16 · guest: Lauren (Grokbot), Roman (Grokbot) · [▶ 46:07](https://www.youtube.com/watch?v=JpJUHOe8bDo&t=2767) · `pi-JpJUHOe8bDo-05` (corroboration; re-cut of the same YC Grokbot episode)
 
 ## Related themes
 - [Agent engineering & production infra](agent-engineering-patterns.md) — parent theme; the broader verification/governance/cost discipline this harness-building cluster sits alongside
@@ -280,3 +281,4 @@ Garry Tan says his review skill consumes tens of millions of tokens per change. 
 - [Aakash Gupta — The Claude Code Setup That Fixes Production While Engineers Sleep (2026-11-23)](../episodes/2026/2026-11-23--aakash--the-claude-code-setup-that-fixes-production-while.md)
 - [Aakash Gupta — I Agentified my Entire Customer Feedback Loop (2026-12-08)](../episodes/2026/2026-12-08--aakash--i-agentified-my-entire-customer-feedback-loop.md)
 - [Y Combinator — The Rise Of AI Coworkers (2026-11-17)](../episodes/2026/2026-11-17--yc--the-rise-of-ai-coworkers.md)
+- [Y Combinator — Grok Bot: What Changes When You Can Build AI Teammates (2026-11-16)](../episodes/2026/2026-11-16--yc--grok-bot-what-changes-when-you-can-build-ai-teamma.md)
