@@ -1,0 +1,228 @@
+{
+  "schema": 1,
+  "generatedAt": "2026-12-12T13:16:47.995Z",
+  "runStamp": "20261212T1316-catchup",
+  "episodes": [
+    {
+      "videoId": "HDRy6XmE2RQ",
+      "videoTitle": "How AI Could Bring Halo and Other Classic Games Back to Life",
+      "videoUrl": "https://www.youtube.com/watch?v=HDRy6XmE2RQ",
+      "channelName": "a16z",
+      "publishedDate": "2026-11-14",
+      "guests": [
+        "Anish",
+        "John"
+      ],
+      "summary": "A conversation among game-focused investors about how AI coding agents and tool-using models are changing who makes games, how fast, and what kinds. The throughline: by collapsing the cost and time from idea to prototype, AI makes creative risk affordable again. That revives niche genres, turbocharges modding and decompilation of classic games like Halo, and opens new questions about who captures the value.",
+      "insights": [
+        {
+          "headline": "Decade-long dev cycles, not talent, are what kill game innovation",
+          "detail": "Grand Theft Auto 6 has been in production since roughly 2013–2014, a 12–13 year cycle that would be absurd for any other software. When a game costs hundreds of millions and a decade, producers rationally greenlight sequels and proven genres, which is why we're on the ~20th Call of Duty and see endless shooters. If AI cuts that to 2–5 years and tens of millions, studios can fund new IP, untested developers, and niche genres like RTS or job simulators that never penciled out economically.",
+          "anchorQuote": "the long dev cycles like have a suffocating impact on just innovation",
+          "tSeconds": 389,
+          "link": "https://www.youtube.com/watch?v=HDRy6XmE2RQ&t=389"
+        },
+        {
+          "headline": "Mods birthed billion-dollar franchises, and AI makes modding trivial",
+          "detail": "Counter-Strike was a Half-Life mod, League of Legends grew out of DotA (a Warcraft 3 mod), and PUBG/Fortnite trace back to a battle royale mod of Arma. AI lets ordinary players say 'make me Ghost of Tsushima but add the relationship system from Animal Crossing' and test whether it's fun. Remixing an existing game also solves the blank-canvas problem: a bare text prompt is paralyzing, while an existing game gives people a place to start. One guest's eight-year-old built a working Ghost of Tsushima Minecraft mod with AI and now makes games instead of asking for them.",
+          "anchorQuote": "some of the biggest games in the in the games industry",
+          "tSeconds": 1130,
+          "link": "https://www.youtube.com/watch?v=HDRy6XmE2RQ&t=1130"
+        },
+        {
+          "headline": "Community decompilation of classic Halo likely pushed Xbox toward AI",
+          "detail": "At least four community projects decompiled the original 2001 Halo and recompiled it to run as a playable WebGPU game in the browser. Porting and remastering used to require whole dedicated teams; AI now does much of that work. That matters most for beloved games whose studios are gone or uninterested, such as Knights of the Old Republic, because it exposes old IP to kids who never had the hardware to play it.",
+          "anchorQuote": "four community projects that I heard of that made Halo",
+          "tSeconds": 1312,
+          "link": "https://www.youtube.com/watch?v=HDRy6XmE2RQ&t=1312"
+        },
+        {
+          "headline": "Most AI-made games will be played only by their creator, which is fine",
+          "detail": "Making a game becomes a hobby in its own right, a 'zen gardening' activity, much like building in Minecraft or with Legos. Because AI fills gaps in code, art, and 3D skill, people can make something they're proud of without being professionals. The value lies in the act of creation, not just in the finished artifact. Most will stop after a first level, but a fraction will discover they love game development, expanding the creator pool.",
+          "anchorQuote": "in this new era sometimes creation is consumption",
+          "tSeconds": 763,
+          "link": "https://www.youtube.com/watch?v=HDRy6XmE2RQ&t=763"
+        },
+        {
+          "headline": "AI enables dynamic game mechanics, not just dynamic content",
+          "detail": "Anish built a Habbo Hotel–style 1990s Toronto record shop, then extended it into a Queen Street where other players could prompt their own storefronts. His son made a pet adoption center where pets follow you around, a mechanic Anish never designed; the coding agent rewrote the game engine to add it. Procedural generation could only vary levels. Now players can change the rules and abilities of the game itself.",
+          "anchorQuote": "the coding agent updated my game engine to create that mechanic",
+          "tSeconds": 956,
+          "link": "https://www.youtube.com/watch?v=HDRy6XmE2RQ&t=956"
+        },
+        {
+          "headline": "IP owners profit from mods that extend, not mods that fork",
+          "detail": "Historically, IP owners captured little from mods: Valve-era Half-Life creators saw little from Counter-Strike, and DotA's creators little from League of Legends. Minecraft is the exception because its mods extend a shared core game and culture, like fanfiction built on a world everyone knows. Forking a game creates no value for the owner and can split its community. Business models such as royalty or revenue share for AI-enabled remixing remain unsolved. The speakers point to Spawn, which pairs persistent multiplayer communities with an in-game AI agent that edits games live, as one attempt at AI-native distribution.",
+          "anchorQuote": "have not benefited that much from the mods that have been created",
+          "tSeconds": 1713,
+          "link": "https://www.youtube.com/watch?v=HDRy6XmE2RQ&t=1713"
+        }
+      ]
+    },
+    {
+      "videoId": "vPBUYcJIk1c",
+      "videoTitle": "Can SaaS survive the AI era?",
+      "videoUrl": "https://www.youtube.com/watch?v=vPBUYcJIk1c",
+      "channelName": "Aakash Gupta",
+      "publishedDate": "2026-11-13",
+      "guests": [
+        "Linda (CEO, Webflow)"
+      ],
+      "summary": "Webflow's CEO Linda explains how a website-builder company defends itself now that ChatGPT and Claude can generate sites. Her answer is to go vertically deep on marketing teams and own everything that happens after a site is published. She then gives a broader framework for which SaaS companies survive AI: those with context gravity, governance, and a favorable total-cost-of-ownership comparison against building in-house. She argues the recent collapse in SaaS valuations is partly justified math and partly lingering fear. She also describes how AI has reshaped Webflow's product teams.",
+      "insights": [
+        {
+          "headline": "AI can generate websites, but the value lives after publish",
+          "detail": "Linda says generating HTML/CSS/JS was never the hard part. Most of Webflow's business is what follows launch: CMS, analytics, experimentation, personalization, localization, roles and permissions, staging, and team collaboration. A ChatGPT-built site has no CMS, so adding a blog post means re-prompting a static page. Because of this, Webflow actively encourages people to build sites in ChatGPT or Claude and then bring them into Webflow to manage them, which turns a frontier-lab threat into a funnel.",
+          "anchorQuote": "It's actually the majority of our business sits after you hit publish",
+          "tSeconds": 234,
+          "link": "https://www.youtube.com/watch?v=vPBUYcJIk1c&t=234"
+        },
+        {
+          "headline": "Vertical domain depth is the defense against horizontal frontier labs",
+          "detail": "Frontier labs go broad. Webflow goes deep on marketing teams, building analytics, A/B testing, and CDP-linked personalization (e.g., targeting your top 50 customers) that labs won't prioritize. Webflow found this focus in its own usage data: PMs, developers, and designers all used it, but almost always for marketing use cases, and its strength was team collaboration rather than solo landing pages. She compares this to companies training small narrow models instead of using frontier models that 'know Washington was our first president.'",
+          "anchorQuote": "I think the world right now is splitting between where you see horizontal capabilities",
+          "tSeconds": 424,
+          "link": "https://www.youtube.com/watch?v=vPBUYcJIk1c&t=424"
+        },
+        {
+          "headline": "SaaS survives with context gravity, governance, and favorable TCO",
+          "detail": "Linda's survival test has four parts: (1) domain context and data people won't migrate out of; (2) deep governance, permissions, and compliance nobody wants to vibe-code; (3) criticality; and (4) a CFO-style total-cost-of-ownership comparison. Products that are only a UI or API layer over other systems are most at risk, because customers can leave quickly. 'I could vibe code that in an afternoon' ignores that software decays and needs ongoing maintenance. Webflow sees 'boomerangs': CMOs who left to vibe-code their own sites and called back within about 90 days asking to return.",
+          "anchorQuote": "Really what it is is they have context. They have domain context",
+          "tSeconds": 1243,
+          "link": "https://www.youtube.com/watch?v=vPBUYcJIk1c&t=1243"
+        },
+        {
+          "headline": "SaaS valuation collapse is partly real math, partly fear hangover",
+          "detail": "When growth drops from ~50% to 10-20%, a 10x multiple honestly becomes 2-3x, so some compression is justified. But many companies are falling from an overvalued 30-50x era, and fear is adding to the drop. The host cites Airtable falling from an $11B peak to a ~$1B acquisition and Miro from $17B to $1.3B, both bought by Bending Spoons. Linda reads these private-equity buyouts as a bullish signal: PE, the most ruthless buy-low-sell-high capital, sees durable value. Salesforce and Adobe stocks starting to recover point the same way.",
+          "anchorQuote": "partially justified. I mean the way that people do the math",
+          "tSeconds": 1624,
+          "link": "https://www.youtube.com/watch?v=vPBUYcJIk1c&t=1624"
+        },
+        {
+          "headline": "Software must evolve from MapQuest printouts to Google Maps",
+          "detail": "Linda says Salesforce's headless move 'nailed it.' Its data, guardrails, and governance are valuable, but its static UI shows every user the same screens across thousands of features. Her analogy: legacy software is like printed MapQuest directions, while AI enables 'hyperpersonalized' software that reroutes like Google Maps. An MCP layer can index the features and guide each user only to what's relevant. To avoid becoming a dumb database, vendors should add a context engine that makes recommendations and learns, forming a base for human-agent teams.",
+          "anchorQuote": "the easiest analogy and I've been telling people about this",
+          "tSeconds": 1803,
+          "link": "https://www.youtube.com/watch?v=vPBUYcJIk1c&t=1803"
+        },
+        {
+          "headline": "AI turned product development from waterfall into small swarming teams",
+          "detail": "Webflow PMs now 'start with a PR' and build coded prototypes alongside designers and engineers instead of handing specs down a waterfall. Teams have shrunk to roughly 2-3 engineers plus a PM and designer, coordinated by an architecture group, much like microservices teams. The freed time goes to customers rather than raw output. Linda warns that 100 shipped features means little if 80 are 'stupid.' Concrete results: 140 quality-of-life improvements announced at Webflow Conf, a live 'paper cuts bar' fixing customer requests on the spot, and an MCP server whose adoption raised publish rates and sped new customers to first publish.",
+          "anchorQuote": "nowadays, our PMs start with a PR",
+          "tSeconds": 2809,
+          "link": "https://www.youtube.com/watch?v=vPBUYcJIk1c&t=2809"
+        }
+      ]
+    },
+    {
+      "videoId": "wdyOjcCj2hw",
+      "videoTitle": "Claude Code + Obsidian: My family’s AI brain",
+      "videoUrl": "https://www.youtube.com/watch?v=wdyOjcCj2hw",
+      "channelName": "How I AI",
+      "publishedDate": "2026-11-13",
+      "guests": [
+        "Scott (sfxmath.com)"
+      ],
+      "summary": "Scott, a math educator and dad, demos a household 'AI brain': Claude Code reading and writing a folder of markdown files (viewed in Obsidian) that holds his home's appliances, projects, insurance documents and a family to-do list. The core argument is that a coding agent working on local files gives you persistent, inspectable memory, so loose questions get grounded answers and projects actually move forward. He also covers sharing the system with his wife, surfacing it on a wall display, and why he keeps agency for himself, a principle he applies to how AI should tutor kids in math.",
+      "insights": [
+        {
+          "headline": "Use a coding agent with markdown files instead of chat for life admin",
+          "detail": "In web chat you never know what the AI remembers, how much context to paste, or whether a long conversation is drifting. Scott runs Claude Code on a local folder of markdown files, so every new session reads the same transparent source of truth and writes updates back. Memory becomes something you can inspect and correct rather than an opaque black box, and that is why he trusts the advice it gives.",
+          "anchorQuote": "instead of just going with the chat interface, uh, switching over to a coding agent",
+          "tSeconds": 241,
+          "link": "https://www.youtube.com/watch?v=wdyOjcCj2hw&t=241"
+        },
+        {
+          "headline": "Grounded context turns vague questions into specific next steps",
+          "detail": "Because his insurance project file holds the quotes, policy documents and history, he can ask something as loose as 'what should I do next' and get a precise answer: email the agent (the fake 'Dana Whitfield') with specific questions that block the decision. Before, he would have trusted the agent without reading the documents. Now the AI reads them against his home context, so he can push back with detailed questions and knows exactly what he is being told.",
+          "anchorQuote": "it requires maybe a lot more trust in your insurance agent",
+          "tSeconds": 443,
+          "link": "https://www.youtube.com/watch?v=wdyOjcCj2hw&t=443"
+        },
+        {
+          "headline": "Dump unstructured info and let the agent organize and maintain it",
+          "detail": "When Scott asked Claude what to collect about his house, it told him to photograph every appliance. Those photos became a structured appliances list with serial numbers and warranty dates, so asking about the broken ice maker surfaces that the warranty ends in 2027. You don't have to be a meticulous 'Notion person': the agent enforces the structure, and a linting script keeps it from bloating files like the to-do list. He compares it to his dad's file cabinet, which still holds fridge records from 1978.",
+          "anchorQuote": "go around and take pictures of of every appliance in your house",
+          "tSeconds": 590,
+          "link": "https://www.youtube.com/watch?v=wdyOjcCj2hw&t=590"
+        },
+        {
+          "headline": "Light-touch syncing is enough for spouses to share one AI brain",
+          "detail": "Scott wanted his wife's Claude to know the same things as his. He started with a shared Dropbox folder, and Claude itself warned about sync conflicts. GitHub was the alternative, but his wife found it too much hassle. They settled on a hybrid: scripts like the linter and display exporter live in GitHub, while the content stays in Dropbox. Because they rarely edit at the same moment, occasional conflicts are an acceptable tradeoff. He also deliberately scoped the system to the household, excluding finances and medical data.",
+          "anchorQuote": "the first one was just purely Dropbox",
+          "tSeconds": 990,
+          "link": "https://www.youtube.com/watch?v=wdyOjcCj2hw&t=990"
+        },
+        {
+          "headline": "AI-maintained checklists and a wall display actually change behavior",
+          "detail": "Claude scripts pull to-dos, upcoming trips, a cheap suggested task (for example, $12 to recaulk) and a 'recent wins' section onto a Dakboard wall display, so the whole family sees what matters. Open items no longer live as vague 'shoulds' in his head, and sessions remind him when something is overdue (for example, waiting since September 24th). He says he has run out of pending fires, and the ball is now usually in other people's court.",
+          "anchorQuote": "a product called Dakboard, which is kind of just a wall display",
+          "tSeconds": 1169,
+          "link": "https://www.youtube.com/watch?v=wdyOjcCj2hw&t=1169"
+        },
+        {
+          "headline": "AI tutors should extract thinking from kids, not hand out answers",
+          "detail": "Scott keeps agency for himself with his household AI, and wants the same for students: they should do the cognitive work through productive struggle. One idea is to flip the tutor so the chatbot asks the student to teach it how to solve a linear equation, then probes 'why' to draw out knowledge kids are often afraid to share. He also questions the idea that tutors should be infinitely patient. A 'warm demander' that says 'I think you know this, give it a try' may serve learning better.",
+          "anchorQuote": "flip the relationship of a chatbot tutor",
+          "tSeconds": 1723,
+          "link": "https://www.youtube.com/watch?v=wdyOjcCj2hw&t=1723"
+        }
+      ]
+    },
+    {
+      "videoId": "7w4Em1JQkYE",
+      "videoTitle": "Per-Seat Pricing Is Dead. Why Speed is the Moat l The Agents #018 with Ulrik Lehrskov-Schmidt",
+      "videoUrl": "https://www.youtube.com/watch?v=7w4Em1JQkYE",
+      "channelName": "SaaStr AI",
+      "publishedDate": "2026-11-13",
+      "guests": [
+        "Ulrik Lehrskov-Schmidt (Willingness to Pay)"
+      ],
+      "summary": "SaaStr's Jason Lemkin and Amelia host pricing expert Ulrik Lehrskov-Schmidt (Willingness to Pay) to dissect why incumbents like Canva, Figma, and HubSpot are struggling to price and ship AI. The throughline: agents now pick vendors and rarely switch, incumbents protecting gross margins fall behind, and the real moat is speed — shipping agentic value and adapting pricing faster than competitors. The hosts also cover how their AI VP of marketing '10K' helped triple six-figure renewal rates, and warn that AI-powered hacking tools make self-built (vibe-coded) apps holding PII a serious risk.",
+      "insights": [
+        {
+          "headline": "Once an agent picks a vendor, it almost never switches back",
+          "detail": "Jason's Canva usage fell to zero not by deliberate choice but because his agent 10K had already wired in Higgsfield for images and Gamma for decks. Agents are opinionated when a problem arises but go quiet once things work, so even if Canva's imaging becomes better, 10K will never suggest returning unless it hits a big blocker. In an agent-first world, getting picked early matters more than catching up later — Canva's MCP arrived 'too late.'",
+          "anchorQuote": "Our agent didn't pick it. Our agent already picked Higgsfield.",
+          "tSeconds": 240,
+          "link": "https://www.youtube.com/watch?v=7w4Em1JQkYE&t=240"
+        },
+        {
+          "headline": "Canva's fear of token costs was a logical but fatal mistake",
+          "detail": "Startups like Gamma can spend nearly 100% of revenue on tokens, while a mature ~$4B Canva felt bound to 75-80%+ gross margins; matching Gamma would have dropped it to 50-60%. Figma's margins fell 6-8% in a quarter and markets punished it, so incumbents get trapped. Jason argues Canva will regret not swallowing the margin hit 8-12 months ago, because models improved so much this year that it's now uncompetitive — and Ulrik says pricing alone can't save it without product reinvention.",
+          "anchorQuote": "they were just terrified of token costs. Canva",
+          "tSeconds": 457,
+          "link": "https://www.youtube.com/watch?v=7w4Em1JQkYE&t=457"
+        },
+        {
+          "headline": "Use-based repricing often masks product weakness rather than adding value",
+          "detail": "HubSpot's new credit model cut seat prices ($800 to $300/month) but turned a 3-person team's ~$1,300 bill into ~$3,700 for the same newsletter-heavy usage. Jason warns that CROs missing plan reach for base price hikes, which aren't customer-centric. Ulrik's alternative: find accounts where you're under-delivering on price (a $50K account that would pay $1M) and reshape packaging; for HubSpot, two separate credit pools (enrichment vs. actions, like Clay) might have worked. Per-seat products customers want per-seat; variable pricing must be earned with real agentic value.",
+          "anchorQuote": "they just want to use pricing changes to make up for a shortfall",
+          "tSeconds": 1104,
+          "link": "https://www.youtube.com/watch?v=7w4Em1JQkYE&t=1104"
+        },
+        {
+          "headline": "Figma's free-then-meter sequence unlocked hidden value in seat pricing",
+          "detail": "Ulrik praises Figma for launching AI free, getting adoption, introducing credits, then monetizing — a 'double unlock' where consumption pricing captured both AI value and value previously hidden in seats from customers willing to pay far more. Launching free also avoids ambiguity: if a paid launch flops, you don't know whether product or pricing failed. Jason counters that founders should force charging (even above Replit/Lovable) to get honest market feedback; his portfolio company at ~$30M ARR launched an agent with no free tier that doubles ACV and saw 3% of customers adopt in week one.",
+          "anchorQuote": "I call a double unlock in that not only are they",
+          "tSeconds": 1484,
+          "link": "https://www.youtube.com/watch?v=7w4Em1JQkYE&t=1484"
+        },
+        {
+          "headline": "Speed is the new moat, so appoint a pricing dictator",
+          "detail": "Ulrik argues moats aren't gone — the moat is adapting to new models, capabilities, and pricing faster than your category rivals (you only need to outrun your friend, not the bear). He's seen near-identical clients take nine months versus four weeks for the same pricing change, purely due to org layers where finance, sales, and product can't pull the trigger. He moved from recommending pricing committees to a single decision-maker who accepts localized pain and ships with duct tape.",
+          "anchorQuote": "I think the new mode is speed. It is simply",
+          "tSeconds": 1750,
+          "link": "https://www.youtube.com/watch?v=7w4Em1JQkYE&t=1750"
+        },
+        {
+          "headline": "Pentest tools turned hacking agents make vibe-coded CRMs dangerous",
+          "detail": "An open-source AI penetration-testing tool ('Artex') was repurposed by attackers into autonomous agents, reportedly hitting 200+ organizations in 60 days including WorkOS's CRM data and South Korean banks. Jason suspects WorkOS's breach came from a self-built CRM lacking Salesforce-level hardening. His advice: keep PII in hardened leaders (Salesforce, Shopify) or major builders like Replit and Base 44, minimize data at rest in your own apps, and gate agents' write access — vibe coding is fading but 'vibe agent building' is exploding, shifting the security risk there.",
+          "anchorQuote": "Artex is an open source penetration test vendor to test",
+          "tSeconds": 3467,
+          "link": "https://www.youtube.com/watch?v=7w4Em1JQkYE&t=3467"
+        }
+      ]
+    }
+  ]
+}
