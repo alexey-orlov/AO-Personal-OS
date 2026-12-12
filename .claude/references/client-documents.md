@@ -180,9 +180,14 @@ counts and the scaffolding, not the essence" and used internal vocabulary
   (2026-12-11, Alex on the Oracle one-pagers: "Oracle's flagship partner for AI solutions" became
   "A leading Oracle partner for AI solutions"; the Riyadh Air and Bosch logos went, and the SBG and
   DHL results joined them, by industry). A partner line uses no tier word the partner grants
-  (flagship, preferred, premier) unless the partner has said it in writing. A row of results is one
-  form for every item (a pictogram, the industry, the topic, before → after, one line) with no
-  customer name or logo, so cleared and uncleared results stand as peers; a credentials block of
+  (flagship, preferred, premier) unless the partner has said it in writing, and it is said once, in
+  the page's text (there, the heading of the facts block), never as a badge under the logo with the
+  same phrase repeated beside it (Alex, same day). A row of results is one form for every item (a
+  pictogram, the kind of company, the topic, before → after, one line) with no customer name or
+  logo, so cleared and uncleared results stand as peers. Its label says where the result was
+  achieved ("National airline", "Global home appliance maker"), never the bare industry ("Airline",
+  "Home appliances"), which reads as a target we see in that industry, not as work done at such a
+  company (Alex, same day). A credentials block of
   top-tier client logos is a different thing (the rule below). Only an unmeasured figure is marked,
   by one word or sign (the one-pagers: "estimated"; the Physical AI site: "≈"), and nothing on the
   page says done or not done (proven, pilot, POC, under way, delivered for); the Oracle mini-site's
@@ -298,9 +303,14 @@ counts and the scaffolding, not the essence" and used internal vocabulary
   whole page wrong when the read is (2026-12-11, Alex on the Granite Oracle one-pager, whose
   headline, lead and diagram rested on JD Edwards while Granite may run Primavera: one broad
   headline led by value, and a diagram naming every common product so each reader finds theirs).
-  A heading states the value, never a sequence (*"Where AI agents pay off"*, not *"Where AI on
-  Oracle could start"*), and a closing band says what the reader gets and how to start small (the
-  packages with their "from" durations), never "first this, then that" (Alex, same day).
+  A heading states the value, never a sequence (not *"Where AI on Oracle could start"*), and a
+  heading over cases says they are examples of a wider set (*"Examples of How Your Work Could
+  Change"*, after *"Where AI agents pay off"* read as the full list: "всего лишь яркие примеры, но
+  может быть и другое"). Cases listed without a picture carry the same mark as the main ones (there,
+  numbered tiles 01 to 09 under "More examples"), or they read as a footnote, not as cases. A closing
+  band says what the reader gets and how to start small (the packages with their "from" durations)
+  and ends on what we commit to ("prove ROI early, then accelerate delivery"), never on "first this,
+  then that" or a caveat (Alex, same day).
 - **On an executive page a case is one sentence, and every line is one the reader needs**
   (2026-12-11, Alex on the Oracle one-pagers: challenge plus solution on each card was "too much to
   read", and the platform line "Runs on" was "not that critical"). One sentence, at most two lines:
@@ -308,14 +318,23 @@ counts and the scaffolding, not the essence" and used internal vocabulary
   does to the money, in the terms of the measure beside it. Promise only what agents do alone: they
   show, check and flag; people dispute, recover and act (a CFO cold read caught "invalid deductions
   are recovered" and "managers act within days"). A fact the buyer decides nothing on, such as the
-  layer a case runs on, stays in the data. The headline over such cards names the money outcome the
-  buyer is measured on ("Keep more margin with the Oracle data you already own"), never an activity
-  ("faster answers") and never a figure the page can't prove.
-- **Peers differ at a glance, not only by their titles** (2026-12-11, Alex on the same pages: three
-  film previews cut from one series template "look pretty much the same"). When peer pictures come
-  from one template (posters, thumbnails, screens), give each item a fixed mark of its own, there one
-  of the brand's category fills per film, the same on every page it appears on, and check that no two
-  peers on one page share it. Test: cover the titles; can the reader still tell the items apart?
+  layer a case runs on, stays in the data. A card says each thing once: a title over an outcome that
+  repeats it ("Find where margin goes" above "Margin by product and retailer") loses the title, and
+  the one line left is short enough to want to read ("не нужно и то, и другое"); its field labels are
+  words the reader knows ("Data sources", not "Reads"). The headline over such cards names the money
+  outcomes the buyer is measured on, as wide as everything the offer could do for that reader
+  ("More Revenue, Margin and Cash From the Oracle Data You Already Own" replaced "Keep more margin…",
+  one case's measure), never an activity ("faster answers") and never a figure the page can't prove
+  (Alex, same evening).
+- **Peers differ at a glance, not only by their titles, and a film card reads as a video**
+  (2026-12-11, Alex on the same pages: three film previews cut from one series template "look pretty
+  much the same"; then, with a brand fill per film, still "непонятно, что это видео … как рисованный
+  какой-то текст", with small details that vanish in a PDF). When peer pictures come from one
+  template (posters, thumbnails, screens), give each item a picture of its own, the same on every
+  page it appears on, and check that no two peers on one page share it. A film's card on a printed
+  page is a photograph of the film's world with a play mark and its length, never a drawn screen
+  whose text nobody can read at that size. Test: cover the titles; can the reader still tell the
+  items apart, and tell that they are videos?
 - **A film or page that carries one case for many accounts frames it as one example and closes on
   the breadth** (2026-12-11, Alex on the Oracle use-case films: the plant-margin film went into its case
   "right away", which "shortens the scope and the impact"). Its first seconds name the general

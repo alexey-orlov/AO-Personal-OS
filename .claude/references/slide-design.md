@@ -735,7 +735,10 @@ below govern composition and win where the two disagree.
       the page, the spaces, the offsets, the colors, the positioning, the text to geometry type of thing, the sizes, the icons, the fonts
       … it requires lots of small touches", and make sure it is in line with the brand guideline). The Oracle kit holds each of these as
       a measured build check (one grid, one spacing scale, one type scale, the lines blocks share): OneDrive
-      `Projects/Oracle/Account one-pagers/SPEC.md`.
+      `Projects/Oracle/Account one-pagers/SPEC.md`. Three joins he caught on those pages the same evening belong in every such
+      review: a band heading stuck onto a horizontal rule ("налепленные заголовки … на горизонтальной линии"), a hero picture
+      that looks cut off where it meets the page (stripes and a line, "как будто бы что-то где-то потерялось"), and text running
+      into the block beside it (the closing band).
 65. **A slide about a session the customer joins shows what gets filled in there, as previews of the real sheets** (2026-12-03, Alex on
     the Maximo discovery workshop slide: four questions in prose became "visualize the artifacts we fill in together"). A workshop,
     discovery or review slide shows its sheets as small documents (a checklist, a datasheet, a measures sheet) with the customer's own
