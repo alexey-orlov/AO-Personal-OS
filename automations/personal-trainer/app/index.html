@@ -1613,7 +1613,7 @@ function crossfitCard(w) {
   if ((!S.cfTimer || S.cfTimer.id !== w.id) && L.clock && !L.time) { S.cfTimer = { id: w.id, ...L.clock }; if (L.clock.start) tickClock(); }
   const T = S.cfTimer;
   const running = T && T.id === w.id && T.start;
-  const elapsed = running ? (Date.now() - T.start) / 1000 : (T && T.id === w.id ? T.acc : 0);
+  const elapsed = cfElapsed(w);
   const kids = [
     el("div", { class: "row" }, el("div", { class: "grow" }, el("b", { text: fmt }), cf.cap_min ? el("span", { class: "faint small", text: ` · cap ${cf.cap_min}′` }) : null)),
     el("div", { class: "cf-items" }, ...cf.items.map(it => {
@@ -1632,10 +1632,13 @@ function crossfitCard(w) {
     const over = cf.cap_min && elapsed > cf.cap_min * 60;
     kids.push(el("div", { class: "clock" + (over ? " over" : ""), id: "cfClock", role: "timer", text: mmss(elapsed) }));
     kids.push(el("div", { class: "row" },
+      // both buttons read the clock when tapped: the card is drawn once at Start, so a value kept from drawing time is 0:00
       el("button", { class: "btn primary grow", type: "button", on: { click: () => { if (w.status === "planned") startSession(w);
-        S.cfTimer = running ? { id: w.id, acc: elapsed } : { id: w.id, start: Date.now() - elapsed * 1000 };
-        L.clock = running ? { acc: elapsed } : { start: S.cfTimer.start }; if (!running) focusSeg(w, "crossfit"); touch(w); saveWorkout(w, true); tickClock(); render(); } } }, running ? "Pause" : elapsed ? "Resume" : "Start clock"),
-      elapsed ? el("button", { class: "btn grow", type: "button", on: { click: () => { L.time = mmss(elapsed); S.cfTimer = null; delete L.clock; focusSeg(w, nextSeg(w)); touch(w); saveWorkout(w, true); render(); } } }, "Done · " + mmss(elapsed)) : null));
+        const run = !!(S.cfTimer?.id === w.id && S.cfTimer.start), e = cfElapsed(w);
+        S.cfTimer = run ? { id: w.id, acc: e } : { id: w.id, start: Date.now() - e * 1000 };
+        L.clock = run ? { acc: e } : { start: S.cfTimer.start }; if (!run) focusSeg(w, "crossfit"); touch(w); saveWorkout(w, true); tickClock(); render(); } } }, running ? "Pause" : elapsed ? "Resume" : "Start clock"),
+      running || elapsed ? el("button", { class: "btn grow", id: "cfDone", type: "button", on: { click: () => { const e = cfElapsed(w); if (e < 1) return;
+        L.time = mmss(e); S.cfTimer = null; delete L.clock; focusSeg(w, nextSeg(w)); touch(w); saveWorkout(w, true); render(); } } }, "Done · " + mmss(elapsed)) : null));
     if (w.status !== "done") kids.push(el("button", { class: "linkbtn", type: "button", on: { click: () => openTimeEntry(w) } }, "Timed it on another clock? Enter the time"));
   } else {
     kids.push(el("div", { class: "row" }, el("div", { class: "clock grow", text: L.time }), w.status !== "done" ? el("button", { class: "how", type: "button", on: { click: () => openTimeEntry(w) } }, "Edit") : null));
@@ -1692,6 +1695,11 @@ function kitLine(w, it, cf) {
         const i = cf.items.indexOf(it); if (i >= 0) { const ni = fallbackItem(w, it); ni.swapped_from = clone(it); cf.items[i] = ni; }
         reportGym(w, { equip: key, status: "missing" }, `Noted: no ${kit} here. ${enName(it.fallback)} instead.`); render(); } } }, `No ${kit}`)));
 }
+/** Seconds on the crossfit clock right now: running → since its start, paused → what it held. */
+function cfElapsed(w) {
+  const T = S.cfTimer; if (!T || T.id !== w.id) return 0;
+  return T.start ? (Date.now() - T.start) / 1000 : T.acc || 0;
+}
 let clockT = 0;
 function tickClock() {
   clearInterval(clockT);
@@ -1699,6 +1707,7 @@ function tickClock() {
     const T = S.cfTimer; const n = document.getElementById("cfClock"); if (!T?.start) return clearInterval(clockT);
     const sec = (Date.now() - T.start) / 1000; const cap = S.workouts[T.id]?.plan?.crossfit?.cap_min;
     if (n) { n.textContent = mmss(sec); n.classList.toggle("over", !!cap && sec > cap * 60); }
+    const d = document.getElementById("cfDone"); if (d) d.textContent = "Done · " + mmss(sec);
   }, 500);
 }
 
